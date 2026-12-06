@@ -1,31 +1,33 @@
 ---
-date: 2026-10-03
-description: Ismerje meg, hogyan hozhat létre sphere java-t és exportálhat OBJ fájlt
-  az Aspose.3D használatával, a vezető Java 3D library a 3D modellek konvertálásához.
+date: 2026-12-06
+description: Ismerje meg, hogyan hozhat létre 3D gömböt, és exportálhat OBJ fájlt
+  az Aspose.3D segítségével, a vezető Java 3D könyvtárat a 3D modellek konvertálásához.
 images:
 - /java/3d-objects-and-scenes/modify-sphere-radius/og-image.png
 keywords:
-- create sphere java
+- create 3d sphere
+- convert 3d to obj
+- how to export obj
+- set sphere radius
 - save 3d as obj
-- java convert 3d model
-- write obj file java
-lastmod: 2026-10-03
-linktitle: 'Sphere java létrehozása: 3D konvertálása OBJ-re az Aspose.3D segítségével'
-og_description: Ismerje meg, hogyan hozhat létre sphere java-t és exportálhat OBJ
-  fájlt az Aspose.3D használatával. Ez a step‑by‑step útmutató bemutatja a gömb hozzáadását,
-  a sugár módosítását és az OBJ formátumba mentést.
-og_image_alt: 'Guide: create sphere java and export OBJ using Aspose.3D'
-og_title: Sphere java – OBJ exportálása az Aspose.3D segítségével
+- write obj file
+lastmod: 2026-12-06
+linktitle: 'Készítsen 3D gömböt: OBJ exportálás az Aspose.3D-vel'
+og_description: Készítsen 3D gömböt, és exportálja OBJ formátumba az Aspose.3D használatával.
+  Ez a lépésről‑lépésre útmutató bemutatja a gömb hozzáadását, a sugár beállítását,
+  és a modell OBJ formátumban történő mentését.
+og_image_alt: 'Guide: create 3d sphere and export OBJ using Aspose.3D'
+og_title: Hogyan készítsünk 3D gömböt – OBJ exportálás az Aspose.3D-vel
 schemas:
 - author: Aspose
-  dateModified: '2026-10-03'
-  description: Learn how to create sphere java and export OBJ file using Aspose.3D,
+  dateModified: '2026-12-06'
+  description: Learn how to create 3d sphere and export OBJ file using Aspose.3D,
     the leading Java 3D library for converting 3D models.
-  headline: 'Create sphere java: Convert 3D to OBJ with Aspose.3D'
+  headline: 'Create 3d sphere: Export OBJ with Aspose.3D'
   type: TechArticle
-- description: Learn how to create sphere java and export OBJ file using Aspose.3D,
+- description: Learn how to create 3d sphere and export OBJ file using Aspose.3D,
     the leading Java 3D library for converting 3D models.
-  name: 'Create sphere java: Convert 3D to OBJ with Aspose.3D'
+  name: 'Create 3d sphere: Export OBJ with Aspose.3D'
   steps:
   - name: Initialize a Scene
     text: '**Definition anchor:** The `Scene` class is Aspose.3D''s top‑level container
@@ -69,12 +71,13 @@ schemas:
   type: FAQPage
 second_title: Aspose.3D Java API
 tags:
-- modify sphere radius
+- create 3d sphere
 - export OBJ
-- aspose.3d
+- Aspose.3D
 - java 3d
 - 3d conversion
-title: 'Sphere java létrehozása: 3D konvertálása OBJ-re az Aspose.3D segítségével'
+- modify sphere radius
+title: Hogyan készítsünk 3D gömböt – OBJ exportálás az Aspose.3D-vel
 url: /hu/java/3d-objects-and-scenes/modify-sphere-radius/
 weight: 10
 ---
@@ -83,32 +86,32 @@ weight: 10
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# Létrehozni gömböt Java-ban és exportálni OBJ-be
+# 3D gömb létrehozása és exportálása OBJ
 
 ## Bevezetés
 
-Ebben az útmutatóban megtanulod, hogyan **create sphere java**, állítsd be a sugárát, majd **save 3d as obj** használva az Aspose.3D Java könyvtárat. Végigvezetünk minden kódsoron, elmagyarázzuk, miért fontos az egyes lépések, és gyakorlati tippeket adunk, hogy magabiztosan beépíthesd ezt a munkafolyamatot játékokba, CAD eszközökbe vagy tudományos vizualizációkba.
+Ebben az útmutatóban megtanulja, hogyan **hozzon létre 3D gömböt**, állítsa be a sugarát, és ezután **mentse a 3D-t OBJ formátumba** az Aspose.3D Java könyvtár segítségével. Lépésről lépésre végigvezetjük a kódsorokon, elmagyarázzuk, miért fontos minden lépés, és gyakorlati tippeket adunk, hogy magabiztosan beépíthesse ezt a munkafolyamatot játékokba, CAD-eszközökbe vagy tudományos vizualizációkba.
 
 ## Gyors válaszok
-- **Mi a fő célja ennek az útmutatónak?** Az, hogy bemutassa, hogyan kell create sphere java, módosítani a méretét, és exportálni a modellt OBJ formátumban Java használatával.
+- **Mi a fő célja ennek az útmutatónak?** A bemutatáshoz, hogyan hozhatunk létre 3D gömböt, módosíthatjuk méretét, és exportálhatjuk a modellt OBJ formátumba Java használatával.
 - **Melyik könyvtár biztosítja a 3D funkcionalitást?** Aspose.3D, egy teljes körű **java 3d library tutorial**.
-- **Hogyan változtathatom meg a gömb méretét?** Hívd meg a `sphere.setRadius(double)` metódust a `Sphere` példányon.
-- **Írhatok OBJ fájlt közvetlenül Java-ból?** Igen—használd a `scene.save("file.obj", FileFormat.WAVEFRONTOBJ)` metódust.
-- **Szükségem van licencre a termeléshez?** Fejlesztéshez egy ingyenes próba elegendő; kereskedelmi használathoz állandó licenc szükséges.
+- **Hogyan változtathatom meg a gömb méretét?** Hívja a `sphere.setRadius(double)` metódust a `Sphere` példányon.
+- **Írhatok OBJ fájlt közvetlenül Java-ból?** Igen—használja a `scene.save("file.obj", FileFormat.WAVEFRONTOBJ)` metódust.
+- **Szükségem van licencre a termeléshez?** A fejlesztéshez elegendő egy ingyenes próba; kereskedelmi felhasználáshoz állandó licenc szükséges.
 
 ## Mi az Aspose.3D for Java?
 
-Az Aspose.3D for Java egy átfogó **java 3d library**, amely lehetővé teszi a fejlesztők számára, hogy külső függőségek nélkül hozzanak létre, szerkesszenek és konvertáljanak 3D fájlokat. Több mint **50 bemeneti és kimeneti formátumot** támogat, többek között OBJ, FBX, STL és GLTF, így zökkenőmentes integrációt biztosít bármely 3‑D csővezetékbe.
+Az Aspose.3D for Java egy átfogó **java 3d library**, amely lehetővé teszi a fejlesztők számára, hogy külső függőségek nélkül hozzanak létre, szerkesszenek és konvertáljanak 3D fájlokat. Több mint **50 bemeneti és kimeneti formátumot** támogat—köztük OBJ, FBX, STL és GLTF—lehetővé téve a zökkenőmentes integrációt bármely 3‑D folyamatba.
 
-## Miért konvertáljuk a 3D-t OBJ-be?
+## Miért konvertáljuk a 3D-t OBJ formátumba?
 
-Az OBJ-be konvertálás egy univerzálisan támogatott, egyszerű szöveges reprezentációt biztosít a geometriáról, amelyet bármely 3D eszköz be tud olvasni, így ideális gyors prototípusfejlesztéshez, platformok közötti eszközcserehez és a csúcspontadatok egyszerű hibakereséséhez. Mivel az OBJ fájlok könnyűek és ember által olvashatóak, szükség esetén egyszerű szövegszerkesztővel is megtekinthetők vagy módosíthatók.
+Az OBJ-be exportálás egy univerzálisan támogatott, egyszerű szöveges reprezentációt biztosít a geometriáról, amelyet bármely 3D eszköz be tud olvasni, így ideális gyors prototípuskészítéshez, platformok közötti eszközcseréhez és a csúcspont adatok könnyű hibakereséséhez. Mivel az OBJ fájlok könnyűek és ember által olvashatóak, szükség esetén egyszerű szövegszerkesztővel is megtekinthetők vagy módosíthatók.
 
 ## Előfeltételek
 
 - Alapvető Java programozási ismeretek.  
-- Aspose.3D könyvtár telepítve – töltsd le a [Aspose.3D for Java documentation](https://reference.aspose.com/3d/java/) oldalról.  
-- JDK 8 vagy újabb telepítve a fejlesztői gépeden.
+- Aspose.3D könyvtár telepítve – töltse le a [Aspose.3D for Java documentation](https://reference.aspose.com/3d/java/) oldalról.  
+- JDK 8 vagy újabb telepítve a fejlesztői gépen.
 
 ## Csomagok importálása
 
@@ -122,9 +125,9 @@ import java.io.IOException;
 
 ## Hogyan módosítsuk a gömb sugarát Java-ban?
 
-A `Sphere` egy geometriai primitív, amely egy gömböt reprezentál az Aspose.3D-ben.
-
-Töltsd be a `Sphere` objektumot, hívd meg a `setRadius` metódust a kívánt értékkel, majd mentsd el a jelenetet OBJ-ként – ez a teljes munkafolyamat öt tömör lépésben elvégezhető. A megközelítés bármely numerikus sugárral működik, és garantálja, hogy az exportált OBJ pontosan a megadott méretet tükrözze.
+A sugarat a `setRadius` metódus hívásával módosíthatja egy `Sphere` példányon, majd újra menti a jelenetet; ez frissíti a geometriát az exportálás előtt. A művelet csak néhány kódsort igényel, és bármilyen dupla pontosságú értékkel működik.  
+`Sphere` egy geometriai primitív, amely egy gömböt reprezentál az Aspose.3D-ben.  
+Töltse be a `Sphere` objektumot, hívja a `setRadius` metódust a kívánt értékkel, majd mentse a jelenetet OBJ formátumba—ez a teljes munkafolyamat öt tömör lépésben elvégezhető. A megközelítés bármilyen numerikus sugárral működik, és garantálja, hogy az exportált OBJ pontosan a megadott méretet tükrözi.
 
 ### 1. lépés: Jelenet inicializálása
 
@@ -135,9 +138,8 @@ Töltsd be a `Sphere` objektumot, hívd meg a `setRadius` metódust a kívánt �
 Scene scene = new Scene();
 ```
 
-**Definíció horgony:** A `Scene` osztály az Aspose.3D legfelső szintű tárolója, amely geometriát, fényeket és kamerákat tartalmaz egy 3D modellhez. Egy `Scene` létrehozása egy munkaterületet ad, ahol objektumokat adhatsz hozzá és manipulálhatsz.
-
-A `Scene` létrehozása egy tárolót biztosít minden geometriához, fényhez és kamerához. Itt fogjuk később **add sphere to scene**.
+**Definition anchor:** A `Scene` osztály az Aspose.3D felső szintű konténere, amely geometriát, fényeket és kamerákat tartalmaz egy 3D modellhez. A `Scene` létrehozása egy munkaterületet biztosít, ahol objektumokat adhat hozzá és manipulálhat.  
+A `Scene` létrehozása egy tárolót biztosít minden geometria, fény és kamera számára. Itt fogjuk később **gömb hozzáadása a jelenethez**.
 
 ### 2. lépés: Gömb inicializálása
 
@@ -146,20 +148,19 @@ A `Scene` létrehozása egy tárolót biztosít minden geometriához, fényhez �
 Sphere sphere = new Sphere();
 ```
 
-**Definíció horgony:** A `Sphere` osztály egy geometriai gömb primitívet reprezentál, amelynek sugara, középpontja és anyaga konfigurálható. Alapértelmezés szerint 1,0-es sugárral indul.
-
-A `Sphere` objektum alapértelmezett sugara 1,0. Tekintsd úgy, mint egy üres vászonra a kívánt alak exportálásához.
+**Definition anchor:** A `Sphere` osztály egy geometriai gömb primitívet reprezentál, amelynek sugara, középpontja és anyaga konfigurálható. Alapértelmezés szerint 1,0 sugárral indul.  
+A `Sphere` objektum alapértelmezett 1,0 sugárral indul. Tekintse egy üres vászonnak a kívánt alak exportálásához.
 
 ### 3. lépés: A kívánt sugár beállítása
 
-**Definíció horgony:** A `setRadius(double)` metódus beállítja a gömb sugarát ugyanabban a mértékegységben, amelyet a jelenet használ.
+**Definition anchor:** A `setRadius(double)` metódus beállítja a gömb sugarát ugyanabban az egységben, amelyet a jelenet használ.  
 
 ```java
 // set radius
 sphere.setRadius(10);
 ```
 
-Itt **write obj file java**‑stílusú kódot írunk, amely beállítja a pontos sugarat. Cseréld le a `10`‑et bármely `double` értékre, amely megfelel a tervezési követelményeknek.
+Itt **write obj file java**‑stílusú kódot írunk, amely beállítja a pontos sugarat. Cserélje a `10`‑et bármely `double` értékre, amely megfelel a tervezési követelményeinek.
 
 ### 4. lépés: Gömb hozzáadása a jelenethez
 
@@ -168,59 +169,59 @@ Itt **write obj file java**‑stílusú kódot írunk, amely beállítja a ponto
 scene.getRootNode().createChildNode(sphere);
 ```
 
-Ez a sor **adds sphere to scene** egy gyermekcsomópont létrehozásával a gyökércsomópont alatt. Ez az a pillanat, amikor a geometria a jelenet gráfjának részévé válik.
+Ez a sor **gömb hozzáadása a jelenethez** egy gyermekcsomópont létrehozásával a gyökércsomópont alatt. Ez az a pillanat, amikor a geometria a jelenet gráfjának részévé válik.
 
-### 5. lépés: Modell exportálása OBJ-ként
+### 5. lépés: Modell exportálása OBJ formátumba
 
 ```java
 // save scene
 scene.save("sphere.obj", FileFormat.WAVEFRONTOBJ);
 ```
 
-A `save(String, FileFormat)` metódus az egész jelenetet a megadott fájlba írja a választott formátummal, például OBJ. A `scene.save` meghívása **exports obj file java**‑stílusban, hatékonyan **save scene as obj**. A létrehozott `sphere.obj` bármely szabványos 3D megjelenítőben megnyitható.
+**Definition anchor:** A `save(String, FileFormat)` metódus a teljes jelenetet a megadott formátumban egy fájlba írja.  
+A `save(String, FileFormat)` metódus a teljes jelenetet a megadott fájlba írja a választott formátummal, például OBJ. A `scene.save` hívása **exports obj file java**‑stílusban, hatékonyan **save scene as obj**. A generált `sphere.obj` bármely szabványos 3D nézőben megnyitható.
 
 ## Gyakori problémák és megoldások
 
 | Probléma | Megoldás |
-|-------|----------|
-| **Sphere appears too small in the viewer** | Ellenőrizd, hogy a sugár értéke helyesen van beállítva; ne feledd, hogy a mértékegységek tetszőlegesek, hacsak nem alkalmazol skálázási transzformációt. |
-| **Exported OBJ has no material** | Az Aspose.3D csak geometriát ír; adj anyagot a gömbhöz, ha textúrára van szükség (`sphere.setMaterial(...)`). |
-| **License exception at runtime** | Győződj meg róla, hogy a `Scene` létrehozása előtt betöltöttél egy ideiglenes vagy állandó licencfájlt. |
+|----------|----------|
+| **A gömb túl kicsinek tűnik a nézőben** | Ellenőrizze, hogy a sugár értéke helyesen van beállítva; ne feledje, hogy az egységek tetszőlegesek, hacsak nem alkalmaz skálázási transzformációt. |
+| **Az exportált OBJ-nek nincs anyaga** | Az Aspose.3D csak geometriát ír; ha textúrára van szüksége, adjon anyagot a gömbhöz (`sphere.setMaterial(...)`). |
+| **Licenckivétel futásidőben** | Győződjön meg róla, hogy a `Scene` létrehozása előtt betöltött egy ideiglenes vagy állandó licencfájlt. |
 
-## Gyakran ismételt kérdések
+## Gyakran feltett kérdések
 
-**K: Hol találom az Aspose.3D for Java dokumentációját?**  
-V: A [Aspose.3D for Java documentation](https://reference.aspose.com/3d/java/) részletes útmutatót nyújt.
+**Q: Hol találom az Aspose.3D for Java dokumentációját?**  
+A: A [Aspose.3D for Java documentation](https://reference.aspose.com/3d/java/) részletes útmutatót nyújt.
 
-**K: Hogyan tölthetem le az Aspose.3D for Java-t?**  
-V: Töltsd le a könyvtárat a kiadások oldaláról: [Download Aspose.3D for Java](https://releases.aspose.com/3d/java/).
+**Q: Hogyan tölthetem le az Aspose.3D for Java-t?**  
+A: Töltse le a könyvtárat a kiadási oldalról: [Download Aspose.3D for Java](https://releases.aspose.com/3d/java/).
 
-**K: Van ingyenes próba az Aspose.3D for Java-hoz?**  
-V: Igen, a funkciókat ingyenes próba verzióval is kipróbálhatod a [Aspose.3D Free Trial](https://releases.aspose.com/) oldalon.
+**Q: Elérhető ingyenes próba az Aspose.3D for Java-hoz?**  
+A: Igen, a funkciókat ingyenes próba verzióval fedezheti fel a [Aspose.3D Free Trial](https://releases.aspose.com/) oldalon.
 
-**K: Hol kaphatok támogatást az Aspose.3D for Java-hoz?**  
-V: Csatlakozz az Aspose közösséghez a [Aspose.3D Support Forum](https://forum.aspose.com/c/3d/18) oldalon segítségért és megbeszélésekért.
+**Q: Hol kaphatok támogatást az Aspose.3D for Java-hoz?**  
+A: Csatlakozzon az Aspose közösséghez a [Aspose.3D Support Forum](https://forum.aspose.com/c/3d/18) oldalon segítségért és megbeszélésekért.
 
-**K: Hogyan szerezhetek ideiglenes licencet az Aspose.3D-hez?**  
-V: Ideiglenes licencet a [Temporary License](https://purchase.aspose.com/temporary-license/) oldalon kaphatsz.
+**Q: Hogyan szerezhetek ideiglenes licencet az Aspose.3D-hez?**  
+A: Ideiglenes licencet a [Temporary License](https://purchase.aspose.com/temporary-license/) oldalon szerezhet.
 
-**K: Használhatom ezt a kódot más 3D formátumokkal, például STL-lel?**  
-V: Természetesen – csak cseréld le a `FileFormat` enumot a `scene.save` hívásakor, pl. `FileFormat.STL`.
+**Q: Használhatom ezt a kódot más 3D formátumokkal, például STL-lel?**  
+A: Természetesen – csak cserélje a `FileFormat` enumot a `scene.save` hívásakor, például `FileFormat.STL`.
 
 ---
 
-**Utolsó frissítés:** 2026-10-03  
-**Tesztelve ezzel:** Aspose.3D for Java 24.11  
+**Utolsó frissítés:** 2026-12-06  
+**Tesztelve a következővel:** Aspose.3D for Java 24.11  
 **Szerző:** Aspose
 
 ## Kapcsolódó útmutatók
 
 - [Hogyan állítsuk be a normálvektorokat 3D objektumokon Java-ban az Aspose.3D Java API használatával](/3d/java/geometry/set-up-normals-on-3d-objects/)
-- [Hogyan ágyazzunk be textúrát FBX-be Java-val – Anyagok alkalmazása 3D objektumokra az Aspose.3D használatával](/3d/java/geometry/apply-materials-to-3d-objects/)
-- [Hogyan változtassuk meg a sík orientációját és exportáljuk OBJ-be Java-ban](/3d/java/3d-scenes-and-models/change-plane-orientation/)
+- [Hogyan ágyazzunk be textúrát FBX-be Java-val – Anyagok alkalmazása 3D objektumokra az Aspose.3D segítségével](/3d/java/geometry/apply-materials-to-3d-objects/)
+- [Hogyan változtassuk meg a sík orientációját és exportáljunk OBJ-t Java-ban](/3d/java/3d-scenes-and-models/change-plane-orientation/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
-
 {{< /blocks/products/pf/main-container >}}
 {{< /blocks/products/pf/main-wrap-class >}}
 

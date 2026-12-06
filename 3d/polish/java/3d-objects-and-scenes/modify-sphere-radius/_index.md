@@ -1,31 +1,33 @@
 ---
-date: 2026-10-03
-description: Dowiedz się, jak utworzyć sferę java i wyeksportować plik OBJ przy użyciu
-  Aspose.3D, wiodącej biblioteki Java 3D do konwersji modeli 3D.
+date: 2026-12-06
+description: Dowiedz się, jak stworzyć sferę 3D i wyeksportować plik OBJ przy użyciu
+  Aspose.3D, wiodącej biblioteki Java 3D do konwertowania modeli 3D.
 images:
 - /java/3d-objects-and-scenes/modify-sphere-radius/og-image.png
 keywords:
-- create sphere java
+- create 3d sphere
+- convert 3d to obj
+- how to export obj
+- set sphere radius
 - save 3d as obj
-- java convert 3d model
-- write obj file java
-lastmod: 2026-10-03
-linktitle: 'Utwórz sferę java: konwersja 3D do OBJ przy użyciu Aspose.3D'
-og_description: Dowiedz się, jak utworzyć sferę java i wyeksportować plik OBJ przy
-  użyciu Aspose.3D. Ten przewodnik krok po kroku pokazuje, jak dodać sferę, zmienić
-  jej promień i zapisać jako OBJ.
-og_image_alt: 'Guide: create sphere java and export OBJ using Aspose.3D'
-og_title: Utwórz sferę java – eksport OBJ przy użyciu Aspose.3D
+- write obj file
+lastmod: 2026-12-06
+linktitle: 'Stwórz sferę 3D: Eksport OBJ z Aspose.3D'
+og_description: Stwórz sferę 3D i wyeksportuj ją jako OBJ z Aspose.3D. Ten poradnik
+  krok po kroku pokazuje, jak dodać sferę, ustawić jej promień oraz zapisać model
+  w formacie OBJ.
+og_image_alt: 'Guide: create 3d sphere and export OBJ using Aspose.3D'
+og_title: Jak stworzyć sferę 3D – Eksport OBJ z Aspose.3D
 schemas:
 - author: Aspose
-  dateModified: '2026-10-03'
-  description: Learn how to create sphere java and export OBJ file using Aspose.3D,
+  dateModified: '2026-12-06'
+  description: Learn how to create 3d sphere and export OBJ file using Aspose.3D,
     the leading Java 3D library for converting 3D models.
-  headline: 'Create sphere java: Convert 3D to OBJ with Aspose.3D'
+  headline: 'Create 3d sphere: Export OBJ with Aspose.3D'
   type: TechArticle
-- description: Learn how to create sphere java and export OBJ file using Aspose.3D,
+- description: Learn how to create 3d sphere and export OBJ file using Aspose.3D,
     the leading Java 3D library for converting 3D models.
-  name: 'Create sphere java: Convert 3D to OBJ with Aspose.3D'
+  name: 'Create 3d sphere: Export OBJ with Aspose.3D'
   steps:
   - name: Initialize a Scene
     text: '**Definition anchor:** The `Scene` class is Aspose.3D''s top‑level container
@@ -69,12 +71,13 @@ schemas:
   type: FAQPage
 second_title: Aspose.3D Java API
 tags:
-- modify sphere radius
+- create 3d sphere
 - export OBJ
-- aspose.3d
+- Aspose.3D
 - java 3d
 - 3d conversion
-title: 'Utwórz sferę java: konwersja 3D do OBJ przy użyciu Aspose.3D'
+- modify sphere radius
+title: Jak stworzyć sferę 3D – Eksport OBJ z Aspose.3D
 url: /pl/java/3d-objects-and-scenes/modify-sphere-radius/
 weight: 10
 ---
@@ -83,32 +86,32 @@ weight: 10
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# Utwórz kulę w Java i wyeksportuj do OBJ
+# Utwórz sferę 3D i wyeksportuj do OBJ
 
 ## Wprowadzenie
 
-W tym samouczku nauczysz się, jak **create sphere java**, dostosować jej promień oraz **save 3d as obj** przy użyciu biblioteki Aspose.3D Java. Przejdziemy przez każdy wiersz kodu, wyjaśnimy, dlaczego każdy krok ma znaczenie, i podamy praktyczne wskazówki, abyś mógł z pewnością wbudować ten przepływ pracy w gry, narzędzia CAD lub wizualizacje naukowe.
+W tym samouczku nauczysz się, jak **utworzyć sferę 3D**, dostosować jej promień i następnie **zapisać 3D jako OBJ** przy użyciu biblioteki Aspose.3D Java. Przejdziemy przez każdy wiersz kodu, wyjaśnimy, dlaczego każdy krok ma znaczenie, i podamy praktyczne wskazówki, abyś mógł włączyć ten przepływ pracy do gier, narzędzi CAD lub wizualizacji naukowych z pewnością.
 
 ## Szybkie odpowiedzi
-- **What is the main goal of this tutorial?** Aby zademonstrować, jak **create sphere java**, zmodyfikować jej rozmiar i wyeksportować model jako OBJ przy użyciu Javy.  
-- **Which library provides the 3D functionality?** Aspose.3D, pełna funkcjonalnie **java 3d library tutorial**.  
-- **How do I change the sphere size?** Wywołaj `sphere.setRadius(double)` na instancji `Sphere`.  
-- **Can I write the OBJ file directly from Java?** Tak — użyj `scene.save("file.obj", FileFormat.WAVEFRONTOBJ)`.  
-- **Do I need a license for production?** Darmowa wersja próbna wystarczy do rozwoju; stała licencja jest wymagana do użytku komercyjnego.
+- **Jaki jest główny cel tego samouczka?** Aby pokazać, jak utworzyć sferę 3D, zmodyfikować jej rozmiar i wyeksportować model jako OBJ przy użyciu Javy.
+- **Która biblioteka zapewnia funkcjonalność 3D?** Aspose.3D, pełnoprawny **samouczek biblioteki java 3d**.
+- **Jak zmienić rozmiar sfery?** Wywołaj `sphere.setRadius(double)` na instancji `Sphere`.
+- **Czy mogę zapisać plik OBJ bezpośrednio z Javy?** Tak — użyj `scene.save("file.obj", FileFormat.WAVEFRONTOBJ)`.
+- **Czy potrzebuję licencji do produkcji?** Darmowa wersja próbna wystarczy do rozwoju; stała licencja jest wymagana do użytku komercyjnego.
 
-## Co to jest Aspose.3D dla Javy?
+## Czym jest Aspose.3D dla Javy?
 
-Aspose.3D for Java to kompleksowa **java 3d library**, która umożliwia programistom tworzyć, edytować i konwertować pliki 3D bez zewnętrznych zależności. Obsługuje ponad **50 input and output formats** — w tym OBJ, FBX, STL i GLTF — co pozwala na płynną integrację z dowolnym potokiem 3‑D.
+Aspose.3D dla Javy to kompleksowa **biblioteka java 3d**, która umożliwia programistom tworzenie, edytowanie i konwertowanie plików 3D bez zewnętrznych zależności. Obsługuje ponad **50 formatów wejściowych i wyjściowych** — w tym OBJ, FBX, STL i GLTF — co pozwala na płynną integrację w dowolnym łańcuchu przetwarzania 3‑D.
 
 ## Dlaczego konwertować 3D do OBJ?
 
-Konwersja do OBJ zapewnia uniwersalnie obsługiwaną, tekstową reprezentację geometrii, którą może odczytać każde narzędzie 3D, co czyni ją idealną do szybkiego prototypowania, wymiany zasobów między platformami oraz łatwego debugowania danych wierzchołków. Ponieważ pliki OBJ są lekkie i czytelne dla człowieka, możesz je przeglądać lub modyfikować prostym edytorem tekstu w razie potrzeby.
+Eksport do OBJ zapewnia uniwersalnie obsługiwaną, tekstową reprezentację geometrii, którą może odczytać dowolne narzędzie 3D, co czyni ją idealną do szybkiego prototypowania, wymiany zasobów między platformami oraz łatwego debugowania danych wierzchołków. Ponieważ pliki OBJ są lekkie i czytelne dla człowieka, możesz je przeglądać lub modyfikować prostym edytorem tekstu w razie potrzeby.
 
 ## Wymagania wstępne
 
 - Podstawowa znajomość programowania w Javie.  
-- Biblioteka Aspose.3D zainstalowana – pobierz ją z [Aspose.3D for Java documentation](https://reference.aspose.com/3d/java/).  
-- JDK 8 lub nowszy zainstalowany na Twoim komputerze deweloperskim.
+- Biblioteka Aspose.3D zainstalowana – pobierz ją z [dokumentacji Aspose.3D for Java](https://reference.aspose.com/3d/java/).  
+- Zainstalowany JDK 8 lub nowszy na Twojej maszynie deweloperskiej.
 
 ## Importowanie pakietów
 
@@ -120,11 +123,11 @@ import com.aspose.threed.Sphere;
 import java.io.IOException;
 ```
 
-## Jak zmodyfikować promień kuli w Java?
+## Jak zmodyfikować promień sfery w Javie?
 
-`Sphere` jest prymitywem geometrycznym reprezentującym kulę w Aspose.3D.
-
-Załaduj obiekt `Sphere`, wywołaj `setRadius` z żądaną wartością, a następnie zapisz scenę jako OBJ — cały ten przepływ pracy można wykonać w pięciu zwięzłych krokach. Podejście działa dla dowolnego numerycznego promienia i zapewnia, że wyeksportowany OBJ odzwierciedla dokładny rozmiar, który określisz.
+Modyfikujesz promień, wywołując metodę `setRadius` na instancji `Sphere`, a następnie ponownie zapisując scenę; aktualizuje to geometrię przed eksportem. Operacja wymaga tylko kilku linii kodu i działa dla dowolnej wartości podwójnej precyzji, którą podasz.  
+`Sphere` jest prymitywem geometrycznym reprezentującym sferę w Aspose.3D.  
+Załaduj obiekt `Sphere`, wywołaj `setRadius` z żądaną wartością, a następnie zapisz scenę jako OBJ — cały ten przepływ pracy można wykonać w pięciu zwięzłych krokach. Podejście działa dla dowolnego promienia liczbowego i zapewnia, że wyeksportowany OBJ odzwierciedla dokładny rozmiar, który określisz.
 
 ### Krok 1: Inicjalizacja sceny
 
@@ -135,40 +138,38 @@ Załaduj obiekt `Sphere`, wywołaj `setRadius` z żądaną wartością, a nastę
 Scene scene = new Scene();
 ```
 
-**Definition anchor:** Klasa `Scene` jest kontenerem najwyższego poziomu w Aspose.3D, który przechowuje geometrię, światła i kamery dla modelu 3D. Tworzenie `Scene` daje Ci przestrzeń roboczą, w której możesz dodawać i manipulować obiektami.
+**Definition anchor:** Klasa `Scene` jest najwyższym kontenerem Aspose.3D, który przechowuje geometrię, światła i kamery dla modelu 3D. Tworzenie `Scene` zapewnia przestrzeń roboczą, w której możesz dodawać i manipulować obiektami.  
+Tworzenie `Scene` daje Ci kontener dla całej geometrii, świateł i kamer. To miejsce, w którym później **dodamy sferę do sceny**.
 
-Tworzenie `Scene` zapewnia kontener dla całej geometrii, świateł i kamer. To jest miejsce, w którym później **add sphere to scene**.
-
-### Krok 2: Inicjalizacja kuli
+### Krok 2: Inicjalizacja sfery
 
 ```java
 // initialize a Sphere
 Sphere sphere = new Sphere();
 ```
 
-**Definition anchor:** Klasa `Sphere` reprezentuje geometryczny prymityw kuli z konfigurowalnym promieniem, środkiem i materiałem. Domyślnie zaczyna się z promieniem 1.0.
-
-Obiekt `Sphere` rozpoczyna z domyślnym promieniem 1.0. Traktuj go jako czyste płótno dla kształtu, który chcesz wyeksportować.
+**Definition anchor:** Klasa `Sphere` reprezentuje prymityw geometrycznej sfery z konfigurowalnym promieniem, środkiem i materiałem. Domyślnie rozpoczyna się z promieniem 1.0.  
+Obiekt `Sphere` zaczyna się z domyślnym promieniem 1.0. Traktuj go jako czyste płótno dla kształtu, który chcesz wyeksportować.
 
 ### Krok 3: Ustaw żądany promień
 
-**Definition anchor:** Metoda `setRadius(double)` ustawia promień kuli w tych samych jednostkach, które są używane w scenie.  
+**Definition anchor:** Metoda `setRadius(double)` ustawia promień sfery w tych samych jednostkach, które są używane w scenie.  
 
 ```java
 // set radius
 sphere.setRadius(10);
 ```
 
-Tutaj używamy kodu w stylu **write obj file java**, który ustawia dokładny promień. Zastąp `10` dowolną wartością `double`, która spełnia Twoje wymagania projektowe.
+Tutaj **piszemy kod w stylu Java** zapisujący plik OBJ, który ustawia dokładny promień. Zastąp `10` dowolną wartością `double`, która spełnia Twoje wymagania projektowe.
 
-### Krok 4: Dodaj kulę do sceny
+### Krok 4: Dodaj sferę do sceny
 
 ```java
 // add sphere to the scene
 scene.getRootNode().createChildNode(sphere);
 ```
 
-Ten wiersz **adds sphere to scene** poprzez utworzenie węzła potomnego pod węzłem głównym. To moment, w którym geometria staje się częścią grafu sceny.
+Ta linia **dodaje sferę do sceny** poprzez utworzenie węzła potomnego pod węzłem głównym. To moment, w którym geometria staje się częścią grafu sceny.
 
 ### Krok 5: Eksportuj model jako OBJ
 
@@ -177,50 +178,51 @@ Ten wiersz **adds sphere to scene** poprzez utworzenie węzła potomnego pod wę
 scene.save("sphere.obj", FileFormat.WAVEFRONTOBJ);
 ```
 
-Metoda `save(String, FileFormat)` zapisuje całą scenę do określonego pliku przy użyciu wybranego formatu, takiego jak OBJ. Wywołanie `scene.save` **exports obj file java**‑style, skutecznie **save scene as obj**. Wygenerowany `sphere.obj` może być otwarty w dowolnym standardowym przeglądarce 3D.
+**Definition anchor:** Metoda `save(String, FileFormat)` zapisuje całą scenę do pliku w określonym formacie.  
+
+Metoda `save(String, FileFormat)` zapisuje całą scenę do określonego pliku przy użyciu wybranego formatu, takiego jak OBJ. Wywołanie `scene.save` **eksportuje plik OBJ w stylu Java**, skutecznie **zapisując scenę jako OBJ**. Wygenerowany `sphere.obj` może być otwarty w dowolnym standardowym przeglądarce 3D.
 
 ## Typowe problemy i rozwiązania
 
 | Problem | Rozwiązanie |
-|---------|-------------|
-| **Sphere appears too small in the viewer** | Sprawdź, czy wartość promienia została ustawiona poprawnie; pamiętaj, że jednostki są arbitralne, chyba że zastosujesz transformację skalowania. |
-| **Exported OBJ has no material** | Aspose.3D zapisuje tylko geometrię; dodaj materiał do kuli, jeśli potrzebujesz tekstur (`sphere.setMaterial(...)`). |
-| **License exception at runtime** | Upewnij się, że przed utworzeniem `Scene` załadowano plik licencji tymczasowej lub stałej. |
+|-------|----------|
+| **Sfera wydaje się za mała w przeglądarce** | Sprawdź, czy wartość promienia jest ustawiona poprawnie; pamiętaj, że jednostki są arbitralne, chyba że zastosujesz transformację skalowania. |
+| **Wyeksportowany OBJ nie ma materiału** | Aspose.3D zapisuje tylko geometrię; dodaj materiał do sfery, jeśli potrzebujesz tekstur (`sphere.setMaterial(...)`). |
+| **Wyjątek licencyjny w czasie wykonywania** | Upewnij się, że przed utworzeniem `Scene` załadowany jest plik licencji tymczasowej lub stałej. |
 
-## Frequently asked questions
+## Najczęściej zadawane pytania
 
-**Q: Where can I find the documentation for Aspose.3D for Java?**  
-A: You can refer to the [Aspose.3D for Java documentation](https://reference.aspose.com/3d/java/) for comprehensive guidance.
+**Q: Gdzie mogę znaleźć dokumentację Aspose.3D dla Javy?**  
+A: Możesz odnieść się do [dokumentacji Aspose.3D for Java](https://reference.aspose.com/3d/java/) aby uzyskać kompleksowe wskazówki.
 
-**Q: How do I download Aspose.3D for Java?**  
-A: Download the library from the releases page: [Download Aspose.3D for Java](https://releases.aspose.com/3d/java/).
+**Q: Jak pobrać Aspose.3D dla Javy?**  
+A: Pobierz bibliotekę ze strony wydań: [Download Aspose.3D for Java](https://releases.aspose.com/3d/java/).
 
-**Q: Is there a free trial available for Aspose.3D for Java?**  
-A: Yes, explore the features with a free trial by visiting [Aspose.3D Free Trial](https://releases.aspose.com/).
+**Q: Czy dostępna jest darmowa wersja próbna Aspose.3D dla Javy?**  
+A: Tak, wypróbuj funkcje w darmowej wersji próbnej, odwiedzając [Aspose.3D Free Trial](https://releases.aspose.com/).
 
-**Q: Where can I get support for Aspose.3D for Java?**  
-A: Join the Aspose community at [Aspose.3D Support Forum](https://forum.aspose.com/c/3d/18) for assistance and discussions.
+**Q: Gdzie mogę uzyskać wsparcie dla Aspose.3D dla Javy?**  
+A: Dołącz do społeczności Aspose na [Aspose.3D Support Forum](https://forum.aspose.com/c/3d/18) w celu uzyskania pomocy i dyskusji.
 
-**Q: How can I obtain a temporary license for Aspose.3D?**  
-A: Get a temporary license by visiting [Temporary License](https://purchase.aspose.com/temporary-license/).
+**Q: Jak uzyskać tymczasową licencję dla Aspose.3D?**  
+A: Uzyskaj tymczasową licencję, odwiedzając [Temporary License](https://purchase.aspose.com/temporary-license/).
 
-**Q: Can I use this code with other 3D formats like STL?**  
-A: Absolutely – just change the `FileFormat` enum when calling `scene.save`, e.g., `FileFormat.STL`.
+**Q: Czy mogę używać tego kodu z innymi formatami 3D, takimi jak STL?**  
+A: Oczywiście — wystarczy zmienić enum `FileFormat` przy wywołaniu `scene.save`, np. `FileFormat.STL`.
 
 ---
 
-**Last Updated:** 2026-10-03  
-**Tested With:** Aspose.3D for Java 24.11  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-12-06  
+**Testowano z:** Aspose.3D for Java 24.11  
+**Autor:** Aspose
 
-## Related tutorials
+## Powiązane samouczki
 
-- [How to Set Normals on 3D Objects in Java Using Aspose.3D Java API](/3d/java/geometry/set-up-normals-on-3d-objects/)
-- [How to Embed Texture in FBX with Java – Apply Materials to 3D Objects using Aspose.3D](/3d/java/geometry/apply-materials-to-3d-objects/)
-- [How to Change Plane Orientation and Export OBJ in Java](/3d/java/3d-scenes-and-models/change-plane-orientation/)
+- [Jak ustawić normalne na obiektach 3D w Javie przy użyciu Aspose.3D Java API](/3d/java/geometry/set-up-normals-on-3d-objects/)
+- [Jak osadzić teksturę w FBX w Javie – zastosować materiały do obiektów 3D przy użyciu Aspose.3D](/3d/java/geometry/apply-materials-to-3d-objects/)
+- [Jak zmienić orientację płaszczyzny i wyeksportować OBJ w Javie](/3d/java/3d-scenes-and-models/change-plane-orientation/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
-
 {{< /blocks/products/pf/main-container >}}
 {{< /blocks/products/pf/main-wrap-class >}}
 
