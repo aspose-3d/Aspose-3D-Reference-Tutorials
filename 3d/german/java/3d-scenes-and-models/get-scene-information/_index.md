@@ -1,24 +1,29 @@
 ---
-date: 2026-09-08
+date: 2026-12-06
 description: Erfahren Sie, wie Sie Einheiten definieren und eine Szene in Java mit
-  Aspose.3D nach FBX exportieren. Diese Schritt‑für‑Schritt‑Anleitung zeigt, wie man
-  den Anwendungsnamen, die Maßeinheiten festlegt und 3D‑Szeneninformationen abruft.
+  Aspose.3D nach FBX exportieren. Diese Schritt‑für‑Schritt‑Anleitung zeigt, wie Sie
+  den Anwendungsnamen festlegen, Maßeinheiten einstellen und 3D‑Szeneninformationen
+  abrufen.
+images:
+- /java/3d-scenes-and-models/get-scene-information/og-image.png
 keywords:
 - how to define units
+- add custom metadata
 - export scene to fbx
-- how to set application name
-- define measurement units
-lastmod: 2026-09-08
+- how to export fbx
+- export ascii fbx
+lastmod: 2026-12-06
 linktitle: Wie man FBX speichert und 3D‑Szeneninformationen in Java abruft
 og_description: Erfahren Sie, wie Sie Einheiten definieren und eine Szene in Java
   mit Aspose.3D nach FBX exportieren. Der Leitfaden behandelt das Festlegen des Anwendungsnamens,
-  der Maßeinheiten und das Abrufen von 3D‑Szeneninformationen in wenigen Schritten.
+  die Einstellung von Maßeinheiten und das Abrufen von 3D‑Szeneninformationen in wenigen
+  Schritten.
 og_image_alt: Guide showing how to define units and export a 3D scene to FBX using
   Aspose.3D Java
-og_title: Wie man Einheiten definiert und eine Szene nach FBX in Java exportiert
+og_title: Wie man Einheiten definiert und eine Szene in Java nach FBX exportiert
 schemas:
 - author: Aspose
-  dateModified: '2026-09-08'
+  dateModified: '2026-12-06'
   description: Learn how to define units and export a scene to FBX in Java using Aspose.3D.
     This step‑by‑step guide shows setting the application name, measurement units,
     and retrieving 3D scene information.
@@ -45,7 +50,10 @@ schemas:
       which is handy for debugging. > **Remember:** Replace `"Your Document Directory"`
       with an absolute path or a path relative to your project's working
   type: HowTo
-- questions:
+- description: Frequently asked questions about defining units and exporting FBX with
+    Aspose.3D for Java.
+  name: Frequently asked questions
+  questions:
   - answer: Replace `FileFormat.FBX7500ASCII` with `FileFormat.FBX7500` when calling
       `scene.save(...)`.
     question: How do I change the output format to binary FBX?
@@ -54,7 +62,7 @@ schemas:
     question: Can I add custom user‑defined metadata beyond the built‑in asset fields?
   - answer: It does. Simply change the `FileFormat` enum to `OBJ` or `GLTF2` as needed.
     question: Does Aspose.3D support other export formats like OBJ or GLTF?
-  - answer: Aspose.3D for Java supports Java 8 and later.
+  - answer: Aspose.3D for Java supports Java 8 and later.
     question: What version of Java is required?
   - answer: Absolutely. Load the file with `new Scene("input.fbx")`, modify `scene.getAssetInfo()`,
       then save.
@@ -67,7 +75,7 @@ tags:
 - Java 3D
 - define units
 - 3D asset metadata
-title: Wie man Einheiten definiert und eine Szene nach FBX in Java exportiert
+title: Wie man Einheiten definiert und eine Szene in Java nach FBX exportiert
 url: /de/java/3d-scenes-and-models/get-scene-information/
 weight: 12
 ---
@@ -76,30 +84,30 @@ weight: 12
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# Wie man Einheiten definiert und eine Szene nach FBX in Java exportiert
+# Wie man Einheiten definiert und Szene nach FBX in Java exportiert
 
 ## Einführung
 
-Wenn Sie nach einer klaren, praxisnahen Anleitung suchen, **wie man Einheiten definiert** und **eine Szene nach FBX exportiert**, während Sie nützliche Metadaten aus Ihren 3D‑Szenen extrahieren, sind Sie hier genau richtig. In diesem Tutorial führen wir Sie Schritt für Schritt mit der **Aspose.3D for Java**‑Bibliothek: vom Erstellen einer Szene, **Festlegen des Anwendungsnamens**, **Definieren von Maßeinheiten**, bis zum **Export der Szene nach FBX**. Am Ende haben Sie eine einsatzbereite FBX‑Datei, die die Asset‑Informationen enthält, die Sie für nachgelagerte Pipelines benötigen.
+Wenn Sie nach einer klaren, praxisorientierten Anleitung suchen, wie man **Einheiten definiert** und **eine Szene nach FBX exportiert**, während Sie nützliche Metadaten aus Ihren 3D‑Szenen extrahieren, sind Sie hier genau richtig. In diesem Tutorial gehen wir jeden Schritt mit der **Aspose.3D for Java**‑Bibliothek durch: vom Erstellen einer Szene, **Festlegen des Anwendungsnamens**, **Definieren von Maßeinheiten**, bis zum endgültigen **Export der Szene nach FBX**. Am Ende haben Sie eine einsatzbereite FBX‑Datei, die die Asset‑Informationen enthält, die Sie für nachgelagerte Pipelines benötigen.
 
 ## Schnelle Antworten
 - **Was ist das Hauptziel?** Exportieren Sie eine Szene nach FBX, die benutzerdefinierte Asset‑Informationen enthält.  
 - **Welche Bibliothek wird verwendet?** Aspose.3D for Java.  
-- **Brauche ich eine Lizenz?** Eine kostenlose Testversion funktioniert für die Entwicklung; für die Produktion ist eine kommerzielle Lizenz erforderlich.  
+- **Benötige ich eine Lizenz?** Eine kostenlose Testversion funktioniert für die Entwicklung; für die Produktion ist eine kommerzielle Lizenz erforderlich.  
 - **Kann ich die Maßeinheiten ändern?** Ja – verwenden Sie `setUnitName` und `setUnitScaleFactor`.  
 - **Wo wird die Ausgabe gespeichert?** Im Pfad, den Sie in `scene.save(...)` angeben.  
 
 ## Voraussetzungen
 
-Bevor wir beginnen, stellen Sie sicher, dass Sie Folgendes haben:
+Bevor wir beginnen, stellen Sie sicher, dass Sie folgendes haben:
 
-- Ein fundiertes Verständnis der grundlegenden Java‑Syntax.  
-- **Aspose.3D for Java** heruntergeladen und Ihrem Projekt hinzugefügt (Sie können es von der offiziellen) [Aspose 3D download page](https://releases.aspose.com/3d/java/).  
+- Ein solides Verständnis der grundlegenden Java‑Syntax.  
+- **Aspose.3D for Java** heruntergeladen und zu Ihrem Projekt hinzugefügt (Sie können es von der offiziellen [Aspose 3D download page](https://releases.aspose.com/3d/java/) erhalten).  
 - Ihre bevorzugte Java‑IDE (IntelliJ IDEA, Eclipse, NetBeans usw.) korrekt konfiguriert.
 
 ## Pakete importieren
 
-In Ihrer Java‑Quelldatei importieren Sie die Aspose.3D‑Klassen, die die Szenenverwaltung und Dateiformatunterstützung bereitstellen.
+Importieren Sie in Ihrer Java‑Quelldatei die Aspose.3D‑Klassen, die die Szenenverwaltung und Dateiformatunterstützung bereitstellen.
 
 ```java
 import com.aspose.threed.FileFormat;
@@ -108,44 +116,50 @@ import com.aspose.threed.Scene;
 
 > **Pro Tipp:** Halten Sie die Importliste minimal, um unnötige Abhängigkeiten zu vermeiden und die Kompilierzeit zu verkürzen.
 
+## Wie definiert man Einheiten für eine 3D‑Szene?
+
+`AssetInfo` ist das Objekt, das Szenen‑Metadaten wie Einheiten, Anwendungsname und benutzerdefinierte Benutzerdaten enthält. Sie definieren Einheiten, indem Sie `scene.getAssetInfo().setUnitName("yourUnit")` und `scene.getAssetInfo().setUnitScaleFactor(value)` aufrufen. Dadurch teilt man Aspose.3D die reale Skalierung jedes Geometrie‑Vertex mit, sodass nachgelagerte Anwendungen das Modell korrekt interpretieren.
+
+Das `AssetInfo`‑Objekt speichert den Einheitennamen und den Skalierungsfaktor und ist Teil des Metadaten‑Containers der Szene.
+
 ## Wie ist der Prozess zum Speichern einer FBX‑Datei?
 
 Um eine Szene als FBX‑Datei zu speichern, erstellen Sie ein `Scene`, setzen gewünschte Asset‑Metadaten, definieren die Maßeinheit und rufen dann `scene.save(path, FileFormat.FBX7500ASCII)` auf. Diese Sequenz schreibt Geometrie, Materialien und Metadaten in ein ASCII‑FBX, das von nachgelagerten Tools inspiziert oder importiert werden kann.
 
-### Schritt 1: Initialisieren einer 3D‑Szene
+### Schritt 1: 3D‑Szene initialisieren
 
-Die Klasse `Scene` ist der Top‑Level‑Container von Aspose.3D, der eine komplette 3D‑Szene darstellt, einschließlich Geometrie, Lichtern, Kameras und Metadaten. Erstellen Sie zunächst ein leeres `Scene`‑Objekt. Dieses wird der Container für alle Geometrien, Lichter, Kameras und Asset‑Metadaten sein.
+Die Klasse `Scene` ist Aspose.3D's oberste Containerklasse, die eine komplette 3D‑Szene darstellt, einschließlich Geometrie, Lichtern, Kameras und Metadaten. Erstellen Sie zunächst ein leeres `Scene`‑Objekt. Dieses wird der Container für alle Geometrien, Lichter, Kameras und Asset‑Metadaten sein.
 
 ```java
 // ExStart:AddAssetInformationToScene
 Scene scene = new Scene();
 ```
 
-### Wie man den Anwendungsnamen in Java festlegt
+### Wie setzt man den Anwendungsnamen in Java
 
-Das Objekt `AssetInfo` speichert Metadaten wie Anwendungsname, Anbieter und Version für die Szene. Das Hinzufügen benutzerdefinierter Metadaten hilft nachgelagerten Tools, die Quelle der Datei zu identifizieren. Verwenden Sie das `AssetInfo`‑Objekt, um **den Anwendungsnamen** (und den Anbieter) festzulegen, bevor Sie die Datei speichern.
+Das `AssetInfo`‑Objekt speichert Metadaten wie Anwendungsname, Anbieter und Version für die Szene. Das Hinzufügen benutzerdefinierter Metadaten hilft nachgelagerten Tools, die Quelle der Datei zu identifizieren. Verwenden Sie das `AssetInfo`‑Objekt, um **den Anwendungsnamen** (und den Anbieter) festzulegen, bevor Sie die Datei speichern.
 
 ```java
 scene.getAssetInfo().setApplicationName("Egypt");
 scene.getAssetInfo().setApplicationVendor("Manualdesk");
 ```
 
-> **Warum das wichtig ist:** Viele Pipelines filtern oder markieren Assets basierend auf der Ursprung‑Anwendung, wodurch dieser Schritt für große Projekte unverzichtbar wird.
+> **Warum das wichtig ist:** Viele Pipelines filtern oder kennzeichnen Assets basierend auf der Ursprung‑Anwendung, wodurch dieser Schritt für große Projekte unverzichtbar wird.
 
 ### Schritt 3: Maßeinheiten definieren
 
-Das Einheitssystem bestimmt die reale Skalierung der Szene; Aspose.3D ermöglicht es Ihnen, einen Einheitennamen und einen Skalierungsfaktor relativ zu Metern anzugeben. In diesem Beispiel verwenden wir eine altägyptische Einheit namens „pole“ mit einem benutzerdefinierten Skalierungsfaktor.
+Das Einheitensystem bestimmt die reale Skalierung der Szene; Aspose.3D ermöglicht es, einen Einheitennamen und einen Skalierungsfaktor relativ zu Metern anzugeben. In diesem Beispiel verwenden wir eine antike ägyptische Einheit namens „pole“ mit einem benutzerdefinierten Skalierungsfaktor.
 
 ```java
 scene.getAssetInfo().setUnitName("pole");
 scene.getAssetInfo().setUnitScaleFactor(0.6);
 ```
 
-> **Tipp:** Passen Sie `unitScaleFactor` an die reale Größe Ihrer Modelle an; 1,0 entspricht einer 1‑zu‑1‑Abbildung mit der gewählten Einheit.
+> **Tipp:** Passen Sie `unitScaleFactor` an die reale Größe Ihrer Modelle an; 1,0 stellt eine 1‑zu‑1‑Abbildung mit der gewählten Einheit dar.
 
 ### Schritt 4: Szene nach FBX exportieren
 
-Jetzt, da die Asset‑Informationen angehängt sind, speichern wir die Szene als FBX‑Datei. Die Option `FileFormat.FBX7500ASCII` erzeugt ein menschenlesbares ASCII‑FBX, das für Debugging praktisch ist.
+Nachdem die Asset‑Informationen angehängt wurden, speichern wir die Szene als FBX‑Datei. Die Option `FileFormat.FBX7500ASCII` erzeugt ein menschenlesbares ASCII‑FBX, das für das Debugging praktisch ist.
 
 ```java
 String MyDir = "Your Document Directory";
@@ -159,7 +173,7 @@ System.out.println("\nAsset information added successfully to Scene.\nFile saved
 
 ## Warum Szene mit Aspose.3D nach FBX exportieren?
 
-Aspose.3D unterstützt **über 50 Eingabe‑ und Ausgabeformate** und kann Szenen mit mehreren hundert Seiten verarbeiten, ohne die gesamte Datei in den Speicher zu laden, wodurch Sie die volle Kontrolle über die exportierte Datei – Metadaten, Einheiten und Geometrie – ohne eine schwere 3D‑Authoring‑Anwendung erhalten. Das macht die automatisierte Asset‑Erstellung, Stapelverarbeitung und serverseitige Konvertierungen schnell und zuverlässig.
+Aspose.3D unterstützt **mehr als 50 Eingabe‑ und Ausgabeformate** und kann Szenen mit mehreren hundert Seiten verarbeiten, ohne die gesamte Datei in den Speicher zu laden, wodurch Sie die volle Kontrolle über die exportierte Datei – Metadaten, Einheiten und Geometrie – haben, ohne eine schwere 3D‑Authoring‑Anwendung zu benötigen. Das macht die automatisierte Asset‑Erstellung, Stapelverarbeitung und serverseitige Konvertierungen schnell und zuverlässig.
 
 ## Häufige Anwendungsfälle
 
@@ -168,44 +182,43 @@ Aspose.3D unterstützt **über 50 Eingabe‑ und Ausgabeformate** und kann Szene
 - **Automatisiertes Reporting** – FBX‑Dateien on‑the‑fly mit Metadaten erzeugen, die nachgelagerte Analyse‑Tools lesen können.  
 - **Cloud‑basierte 3D‑Dienste** – Szenen programmgesteuert erstellen und exportieren ohne GUI, ideal für SaaS‑Plattformen.
 
-## Fehlerbehebung & Tipps
+## Fehlersuche & Tipps
 
 | Problem | Lösung |
-|-------|----------|
-| **Datei nach dem Speichern nicht gefunden** | Stellen Sie sicher, dass `MyDir` auf einen bestehenden Ordner verweist und dass Ihre Anwendung Schreibberechtigungen hat. |
-| **Einheiten erscheinen im externen Viewer falsch** | Überprüfen Sie `unitScaleFactor` erneut; einige Viewer erwarten Meter als Basiseinheit. |
+|---------|--------|
+| **Datei nach dem Speichern nicht gefunden** | Stellen Sie sicher, dass `MyDir` auf einen vorhandenen Ordner verweist und dass Ihre Anwendung Schreibberechtigungen hat. |
+| **Einheiten erscheinen in externen Betrachtern falsch** | Überprüfen Sie `unitScaleFactor` erneut; einige Betrachter erwarten Meter als Basiseinheit. |
 | **Asset‑Metadaten fehlen** | Stellen Sie sicher, dass Sie `scene.getAssetInfo()` **vor** dem Speichern aufrufen; Änderungen nach `save()` werden nicht gespeichert. |
-| **Leistungsengpass bei großen Szenen** | `scene.optimize()` vor dem Speichern verwenden, um den Speicherverbrauch zu reduzieren. |
+| **Leistungsengpass bei großen Szenen** | Verwenden Sie `scene.optimize()` vor dem Speichern, um den Speicherverbrauch zu reduzieren. |
 | **ASCII‑FBX ist zu groß** | Wechseln Sie zu binärem FBX, indem Sie `FileFormat.FBX7500` verwenden (siehe FAQ). |
 
 ## Häufig gestellte Fragen
 
-**Q: Wie ändere ich das Ausgabeformat zu binärem FBX?**  
+**F: Wie ändere ich das Ausgabeformat zu binärem FBX?**  
 A: Ersetzen Sie `FileFormat.FBX7500ASCII` durch `FileFormat.FBX7500`, wenn Sie `scene.save(...)` aufrufen.
 
-**Q: Kann ich benutzerdefinierte, vom Nutzer definierte Metadaten über die integrierten Asset‑Felder hinaus hinzufügen?**  
+**F: Kann ich benutzerdefinierte, vom Nutzer definierte Metadaten über die integrierten Asset‑Felder hinaus hinzufügen?**  
 A: Ja, verwenden Sie `scene.getUserData().add("Key", "Value")`, um zusätzliche Schlüssel‑Wert‑Paare einzubetten.
 
-**Q: Unterstützt Aspose.3D andere Exportformate wie OBJ oder GLTF?**  
+**F: Unterstützt Aspose.3D andere Exportformate wie OBJ oder GLTF?**  
 A: Ja. Ändern Sie einfach das `FileFormat`‑Enum zu `OBJ` oder `GLTF2`, je nach Bedarf.
 
-**Q: Welche Java‑Version wird benötigt?**  
+**F: Welche Java‑Version wird benötigt?**  
 A: Aspose.3D for Java unterstützt Java 8 und höher.
 
-**Q: Ist es möglich, ein vorhandenes FBX zu laden, seine Asset‑Info zu ändern und erneut zu speichern?**  
-A: Absolut. Laden Sie die Datei mit `new Scene("input.fbx")`, ändern Sie `scene.getAssetInfo()`, und speichern Sie anschließend.
+**F: Ist es möglich, ein vorhandenes FBX zu laden, dessen Asset‑Info zu ändern und erneut zu speichern?**  
+A: Absolut. Laden Sie die Datei mit `new Scene("input.fbx")`, ändern Sie `scene.getAssetInfo()` und speichern Sie dann.
 
 ---
 
-**Zuletzt aktualisiert:** 2026-09-08  
+**Letzte Aktualisierung:** 2026-12-06  
 **Getestet mit:** Aspose.3D for Java 24.11  
 **Autor:** Aspose
 
 ## Verwandte Tutorials
 
-- [Reduce 3D File Size – Compress Scenes with Aspose.3D for Java](/3d/java/3d-scenes-and-models/compress-3d-scenes/)
-- [How to set vector3 color java: Change Diffuse Color and Manage 3D Properties in Java Scenes using Aspose.3D](/3d/java/3d-scenes-and-models/managing-3d-properties-scenes/)
-
+- [3D-Dateigröße reduzieren – Szenen mit Aspose.3D for Java komprimieren](/3d/java/3d-scenes-and-models/compress-3d-scenes/)
+- [Wie man Vector3-Farbe in Java setzt: Diffuse-Farbe ändern und 3D‑Eigenschaften in Java‑Szenen mit Aspose.3D verwalten](/3d/java/3d-scenes-and-models/managing-3d-properties-scenes/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

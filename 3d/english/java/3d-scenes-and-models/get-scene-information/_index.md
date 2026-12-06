@@ -1,5 +1,5 @@
 ---
-date: 2026-09-08
+date: 2026-12-06
 description: Learn how to define units and export a scene to FBX in Java using Aspose.3D.
   This step‑by‑step guide shows setting the application name, measurement units, and
   retrieving 3D scene information.
@@ -7,10 +7,11 @@ images:
 - /java/3d-scenes-and-models/get-scene-information/og-image.png
 keywords:
 - how to define units
+- add custom metadata
 - export scene to fbx
-- how to set application name
-- define measurement units
-lastmod: 2026-09-08
+- how to export fbx
+- export ascii fbx
+lastmod: 2026-12-06
 linktitle: How to Save FBX and Retrieve 3D Scene Info in Java
 og_description: Learn how to define units and export a scene to FBX in Java with Aspose.3D.
   The guide covers setting application name, measurement units, and retrieving 3D
@@ -20,7 +21,7 @@ og_image_alt: Guide showing how to define units and export a 3D scene to FBX usi
 og_title: How to define units and export scene to FBX in Java
 schemas:
 - author: Aspose
-  dateModified: '2026-09-08'
+  dateModified: '2026-12-06'
   description: Learn how to define units and export a scene to FBX in Java using Aspose.3D.
     This step‑by‑step guide shows setting the application name, measurement units,
     and retrieving 3D scene information.
@@ -47,7 +48,10 @@ schemas:
       which is handy for debugging. > **Remember:** Replace `"Your Document Directory"`
       with an absolute path or a path relative to your project's working
   type: HowTo
-- questions:
+- description: Frequently asked questions about defining units and exporting FBX with
+    Aspose.3D for Java.
+  name: Frequently asked questions
+  questions:
   - answer: Replace `FileFormat.FBX7500ASCII` with `FileFormat.FBX7500` when calling
       `scene.save(...)`.
     question: How do I change the output format to binary FBX?
@@ -56,7 +60,7 @@ schemas:
     question: Can I add custom user‑defined metadata beyond the built‑in asset fields?
   - answer: It does. Simply change the `FileFormat` enum to `OBJ` or `GLTF2` as needed.
     question: Does Aspose.3D support other export formats like OBJ or GLTF?
-  - answer: Aspose.3D for Java supports Java 8 and later.
+  - answer: Aspose.3D for Java supports Java 8 and later.
     question: What version of Java is required?
   - answer: Absolutely. Load the file with `new Scene("input.fbx")`, modify `scene.getAssetInfo()`,
       then save.
@@ -96,7 +100,7 @@ If you’re looking for a clear, hands‑on guide on **how to define units** and
 Before we start, make sure you have:
 
 - A solid grasp of core Java syntax.  
-- **Aspose.3D for Java** downloaded and added to your project (you can get it from the official) [Aspose 3D download page](https://releases.aspose.com/3d/java/).  
+- **Aspose.3D for Java** downloaded and added to your project (you can get it from the official [Aspose 3D download page](https://releases.aspose.com/3d/java/)).  
 - Your favourite Java IDE (IntelliJ IDEA, Eclipse, NetBeans, etc.) properly configured.
 
 ## Import packages
@@ -109,6 +113,12 @@ import com.aspose.threed.Scene;
 ```
 
 > **Pro tip:** Keep the import list minimal to avoid unnecessary dependencies and improve compile times.
+
+## How to define units for a 3D scene?
+
+`AssetInfo` is the object that holds scene‑level metadata such as units, application name, and custom user data. You define units by calling `scene.getAssetInfo().setUnitName("yourUnit")` and `scene.getAssetInfo().setUnitScaleFactor(value)`. This tells Aspose.3D the real‑world scale of every geometry vertex, ensuring that downstream applications interpret the model correctly.
+
+The `AssetInfo` object stores the unit name and scale factor, and it is part of the scene’s metadata container.
 
 ## What is the process for saving an FBX file?
 
@@ -199,15 +209,14 @@ A: Absolutely. Load the file with `new Scene("input.fbx")`, modify `scene.getAss
 
 ---
 
-**Last Updated:** 2026-09-08  
+**Last Updated:** 2026-12-06  
 **Tested With:** Aspose.3D for Java 24.11  
 **Author:** Aspose
 
-## Related Tutorials
+## Related tutorials
 
 - [Reduce 3D File Size – Compress Scenes with Aspose.3D for Java](/3d/java/3d-scenes-and-models/compress-3d-scenes/)
 - [How to set vector3 color java: Change Diffuse Color and Manage 3D Properties in Java Scenes using Aspose.3D](/3d/java/3d-scenes-and-models/managing-3d-properties-scenes/)
-
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 
