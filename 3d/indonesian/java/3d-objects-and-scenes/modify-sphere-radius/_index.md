@@ -1,31 +1,33 @@
 ---
-date: 2026-10-03
-description: Pelajari cara membuat sphere java dan mengekspor file OBJ menggunakan
-  Aspose.3D, perpustakaan Java 3D terkemuka untuk mengonversi model 3D.
+date: 2026-12-06
+description: Pelajari cara membuat bola 3d dan mengekspor file OBJ menggunakan Aspose.3D,
+  perpustakaan Java 3D terkemuka untuk mengonversi model 3D.
 images:
 - /java/3d-objects-and-scenes/modify-sphere-radius/og-image.png
 keywords:
-- create sphere java
+- create 3d sphere
+- convert 3d to obj
+- how to export obj
+- set sphere radius
 - save 3d as obj
-- java convert 3d model
-- write obj file java
-lastmod: 2026-10-03
-linktitle: 'Buat sphere java: Konversi 3D ke OBJ dengan Aspose.3D'
-og_description: Pelajari cara membuat sphere java dan mengekspor file OBJ menggunakan
-  Aspose.3D. Panduan langkah demi langkah ini menunjukkan cara menambahkan sphere,
-  mengubah radiusnya, dan menyimpan sebagai OBJ.
-og_image_alt: 'Guide: create sphere java and export OBJ using Aspose.3D'
-og_title: Buat sphere java – Ekspor OBJ dengan Aspose.3D
+- write obj file
+lastmod: 2026-12-06
+linktitle: 'Buat bola 3d: Ekspor OBJ dengan Aspose.3D'
+og_description: Buat bola 3d dan ekspor sebagai OBJ dengan Aspose.3D. Panduan langkah‑demi‑langkah
+  ini menunjukkan cara menambahkan bola, mengatur radiusnya, dan menyimpan model dalam
+  format OBJ.
+og_image_alt: 'Guide: create 3d sphere and export OBJ using Aspose.3D'
+og_title: Cara membuat bola 3d – Ekspor OBJ dengan Aspose.3D
 schemas:
 - author: Aspose
-  dateModified: '2026-10-03'
-  description: Learn how to create sphere java and export OBJ file using Aspose.3D,
+  dateModified: '2026-12-06'
+  description: Learn how to create 3d sphere and export OBJ file using Aspose.3D,
     the leading Java 3D library for converting 3D models.
-  headline: 'Create sphere java: Convert 3D to OBJ with Aspose.3D'
+  headline: 'Create 3d sphere: Export OBJ with Aspose.3D'
   type: TechArticle
-- description: Learn how to create sphere java and export OBJ file using Aspose.3D,
+- description: Learn how to create 3d sphere and export OBJ file using Aspose.3D,
     the leading Java 3D library for converting 3D models.
-  name: 'Create sphere java: Convert 3D to OBJ with Aspose.3D'
+  name: 'Create 3d sphere: Export OBJ with Aspose.3D'
   steps:
   - name: Initialize a Scene
     text: '**Definition anchor:** The `Scene` class is Aspose.3D''s top‑level container
@@ -69,12 +71,13 @@ schemas:
   type: FAQPage
 second_title: Aspose.3D Java API
 tags:
-- modify sphere radius
+- create 3d sphere
 - export OBJ
-- aspose.3d
+- Aspose.3D
 - java 3d
 - 3d conversion
-title: 'Buat sphere java: Konversi 3D ke OBJ dengan Aspose.3D'
+- modify sphere radius
+title: Cara membuat bola 3d – Ekspor OBJ dengan Aspose.3D
 url: /id/java/3d-objects-and-scenes/modify-sphere-radius/
 weight: 10
 ---
@@ -83,32 +86,32 @@ weight: 10
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# Buat bola java dan ekspor ke OBJ
+# Buat bola 3d dan ekspor ke OBJ
 
 ## Pendahuluan
 
-Dalam tutorial ini Anda akan belajar cara **create sphere java**, menyesuaikan radiusnya, dan kemudian **save 3d as obj** menggunakan pustaka Aspose.3D Java. Kami akan menelusuri setiap baris kode, menjelaskan mengapa setiap langkah penting, dan memberi Anda tips praktis sehingga Anda dapat menyematkan alur kerja ini ke dalam game, alat CAD, atau visualisasi ilmiah dengan percaya diri.
+Pada tutorial ini Anda akan belajar cara **create 3d sphere**, menyesuaikan radiusnya, dan kemudian **save 3d as obj** menggunakan pustaka Aspose.3D Java. Kami akan menelusuri setiap baris kode, menjelaskan mengapa setiap langkah penting, dan memberi Anda tips praktis sehingga Anda dapat menyematkan alur kerja ini ke dalam game, alat CAD, atau visualisasi ilmiah dengan percaya diri.
 
 ## Jawaban Cepat
-- **What is the main goal of this tutorial?** Untuk mendemonstrasikan cara membuat sphere java, mengubah ukurannya, dan mengekspor model sebagai OBJ menggunakan Java.
-- **Which library provides the 3D functionality?** Aspose.3D, sebuah **java 3d library tutorial** lengkap.
-- **How do I change the sphere size?** Panggil `sphere.setRadius(double)` pada instance `Sphere`.
-- **Can I write the OBJ file directly from Java?** Ya—gunakan `scene.save("file.obj", FileFormat.WAVEFRONTOBJ)`.
-- **Do I need a license for production?** Trial gratis cukup untuk pengembangan; lisensi permanen diperlukan untuk penggunaan komersial.
+- **Apa tujuan utama tutorial ini?** Untuk mendemonstrasikan cara membuat 3d sphere, mengubah ukurannya, dan mengekspor model sebagai OBJ menggunakan Java.
+- **Perpustakaan mana yang menyediakan fungsionalitas 3D?** Aspose.3D, tutorial **java 3d library tutorial**.
+- **Bagaimana cara mengubah ukuran bola?** Panggil `sphere.setRadius(double)` pada instance `Sphere`.
+- **Apakah saya dapat menulis file OBJ langsung dari Java?** Ya—gunakan `scene.save("file.obj", FileFormat.WAVEFRONTOBJ)`.
+- **Apakah saya memerlukan lisensi untuk produksi?** Trial gratis cukup untuk pengembangan; lisensi permanen diperlukan untuk penggunaan komersial.
 
 ## Apa itu Aspose.3D untuk Java?
 
-Aspose.3D for Java adalah **java 3d library** yang komprehensif yang memungkinkan pengembang untuk membuat, mengedit, dan mengonversi file 3D tanpa ketergantungan eksternal. Ia mendukung lebih dari **50 format input dan output**—termasuk OBJ, FBX, STL, dan GLTF—memungkinkan integrasi mulus ke dalam pipeline 3‑D apa pun.
+Aspose.3D untuk Java adalah **java 3d library** yang komprehensif yang memungkinkan pengembang untuk membuat, mengedit, dan mengonversi file 3D tanpa ketergantungan eksternal. Ini mendukung lebih dari **50 format input dan output**—termasuk OBJ, FBX, STL, dan GLTF—memungkinkan integrasi mulus ke dalam pipeline 3‑D apa pun.
 
 ## Mengapa mengonversi 3D ke OBJ?
 
-Mengonversi ke OBJ memberi Anda representasi teks polos yang didukung secara universal untuk geometri yang dapat dibaca oleh alat 3D apa pun, menjadikannya ideal untuk prototipe cepat, pertukaran aset lintas platform, dan debugging data vertex yang mudah. Karena file OBJ ringan dan dapat dibaca manusia, Anda dapat memeriksa atau memodifikasinya dengan editor teks sederhana bila diperlukan.
+Mengekspor ke OBJ memberi Anda representasi geometri berbasis teks polos yang didukung secara universal dan dapat dibaca oleh alat 3D apa pun, menjadikannya ideal untuk prototipe cepat, pertukaran aset lintas platform, dan debugging data vertex yang mudah. Karena file OBJ ringan dan dapat dibaca manusia, Anda dapat memeriksa atau memodifikasinya dengan editor teks sederhana bila diperlukan.
 
 ## Prasyarat
 
 - Pengetahuan dasar pemrograman Java.  
-- Pustaka Aspose.3D terpasang – unduh dari [Aspose.3D for Java documentation](https://reference.aspose.com/3d/java/).  
-- JDK 8 atau yang lebih baru terpasang di mesin pengembangan Anda.
+- Pustaka Aspose.3D terinstal – unduh dari [Aspose.3D for Java documentation](https://reference.aspose.com/3d/java/).  
+- JDK 8 atau yang lebih baru terinstal pada mesin pengembangan Anda.
 
 ## Impor paket
 
@@ -120,9 +123,11 @@ import com.aspose.threed.Sphere;
 import java.io.IOException;
 ```
 
-## Cara mengubah radius sphere java?
+## Cara mengubah radius bola di Java?
 
-`Sphere` adalah primitif geometris yang mewakili sebuah bola dalam Aspose.3D.
+Anda mengubah radius dengan memanggil metode `setRadius` pada instance `Sphere`, kemudian menyimpan ulang scene; ini memperbarui geometri sebelum ekspor. Operasi ini hanya membutuhkan beberapa baris kode dan bekerja untuk nilai double‑precision apa pun yang Anda berikan.
+
+`Sphere` adalah primitif geometrik yang mewakili sebuah bola dalam Aspose.3D.
 
 Muat objek `Sphere`, panggil `setRadius` dengan nilai yang diinginkan, lalu simpan scene sebagai OBJ—seluruh alur kerja ini dapat dilakukan dalam lima langkah singkat. Pendekatan ini bekerja untuk radius numerik apa pun dan menjamin bahwa OBJ yang diekspor mencerminkan ukuran tepat yang Anda tentukan.
 
@@ -139,29 +144,29 @@ Scene scene = new Scene();
 
 Membuat `Scene` memberi Anda kontainer untuk semua geometri, cahaya, dan kamera. Di sinilah kami akan **add sphere to scene** nanti.
 
-### Langkah 2: Inisialisasi sphere
+### Langkah 2: Inisialisasi bola
 
 ```java
 // initialize a Sphere
 Sphere sphere = new Sphere();
 ```
 
-**Definition anchor:** Kelas `Sphere` mewakili primitif bola geometris dengan radius, pusat, dan material yang dapat dikonfigurasi. Secara default ia dimulai dengan radius 1.0.
+**Definition anchor:** Kelas `Sphere` mewakili primitif bola geometrik dengan radius, pusat, dan material yang dapat dikonfigurasi. Secara default, ia dimulai dengan radius 1,0.
 
-Objek `Sphere` dimulai dengan radius default 1.0. Anggaplah ini sebagai kanvas kosong untuk bentuk yang ingin Anda ekspor.
+Objek `Sphere` dimulai dengan radius default 1,0. Anggaplah ini sebagai kanvas kosong untuk bentuk yang ingin Anda ekspor.
 
 ### Langkah 3: Atur radius yang diinginkan
 
-**Definition anchor:** Metode `setRadius(double)` mengatur radius sphere dalam satuan yang sama dengan yang digunakan scene.  
+**Definition anchor:** Metode `setRadius(double)` mengatur radius bola dalam satuan yang sama dengan yang digunakan oleh scene.  
 
 ```java
 // set radius
 sphere.setRadius(10);
 ```
 
-Di sini kami **write obj file java**‑style kode yang mengatur radius tepat. Ganti `10` dengan nilai `double` apa pun yang sesuai dengan kebutuhan desain Anda.
+Di sini kami menulis kode gaya **write obj file java** yang mengatur radius tepat. Ganti `10` dengan nilai `double` apa pun yang sesuai dengan kebutuhan desain Anda.
 
-### Langkah 4: Tambahkan sphere ke scene
+### Langkah 4: Tambahkan bola ke scene
 
 ```java
 // add sphere to the scene
@@ -177,15 +182,17 @@ Baris ini **adds sphere to scene** dengan membuat node anak di bawah node root. 
 scene.save("sphere.obj", FileFormat.WAVEFRONTOBJ);
 ```
 
+**Definition anchor:** Metode `save(String, FileFormat)` menulis seluruh scene ke file dalam format yang ditentukan.  
+
 Metode `save(String, FileFormat)` menulis seluruh scene ke file yang ditentukan menggunakan format yang dipilih, seperti OBJ. Memanggil `scene.save` **exports obj file java**‑style, secara efektif **save scene as obj**. `sphere.obj` yang dihasilkan dapat dibuka di viewer 3D standar mana pun.
 
 ## Masalah umum dan solusi
 
-| Masalah | Solusi |
-|---------|--------|
+| Issue | Solution |
+|-------|----------|
 | **Bola muncul terlalu kecil di viewer** | Verifikasi bahwa nilai radius telah diatur dengan benar; ingat bahwa satuan bersifat arbitrer kecuali Anda menerapkan transformasi skala. |
-| **OBJ yang diekspor tidak memiliki material** | Aspose.3D hanya menulis geometri; tambahkan material ke sphere jika Anda memerlukan tekstur (`sphere.setMaterial(...)`). |
-| **Pengecualian lisensi saat runtime** | Pastikan Anda memiliki file lisensi sementara atau permanen yang dimuat sebelum membuat `Scene`. |
+| **OBJ yang diekspor tidak memiliki material** | Aspose.3D menulis hanya geometri; tambahkan material ke bola jika Anda memerlukan tekstur (`sphere.setMaterial(...)`). |
+| **Pengecualian lisensi saat runtime** | Pastikan Anda telah memuat file lisensi sementara atau permanen sebelum membuat `Scene`. |
 
 ## Pertanyaan yang sering diajukan
 
@@ -209,18 +216,17 @@ A: Tentu – cukup ubah enum `FileFormat` saat memanggil `scene.save`, misalnya,
 
 ---
 
-**Terakhir Diperbarui:** 2026-10-03  
+**Terakhir Diperbarui:** 2026-12-06  
 **Diuji Dengan:** Aspose.3D for Java 24.11  
 **Penulis:** Aspose
 
 ## Tutorial terkait
 
 - [Cara Menetapkan Normal pada Objek 3D di Java Menggunakan Aspose.3D Java API](/3d/java/geometry/set-up-normals-on-3d-objects/)
-- [Cara Menyematkan Tekstur dalam FBX dengan Java – Terapkan Material pada Objek 3D menggunakan Aspose.3D](/3d/java/geometry/apply-materials-to-3d-objects/)
+- [Cara Menyematkan Tekstur dalam FBX dengan Java – Menerapkan Material pada Objek 3D menggunakan Aspose.3D](/3d/java/geometry/apply-materials-to-3d-objects/)
 - [Cara Mengubah Orientasi Plane dan Mengekspor OBJ di Java](/3d/java/3d-scenes-and-models/change-plane-orientation/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
-
 {{< /blocks/products/pf/main-container >}}
 {{< /blocks/products/pf/main-wrap-class >}}
 

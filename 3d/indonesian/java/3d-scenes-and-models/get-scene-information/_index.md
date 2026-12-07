@@ -1,24 +1,27 @@
 ---
-date: 2026-09-08
-description: Pelajari cara mendefinisikan satuan dan mengekspor adegan ke FBX dalam
-  Java menggunakan Aspose.3D. Panduan langkah demi langkah ini menunjukkan cara mengatur
-  nama aplikasi, satuan pengukuran, dan mengambil informasi adegan 3D.
+date: 2026-12-06
+description: Pelajari cara mendefinisikan units dan mengekspor scene ke FBX dalam
+  Java menggunakan Aspose.3D. Panduan langkah‑demi‑langkah ini menunjukkan cara mengatur
+  application name, measurement units, dan retrieving 3D scene information.
+images:
+- /java/3d-scenes-and-models/get-scene-information/og-image.png
 keywords:
 - how to define units
+- add custom metadata
 - export scene to fbx
-- how to set application name
-- define measurement units
-lastmod: 2026-09-08
-linktitle: Cara Menyimpan FBX dan Mengambil Info Adegan 3D dalam Java
-og_description: Pelajari cara mendefinisikan satuan dan mengekspor adegan ke FBX dalam
-  Java dengan Aspose.3D. Panduan ini mencakup pengaturan nama aplikasi, satuan pengukuran,
-  dan pengambilan info adegan 3D dalam beberapa langkah.
+- how to export fbx
+- export ascii fbx
+lastmod: 2026-12-06
+linktitle: Cara Menyimpan FBX dan Retrieve 3D Scene Info dalam Java
+og_description: Pelajari cara mendefinisikan units dan mengekspor scene ke FBX dalam
+  Java dengan Aspose.3D. Panduan ini mencakup pengaturan application name, measurement
+  units, dan retrieving 3D scene info dalam beberapa langkah.
 og_image_alt: Guide showing how to define units and export a 3D scene to FBX using
   Aspose.3D Java
-og_title: Cara mendefinisikan satuan dan mengekspor adegan ke FBX dalam Java
+og_title: Cara mendefinisikan units dan mengekspor scene ke FBX dalam Java
 schemas:
 - author: Aspose
-  dateModified: '2026-09-08'
+  dateModified: '2026-12-06'
   description: Learn how to define units and export a scene to FBX in Java using Aspose.3D.
     This step‑by‑step guide shows setting the application name, measurement units,
     and retrieving 3D scene information.
@@ -45,7 +48,10 @@ schemas:
       which is handy for debugging. > **Remember:** Replace `"Your Document Directory"`
       with an absolute path or a path relative to your project's working
   type: HowTo
-- questions:
+- description: Frequently asked questions about defining units and exporting FBX with
+    Aspose.3D for Java.
+  name: Frequently asked questions
+  questions:
   - answer: Replace `FileFormat.FBX7500ASCII` with `FileFormat.FBX7500` when calling
       `scene.save(...)`.
     question: How do I change the output format to binary FBX?
@@ -54,7 +60,7 @@ schemas:
     question: Can I add custom user‑defined metadata beyond the built‑in asset fields?
   - answer: It does. Simply change the `FileFormat` enum to `OBJ` or `GLTF2` as needed.
     question: Does Aspose.3D support other export formats like OBJ or GLTF?
-  - answer: Aspose.3D for Java supports Java 8 and later.
+  - answer: Aspose.3D for Java supports Java 8 and later.
     question: What version of Java is required?
   - answer: Absolutely. Load the file with `new Scene("input.fbx")`, modify `scene.getAssetInfo()`,
       then save.
@@ -67,7 +73,7 @@ tags:
 - Java 3D
 - define units
 - 3D asset metadata
-title: Cara mendefinisikan satuan dan mengekspor adegan ke FBX dalam Java
+title: Cara mendefinisikan units dan mengekspor scene ke FBX dalam Java
 url: /id/java/3d-scenes-and-models/get-scene-information/
 weight: 12
 ---
@@ -76,7 +82,7 @@ weight: 12
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# Cara mendefinisikan satuan dan mengekspor adegan ke FBX di Java
+# Cara mendefinisikan satuan dan mengekspor adegan ke FBX dalam Java
 
 ## Pendahuluan
 
@@ -93,11 +99,11 @@ Jika Anda mencari panduan praktis yang jelas tentang **cara mendefinisikan satua
 
 Sebelum kita mulai, pastikan Anda memiliki:
 
-- Pemahaman yang kuat tentang sintaks Java dasar.  
-- **Aspose.3D for Java** yang diunduh dan ditambahkan ke proyek Anda (Anda dapat mendapatkannya dari halaman resmi) [Aspose 3D download page](https://releases.aspose.com/3d/java/).  
-- IDE Java favorit Anda (IntelliJ IDEA, Eclipse, NetBeans, dll.) yang dikonfigurasi dengan benar.
+- Pemahaman yang kuat tentang sintaks Java inti.  
+- **Aspose.3D for Java** yang telah diunduh dan ditambahkan ke proyek Anda (Anda dapat mendapatkannya dari [halaman unduhan Aspose 3D](https://releases.aspose.com/3d/java/)).  
+- IDE Java favorit Anda (IntelliJ IDEA, Eclipse, NetBeans, dll.) yang telah dikonfigurasi dengan benar.
 
-## Impor paket
+## Mengimpor paket
 
 Di file sumber Java Anda, impor kelas Aspose.3D yang menyediakan penanganan adegan dan dukungan format file.
 
@@ -108,11 +114,17 @@ import com.aspose.threed.Scene;
 
 > **Tip Pro:** Jaga daftar impor tetap minimal untuk menghindari dependensi yang tidak perlu dan meningkatkan waktu kompilasi.
 
+## Cara mendefinisikan satuan untuk adegan 3D?
+
+`AssetInfo` adalah objek yang menyimpan metadata tingkat adegan seperti satuan, nama aplikasi, dan data pengguna khusus. Anda mendefinisikan satuan dengan memanggil `scene.getAssetInfo().setUnitName("yourUnit")` dan `scene.getAssetInfo().setUnitScaleFactor(value)`. Ini memberi tahu Aspose.3D skala dunia nyata dari setiap vertex geometri, memastikan aplikasi hilir menafsirkan model dengan benar.
+
+Objek `AssetInfo` menyimpan nama satuan dan faktor skala, dan merupakan bagian dari kontainer metadata adegan.
+
 ## Apa proses untuk menyimpan file FBX?
 
-Untuk menyimpan sebuah adegan sebagai file FBX, Anda membuat `Scene`, menetapkan metadata aset yang diinginkan, mendefinisikan satuan pengukuran, dan kemudian memanggil `scene.save(path, FileFormat.FBX7500ASCII)`. Urutan ini menulis geometri, material, dan metadata ke dalam FBX ASCII yang dapat diperiksa atau diimpor oleh alat hilir.
+Untuk menyimpan adegan sebagai file FBX, Anda membuat sebuah `Scene`, mengatur metadata aset yang diinginkan, mendefinisikan satuan pengukuran, lalu memanggil `scene.save(path, FileFormat.FBX7500ASCII)`. Urutan ini menulis geometri, material, dan metadata ke dalam FBX ASCII yang dapat diperiksa atau diimpor oleh alat hilir.
 
-### Langkah 1: inisialisasi adegan 3D
+### Langkah 1: menginisialisasi adegan 3D
 
 Kelas `Scene` adalah kontainer tingkat atas Aspose.3D yang mewakili seluruh adegan 3D, termasuk geometri, cahaya, kamera, dan metadata. Pertama, buat objek `Scene` kosong. Ini akan menjadi kontainer untuk semua geometri, cahaya, kamera, dan metadata aset.
 
@@ -130,9 +142,9 @@ scene.getAssetInfo().setApplicationName("Egypt");
 scene.getAssetInfo().setApplicationVendor("Manualdesk");
 ```
 
-> **Mengapa ini penting:** Banyak pipeline menyaring atau menandai aset berdasarkan aplikasi asal, menjadikan langkah ini penting untuk proyek besar.
+> **Mengapa ini penting:** Banyak pipeline menyaring atau menandai aset berdasarkan aplikasi asal, menjadikan langkah ini penting untuk proyek berskala besar.
 
-### Langkah 3: definisikan satuan pengukuran
+### Langkah 3: mendefinisikan satuan pengukuran
 
 Sistem satuan menentukan skala dunia nyata dari adegan; Aspose.3D memungkinkan Anda menentukan nama satuan dan faktor skala relatif terhadap meter. Dalam contoh ini kami menggunakan satuan Mesir kuno yang disebut “pole” dengan faktor skala khusus.
 
@@ -143,9 +155,9 @@ scene.getAssetInfo().setUnitScaleFactor(0.6);
 
 > **Tip:** Sesuaikan `unitScaleFactor` agar cocok dengan ukuran dunia nyata model Anda; 1.0 mewakili pemetaan 1‑ke‑1 dengan satuan yang dipilih.
 
-### Langkah 4: ekspor adegan ke FBX
+### Langkah 4: mengekspor adegan ke FBX
 
-Sekarang informasi aset sudah terlampir, kami menyimpan adegan sebagai file FBX. Opsi `FileFormat.FBX7500ASCII` menghasilkan FBX ASCII yang dapat dibaca manusia, yang berguna untuk debugging.
+Sekarang informasi aset telah terlampir, kami menyimpan adegan sebagai file FBX. Opsi `FileFormat.FBX7500ASCII` menghasilkan FBX ASCII yang dapat dibaca manusia, yang berguna untuk debugging.
 
 ```java
 String MyDir = "Your Document Directory";
@@ -164,40 +176,40 @@ Aspose.3D mendukung **lebih dari 50 format input dan output** dan dapat memprose
 ## Kasus penggunaan umum
 
 - **Pipeline aset game** – menyematkan informasi pembuat langsung dalam file FBX untuk pelacakan versi.  
-- **Visualisasi arsitektural** – menyimpan satuan khusus proyek untuk menghindari kesalahan skala saat mengimpor ke mesin rendering.  
+- **Visualisasi arsitektur** – menyimpan satuan khusus proyek untuk menghindari kesalahan skala saat mengimpor ke mesin render.  
 - **Pelaporan otomatis** – menghasilkan file FBX secara langsung dengan metadata yang dapat dibaca oleh alat analitik hilir.  
-- **Layanan 3D berbasis cloud** – secara programatis membuat dan mengekspor adegan tanpa GUI, cocok untuk platform SaaS.
+- **Layanan 3D berbasis cloud** – secara programatik membuat dan mengekspor adegan tanpa GUI, cocok untuk platform SaaS.
 
 ## Pemecahan Masalah & Tips
 
 | Masalah | Solusi |
 |-------|----------|
-| **File tidak ditemukan setelah disimpan** | Verifikasi bahwa `MyDir` mengarah ke folder yang ada dan aplikasi Anda memiliki izin menulis. |
+| **File tidak ditemukan setelah menyimpan** | Verifikasi bahwa `MyDir` mengarah ke folder yang ada dan aplikasi Anda memiliki izin menulis. |
 | **Satuan terlihat tidak tepat di penampil eksternal** | Periksa kembali `unitScaleFactor`; beberapa penampil mengharapkan meter sebagai satuan dasar. |
-| **Metadata aset hilang** | Pastikan Anda memanggil `scene.getAssetInfo()` **sebelum** menyimpan; perubahan setelah `save()` tidak akan disimpan. |
+| **Metadata aset hilang** | Pastikan Anda memanggil `scene.getAssetInfo()` **sebelum** menyimpan; perubahan setelah `save()` tidak akan dipertahankan. |
 | **Bottleneck kinerja pada adegan besar** | Gunakan `scene.optimize()` sebelum menyimpan untuk mengurangi penggunaan memori. |
 | **FBX ASCII terlalu besar** | Beralih ke FBX biner dengan menggunakan `FileFormat.FBX7500` (lihat FAQ). |
 
 ## Pertanyaan yang Sering Diajukan
 
-**T: Bagaimana cara mengubah format output menjadi FBX biner?**  
-J: Ganti `FileFormat.FBX7500ASCII` dengan `FileFormat.FBX7500` saat memanggil `scene.save(...)`.
+**Q: Bagaimana cara mengubah format output menjadi FBX biner?**  
+A: Ganti `FileFormat.FBX7500ASCII` dengan `FileFormat.FBX7500` saat memanggil `scene.save(...)`.
 
-**T: Bisakah saya menambahkan metadata yang ditentukan pengguna selain bidang aset bawaan?**  
-J: Ya, gunakan `scene.getUserData().add("Key", "Value")` untuk menyematkan pasangan kunci‑nilai tambahan.
+**Q: Bisakah saya menambahkan metadata yang didefinisikan pengguna khusus di luar bidang aset bawaan?**  
+A: Ya, gunakan `scene.getUserData().add("Key", "Value")` untuk menyematkan pasangan kunci‑nilai tambahan.
 
-**T: Apakah Aspose.3D mendukung format ekspor lain seperti OBJ atau GLTF?**  
-J: Ya. Cukup ubah enum `FileFormat` menjadi `OBJ` atau `GLTF2` sesuai kebutuhan.
+**Q: Apakah Aspose.3D mendukung format ekspor lain seperti OBJ atau GLTF?**  
+A: Ya. Cukup ubah enum `FileFormat` menjadi `OBJ` atau `GLTF2` sesuai kebutuhan.
 
-**T: Versi Java apa yang diperlukan?**  
-J: Aspose.3D for Java mendukung Java 8 dan yang lebih baru.
+**Q: Versi Java apa yang diperlukan?**  
+A: Aspose.3D for Java mendukung Java 8 dan yang lebih baru.
 
-**T: Apakah memungkinkan memuat FBX yang ada, mengubah info asetnya, dan menyimpannya kembali?**  
-J: Tentu saja. Muat file dengan `new Scene("input.fbx")`, ubah `scene.getAssetInfo()`, lalu simpan.
+**Q: Apakah memungkinkan memuat FBX yang ada, mengubah info asetnya, dan menyimpannya kembali?**  
+A: Tentu saja. Muat file dengan `new Scene("input.fbx")`, ubah `scene.getAssetInfo()`, lalu simpan.
 
 ---
 
-**Terakhir Diperbarui:** 2026-09-08  
+**Terakhir Diperbarui:** 2026-12-06  
 **Diuji Dengan:** Aspose.3D for Java 24.11  
 **Penulis:** Aspose
 

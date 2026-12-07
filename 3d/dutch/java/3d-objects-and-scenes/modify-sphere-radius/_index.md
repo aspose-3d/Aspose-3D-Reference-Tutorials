@@ -1,31 +1,33 @@
 ---
-date: 2026-10-03
-description: Leer hoe je een bol in Java maakt en een OBJ‑bestand exporteert met Aspose.3D,
+date: 2026-12-06
+description: Leer hoe je een 3D-sfeer maakt en een OBJ‑bestand exporteert met Aspose.3D,
   de toonaangevende Java‑3D‑bibliotheek voor het converteren van 3D‑modellen.
 images:
 - /java/3d-objects-and-scenes/modify-sphere-radius/og-image.png
 keywords:
-- create sphere java
+- create 3d sphere
+- convert 3d to obj
+- how to export obj
+- set sphere radius
 - save 3d as obj
-- java convert 3d model
-- write obj file java
-lastmod: 2026-10-03
-linktitle: 'Maak een bol in Java: Converteer 3D naar OBJ met Aspose.3D'
-og_description: Leer hoe je een bol in Java maakt en een OBJ‑bestand exporteert met
-  Aspose.3D. Deze stapsgewijze handleiding laat zien hoe je een bol toevoegt, de straal
-  wijzigt en opslaat als OBJ.
-og_image_alt: 'Guide: create sphere java and export OBJ using Aspose.3D'
-og_title: Maak een bol in Java – Exporteer OBJ met Aspose.3D
+- write obj file
+lastmod: 2026-12-06
+linktitle: 'Maak 3D-sfeer: Export OBJ met Aspose.3D'
+og_description: Maak een 3D-sfeer en exporteer deze als OBJ met Aspose.3D. Deze stapsgewijze
+  gids laat zien hoe je een sfeer toevoegt, de straal instelt en het model opslaat
+  in OBJ‑formaat.
+og_image_alt: 'Guide: create 3d sphere and export OBJ using Aspose.3D'
+og_title: Hoe maak je een 3D-sfeer – Export OBJ met Aspose.3D
 schemas:
 - author: Aspose
-  dateModified: '2026-10-03'
-  description: Learn how to create sphere java and export OBJ file using Aspose.3D,
+  dateModified: '2026-12-06'
+  description: Learn how to create 3d sphere and export OBJ file using Aspose.3D,
     the leading Java 3D library for converting 3D models.
-  headline: 'Create sphere java: Convert 3D to OBJ with Aspose.3D'
+  headline: 'Create 3d sphere: Export OBJ with Aspose.3D'
   type: TechArticle
-- description: Learn how to create sphere java and export OBJ file using Aspose.3D,
+- description: Learn how to create 3d sphere and export OBJ file using Aspose.3D,
     the leading Java 3D library for converting 3D models.
-  name: 'Create sphere java: Convert 3D to OBJ with Aspose.3D'
+  name: 'Create 3d sphere: Export OBJ with Aspose.3D'
   steps:
   - name: Initialize a Scene
     text: '**Definition anchor:** The `Scene` class is Aspose.3D''s top‑level container
@@ -69,12 +71,13 @@ schemas:
   type: FAQPage
 second_title: Aspose.3D Java API
 tags:
-- modify sphere radius
+- create 3d sphere
 - export OBJ
-- aspose.3d
+- Aspose.3D
 - java 3d
 - 3d conversion
-title: 'Maak een bol in Java: Converteer 3D naar OBJ met Aspose.3D'
+- modify sphere radius
+title: Hoe maak je een 3D-sfeer – Export OBJ met Aspose.3D
 url: /nl/java/3d-objects-and-scenes/modify-sphere-radius/
 weight: 10
 ---
@@ -83,16 +86,16 @@ weight: 10
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# Maak een bol in Java en exporteer naar OBJ
+# Maak 3d-sfeer en exporteer naar OBJ
 
-## Introductie
+## Inleiding
 
-In deze tutorial leer je hoe je **een bol in Java** maakt, de straal aanpast, en vervolgens **3D opslaat als OBJ** met behulp van de Aspose.3D Java‑bibliotheek. We lopen elke regel code door, leggen uit waarom elke stap belangrijk is, en geven je praktische tips zodat je deze workflow met vertrouwen kunt integreren in games, CAD‑tools of wetenschappelijke visualisaties.
+In deze tutorial leer je hoe je een **3d-sfeer maakt**, de straal aanpast, en vervolgens **opslaat als OBJ** met behulp van de Aspose.3D Java‑bibliotheek. We lopen elke regel code door, leggen uit waarom elke stap belangrijk is, en geven praktische tips zodat je deze workflow met vertrouwen kunt integreren in games, CAD‑tools of wetenschappelijke visualisaties.
 
 ## Snelle antwoorden
-- **Wat is het hoofddoel van deze tutorial?** Om te demonstreren hoe je een bol in Java maakt, de grootte aanpast, en het model exporteert als OBJ met Java.
-- **Welke bibliotheek levert de 3D‑functionaliteit?** Aspose.3D, een volledig uitgeruste **java 3d library tutorial**.
-- **Hoe wijzig ik de grootte van de bol?** Roep `sphere.setRadius(double)` aan op de `Sphere`‑instantie.
+- **Wat is het hoofddoel van deze tutorial?** Om te demonstreren hoe je een 3d-sfeer maakt, de grootte wijzigt en het model exporteert als OBJ met Java.
+- **Welke bibliotheek levert de 3D‑functionaliteit?** Aspose.3D, een volledige **java 3d library tutorial**.
+- **Hoe wijzig ik de grootte van de sfeer?** Roep `sphere.setRadius(double)` aan op de `Sphere`‑instantie.
 - **Kan ik het OBJ‑bestand direct vanuit Java schrijven?** Ja—gebruik `scene.save("file.obj", FileFormat.WAVEFRONTOBJ)`.
 - **Heb ik een licentie nodig voor productie?** Een gratis proefversie is voldoende voor ontwikkeling; een permanente licentie is vereist voor commercieel gebruik.
 
@@ -102,15 +105,15 @@ Aspose.3D voor Java is een uitgebreide **java 3d library** die ontwikkelaars in 
 
 ## Waarom 3D naar OBJ converteren?
 
-Converteren naar OBJ levert een universeel ondersteunde, platte‑tekst representatie van geometrie op die door elk 3D‑tool kan worden gelezen, wat ideaal is voor snelle prototyping, cross‑platform asset‑uitwisseling en eenvoudige debugging van vertex‑data. Omdat OBJ‑bestanden lichtgewicht en mens‑leesbaar zijn, kun je ze indien nodig inspecteren of aanpassen met een eenvoudige teksteditor.
+Exporteren naar OBJ levert een universeel ondersteunde, platte‑tekstrepresentatie van geometrie op die door elk 3D‑tool kan worden gelezen, waardoor het ideaal is voor snelle prototyping, cross‑platform asset‑uitwisseling en eenvoudige debugging van vertex‑data. Omdat OBJ‑bestanden lichtgewicht en mens‑leesbaar zijn, kun je ze indien nodig inspecteren of aanpassen met een eenvoudige teksteditor.
 
-## Vereisten
+## Voorvereisten
 
 - Basiskennis van Java‑programmeren.  
-- Aspose.3D‑bibliotheek geïnstalleerd – download deze van de [Aspose.3D for Java documentation](https://reference.aspose.com/3d/java/).  
+- Aspose.3D‑bibliotheek geïnstalleerd – download deze via de [Aspose.3D for Java documentation](https://reference.aspose.com/3d/java/).  
 - JDK 8 of hoger geïnstalleerd op je ontwikkelmachine.
 
-## Import pakketten
+## Pakketten importeren
 
 ```java
 import com.aspose.threed.FileFormat;
@@ -120,13 +123,15 @@ import com.aspose.threed.Sphere;
 import java.io.IOException;
 ```
 
-## Hoe de straal van een bol in Java aanpassen?
+## Hoe de straal van de sfeer in Java wijzigen?
 
-`Sphere` is een geometrisch primitief dat een bol in Aspose.3D vertegenwoordigt.
+Je wijzigt de straal door de `setRadius`‑methode aan te roepen op een `Sphere`‑instantie, waarna je de scène opnieuw opslaat; dit werkt de geometrie bij vóór export. De bewerking vereist slechts een paar regels code en werkt voor elke double‑precisie‑waarde die je opgeeft.
 
-Load de `Sphere`‑object, roep `setRadius` aan met de gewenste waarde, en sla vervolgens de scene op als OBJ—deze volledige workflow kan in vijf beknopte stappen worden uitgevoerd. De aanpak werkt voor elke numerieke straal en garandeert dat de geëxporteerde OBJ exact de grootte weergeeft die je opgeeft.
+`Sphere` is een geometrisch primitief dat een sfeer in Aspose.3D vertegenwoordigt.
 
-### Stap 1: Initialiseer een scene
+Laad het `Sphere`‑object, roep `setRadius` aan met de gewenste waarde, en sla vervolgens de scène op als OBJ—deze volledige workflow kan in vijf beknopte stappen worden uitgevoerd. De aanpak werkt voor elke numerieke straal en garandeert dat de geëxporteerde OBJ exact de opgegeven grootte weergeeft.
+
+### Stap 1: Initialiseert een scène
 
 ```java
 // ExStart:WorkingWithSphereRadius
@@ -135,40 +140,40 @@ Load de `Sphere`‑object, roep `setRadius` aan met de gewenste waarde, en sla v
 Scene scene = new Scene();
 ```
 
-**Definition anchor:** De `Scene`‑klasse is de top‑level container van Aspose.3D die geometrie, lichten en camera's voor een 3D‑model bevat. Een `Scene` aanmaken geeft je een werkruimte waarin je objecten kunt toevoegen en manipuleren.
+**Definitie‑anker:** De `Scene`‑klasse is de top‑level container van Aspose.3D die geometrie, lichten en camera's voor een 3D‑model bevat. Het maken van een `Scene` geeft je een werkruimte waarin je objecten kunt toevoegen en manipuleren.
 
-Een `Scene` creëert een container voor alle geometrie, lichten en camera's. Hier zullen we later **een bol aan de scene toevoegen**.
+Een `Scene` creëert een container voor alle geometrie, lichten en camera's. Hier zullen we later **sfeer aan scène toevoegen**.
 
-### Stap 2: Initialiseer een bol
+### Stap 2: Initialiseert een sfeer
 
 ```java
 // initialize a Sphere
 Sphere sphere = new Sphere();
 ```
 
-**Definition anchor:** De `Sphere`‑klasse vertegenwoordigt een geometrisch bol‑primitief met een configureerbare straal, centrum en materiaal. Standaard start het met een straal van 1.0.
+**Definitie‑anker:** De `Sphere`‑klasse vertegenwoordigt een geometrisch sferisch primitief met een configureerbare straal, centrum en materiaal. Standaard start hij met een straal van 1,0.
 
-Een `Sphere`‑object start met een standaardstraal van 1.0. Beschouw het als een leeg canvas voor de vorm die je wilt exporteren.
+Een `Sphere`‑object begint met een standaardstraal van 1,0. Beschouw het als een leeg canvas voor de vorm die je wilt exporteren.
 
 ### Stap 3: Stel de gewenste straal in
 
-**Definition anchor:** De `setRadius(double)`‑methode stelt de straal van de bol in dezelfde eenheden in die door de scene worden gebruikt.  
+**Definitie‑anker:** De `setRadius(double)`‑methode stelt de straal van de sfeer in dezelfde eenheden als de scène.  
 
 ```java
 // set radius
 sphere.setRadius(10);
 ```
 
-Hier schrijven we **obj‑bestand java**‑stijl code die de exacte straal instelt. Vervang `10` door elke `double`‑waarde die aan je ontwerpeisen voldoet.
+Hier schrijven we **obj‑bestand java**‑stijl code die de exacte straal instelt. Vervang `10` door elke `double`‑waarde die past bij je ontwerpvereisten.
 
-### Stap 4: Voeg de bol toe aan de scene
+### Stap 4: Voeg de sfeer toe aan de scène
 
 ```java
 // add sphere to the scene
 scene.getRootNode().createChildNode(sphere);
 ```
 
-Deze regel **voegt de bol toe aan de scene** door een kind‑node onder de root‑node te creëren. Het is het moment waarop de geometrie deel wordt van de scene‑graph.
+Deze regel **voegt sfeer toe aan scène** door een kind‑node onder de root‑node te creëren. Het is het moment waarop de geometrie deel wordt van de scène‑grafiek.
 
 ### Stap 5: Exporteer het model als OBJ
 
@@ -177,39 +182,41 @@ Deze regel **voegt de bol toe aan de scene** door een kind‑node onder de root�
 scene.save("sphere.obj", FileFormat.WAVEFRONTOBJ);
 ```
 
-De `save(String, FileFormat)`‑methode schrijft de volledige scene naar het opgegeven bestand met het gekozen formaat, zoals OBJ. Het aanroepen van `scene.save` **exporteert obj‑bestand java**‑stijl, effectief **scene opslaan als obj**. Het gegenereerde `sphere.obj` kan worden geopend in elke standaard 3D‑viewer.
+**Definitie‑anker:** De `save(String, FileFormat)`‑methode schrijft de volledige scène naar een bestand in het opgegeven formaat.  
+
+De `save(String, FileFormat)`‑methode schrijft de volledige scène naar het opgegeven bestand met het gekozen formaat, zoals OBJ. Het aanroepen van `scene.save` **exporteert obj‑bestand java**‑stijl, effectief **slaat scène op als obj**. Het gegenereerde `sphere.obj` kan worden geopend in elke standaard 3D‑viewer.
 
 ## Veelvoorkomende problemen en oplossingen
 
 | Probleem | Oplossing |
 |----------|-----------|
-| **Bol verschijnt te klein in de viewer** | Controleer of de straalwaarde correct is ingesteld; onthoud dat eenheden willekeurig zijn tenzij je een schaaltransformatie toepast. |
-| **Geëxporteerde OBJ heeft geen materiaal** | Aspose.3D schrijft alleen geometrie; voeg een materiaal toe aan de bol als je texturen nodig hebt (`sphere.setMaterial(...)`). |
-| **Licentie‑exception tijdens runtime** | Zorg ervoor dat je een tijdelijk of permanent licentiebestand hebt geladen voordat je de `Scene` aanmaakt. |
+| **Sfeer verschijnt te klein in de viewer** | Controleer of de straalwaarde correct is ingesteld; onthoud dat eenheden willekeurig zijn tenzij je een schaaltransformatie toepast. |
+| **Geëxporteerde OBJ heeft geen materiaal** | Aspose.3D schrijft alleen geometrie; voeg een materiaal toe aan de sfeer als je texturen nodig hebt (`sphere.setMaterial(...)`). |
+| **Licentie‑exception tijdens runtime** | Zorg ervoor dat je een tijdelijke of permanente licentiebestand hebt geladen voordat je de `Scene` maakt. |
 
 ## Veelgestelde vragen
 
-**Q: Waar kan ik de documentatie voor Aspose.3D voor Java vinden?**  
-A: Je kunt de [Aspose.3D for Java documentation](https://reference.aspose.com/3d/java/) raadplegen voor uitgebreide begeleiding.
+**V: Waar kan ik de documentatie voor Aspose.3D voor Java vinden?**  
+A: Raadpleeg de [Aspose.3D for Java documentation](https://reference.aspose.com/3d/java/) voor uitgebreide begeleiding.
 
-**Q: Hoe download ik Aspose.3D voor Java?**  
-A: Download de bibliotheek van de releases‑pagina: [Download Aspose.3D for Java](https://releases.aspose.com/3d/java/).
+**V: Hoe download ik Aspose.3D voor Java?**  
+A: Download de bibliotheek vanaf de releases‑pagina: [Download Aspose.3D for Java](https://releases.aspose.com/3d/java/).
 
-**Q: Is er een gratis proefversie beschikbaar voor Aspose.3D voor Java?**  
+**V: Is er een gratis proefversie beschikbaar voor Aspose.3D voor Java?**  
 A: Ja, verken de functies met een gratis proefversie via [Aspose.3D Free Trial](https://releases.aspose.com/).
 
-**Q: Waar kan ik ondersteuning krijgen voor Aspose.3D voor Java?**  
+**V: Waar kan ik ondersteuning krijgen voor Aspose.3D voor Java?**  
 A: Word lid van de Aspose‑community op het [Aspose.3D Support Forum](https://forum.aspose.com/c/3d/18) voor hulp en discussies.
 
-**Q: Hoe kan ik een tijdelijke licentie voor Aspose.3D verkrijgen?**  
+**V: Hoe kan ik een tijdelijke licentie voor Aspose.3D verkrijgen?**  
 A: Verkrijg een tijdelijke licentie via [Temporary License](https://purchase.aspose.com/temporary-license/).
 
-**Q: Kan ik deze code gebruiken met andere 3D‑formaten zoals STL?**  
-A: Absoluut – wijzig gewoon de `FileFormat`‑enum bij het aanroepen van `scene.save`, bijvoorbeeld `FileFormat.STL`.
+**V: Kan ik deze code gebruiken met andere 3D‑formaten zoals STL?**  
+A: Absoluut – wijzig simpelweg de `FileFormat`‑enum bij het aanroepen van `scene.save`, bijv. `FileFormat.STL`.
 
 ---
 
-**Laatst bijgewerkt:** 2026-10-03  
+**Laatst bijgewerkt:** 2026-12-06  
 **Getest met:** Aspose.3D for Java 24.11  
 **Auteur:** Aspose
 
@@ -220,7 +227,6 @@ A: Absoluut – wijzig gewoon de `FileFormat`‑enum bij het aanroepen van `scen
 - [How to Change Plane Orientation and Export OBJ in Java](/3d/java/3d-scenes-and-models/change-plane-orientation/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
-
 {{< /blocks/products/pf/main-container >}}
 {{< /blocks/products/pf/main-wrap-class >}}
 
