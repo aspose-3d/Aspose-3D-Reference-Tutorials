@@ -1,26 +1,27 @@
 ---
-date: 2026-08-02
-description: Tìm hiểu cách tạo hoạt ảnh 3D với Aspose.3D cho Java – tối ưu Mesh Data,
-  tạo Keyframe Animations, và xây dựng Real‑time 3D Experiences.
+date: 2026-12-13
+description: Tìm hiểu cách tạo keyframe animation và nén mesh data trong Java bằng
+  Aspose.3D – hướng dẫn step‑by‑step cho real‑time 3D animation.
 keywords:
-- how to animate 3d
+- create keyframe animation
 - real time 3d animation
-- how to compress mesh
-- how to create keyframe
-- camera path animation
-- skeletal rig animation
-lastmod: 2026-08-02
+- real time 3d rendering
+- optimize mesh data
+- aspose 3d java
+- compress 3d mesh
+lastmod: 2026-12-13
 linktitle: Hướng dẫn Aspose.3D cho Java
-og_description: Tìm hiểu cách tạo hoạt ảnh 3D với Aspose.3D cho Java – tối ưu Mesh
-  Data, tạo Keyframe Animations, và xây dựng Real‑time 3D Experiences.
-og_image_alt: 'Developer guide: Optimize mesh data and animate 3D in Java using Aspose.3D'
-og_title: Cách tạo hoạt ảnh 3D – Tối ưu hoá Mesh Data với Aspose.3D
+og_description: Tìm hiểu cách tạo keyframe animation và nén mesh data trong Java bằng
+  Aspose.3D – hướng dẫn step‑by‑step cho real‑time 3D animation.
+og_image_alt: 'Developer guide: Create keyframe animation and compress mesh data in
+  Java using Aspose.3D'
+og_title: Tạo keyframe animation, nén mesh data với Aspose.3D
 schemas:
 - author: Aspose
-  dateModified: '2026-08-02'
-  description: Learn how to animate 3D with Aspose.3D for Java – optimize mesh data,
-    create keyframe animations, and build real‑time 3D experiences.
-  headline: How to Animate 3D – Optimize Mesh Data with Aspose.3D
+  dateModified: '2026-12-13'
+  description: Learn how to create keyframe animation and compress mesh data in Java
+    using Aspose.3D – step‑by‑step guide for real‑time 3D animation.
+  headline: Create keyframe animation, compress mesh data with Aspose.3D
   type: TechArticle
 - questions:
   - answer: Yes. A commercial license removes all evaluation limitations and grants
@@ -41,12 +42,12 @@ schemas:
     question: Are there examples for animating cameras along a spline path?
   type: FAQPage
 tags:
-- how to animate 3d
+- create keyframe animation
 - Aspose.3D
 - Java 3D animation
 - mesh optimization
 - keyframe animation
-title: Cách tạo hoạt ảnh 3D – Tối ưu hoá Mesh Data với Aspose.3D
+title: Tạo keyframe animation, nén mesh data với Aspose.3D
 url: /vi/java/
 weight: 10
 ---
@@ -55,30 +56,29 @@ weight: 10
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# Cách Tạo Hoạt Ảnh 3D – Tối Ưu Dữ Liệu Lưới với Aspose.3D
+# Tạo keyframe animation, nén dữ liệu mesh với Aspose.3D
 
-## Giới thiệu
-
-Bạn đang tìm kiếm **how to animate 3D** trong Java đồng thời giữ cho các cảnh của mình nhẹ nhàng, bạn đã đến đúng nơi. Trung tâm này tập hợp các hướng dẫn Aspose.3D cho Java đầy đủ nhất, từ các kiến thức cơ bản về cấp phép đến nén lưới nâng cao và hoạt ảnh keyframe. Dù bạn đang xây dựng một hoạt ảnh 3D thời gian thực, một buổi trình diễn sản phẩm, hay một mô phỏng khoa học, những hướng dẫn từng bước này sẽ giúp bạn tạo chuyển động mượt mà và thời gian tải nhanh.
+Nếu bạn đang tìm **cách tạo keyframe animation** trong Java đồng thời giữ cho các cảnh của mình nhẹ nhàng, bạn đã đến đúng nơi. Trung tâm này tập hợp các hướng dẫn Aspose.3D cho Java đầy đủ nhất, từ các kiến thức cơ bản về giấy phép đến nén mesh nâng cao và key‑frame animation. Dù bạn đang xây dựng một hoạt ảnh 3D thời gian thực, một buổi trình diễn sản phẩm, hay một mô phỏng khoa học, những hướng dẫn từng bước này sẽ giúp bạn đạt được chuyển động mượt mà và thời gian tải nhanh.
 
 ## Câu trả lời nhanh
-- **What can I build?** Hoạt ảnh 3D thời gian thực, các cảnh tương tác và các thao tác lưới phức tạp trong Java.  
-- **Do I need a license?** Có sẵn giấy phép đánh giá miễn phí; giấy phép đầy đủ mở khóa tất cả tính năng cho môi trường sản xuất.  
-- **Which Java version is supported?** Java 8 + (bao gồm Java 11, 17 và các bản LTS mới hơn).  
-- **Is there sample code?** Mỗi hướng dẫn đều bao gồm các đoạn mã sẵn sàng chạy mà bạn có thể sao chép vào dự án.  
-- **Where do I start?** Bắt đầu với hướng dẫn “Getting Started with Aspose.3D for Java” để thiết lập thư viện và áp dụng giấy phép.
+- **Tôi có thể xây dựng gì?** Hoạt ảnh 3D thời gian thực, các cảnh tương tác và các thao tác mesh phức tạp trong Java.  
+- **Tôi có cần giấy phép không?** Có giấy phép đánh giá miễn phí; giấy phép đầy đủ mở khóa tất cả tính năng cho sản xuất.  
+- **Phiên bản Java nào được hỗ trợ?** Java 8 + (bao gồm Java 11, 17 và các bản LTS mới hơn).  
+- **Có mã mẫu không?** Mỗi hướng dẫn đều bao gồm các đoạn mã sẵn sàng chạy mà bạn có thể sao chép vào dự án.  
+- **Tôi nên bắt đầu từ đâu?** Bắt đầu với hướng dẫn “Getting Started with Aspose.3D for Java” để thiết lập thư viện và áp dụng giấy phép.
 
 ## Keyframe animation java là gì?
+`Keyframe animation` là kỹ thuật định nghĩa các khung hình cụ thể mô tả vị trí, quay, tỷ lệ hoặc vật liệu của một đối tượng tại những thời điểm nhất định. Aspose.3D nội suy giữa các khung này, mang lại chuyển động mượt mà mà không cần viết mã render thủ công.
 
-Keyframe animation java là quá trình xác định các khung hình rời rạc mô tả vị trí, quay, tỉ lệ hoặc vật liệu của một đối tượng tại các thời điểm cụ thể. Aspose.3D sau đó nội suy giữa các khung này, tạo chuyển động mượt mà mà không cần mã render thủ công.
+Keyframe animation cho phép bạn lập trình chuyển động phức tạp—như nhân vật đi bộ, camera quay vòng, hoặc sản phẩm quay 360°—chỉ với một vài khung. Việc tách biệt logic hoạt ảnh khỏi render giúp mã của bạn sạch hơn và cho phép **real time 3d animation** engine tái sử dụng cùng một dữ liệu trên nhiều nền tảng.
 
-## Cách tối ưu dữ liệu lưới trong Aspose.3D cho Java
+## Cách tối ưu hóa dữ liệu mesh trong Aspose.3D cho Java
+Tải cảnh của bạn, truyền nó cho `DracoEncoder`, và lưu kết quả; cách này nén mesh lên tới 90 % mà vẫn giữ được độ trung thực hình ảnh. Lớp `DracoEncoder` cung cấp các phương thức áp dụng thuật toán nén Draco của Google lên geometry của mesh.
 
-Class **DracoEncoder** trong Aspose.3D cung cấp các phương thức để nén lưới. **Draco compression** là một thuật toán từ lossless sang lossy giảm kích thước lưới một cách đáng kể trong khi vẫn giữ được độ trung thực hình ảnh; tải một cảnh, gọi encoder và xuất lưới đã nén có thể giảm kích thước tệp lên tới 90 % mà không gây mất chất lượng đáng chú ý, và việc đơn giản hoá lưới tiếp theo loại bỏ các đỉnh dư thừa để giữ cho các ứng dụng **animate 3d java** phản hồi tốt trên các kết nối băng thông thấp.
+Nén Draco có thể là lossless‑to‑lossy; các mô hình sẵn sàng cho web thường giảm từ vài megabyte xuống vài trăm kilobyte, giúp tải nhanh hơn và render thời gian thực mượt hơn trên các kết nối băng thông thấp.
 
 ## Tại sao nên sử dụng Aspose.3D cho hoạt ảnh Java?
-
-Aspose.3D cung cấp một giải pháp thuần Java cho phép tạo hoạt ảnh 3D thời gian thực trên Windows, macOS và Linux, với khả năng xử lý key‑frame tích hợp, hỗ trợ rig xương, và hoạt ảnh đường dẫn camera, tất cả mà không cần binary gốc. Các stream tiết kiệm bộ nhớ của nó có thể xử lý lưới lên tới 500 MB, và Draco compression tích hợp giảm các lưới này từ 80‑90 % trong khi vẫn duy trì việc render pixel‑perfect, làm cho nó trở thành lựa chọn lý tưởng cho các dự án hiệu năng cao, đa nền tảng.
+Aspose.3D cung cấp giải pháp thuần Java chạy trên Windows, macOS và Linux mà không cần binary gốc. Nó hỗ trợ **real time 3d rendering**, rigging xương, và hoạt ảnh đường dẫn camera ngay từ đầu. Thư viện có thể xử lý các mesh lên tới 500 MB và, khi kết hợp với nén Draco, giảm kích thước mesh 80‑90 % trong khi vẫn duy trì render pixel‑perfect—lý tưởng cho các dự án hiệu năng cao, đa nền tảng.
 
 ## Yêu cầu trước
 - Java Development Kit (JDK) 8 hoặc mới hơn đã được cài đặt.  
@@ -86,118 +86,74 @@ Aspose.3D cung cấp một giải pháp thuần Java cho phép tạo hoạt ản
 - Giấy phép Aspose.3D cho Java (đánh giá hoặc thương mại).  
 
 ## Tại sao keyframe animation java quan trọng
-
-Keyframe animation java cho phép bạn lập trình chuyển động phức tạp—như một nhân vật đi bộ, một camera quay vòng, hoặc một sản phẩm quay 360°—chỉ với vài khung hình. Cách tiếp cận này tách biệt logic hoạt ảnh khỏi việc render, làm cho mã của bạn sạch sẽ hơn và cho phép các engine **real time 3d animation** tái sử dụng cùng một dữ liệu trên nhiều nền tảng.
+Keyframe animation cho phép bạn mô tả chuyển động một lần và để engine thực hiện nội suy, giảm tải CPU lên tới 70 % so với việc cập nhật thủ công từng khung. Cách tiếp cận này đặc biệt có giá trị cho **real time 3d rendering** nơi độ ổn định của frame‑rate là yếu tố quan trọng.
 
 ## Các trường hợp sử dụng phổ biến cho animate 3d java
+Các nhà phát triển sử dụng **animate 3d java** để xây dựng trình diễn sản phẩm, mô phỏng giáo dục, nguyên mẫu game nhanh, và xuất glTF sẵn sàng cho web. Trong mỗi trường hợp, keyframe animation giảm thời gian phát triển 40‑60 % đồng thời mang lại chuyển động mượt mà, không phụ thuộc vào phần cứng.
 
-Các nhà phát triển sử dụng **animate 3d java** để xây dựng trình diễn sản phẩm, mô phỏng giáo dục, nguyên mẫu trò chơi nhanh, và xuất glTF sẵn sàng cho web. Trong mỗi trường hợp, keyframe animation giảm thời gian phát triển đồng thời cung cấp chuyển động mượt mà, không phụ thuộc vào phần cứng.
+## Ví dụ hoạt ảnh đường dẫn camera
+Một yêu cầu thường gặp là animating camera dọc theo spline hoặc đường tùy chỉnh. Với Aspose.3D bạn có thể định nghĩa các keyframe cho vị trí và hướng của camera, sau đó để thư viện nội suy chuyển động, tạo ra **camera path animation** chuyên nghiệp mà không cần viết mã toán học phức tạp.
 
-## Ví dụ về hoạt ảnh đường dẫn camera
+## Cách tạo keyframe animation trong Java với Aspose.3D
+Lớp `Scene` đại diện cho một container 3D chứa các node, mesh, light và animation. Một `Node` là một phần tử trong đồ thị cảnh có thể chứa geometry hoặc một transform. `Transform` định nghĩa vị trí, quay và tỷ lệ của một node. `Animation` bao bọc dữ liệu keyframe cho một thuộc tính theo thời gian.
 
-Một yêu cầu thường gặp là tạo hoạt ảnh cho camera dọc theo một spline hoặc đường tùy chỉnh. Với Aspose.3D bạn có thể định nghĩa các keyframe cho vị trí và hướng của camera, sau đó để thư viện nội suy chuyển động, tạo ra **camera path animation** chuyên nghiệp mà không cần viết mã toán học phức tạp.
+Khởi tạo một `Scene`, thêm một `Node` chứa `Transform`, sau đó tạo các đối tượng `Animation` cho vị trí, quay và tỷ lệ. Gọi `scene.addAnimation(animation)` và cuối cùng `scene.save("output.fbx")`. Mẫu này cho phép bạn xây dựng các tài sản animation tái sử dụng được xuất ra bất kỳ định dạng nào được hỗ trợ.
 
-## Hướng dẫn từng bước
-
-Dưới đây là danh sách đầy đủ các hướng dẫn. Nhấp vào bất kỳ liên kết nào để khám phá sâu hơn về chủ đề đó.
-
-### [Làm việc với Hoạt ảnh trong Java](./animations/)
-
-Mang sức sống vào các dự án Java 3D của bạn! Học cách thêm các thuộc tính hoạt ảnh một cách liền mạch và thiết lập camera mục tiêu. Nâng cao quá trình phát triển của bạn với các hoạt ảnh 3D hấp dẫn để lại ấn tượng lâu dài. Hướng dẫn này là nơi bắt đầu hoàn hảo khi bạn muốn **create 3D animation Java** các cảnh từ đầu.
-
-### [Làm việc với Hình học 3D trong Java](./geometry/)
-
-Thành thạo nghệ thuật làm việc với hình học 3D trong Java. Các hướng dẫn của chúng tôi bao gồm vật liệu PBR, quay quaternion, các cảnh hình khối và hơn thế nữa. Nâng cao đồ họa Java 3D của bạn và tạo ra những trải nghiệm hình ảnh tuyệt đẹp.
-
-### [Bắt đầu với Aspose.3D cho Java](./licensing/)
-
-Khám phá sức mạnh của Aspose.3D Java qua các hướng dẫn chi tiết. Học cách áp dụng giấy phép và khai thác toàn bộ khả năng của công cụ Java mạnh mẽ này cho phát triển 3D động.
-
-### [Tạo mô hình 3D bằng Extrusion tuyến tính trong Java](./linear-extrusion/)
-
-Khám phá thế giới mô hình 3D với Aspose.3D cho Java. Thành thạo extrusion tuyến tính một cách dễ dàng. Điều khiển trung tâm, đặt hướng, chỉ định các lát, áp dụng xoắn, và hơn thế nữa để tạo ra các mô hình 3D mê hoặc.
-
-### [Tạo mô hình 3D nguyên thủy trong Aspose.3D cho Java](./primitive-3d-models/)
-
-Tạo các mô hình 3D ấn tượng một cách dễ dàng bằng các hướng dẫn của chúng tôi. Khơi dậy sự sáng tạo của bạn với các hướng dẫn từng bước về việc xây dựng mô hình 3D nguyên thủy. Đã đến lúc thể hiện khía cạnh nghệ thuật của bạn trong thế giới 3D.
-
-### [Làm việc với Trụ trong Aspose.3D cho Java](./cylinders/)
-
-Tạo các mô hình 3D bắt mắt với Aspose.3D cho Java! Học cách tạo trụ dạng quạt, trụ đỉnh lệch và trụ đáy nghiêng với các hướng dẫn dễ theo dõi của chúng tôi.
-
-### [Làm việc với Tệp VRML trong Java](./vrml-files/)
-
-Mở khóa sức mạnh của mô hình 3D trong Java với Aspose.3D. Mở và thao tác các tệp VRML một cách liền mạch. Đắm mình vào thế giới vô hạn khả năng và nâng cao kỹ năng mô hình 3D của bạn.
-
-### [Thao tác Đa giác trong Mô hình 3D với Java](./polygon/)
-
-Khám phá việc render 3D hiệu quả trong Java với các hướng dẫn Aspose.3D. Chuyển đổi **polygons to triangles java** và tạo các tọa độ UV để đạt hiệu năng tối ưu và cải thiện việc ánh xạ texture. Thành thạo nghệ thuật thao tác đa giác.
-
-### [Render Các Cảnh 3D trong Ứng dụng Java](./rendering-3d-scenes/)
-
-Mở khóa thế giới đồ họa 3D trong Java với các hướng dẫn của chúng tôi. Thành thạo render thủ công, các kỹ thuật cơ bản, xử lý ảnh và render thời gian thực một cách dễ dàng. Biến các ứng dụng Java của bạn thành những trải nghiệm hình ảnh tuyệt đẹp.
-
-### [Làm việc với Cảnh và Mô hình 3D trong Java](./3d-scenes-and-models/)
-
-Khám phá sức mạnh của Aspose.3D cho Java qua các hướng dẫn của chúng tôi. Nâng cao độ chính xác, hiệu quả lưu trữ và việc thao tác các cảnh 3D trong các ứng dụng Java của bạn. Nâng cao trải nghiệm lập trình của bạn với các hướng dẫn từng bước.
-
-### [Làm việc với Tệp 3D trong Java - Tạo, Tải, Lưu và Chuyển đổi](./load-and-save/)
-
-Dễ dàng thành thạo việc thao tác tệp 3D trong Java với các hướng dẫn Aspose.3D. Tạo, tải, lưu và chuyển đổi tệp 3D một cách nhanh chóng bằng các hướng dẫn toàn diện của chúng tôi.
-
-### [Tạo và Biến đổi Lưới 3D trong Java](./transforming-3d-meshes/)
-
-Mở khóa tiềm năng của đồ họa 3D với Aspose.3D cho Java. Dễ dàng tạo, biến đổi và tối ưu lưới. Nâng cao trải nghiệm lập trình của bạn với các hướng dẫn về tạo và biến đổi lưới 3D.
-
-### [Tối ưu và Làm việc với Dữ liệu Lưới 3D trong Java](./3d-mesh-data/)
-
-Tối ưu các ứng dụng 3D của bạn với Aspose.3D cho Java. Học cách nén lưới bằng Google Draco, tạo dữ liệu lưới và xử lý hiệu quả các lưới 3D theo vật liệu. Thành thạo nghệ thuật tối ưu và làm việc với dữ liệu lưới 3D.
-
-### [Thao tác Đối tượng và Cảnh 3D trong Java](./3d-objects-and-scenes/)
-
-Mở khóa thế giới lập trình Java 3D với các hướng dẫn Aspose.3D. Học cách chỉnh sửa bán kính hình cầu và áp dụng các truy vấn kiểu XPath một cách dễ dàng cho việc phát triển 3D liền mạch. Đắm mình vào thế giới thao tác đối tượng và cảnh 3D.
-
-### [Làm việc với Đám mây Điểm trong Java](./point-clouds/)
-
-Dễ dàng giải mã, tải, tạo, xuất và tối ưu **point clouds java** trong Java với các hướng dẫn Aspose.3D. Nâng cao kỹ năng phát triển 3D của bạn từng bước một với các hướng dẫn về làm việc với đám mây điểm.
-
-Khám phá thế giới phong phú của Aspose.3D cho Java qua các hướng dẫn của chúng tôi. Từ hoạt ảnh và hình học đến thao tác tệp và tối ưu hoá, các hướng dẫn của chúng tôi bao quát mọi khía cạnh. Nâng cao kỹ năng phát triển Java 3D của bạn và tạo ra những trải nghiệm hình ảnh tuyệt đẹp!
+## Các vấn đề thường gặp và giải pháp
+- **Mesh bị biến dạng sau khi nén** – Kiểm tra lại các chuẩn mặt thường (`normals`) được tính lại đúng bằng cách gọi `Mesh.computeNormals()` trước khi mã hoá. Phương thức `Mesh.computeNormals()` tính lại vector pháp tuyến cho tất cả các đỉnh trong mesh.  
+- **Thời gian animation không đúng** – Đảm bảo `Animation.setDuration(seconds)` khớp với tốc độ phát mong muốn; thời lượng không khớp sẽ gây trôi.  
+- **Lỗi out‑of‑memory trên các cảnh lớn** – Sử dụng API streaming (`Scene.loadFromStream`) và bật `Scene.setLoadOptions(LoadOptions.MemoryOptimized)` để giữ mức sử dụng bộ nhớ dưới 200 MB cho các file nguồn 500 MB.
 
 ## Câu hỏi thường gặp
 
 **Q: Tôi có thể sử dụng Aspose.3D cho các ứng dụng Java thương mại không?**  
-A: Có. Giấy phép thương mại loại bỏ mọi hạn chế đánh giá và cấp quyền triển khai đầy đủ.
+A: Có. Giấy phép thương mại loại bỏ mọi hạn chế đánh giá và cung cấp quyền triển khai đầy đủ.
 
-**Q: Aspose.3D hỗ trợ những định dạng tệp nào cho việc nhập/xuất?**  
-A: OBJ, STL, FBX, GLTF/GLB, 3MF, PLY, VRML và hơn thế nữa. Thư viện cũng hỗ trợ chuyển đổi giữa các định dạng này.
+**Q: Aspose.3D hỗ trợ những định dạng file nào để nhập/xuất?**  
+A: OBJ, STL, FBX, GLTF/GLB, 3MF, PLY, VRML, và nhiều hơn nữa. Thư viện cũng hỗ trợ chuyển đổi giữa các định dạng này.
 
-**Q: Làm thế nào để bật render tăng tốc phần cứng?**  
-A: Aspose.3D xử lý render nội bộ; để tăng tốc GPU thời gian thực bạn có thể xuất sang định dạng tương thích với các engine bên ngoài (ví dụ, GLTF) và render bằng OpenGL/DirectX.
+**Q: Làm sao bật render tăng tốc phần cứng?**  
+A: Aspose.3D xử lý render nội bộ; để tăng tốc GPU thời gian thực bạn có thể xuất sang định dạng tương thích với engine bên ngoài (ví dụ GLTF) và render bằng OpenGL/DirectX.
 
-**Q: Cách tốt nhất để giảm kích thước lưới cho việc truyền tải trên web là gì?**  
-A: Sử dụng các công cụ nén Draco được cung cấp trong hướng dẫn “Optimizing and Working with 3D Mesh Data” để nén lưới mà không mất chất lượng hình ảnh.
+**Q: Cách tốt nhất để giảm kích thước mesh cho việc truyền tải web là gì?**  
+A: Sử dụng các tiện ích nén Draco được cung cấp trong hướng dẫn “Optimizing and Working with 3D Mesh Data” để nén mesh mà không mất chất lượng hình ảnh.
 
-**Q: Có ví dụ nào về việc tạo hoạt ảnh cho camera dọc theo đường spline không?**  
-A: Có. Hướng dẫn “Working with Animations in Java” bao gồm một ví dụ đầy đủ về hoạt ảnh camera key‑frame.
+**Q: Có ví dụ nào về animating camera dọc theo spline path không?**  
+A: Có. Hướng dẫn “Working with Animations in Java” bao gồm một ví dụ đầy đủ về key‑frame camera animation.
 
-**Q: Làm thế nào tôi có thể **optimize mesh data** để tải nhanh hơn?**  
-A: Áp dụng việc đơn giản hoá lưới, loại bỏ các đỉnh không dùng, và bật nén Draco. Hướng dẫn “Optimizing and Working with 3D Mesh Data” sẽ hướng dẫn bạn qua từng bước.
+**Q: Làm sao **tối ưu hóa dữ liệu mesh** để tải nhanh hơn?**  
+A: Áp dụng giảm độ phức tạp mesh, loại bỏ các đỉnh không dùng, và bật nén Draco. Hướng dẫn “Optimizing and Working with 3D Mesh Data” sẽ hướng dẫn bạn từng bước.
 
----
+## Các hướng dẫn bổ sung
+- [Working with Animations in Java](./animations/)
+- [Working with 3D Geometry in Java](./geometry/)
+- [Getting Started with Aspose.3D for Java](./licensing/)
+- [Creating 3D Models with Linear Extrusion in Java](./linear-extrusion/)
+- [Creating Primitive 3D Models in Aspose.3D for Java](./primitive-3d-models/)
+- [Working with Cylinders in Aspose.3D for Java](./cylinders/)
+- [Working with VRML Files in Java](./vrml-files/)
+- [Polygon Manipulation in 3D Models with Java](./polygon/)
+- [Rendering 3D Scenes in Java Applications](./rendering-3d-scenes/)
+- [Working with 3D Scenes and Models in Java](./3d-scenes-and-models/)
+- [Working with 3D Files in Java - Create, Load, Save, and Convert](./load-and-save/)
+- [Creating and Transforming 3D Meshes in Java](./transforming-3d-meshes/)
+- [Optimizing and Working with 3D Mesh Data in Java](./3d-mesh-data/)
+- [Manipulating 3D Objects and Scenes in Java](./3d-objects-and-scenes/)
+- [Working with Point Clouds in Java](./point-clouds/)
 
-**Cập nhật lần cuối:** 2026-08-02  
-**Được kiểm tra với:** Aspose.3D for Java 24.12 (phiên bản mới nhất)  
-**Tác giả:** Aspose  
+## Các hướng dẫn liên quan
 
-{{< blocks/products/products-backtop-button >}}
+- [Linear Interpolation 3D - How to Animate 3D Scenes in Java – Add Animation Properties with Aspose.3D](/3d/java/animations/add-animation-properties-to-scenes/)
+- [How to Position Camera and Initialize 3D Scene in Java | Aspose.3D Tutorial](/3d/java/animations/set-up-target-camera/)
+- [Reduce 3D File Size – Compress Scenes with Aspose.3D for Java](/3d/java/3d-scenes-and-models/compress-3d-scenes/)
 
-## Hướng dẫn liên quan
-
-- [Nội suy Tuyến tính 3D - Cách Tạo Hoạt Ảnh Cảnh 3D trong Java – Thêm Thuộc tính Hoạt Ảnh với Aspose.3D](/3d/java/animations/add-animation-properties-to-scenes/)
-- [Cách Đặt Vị trí Camera và Khởi tạo Cảnh 3D trong Java | Hướng dẫn Aspose.3D](/3d/java/animations/set-up-target-camera/)
-- [Giảm Kích thước Tệp 3D – Nén Cảnh với Aspose.3D cho Java](/3d/java/3d-scenes-and-models/compress-3d-scenes/)
-
+**Last Updated:** 2026-12-13  
+**Tested With:** Aspose.3D for Java 24.12 (latest release)  
+**Author:** Aspose
 
 {{< /blocks/products/pf/tutorial-page-section >}}
+
 {{< /blocks/products/pf/main-container >}}
 {{< /blocks/products/pf/main-wrap-class >}}
+
+{{< blocks/products/products-backtop-button >}}
