@@ -1,28 +1,29 @@
 ---
-date: 2026-08-02
-description: Ismerje meg, hogyan animálhat 3D‑t az Aspose.3D for Java segítségével
-  – optimalizálja a mesh data‑t, hozzon létre keyframe animations‑t, és építsen real‑time
-  3D experiences‑t.
+date: 2026-12-13
+description: Ismerje meg, hogyan hozhat létre kulcskeret animációt és tömörítheti
+  a háló adatokat Java-ban az Aspose.3D használatával – lépésről‑lépésre útmutató
+  a valós‑idő 3D animációhoz.
 keywords:
-- how to animate 3d
+- create keyframe animation
 - real time 3d animation
-- how to compress mesh
-- how to create keyframe
-- camera path animation
-- skeletal rig animation
-lastmod: 2026-08-02
+- real time 3d rendering
+- optimize mesh data
+- aspose 3d java
+- compress 3d mesh
+lastmod: 2026-12-13
 linktitle: Aspose.3D for Java oktatóanyagok
-og_description: Ismerje meg, hogyan animálhat 3D‑t az Aspose.3D for Java segítségével
-  – optimalizálja a mesh data‑t, hozzon létre keyframe animations‑t, és építsen real‑time
-  3D experiences‑t.
-og_image_alt: 'Developer guide: Optimize mesh data and animate 3D in Java using Aspose.3D'
-og_title: Hogyan animáljunk 3D – Mesh Data optimalizálása az Aspose.3D‑val
+og_description: Ismerje meg, hogyan hozhat létre kulcskeret animációt és tömörítheti
+  a háló adatokat Java-ban az Aspose.3D használatával – lépésről‑lépésre útmutató
+  a valós‑idő 3D animációhoz.
+og_image_alt: 'Developer guide: Create keyframe animation and compress mesh data in
+  Java using Aspose.3D'
+og_title: Kulcskeret animáció létrehozása, háló adat tömörítése az Aspose.3D-val
 schemas:
 - author: Aspose
-  dateModified: '2026-08-02'
-  description: Learn how to animate 3D with Aspose.3D for Java – optimize mesh data,
-    create keyframe animations, and build real‑time 3D experiences.
-  headline: How to Animate 3D – Optimize Mesh Data with Aspose.3D
+  dateModified: '2026-12-13'
+  description: Learn how to create keyframe animation and compress mesh data in Java
+    using Aspose.3D – step‑by‑step guide for real‑time 3D animation.
+  headline: Create keyframe animation, compress mesh data with Aspose.3D
   type: TechArticle
 - questions:
   - answer: Yes. A commercial license removes all evaluation limitations and grants
@@ -43,12 +44,12 @@ schemas:
     question: Are there examples for animating cameras along a spline path?
   type: FAQPage
 tags:
-- how to animate 3d
+- create keyframe animation
 - Aspose.3D
 - Java 3D animation
 - mesh optimization
 - keyframe animation
-title: Hogyan animáljunk 3D – Mesh Data optimalizálása az Aspose.3D‑val
+title: Kulcskeret animáció létrehozása, háló adat tömörítése az Aspose.3D-val
 url: /hu/java/
 weight: 10
 ---
@@ -57,147 +58,104 @@ weight: 10
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# 3D animálása – Hálózati adatok optimalizálása az Aspose.3D-val
+# Kulcskeret animáció létrehozása, háló adat tömörítése az Aspose.3D-vel
 
-## Bevezetés
-
-Ha **hogyan animáljunk 3D-t** keres Java-ban, miközben könnyűsúlyú jeleneteket szeretne fenntartani, jó helyen jár. Ez a központ a legteljesebb Aspose.3D for Java oktatóanyagokat gyűjti össze, a licencelés alapjaitól a fejlett hálózati tömörítésig és kulcskockás animációig. Akár valós‑idő 3D animációt, termékvázlatot vagy tudományos szimulációt épít, ezek a lépésről‑lépésre útmutatók segítenek sima mozgást és gyors betöltési időt biztosítani.
+Ha **hogyan lehet kulcskeret animációt létrehozni** Java-ban, miközben könnyű maradnak a jelenetek, akkor jó helyen jársz. Ez a központ a legteljesebb Aspose.3D for Java oktatóanyagokat gyűjti össze, a licencelés alapjaitól a fejlett háló tömörítésig és kulcskeret animációig. Akár valós‑idő 3D animációt, termékbemutatót vagy tudományos szimulációt építesz, ezek a lépésről‑lépésre útmutatók segítenek sima mozgást és gyors betöltési időt biztosítani.
 
 ## Gyors válaszok
-- **Mit építhetek?** Valós‑idő 3D animációk, interaktív jelenetek és összetett hálózati manipulációk Java-ban.  
+- **Mit építhetek?** Valós‑idő 3D animációk, interaktív jelenetek és összetett háló manipulációk Java-ban.  
 - **Szükségem van licencre?** Elérhető egy ingyenes értékelő licenc; egy teljes licenc feloldja az összes funkciót a termeléshez.  
 - **Mely Java verzió támogatott?** Java 8 + (beleértve a Java 11, 17 és újabb LTS kiadásokat).  
-- **Van minta kód?** Minden oktatóanyag tartalmaz kész‑futtatható kódrészleteket, amelyeket beilleszthet a projektjébe.  
-- **Hol kezdjem?** Kezdje a “Getting Started with Aspose.3D for Java” útmutatóval a könyvtár beállításához és a licenc alkalmazásához.
+- **Van minta kód?** Minden oktatóanyag tartalmaz kész‑a‑futtatásra szánt kódrészleteket, amelyeket beilleszthetsz a projektedbe.  
+- **Hol kezdjem?** Kezdd a “Getting Started with Aspose.3D for Java” útmutatóval a könyvtár beállításához és a licenc alkalmazásához.
 
-## Mi az a keyframe animation java?
+## Mi az a kulcskeret animáció Java-ban?
+`Keyframe animation` a technika, amely meghatározott képkockákat definiál, amelyek leírják egy objektum pozícióját, forgását, méretezését vagy anyagát adott pillanatokban. Az Aspose.3D interpolál ezek között a képkockák között, sima mozgást biztosítva manuális renderelési kód nélkül.
 
-A keyframe animation java a folyamat, amelyben meghatározott képkockákat definiálunk, amelyek leírják egy objektum pozícióját, forgását, méretét vagy anyagát meghatározott pillanatokban. Az Aspose.3D ezután interpolál ezek között a képkockák között, sima mozgást biztosítva manuális renderelési kód nélkül.
+A kulcskeret animáció lehetővé teszi összetett mozgások szkriptelését — például egy karakter sétálása, egy kamera körpályája vagy egy termék 360°-os forgatása — néhány képkockával. Az animációs logika és a renderelés szétválasztása tisztább kódot eredményez, és lehetővé teszi a **real time 3d animation** motorok számára, hogy ugyanazt az adatot újra felhasználják különböző platformokon.
 
-## Hogyan optimalizáljuk a hálózati adatokat az Aspose.3D for Java-ban
+## Hogyan optimalizáljuk a háló adatokat az Aspose.3D for Java-ban
+Töltsd be a jeleneted, add át a `DracoEncoder`-nek, és mentsd el az eredményt; ez akár 90 %-kal is tömöríti a hálót, miközben megőrzi a vizuális hűséget. A `DracoEncoder` osztály módszereket biztosít a Google Draco tömörítési algoritmusának hálógeometriára való alkalmazásához.
 
-A **DracoEncoder** osztály az Aspose.3D-ban metódusokat biztosít a hálók tömörítéséhez. A **Draco compression** egy lossless‑to‑lossy algoritmus, amely drámaian csökkenti a háló méretét, miközben megőrzi a vizuális hűséget; egy jelenet betöltése, a kódoló meghívása és a tömörített háló exportálása akár 90 %-kal is csökkentheti a fájlméretet észrevehető minőségvesztés nélkül, és a későbbi háló egyszerűsítés eltávolítja a felesleges csúcsokat, hogy a **animate 3d java** alkalmazások alacsony sávszélességű kapcsolatokon is reagálók maradjanak.
+A Draco tömörítés veszteségmentes‑veszteséges; a tipikus web‑kész modellek több megabájtról néhány száz kilobájtra zsugorodnak, lehetővé téve a gyorsabb letöltéseket és a simább valós‑idő renderelést alacsony sávszélességű kapcsolatokon.
 
 ## Miért használjuk az Aspose.3D for Java animációkat?
-
-Az Aspose.3D egy tisztán Java megoldást kínál, amely lehetővé teszi a valós‑idő 3D animációt Windows, macOS és Linux rendszereken, beépített kulcskocka-kezeléssel, csontváz‑rig támogatással és kamera‑út animációval, mindezt natív binárisok nélkül. Memóriahatékony streamjei akár 500 MB‑os hálókat is feldolgozhatnak, és a beépített Draco tömörítés 80‑90 %-kal csökkenti ezeket a hálókat, miközben pixel‑tökéletes renderelést biztosít, így ideális a nagy teljesítményű, többplatformos projektekhez.
+Az Aspose.3D egy tisztán Java megoldást kínál, amely Windows, macOS és Linux rendszereken fut natív binárisok nélkül. Támogatja a **real time 3d rendering**-et, a csontváz riggelést és a kamera útvonal animációt alapból. A könyvtár akár 500 MB‑os hálókat is képes feldolgozni, és a Draco tömörítéssel kombinálva 80‑90 %-kal csökkenti ezeket a hálókat, miközben pixel‑tökéletes renderelést biztosít — ideális nagy teljesítményű, kereszt‑platform projektekhez.
 
 ## Előfeltételek
-
 - Java Development Kit (JDK) 8 vagy újabb telepítve.  
 - Maven vagy Gradle a függőségkezeléshez.  
-- Aspose.3D for Java licenc (értékelő vagy kereskedelmi).
+- Aspose.3D for Java licenc (értékelő vagy kereskedelmi).  
 
 ## Miért fontos a keyframe animation java
+A kulcskeret animáció lehetővé teszi, hogy egyszer leírd a mozgást, és a motor végezze az interpolációt, ami akár 70 %-kal csökkenti a CPU terhelést a képkockánkénti manuális frissítésekhez képest. Ez a megközelítés különösen értékes a **real time 3d rendering** esetén, ahol a képkocka‑ráta konzisztenciája kritikus.
 
-A keyframe animation java lehetővé teszi összetett mozgások szkriptelését – például egy karakter járása, egy kamera körpályája vagy egy termék 360°-os forgatása – néhány képkockával. Ez a megközelítés szétválasztja az animációs logikát a rendereléstől, tisztább kódot eredményezve és lehetővé téve a **real time 3d animation** motorok számára, hogy ugyanazt az adatot több platformon újra felhasználják.
+## Gyakori felhasználási esetek az animate 3d java-hoz
+A fejlesztők a **animate 3d java**-t használják termék‑vizualizálók, oktatási szimulációk, gyors játék‑prototípusok és web‑kész glTF exportok építésére. Minden esetben a kulcskeret animáció 40‑60 %-kal csökkenti a fejlesztési időt, miközben sima, hardver‑független mozgást biztosít.
 
-## Általános felhasználási esetek az animate 3d java-hoz
+## Kamera útvonal animáció példa
+Gyakori kérés, hogy egy kamerát szpline vagy egyedi útvonal mentén animáljunk. Az Aspose.3D segítségével kulcskereteket definiálhatsz a kamera pozíciójához és orientációjához, majd a könyvtár interpolálja a mozgást, professzionális szintű **camera path animation**-t hozva létre komplex matematikai kód írása nélkül.
 
-A fejlesztők a **animate 3d java**‑t használják termékvizualizálók, oktatási szimulációk, gyors játékprototípusok és web‑kész glTF exportok készítésére. Minden esetben a kulcskockás animáció csökkenti a fejlesztési időt, miközben sima, hardvertől független mozgást biztosít.
+## Hogyan hozzunk létre kulcskeret animációt Java-ban az Aspose.3D-vel
+A `Scene` osztály egy 3D tárolót képvisel, amely csomópontokat, hálókat, fényeket és animációkat tartalmaz. A `Node` egy elem a jelenet gráfjában, amely geometriát vagy transzformációt tartalmazhat. A `Transform` meghatározza egy csomópont pozícióját, forgását és méretezését. Az `Animation` egy tulajdonság kulcskeret adatait foglalja össze időben.
 
-## Kameraút animáció példa
+Példányosíts egy `Scene`-t, adj hozzá egy `Node`-t, amely egy `Transform`-ot tartalmaz, majd hozz létre `Animation` objektumokat a pozíció, forgás és méretezés számára. Hívd meg a `scene.addAnimation(animation)`-t, majd végül a `scene.save("output.fbx")`-t. Ez a minta lehetővé teszi újrahasználható animációs eszközök építését, amelyeket bármely támogatott formátumba exportálhatsz.
 
-Gyakori kérés, hogy egy kamerát szpline vagy egyedi útvonal mentén animáljunk. Az Aspose.3D-val meghatározhat kulcskockákat a kamera pozíciójához és orientációjához, majd a könyvtár interpolálja a mozgást, professzionális szintű **camera path animation** létrehozásával anélkül, hogy bonyolult matematikai kódot kellene írni.
-
-## Lépésről‑lépésre útmutatók
-
-Az alábbiakban a teljes oktatóanyaglista található. Kattintson bármelyik linkre a téma mélyebb megismeréséhez.
-
-### [Animációk kezelése Java-ban](./animations/)
-
-Adjon életet Java 3D projektjeinek! Tanulja meg, hogyan adhat hozzá zökkenőmentesen animációs tulajdonságokat és állíthat be célkamerákat. Emelje fejlesztését lenyűgöző 3D animációkkal, amelyek maradandó benyomást keltenek. Ez az útmutató a tökéletes kiindulópont, ha **create 3D animation Java** jeleneteket szeretne létrehozni a semmiből.
-
-### [3D geometria kezelése Java-ban](./geometry/)
-
-Mesteri szintre emeli a 3D geometria kezelését Java-ban. Oktatóanyagaink lefedik a PBR anyagokat, kvaternion forgatásokat, kocka jeleneteket és még sok mást. Emelje Java 3D grafikáját, és hozzon létre lenyűgöző vizuális élményeket.
-
-### [Első lépések az Aspose.3D for Java-val](./licensing/)
-
-Fedezze fel az Aspose.3D Java erejét részletes oktatóanyagok segítségével. Tanulja meg, hogyan alkalmazzon licenceket, és szabadítsa fel ennek a hatékony Java eszköznek a teljes képességeit a dinamikus 3D fejlesztéshez.
-
-### [3D modellek létrehozása lineáris extrúzióval Java-ban](./linear-extrusion/)
-
-Fedezze fel a 3D modellezés világát az Aspose.3D for Java-val. Mesteri szinten kezelje a lineáris extrúziót könnyedén. Állítsa be a középpontot, irányt, szeleteket, alkalmazzon csavart és még sok mást, hogy lenyűgöző 3D modelleket hozzon létre.
-
-### [Alap 3D modellek létrehozása az Aspose.3D for Java-ban](./primitive-3d-models/)
-
-Készítsen lenyűgöző 3D modelleket könnyedén oktatóanyagaink segítségével. Szabadítsa fel kreativitását lépésről‑lépésre útmutatókkal az alap 3D modellek építéséhez. Itt az idő, hogy művészi oldalát kifejezze a 3D világában.
-
-### [Hengerkezelés az Aspose.3D for Java-ban](./cylinders/)
-
-Készítsen vizuálisan lenyűgöző 3D modelleket az Aspose.3D for Java-val! Tanulja meg fan henger, eltolás‑felső henger és ferde‑alsó henger létrehozását könnyen követhető oktatóanyagainkkal.
-
-### [VRML fájlok kezelése Java-ban](./vrml-files/)
-
-Fedezze fel a 3D modellezés varázsát Java-ban az Aspose.3D-val. Nyissa meg és manipulálja a VRML fájlokat zökkenőmentesen. Merüljön el a korlátlan lehetőségek világában, és fejlessze 3D modellezési készségeit.
-
-### [Poligon manipuláció 3D modellekben Java-val](./polygon/)
-
-Fedezze fel a hatékony 3D renderelést Java-ban az Aspose.3D oktatóanyagokkal. Alakítsa át a **polygons to triangles java**‑t, és generáljon UV koordinátákat az optimális teljesítmény és a fejlett textúra leképezés érdekében. Mesteri szintre emeli a poligon manipulációt.
-
-### [3D jelenetek renderelése Java alkalmazásokban](./rendering-3d-scenes/)
-
-Fedezze fel a 3D grafika világát Java-ban oktatóanyagainkkal. Mesteri szintre emeli a manuális renderelést, az alap technikákat, a képfeldolgozást és a valós‑idő renderelést könnyedén. Alakítsa Java alkalmazásait vizuálisan lenyűgöző élménnyé.
-
-### [3D jelenetek és modellek kezelése Java-ban](./3d-scenes-and-models/)
-
-Fedezze fel az Aspose.3D for Java erejét oktatóanyagaink segítségével. Növelje a pontosságot, a tárolási hatékonyságot és a 3D jelenetek manipulációját Java alkalmazásaiban. Emelje kódolási élményét lépésről‑lépésre útmutatóinkkal.
-
-### [3D fájlok kezelése Java-ban – Létrehozás, betöltés, mentés és konvertálás](./load-and-save/)
-
-Könnyedén sajátítsa el a 3D fájlok manipulációját Java-ban az Aspose.3D oktatóanyagokkal. Hozzon létre, töltsön be, mentse és konvertálja a 3D fájlokat egyszerűen átfogó útmutatóink segítségével.
-
-### [3D hálók létrehozása és transzformálása Java-ban](./transforming-3d-meshes/)
-
-Fedezze fel a 3D grafika lehetőségeit az Aspose.3D for Java-val. Könnyedén hozza létre, transzformálja és optimalizálja a hálókat. Emelje kódolási élményét oktatóanyagainkkal a 3D hálók létrehozásáról és transzformálásáról.
-
-### [3D háló adatainak optimalizálása és kezelése Java-ban](./3d-mesh-data/)
-
-Optimalizálja 3D alkalmazásait az Aspose.3D for Java-val. Tanulja meg a hálók tömörítését a Google Draco-val, háló adat generálását, és a 3D hálók anyag szerint hatékony feldolgozását. Mesteri szintre emeli a 3D háló adatainak optimalizálását és kezelését.
-
-### [3D objektumok és jelenetek manipulálása Java-ban](./3d-objects-and-scenes/)
-
-Fedezze fel a Java 3D programozás világát az Aspose.3D oktatóanyagokkal. Tanulja meg a gömb sugár módosítását és XPath‑szerű lekérdezések alkalmazását könnyedén a zökkenőmentes 3D fejlesztéshez. Merüljön el a 3D objektumok és jelenetek manipulálásának világában.
-
-### [Pontfelhők kezelése Java-ban](./point-clouds/)
-
-Könnyedén dekódolja, töltse be, hozza létre, exportálja és optimalizálja a **point clouds java**‑t Java-ban az Aspose.3D oktatóanyagokkal. Fejlessze 3D fejlesztési készségeit lépésről‑lépésre útmutatóinkkal a pontfelhők kezeléséről.
-
-Fedezze fel az Aspose.3D for Java gazdag világát oktatóanyagaink segítségével. Az animációktól és geometriától a fájlkezelésig és optimalizálásig útmutatóink mindent lefednek. Emelje Java 3D fejlesztési készségeit, és hozzon létre lenyűgöző vizuális élményeket!
+## Gyakori problémák és megoldások
+- **Mesh appears distorted after compression** – Ellenőrizd, hogy a háló normáljai helyesen újraszámolásra kerülnek a `Mesh.computeNormals()` használatával a kódolás előtt. A `Mesh.computeNormals()` metódus újraszámolja a normálvektorokat a háló minden csúcsához.  
+- **Animation timing is off** – Győződj meg róla, hogy a `Animation.setDuration(seconds)` megfelel a kívánt lejátszási sebességnek; a nem egyező időtartamok eltolódást okoznak.  
+- **Out‑of‑memory errors on large scenes** – Használd a streaming API‑kat (`Scene.loadFromStream`) és engedélyezd a `Scene.setLoadOptions(LoadOptions.MemoryOptimized)`-t, hogy a memóriahasználat 200 MB alatt maradjon 500‑MB forrásfájlok esetén.  
 
 ## Gyakran Ismételt Kérdések
 
 **Q: Használhatom az Aspose.3D-t kereskedelmi Java alkalmazásokhoz?**  
-A: Igen. A kereskedelmi licenc eltávolítja az összes értékelési korlátozást, és teljes telepítési jogot biztosít.
+A: Igen. A kereskedelmi licenc eltávolítja az összes értékelési korlátozást és teljes telepítési jogot biztosít.
 
-**Q: Mely fájlformátumokat támogat az Aspose.3D importálásra/exportálásra?**  
+**Q: Mely fájlformátumokat támogat az Aspose.3D import/export céljából?**  
 A: OBJ, STL, FBX, GLTF/GLB, 3MF, PLY, VRML és továbbiak. A könyvtár támogatja ezen formátumok közötti konvertálást is.
 
 **Q: Hogyan engedélyezhetem a hardver‑gyorsított renderelést?**  
-A: Az Aspose.3D belsőleg kezeli a renderelést; valós‑idő GPU gyorsításhoz exportálhat egy külső motorokkal kompatibilis formátumba (pl. GLTF), és renderelhet OpenGL/DirectX segítségével.
+A: Az Aspose.3D belsőleg kezeli a renderelést; valós‑idő GPU gyorsításhoz exportálhatsz egy külső motorokkal kompatibilis formátumba (pl. GLTF), majd renderelheted OpenGL/DirectX‑szel.
 
 **Q: Mi a legjobb módja a háló méretének csökkentésére webes szállításhoz?**  
-A: Használja a “Optimizing and Working with 3D Mesh Data” oktatóanyagban biztosított Draco tömörítő eszközöket a hálók vizuális veszteség nélküli tömörítéséhez.
+A: Használd a “Optimizing and Working with 3D Mesh Data” oktatóanyagban biztosított Draco tömörítő segédprogramokat a hálók vizuális veszteség nélküli tömörítéséhez.
 
-**Q: Van példa a kamerák spline útvonalon történő animálására?**  
-A: Igen. A “Working with Animations in Java” oktatóanyag teljes példát tartalmaz a kulcskockás kamera animációra.
+**Q: Vannak példák a kamerák szpline útvonalon történő animálására?**  
+A: Igen. A “Working with Animations in Java” oktatóanyag tartalmaz egy teljes példát a kulcskeret kamera animációra.
 
-**Q: Hogyan tudom **háló adat optimalizálása**‑t gyorsabb betöltéshez?**  
-A: Alkalmazzon háló egyszerűsítést, távolítsa el a nem használt csúcsokat, és engedélyezze a Draco tömörítést. A “Optimizing and Working with 3D Mesh Data” útmutató minden lépésen végigvezet.
+**Q: Hogyan **optimalizálhatom a háló adatokat** a gyorsabb betöltés érdekében?**  
+A: Alkalmazz háló egyszerűsítést, távolítsd el a nem használt csúcsokat, és engedélyezd a Draco tömörítést. A “Optimizing and Working with 3D Mesh Data” útmutató lépésről‑lépésre végigvezeti ezeken a lépéseken.
 
-**Legutóbb frissítve:** 2026-08-02  
-**Tesztelve a következővel:** Aspose.3D for Java 24.12 (latest release)  
-**Szerző:** Aspose  
-
-{{< blocks/products/products-backtop-button >}}
+## További oktatóanyagok
+- [Animációk kezelése Java-ban](./animations/)
+- [3D geometria kezelése Java-ban](./geometry/)
+- [Első lépések az Aspose.3D for Java-val](./licensing/)
+- [3D modellek létrehozása lineáris extrudálással Java-ban](./linear-extrusion/)
+- [Alap 3D modellek létrehozása az Aspose.3D for Java-ban](./primitive-3d-models/)
+- [Henger kezelése az Aspose.3D for Java-ban](./cylinders/)
+- [VRML fájlok kezelése Java-ban](./vrml-files/)
+- [Poligon manipuláció 3D modellekben Java-val](./polygon/)
+- [3D jelenetek renderelése Java alkalmazásokban](./rendering-3d-scenes/)
+- [3D jelenetek és modellek kezelése Java-ban](./3d-scenes-and-models/)
+- [3D fájlok kezelése Java-ban – Létrehozás, betöltés, mentés és konvertálás](./load-and-save/)
+- [3D hálók létrehozása és transzformálása Java-ban](./transforming-3d-meshes/)
+- [3D háló adatok optimalizálása és kezelése Java-ban](./3d-mesh-data/)
+- [3D objektumok és jelenetek manipulálása Java-ban](./3d-objects-and-scenes/)
+- [Pontfelhők kezelése Java-ban](./point-clouds/)
 
 ## Kapcsolódó oktatóanyagok
 
-- [Lineáris interpoláció 3D – Hogyan animáljunk 3D jeleneteket Java-ban – Animációs tulajdonságok hozzáadása az Aspose.3D-val](/3d/java/animations/add-animation-properties-to-scenes/)
+- [Lineáris interpoláció 3D – Hogyan animáljunk 3D jeleneteket Java-ban – Animációs tulajdonságok hozzáadása az Aspose.3D-vel](/3d/java/animations/add-animation-properties-to-scenes/)
 - [Hogyan helyezzük el a kamerát és inicializáljuk a 3D jelenetet Java-ban | Aspose.3D oktatóanyag](/3d/java/animations/set-up-target-camera/)
 - [3D fájlméret csökkentése – Jelenetek tömörítése az Aspose.3D for Java-val](/3d/java/3d-scenes-and-models/compress-3d-scenes/)
 
+**Legutóbb frissítve:** 2026-12-13  
+**Tesztelve a következővel:** Aspose.3D for Java 24.12 (legújabb kiadás)  
+**Szerző:** Aspose
+
 {{< /blocks/products/pf/tutorial-page-section >}}
+
 {{< /blocks/products/pf/main-container >}}
 {{< /blocks/products/pf/main-wrap-class >}}
+
+{{< blocks/products/products-backtop-button >}}

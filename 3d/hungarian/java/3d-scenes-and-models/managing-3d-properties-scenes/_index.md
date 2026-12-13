@@ -1,23 +1,26 @@
 ---
-date: 2026-09-13
-description: Tanulja meg, hogyan állítsa be a diffuse color-t, módosítsa a material
-  color-t, és kezelje a 3D properties-t Java jelenetekben az Aspose.3D segítségével.
-  Ez a step‑by‑step útmutató bemutatja a Vector3 használatát, a material lekérdezését,
-  és a custom data handling-et.
+date: 2026-12-13
+description: Ismerje meg, hogyan állíthatja be a diffuse színt Java jelenetekben az
+  aspose 3d java segítségével, módosíthatja a material color-t, és kezelheti a 3D
+  properties-t. Kövesse ezt a tömör lépésről‑lépésre útmutatót fejlesztőknek.
+images:
+- /java/3d-scenes-and-models/managing-3d-properties-scenes/og-image.png
 keywords:
+- aspose 3d java
 - set diffuse color
-- Aspose 3D Java
 - modify material color
-lastmod: 2026-09-13
-linktitle: Hogyan állítsuk be a diffuse color-t Java jelenetekben az Aspose.3D használatával
-og_description: Tanulja meg, hogyan állítsa be a diffuse color-t, módosítsa a material
-  color-t, és kezelje a 3D properties-t Java jelenetekben az Aspose.3D segítségével.
-  Kövesse a tömör step‑by‑step oktatót fejlesztőknek.
+- java 3d rendering
+lastmod: 2026-12-13
+linktitle: Hogyan állítsuk be a diffuse színt Java jelenetekben az aspose 3d java
+  használatával
+og_description: Ismerje meg, hogyan állíthatja be a diffuse színt Java jelenetekben
+  az aspose 3d java használatával. Ez az útmutató bemutatja, hogyan módosíthatja a
+  material color-t és kezelheti hatékonyan a 3D properties-t.
 og_image_alt: Screenshot of Java code changing diffuse color with Aspose.3D
-og_title: Hogyan állítsuk be a diffuse color-t Java jelenetekben az Aspose.3D használatával
+og_title: Diffuse szín beállítása Java jelenetekben az aspose 3d java-val
 schemas:
 - author: Aspose
-  dateModified: '2026-09-13'
+  dateModified: '2026-12-13'
   description: Learn how to set diffuse color, modify material color, and manage 3D
     properties in Java scenes with Aspose.3D. This step‑by‑step guide covers Vector3
     usage, material retrieval, and custom data handling.
@@ -45,7 +48,8 @@ tags:
 - Aspose.3D
 - java graphics
 - material properties
-title: Hogyan állítsuk be a diffuse color-t Java jelenetekben az Aspose.3D használatával
+- aspose 3d java
+title: Hogyan állítsuk be a diffuse színt Java jelenetekben az aspose 3d java használatával
 url: /hu/java/3d-scenes-and-models/managing-3d-properties-scenes/
 weight: 14
 ---
@@ -54,44 +58,44 @@ weight: 14
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# Hogyan állítsuk be a szórt színt Java jelenetekben az Aspose.3D használatával
+# Hogyan állítsuk be a szórt színt Java jelenetekben az Aspose 3D Java használatával
 
 ## Bevezetés
 
-Ebben a **Aspose 3D bemutatóban** megtanulja, **hogyan állítsa be a szórt színt** egy anyagon, és hogyan kezelje a többi 3D tulajdonságot a Java jelenetekben. Akár termékkonfigurátort, játékot vagy tudományos vizualizátort épít, a szórt szín futásidőben történő módosítása teljes művészi kontrollt ad a modellek megjelenése felett. Lépésről lépésre végigvezetjük a jelenet betöltésén, egy anyag lekérésén, és egy új `Vector3` színérték hozzárendelésén — mindezt tiszta, termék‑kész kóddal.
+Ebben a **Aspose 3D oktatóban** megtanulja, **hogyan állítsa be a szórt színt** egy anyagon, és kezelje a többi 3D tulajdonságot a Java jelenetekben. Akár termékkonfigurátort, játékot vagy tudományos vizualizátort épít, a szórt szín futásidőben történő módosítása teljes művészi irányítást biztosít a modellek megjelenésére. Lépésről lépésre végigvezetjük a jelenet betöltésén, egy anyag lekérésén és egy új `Vector3` színérték hozzárendelésén — mindezt tiszta, termelésre kész kóddal.
 
 ## Gyors válaszok
-- **Mit módosíthatok?** Megváltoztathatja a textúra színét, az átlátszóságot, a fényességet, valamint bármely egyéni, anyaghoz csatolt tulajdonságot.  
-- **Melyik osztály tartalmazza az adatokat?** `Material` és annak `PropertyCollection`-ja.  
-- **Hogyan állítsak be egy új színt?** Használja a `props.set("Diffuse", new Vector3(r, g, b))` kifejezést.  
-- **Hogyan állítsam be a vector3 színt Java-ban?** Hívja meg a `props.set("Diffuse", new Vector3(r, g, b))` metódust az anyag `PropertyCollection`-jén.  
-- **Szükségem van licencre?** Az ideiglenes licenc elegendő értékeléshez; a teljes licenc szükséges a termeléshez.  
+- **Mit módosíthatok?** A textúra színét, átlátszóságát, fényességét és bármely egyedi anyagra csatolt tulajdonságot módosíthatja.  
+- **Melyik osztály tárolja az adatokat?** `Material` és annak `PropertyCollection`.  
+- **Hogyan állíthatok be új színt?** Használja a `props.set("Diffuse", new Vector3(r, g, b))` kifejezést.  
+- **Hogyan állítható be a Vector3 szín Java-ban?** Hívja a `props.set("Diffuse", new Vector3(r, g, b))` metódust az anyag `PropertyCollection`-jén.  
+- **Szükségem van licencre?** Egy ideiglenes licenc elegendő az értékeléshez; a termeléshez teljes licenc szükséges.  
 - **Támogatott formátumok?** FBX, OBJ, STL, GLTF és még sok más.
 
 ## Mi a szórt szín beállítása?
-`set diffuse color` a művelet, amely új RGB színt rendel egy anyag szórt csatornájához, ami meghatározza az alapárnyalatot, amelyet a felület közvetlen fényben visszaver. Az Aspose.3D-ben ez az anyag `PropertyCollection`-jén keresztül történik. Általában a modellek megjelenésének testreszabására használják textúrafájlok módosítása nélkül, lehetővé téve a dinamikus színváltoztatást futásidőben.
+
+A szórt szín beállítása azt jelenti, hogy új RGB értéket rendelünk az anyag szórt csatornájához, amely a közvetlen fény hatására visszavert alapszínt határozza meg. Az Aspose 3D-ban ezt az anyag `PropertyCollection`-jén keresztül végzi, lehetővé téve a futásidőben történő színváltoztatást anélkül, hogy a textúrafájlokat módosítaná.
 
 ## Miért módosítsuk az anyag színét?
-Az Aspose.3D **30+ bemeneti és kimeneti formátumot** támogat, és akár **500 MB** méretű modelleket is képes feldolgozni anélkül, hogy a teljes fájlt a memóriába töltené. A szórt szín frissítése lehetővé teszi dinamikus vizuális hatások létrehozását, például felhasználó‑vezérelt színválasztókat, valós‑idő fénybeállításokat vagy vizuális visszajelzést a szimuláció állapotairól.
+
+Az anyag színének módosítása lehetővé teszi dinamikus vizuális hatások létrehozását, például felhasználó által vezérelt színválasztókat, valós idejű fénybeállításokat vagy állapot‑alapú visszajelzéseket. Az Aspose 3D **30+ bemeneti és kimeneti formátumot** támogat, és akár **500 MB** méretű modelleket is képes feldolgozni anélkül, hogy a teljes fájlt a memóriába töltené, így rugalmasságot és teljesítményt biztosít.
 
 ## Előfeltételek
 
-- Telepítve legyen a Java Development Kit (JDK) 8 vagy újabb.  
-- Az Aspose.3D for Java könyvtár (letöltés a [Aspose weboldalról](https://releases.aspose.com/3d/java/)).  
+- Telepített Java Development Kit (JDK) 8 vagy újabb.  
+- Aspose.3D for Java könyvtár (letöltés a [Aspose weboldalról](https://releases.aspose.com/3d/java/)).  
 - Alapvető ismeretek a Java szintaxisról és az objektum‑orientált koncepciókról.
 
 ## Csomagok importálása
 
-Mielőtt bármilyen logikát írna, importálja az osztályokat, amelyek hozzáférést biztosítanak az anyag tulajdonságaihoz és a vektorok manipulálásához.
-
-`Scene` osztály betölti és reprezentálja a 3D fájlt.  
-`Material` osztály meghatározza a felület attribútumait, például a színeket és a textúrákat.  
+`Scene` osztály betölti és képviseli a 3D fájlt.  
+`Material` osztály definiálja a felület attribútumait, például a színeket és a textúrákat.  
 `PropertyCollection` osztály szótárként működik, lehetővé téve anyagtulajdonságok név szerinti olvasását vagy írását.  
-`Vector3` osztály három komponensű értékeket tárol, és színek, normálok és egyéb vektoradatok számára használható.
+`Vector3` osztály három komponensű értékeket tárol, és színek, normálok és egyéb vektoradatok esetén használható.
 
 ## Hogyan állítsam be a szórt színt Vector3 használatával Java-ban?
 
-Töltse be a jelenetet, keresse meg a cél csomópontot, szerezze be annak anyagát, és rendelje hozzá az új `Vector3` értéket a **Diffuse** tulajdonsághoz — mindezt néhány kódsorral. Ez a közvetlen válaszminta biztosítja, hogy gyorsan és megbízhatóan tudja megvalósítani a színváltoztatásokat.
+Töltse be a jelenetet, keresse meg a célcsomópontot, szerezze be annak anyagát, és állítsa be a **Diffuse** tulajdonságot egy új `Vector3` értékkel — ez néhány kódsorral megoldható. Ez a megközelítés minden támogatott formátumra működik, és nem igényli a jelenet gráfjának újraépítését.
 
 ### Lépésről‑lépésre útmutató – anyagtulajdonságok elérése és módosítása
 
@@ -111,39 +115,33 @@ import com.aspose.threed.Vector3;
 
 | Probléma | Miért fordul elő | Megoldás |
 |----------|------------------|----------|
-| **`NullPointerException` a `material`-on** | A csomópontnak lehet, hogy nincs hozzárendelt anyaga. | Hívja meg a `node.setMaterial(new Material())` metódust a tulajdonságok elérése előtt. |
-| **A szín nem változik** | A modell olyan textúrát használ, amely felülírja a *Diffuse* színt. | Tiltsa le a textúrát, vagy módosítsa közvetlenül a textúra képet. |
-| **`ClassCastException` lekéréskor** | Megpróbál egy nem‑Vector3 típusú tulajdonságot átkonvertálni. | Ellenőrizze a tulajdonság típusát a `pdiffuse.getValue().getClass()` segítségével a konvertálás előtt. |
+| **`NullPointerException` a `material` esetén** | A csomópontnak lehet, hogy nincs hozzárendelt anyaga. | `node.setMaterial(new Material())` hívása a tulajdonságok elérése előtt. |
+| **A szín nem változik** | A modell egy olyan textúrát használ, amely felülírja a *Diffuse* színt. | Tiltsa le a textúrát, vagy módosítsa közvetlenül a textúra képet. |
+| **`ClassCastException` lekéréskor** | Nem‑Vector3 típusú tulajdonság átkonvertálásának kísérlete. | Ellenőrizze a tulajdonság típusát a `pdiffuse.getValue().getClass()` segítségével, mielőtt átkonvertálná. |
 
-## Gyakran feltett kérdések
+## Gyakran ismételt kérdések
 
-**Q: Hogyan telepíthetem az Aspose.3D könyvtárat a Java projektembe?**  
-A: Töltse le a JAR fájlt a [Aspose weboldalról](https://releases.aspose.com/3d/java/) és adja hozzá a projekt osztályútvonalához vagy Maven/Gradle függőségekhez.
+**K: Hogyan telepíthetem az Aspose.3D könyvtárat a Java projektembe?**  
+A: Töltse le a JAR fájlt a [Aspose weboldalról](https://releases.aspose.com/3d/java/), és adja hozzá a projekt osztályútvonalához vagy Maven/Gradle függőségekhez.
 
-**Q: Van ingyenes próba lehetőség az Aspose.3D-hez?**  
-A: Igen, egy teljes funkcionalitású 30‑napos próba elérhető a [Aspose ingyenes próbaoldalról](https://releases.aspose.com/).
+**K: Van ingyenes próbaopció az Aspose.3D-hez?**  
+A: Igen, egy teljes funkcionalitású 30‑napos próba elérhető a [Aspose ingyenes próbaoldalon](https://releases.aspose.com/).
 
-**Q: Hol találok részletes dokumentációt az Aspose.3D Java-hoz?**  
-A: A hivatalos API referencia a [Aspose.3D dokumentációban](https://reference.aspose.com/3d/java/).
+**K: Hol találhatok részletes dokumentációt az Aspose.3D Java-hoz?**  
+A: A hivatalos API referencia megtalálható a [Aspose.3D dokumentációban](https://reference.aspose.com/3d/java/).
 
-**Q: Van támogatási fórum az Aspose.3D-hez, ahol kérdéseket tehetek fel?**  
+**K: Van támogatási fórum az Aspose.3D-hez, ahol kérdéseket tehetek fel?**  
 A: Természetesen — látogassa meg az [Aspose.3D támogatási fórumot](https://forum.aspose.com/c/3d/18), hogy kapcsolatba léphessen a közösséggel és szakértőkkel.
 
-**Q: Hogyan szerezhetek ideiglenes licencet az Aspose.3D-hez?**  
-A: Kérjen egyet a [ideiglenes licenc oldalán](https://purchase.aspose.com/temporary-license/) az Aspose weboldalán.
+**K: Hogyan szerezhetek ideiglenes licencet az Aspose.3D-hez?**  
+A: Kérjen egyet az Aspose weboldalán található [ideiglenes licenc oldal](https://purchase.aspose.com/temporary-license/) segítségével.
 
-**Q: Módosíthatok más anyagattribútumokat is a szórt szín mellett?**  
-A: Igen, olyan tulajdonságok, mint a `Specular`, `Opacity`, és egyedi felhasználói adatok is módosíthatók ugyanazzal a `props.set` mintával.
+**K: Módosíthatok más anyagattribútumokat is a szórt szín mellett?**  
+A: Igen, a `Specular`, `Opacity` és egyedi felhasználói adatokhoz hasonló tulajdonságok is módosíthatók ugyanazzal a `props.set` mintával.
 
 ## Összegzés
 
-Most már megtanulta, **hogyan állítsa be a szórt színt**, **hogyan szerezze be az anyagtulajdonságokat**, és **hogyan kezelje a 3D tulajdonságokat** egy Java jelenetben az Aspose.3D használatával. Ezek a technikák finomhangolt kontrollt biztosítanak bármely 3D eszköz felett, lehetővé téve a dinamikus vizuális hatásokat és a futásidőben történő testreszabást az alkalmazásaiban.
-
----
-
-**Utoljára frissítve:** 2026-09-13  
-**Tesztelve ezzel:** Aspose.3D for Java 24.11  
-**Szerző:** Aspose  
+Most már megtanulta, **hogyan állítsa be a szórt színt**, **hogyan szerezze be az anyagtulajdonságokat**, és **hogyan kezelje a 3D tulajdonságokat** egy Java jelenetben az Aspose 3D használatával. Ezek a technikák finomhangolt irányítást biztosítanak bármely 3D eszköz felett, lehetővé téve dinamikus vizuális hatásokat és futásidőben történő testreszabást az alkalmazásaiban.
 
 ```java
 import java.io.IOException;
@@ -179,12 +177,17 @@ System.out.println(pdiffuse);
 System.out.println("Property value: " + pdiffuse.getValue());
 ```
 
-## Kapcsolódó bemutatók
+## Kapcsolódó oktatóanyagok
 
-- [Háló átalakítása FBX-re és anyagszín beállítása Java 3D-ben az Aspose.3D használatával](/3d/java/geometry/share-mesh-geometry-data/)
+- [Háló konvertálása FBX-be és anyagszín beállítása Java 3D-ben az Aspose.3D használatával](/3d/java/geometry/share-mesh-geometry-data/)
 - [Hogyan ágyazzunk be textúrát FBX-be Java-val – Anyagok alkalmazása 3D objektumokra az Aspose.3D használatával](/3d/java/geometry/apply-materials-to-3d-objects/)
 - [Renderelt 3D jelenetek mentése képfájlokba az Aspose.3D for Java-val](/3d/java/rendering-3d-scenes/render-to-file/)
 
+---
+
+**Utolsó frissítés:** 2026-12-13  
+**Tesztelt verzió:** Aspose.3D for Java 24.11  
+**Szerző:** Aspose
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

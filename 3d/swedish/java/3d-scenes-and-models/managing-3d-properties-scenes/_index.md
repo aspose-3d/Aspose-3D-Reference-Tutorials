@@ -1,22 +1,25 @@
 ---
-date: 2026-09-13
-description: Lär dig hur du ställer in diffus färg, ändrar materialfärg och hanterar
-  3D‑egenskaper i Java‑scener med Aspose.3D. Denna steg‑för‑steg‑guide täcker användning
-  av Vector3, materialhämtning och anpassad databehandling.
-keywords:
-- set diffuse color
-- Aspose 3D Java
-- modify material color
-lastmod: 2026-09-13
-linktitle: Hur man ställer in diffus färg i Java‑scener med Aspose.3D
-og_description: Lär dig hur du ställer in diffus färg, ändrar materialfärg och hanterar
-  3D‑egenskaper i Java‑scener med Aspose.3D. Följ en koncis steg‑för‑steg‑handledning
+date: 2026-12-13
+description: Lär dig hur du ställer in diffus färg i Java‑scener med aspose 3d java,
+  modifierar materialfärg och hanterar 3D‑egenskaper. Följ denna kortfattade steg‑för‑steg‑guide
   för utvecklare.
+images:
+- /java/3d-scenes-and-models/managing-3d-properties-scenes/og-image.png
+keywords:
+- aspose 3d java
+- set diffuse color
+- modify material color
+- java 3d rendering
+lastmod: 2026-12-13
+linktitle: Hur man ställer in diffus färg i Java‑scener med aspose 3d java
+og_description: Lär dig hur du ställer in diffus färg i Java‑scener med aspose 3d
+  java. Denna guide visar hur du modifierar materialfärg och hanterar 3D‑egenskaper
+  effektivt.
 og_image_alt: Screenshot of Java code changing diffuse color with Aspose.3D
-og_title: Hur man ställer in diffus färg i Java‑scener med Aspose.3D
+og_title: Ställ in diffus färg i Java‑scener med aspose 3d java
 schemas:
 - author: Aspose
-  dateModified: '2026-09-13'
+  dateModified: '2026-12-13'
   description: Learn how to set diffuse color, modify material color, and manage 3D
     properties in Java scenes with Aspose.3D. This step‑by‑step guide covers Vector3
     usage, material retrieval, and custom data handling.
@@ -44,7 +47,8 @@ tags:
 - Aspose.3D
 - java graphics
 - material properties
-title: Hur man ställer in diffus färg i Java‑scener med Aspose.3D
+- aspose 3d java
+title: Hur man ställer in diffus färg i Java‑scener med aspose 3d java
 url: /sv/java/3d-scenes-and-models/managing-3d-properties-scenes/
 weight: 14
 ---
@@ -53,25 +57,27 @@ weight: 14
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# Hur man ställer in diffus färg i Java‑scener med Aspose.3D
+# Hur man ställer in diffus färg i Java‑scener med aspose 3d java
 
 ## Introduktion
 
-I den här **Aspose 3D‑handledningen** kommer du att lära dig **hur man ställer in diffus färg** på ett material och hantera andra 3D‑egenskaper i Java‑scener. Oavsett om du bygger en produktkonfigurator, ett spel eller en vetenskaplig visualiserare ger förändring av den diffusa färgen i realtid dig full konstnärlig kontroll över hur dina modeller ser ut. Vi går igenom hur man laddar en scen, hämtar ett material och tilldelar ett nytt `Vector3`‑färgvärde — allt med tydlig, produktionsklar kod.
+I den här **Aspose 3D‑handledningen** kommer du att lära dig **hur man ställer in diffus färg** på ett material och hantera andra 3D‑egenskaper i Java‑scener. Oavsett om du bygger en produktkonfigurator, ett spel eller en vetenskaplig visualiserare, ger förändring av den diffusa färgen i realtid dig full konstnärlig kontroll över hur dina modeller ser ut. Vi går igenom hur man laddar en scen, hämtar ett material och tilldelar ett nytt `Vector3`‑färgvärde — allt med tydlig, produktionsklar kod.
 
 ## Snabba svar
-- **Vad kan jag ändra?** Du kan ändra texturfärg, opacitet, glans och alla anpassade egenskaper som är knutna till ett material.  
+- **Vad kan jag ändra?** Du kan ändra texturfärg, opacitet, glans och alla anpassade egenskaper som är kopplade till ett material.  
 - **Vilken klass innehåller data?** `Material` och dess `PropertyCollection`.  
-- **Hur ställer jag in en ny färg?** Använd `props.set("Diffuse", new Vector3(r, g, b))`.  
-- **Hur sätter jag vector3‑färg i Java?** Anropa `props.set("Diffuse", new Vector3(r, g, b))` på materialets egenskapskollektion.  
+- **Hur sätter jag en ny färg?** Använd `props.set("Diffuse", new Vector3(r, g, b))`.  
+- **Hur sätter jag vector3‑färg i Java?** Anropa `props.set("Diffuse", new Vector3(r, g, b))` på materialets property collection.  
 - **Behöver jag en licens?** En tillfällig licens fungerar för utvärdering; en full licens krävs för produktion.  
 - **Stödda format?** FBX, OBJ, STL, GLTF och många fler.
 
-## Vad är set diffuse color?
-`set diffuse color` är operationen att tilldela en ny RGB‑färg till ett materials diffusa kanal, vilket bestämmer grundtonen som ytan reflekterar under direkt belysning. I Aspose.3D görs detta via materialets `PropertyCollection`. Det används ofta för att anpassa utseendet på modeller utan att ändra texturfiler, vilket möjliggör dynamiska färgändringar i realtid.
+## Vad är att sätta diffus färg?
+
+Att sätta diffus färg innebär att tilldela ett nytt RGB‑värde till ett materials diffusa kanal, som definierar grundtonen som reflekteras under direkt belysning. I Aspose 3D gör du detta via materialets `PropertyCollection`, vilket möjliggör färgändringar i realtid utan att röra texturfiler.
 
 ## Varför ändra materialfärg?
-Aspose.3D stöder **30+ in‑ och utdataformat** och kan bearbeta modeller upp till **500 MB** utan att ladda hela filen i minnet. Att uppdatera den diffusa färgen låter dig skapa dynamiska visuella effekter såsom användarstyrda färgväljare, realtidsjusteringar av belysning eller visuell återkoppling för simuleringsstatusar.
+
+Att ändra materialfärg låter dig skapa dynamiska visuella effekter som användardrivna färgväljare, justeringar av belysning i realtid eller tillståndsbaserad visuell återkoppling. Aspose 3D stödjer **30+ in‑ och utdataformat** och kan bearbeta modeller upp till **500 MB** utan att ladda hela filen i minnet, vilket ger både flexibilitet och prestanda.
 
 ## Förutsättningar
 
@@ -81,8 +87,6 @@ Aspose.3D stöder **30+ in‑ och utdataformat** och kan bearbeta modeller upp t
 
 ## Importera paket
 
-Innan du skriver någon logik, importera klasserna som ger dig åtkomst till materialegenskaper och vektormanipulation.
-
 `Scene`‑klassen laddar och representerar 3D‑filen.  
 `Material`‑klassen definierar ytegenskaper såsom färger och texturer.  
 `PropertyCollection`‑klassen fungerar som en ordbok och låter dig läsa eller skriva materialegenskaper efter namn.  
@@ -90,7 +94,7 @@ Innan du skriver någon logik, importera klasserna som ger dig åtkomst till mat
 
 ## Hur ställer jag in diffus färg med Vector3 i Java?
 
-Ladda din scen, lokalisera mål‑noden, hämta dess material och tilldela ett nytt `Vector3`‑värde till **Diffuse**‑egenskapen — allt i några få kodrader. Detta direkta‑svars‑mönster säkerställer att du kan implementera färgändringar snabbt och pålitligt.
+Ladda scenen, hitta mål‑noden, hämta dess material och sätt **Diffuse**‑egenskapen med ett nytt `Vector3`‑värde — detta kan göras på bara några kodrader. Metoden fungerar för alla stödda format och kräver inte att du bygger om scen‑grafen.
 
 ### Steg‑för‑steg‑guide – åtkomst och modifiering av materialegenskaper
 
@@ -117,10 +121,10 @@ import com.aspose.threed.Vector3;
 ## Vanliga frågor
 
 **Q: Hur kan jag installera Aspose.3D‑biblioteket i mitt Java‑projekt?**  
-A: Ladda ner JAR‑filen från [Aspose‑webbplatsen](https://releases.aspose.com/3d/java/) och lägg till den i ditt projekts classpath eller Maven/Gradle‑beroenden.
+A: Ladda ner JAR‑filen från [Aspose‑webbplatsen](https://releases.aspose.com/3d/java/) och lägg till den i projektets classpath eller Maven/Gradle‑beroenden.
 
 **Q: Finns det några gratis provalternativ för Aspose.3D?**  
-A: Ja, en fullt funktionell 30‑dagars provperiod finns tillgänglig på [Aspose‑gratisprov‑sidan](https://releases.aspose.com/).
+A: Ja, en fullt fungerande 30‑dagars provperiod finns på [Aspose‑gratisprov‑sidan](https://releases.aspose.com/).
 
 **Q: Var kan jag hitta detaljerad dokumentation för Aspose.3D i Java?**  
 A: Den officiella API‑referensen finns på [Aspose.3D‑dokumentation](https://reference.aspose.com/3d/java/).
@@ -132,17 +136,11 @@ A: Absolut — besök [Aspose.3D‑supportforum](https://forum.aspose.com/c/3d/1
 A: Begär en via [tillfällig‑licens‑sidan](https://purchase.aspose.com/temporary-license/) på Aspose‑webbplatsen.
 
 **Q: Kan jag ändra andra materialattribut förutom diffus?**  
-A: Ja, egenskaper som `Specular`, `Opacity` och anpassad användardata kan modifieras med samma `props.set`‑mönster.
+A: Ja, egenskaper som `Specular`, `Opacity` och anpassade användardata kan modifieras med samma `props.set`‑mönster.
 
 ## Slutsats
 
-Du har nu lärt dig **hur man ställer in diffus färg**, **hämta materialegenskaper** och **hantera 3D‑egenskaper** i en Java‑scen med Aspose.3D. Dessa tekniker ger dig fin‑granulär kontroll över alla 3D‑tillgångar, vilket möjliggör dynamiska visuella effekter och anpassning i realtid i dina applikationer.
-
----
-
-**Senast uppdaterad:** 2026-09-13  
-**Testad med:** Aspose.3D för Java 24.11  
-**Författare:** Aspose  
+Du har nu lärt dig **hur man ställer in diffus färg**, **hämta materialegenskaper** och **hantera 3D‑egenskaper** i en Java‑scen med Aspose 3D. Dessa tekniker ger dig fin‑granulär kontroll över alla 3D‑tillgångar, vilket möjliggör dynamiska visuella effekter och anpassning i realtid i dina applikationer.
 
 ```java
 import java.io.IOException;
@@ -180,10 +178,15 @@ System.out.println("Property value: " + pdiffuse.getValue());
 
 ## Relaterade handledningar
 
-- [Konvertera mesh till FBX och sätt materialfärg i Java 3D med Aspose.3D](/3d/java/geometry/share-mesh-geometry-data/)
-- [Hur man bäddar in textur i FBX med Java – Applicera material på 3D‑objekt med Aspose.3D](/3d/java/geometry/apply-materials-to-3d-objects/)
-- [Spara renderade 3D‑scener till bildfiler med Aspose.3D för Java](/3d/java/rendering-3d-scenes/render-to-file/)
+- [Convert Mesh to FBX and Set Material Color in Java 3D using Aspose.3D](/3d/java/geometry/share-mesh-geometry-data/)
+- [How to Embed Texture in FBX with Java – Apply Materials to 3D Objects using Aspose.3D](/3d/java/geometry/apply-materials-to-3d-objects/)
+- [Save Rendered 3D Scenes to Image Files with Aspose.3D for Java](/3d/java/rendering-3d-scenes/render-to-file/)
 
+---
+
+**Senast uppdaterad:** 2026-12-13  
+**Testad med:** Aspose.3D for Java 24.11  
+**Författare:** Aspose
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 
