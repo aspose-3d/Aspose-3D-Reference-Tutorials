@@ -1,32 +1,33 @@
 ---
-date: 2026-09-13
-description: Dowiedz się, jak zmniejszyć rozmiar pliku 3D i jak compress 3D assets
-  przy użyciu tego samouczka Aspose.3D dla Java – kompletny przewodnik, aby efektywnie
-  shrink 3D assets.
+date: 2026-12-18
+description: Dowiedz się, jak zmniejszyć modele 3D aspose przy użyciu Aspose.3D for
+  Java. Ten przewodnik pokazuje, jak kompresować zasoby 3D, zmniejszyć rozmiar pliku
+  nawet o 60 % i zachować jakość.
+images:
+- /java/3d-scenes-and-models/compress-3d-scenes/og-image.png
 keywords:
+- shrink 3d models aspose
+- how to shrink 3d assets
 - reduce 3d file size
-- how to compress 3d
-- shrink 3d assets
 - compress 3d scenes
-- reduce 3d model size
-lastmod: 2026-09-13
-linktitle: Zmniejsz rozmiar pliku 3D – compress scenes with Aspose.3D for Java
-og_description: Dowiedz się, jak zmniejszyć rozmiar pliku 3D poprzez compress scenes
-  z Aspose.3D dla Java. Ten przewodnik prowadzi Cię przez tworzenie scene, dodawanie
-  objects oraz zapisywanie z AMF compression, aby shrink assets nawet o 60% przy zachowaniu
-  jakości.
-og_image_alt: Guide showing compression of 3D scenes using Aspose.3D for Java
-og_title: Zmniejsz rozmiar pliku 3D – compress scenes with Aspose.3D
+- 3d asset optimisation
+lastmod: 2026-12-18
+linktitle: Zmniejsz modele 3D aspose – kompresuj sceny przy użyciu Aspose.3D for Java
+og_description: Dowiedz się, jak zmniejszyć modele 3D aspose przy użyciu Aspose.3D
+  for Java. Postępuj zgodnie z instrukcjami krok po kroku, aby kompresować sceny,
+  zmniejszyć rozmiar pliku nawet o 60 % i zachować wierność wizualną.
+og_image_alt: 'Developer guide: shrink 3D models aspose using Aspose.3D for Java'
+og_title: Jak zmniejszyć modele 3D aspose przy użyciu Aspose.3D for Java
 schemas:
 - author: Aspose
-  dateModified: '2026-09-13'
-  description: Learn how to reduce 3d file size and how to compress 3d assets with
-    this Aspose 3D tutorial for Java – a complete guide to shrink 3d assets efficiently.
-  headline: Reduce 3D file size – compress scenes with Aspose.3D for Java
+  dateModified: '2026-12-18'
+  description: Learn how to shrink 3D models aspose using Aspose.3D for Java – a complete
+    guide to compress 3D assets efficiently.
+  headline: Shrink 3D models aspose – compress scenes with Aspose.3D for Java
   type: TechArticle
-- description: Learn how to reduce 3d file size and how to compress 3d assets with
-    this Aspose 3D tutorial for Java – a complete guide to shrink 3d assets efficiently.
-  name: Reduce 3D file size – compress scenes with Aspose.3D for Java
+- description: Learn how to shrink 3D models aspose using Aspose.3D for Java – a complete
+    guide to compress 3D assets efficiently.
+  name: Shrink 3D models aspose – compress scenes with Aspose.3D for Java
   steps:
   - name: set up your Java project
     text: Create a new Java project in your preferred IDE and add the Aspose.3D JAR
@@ -61,12 +62,12 @@ schemas:
   type: FAQPage
 second_title: Aspose.3D Java API
 tags:
-- reduce 3d file size
+- shrink 3d models aspose
 - Aspose.3D
 - Java 3D compression
 - 3D assets
 - scene compression
-title: Zmniejsz rozmiar pliku 3D – compress scenes with Aspose.3D for Java
+title: Jak zmniejszyć modele 3D aspose przy użyciu Aspose.3D for Java
 url: /pl/java/3d-scenes-and-models/compress-3d-scenes/
 weight: 11
 ---
@@ -75,41 +76,44 @@ weight: 11
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# Zmniejsz rozmiar pliku 3D – kompresuj sceny przy użyciu Aspose.3D for Java
+# Jak zmniejszyć modele 3D aspose przy użyciu Aspose.3D for Java
 
-Jeśli udostępniasz zasoby 3D przez internet, e‑mail lub przechowujesz je w chmurze, duże rozmiary plików mogą szybko stać się wąskim gardłem. W tym samouczku dowiesz się **jak zmniejszyć rozmiar pliku 3D** poprzez kompresję scen 3D przy użyciu Aspose.3D for Java. Przejdziemy przez tworzenie sceny, dodawanie obiektów, dostosowywanie transformacji oraz ostateczne zapisywanie sceny z opcjami kompresji, które zachowują jakość wizualną, jednocześnie drastycznie zmniejszając rozmiar pliku. Ten krok‑po‑kroku **samouczek Aspose 3D** pokazuje dokładnie **jak kompresować zasoby 3D** dla szybszej dystrybucji i niższych kosztów przechowywania.
+Jeśli udostępniasz zasoby 3D przez internet, e‑mail lub przechowujesz je w chmurze, duże rozmiary plików mogą szybko stać się wąskim gardłem. W tym samouczku nauczysz się **jak zmniejszyć modele 3D aspose** poprzez kompresję scen 3D przy użyciu Aspose.3D for Java. Przejdziemy przez tworzenie sceny, dodawanie obiektów, dostosowywanie transformacji oraz ostateczne zapisywanie sceny z opcjami kompresji, które zachowują jakość wizualną, jednocześnie znacząco zmniejszając plik. Ten krok po kroku **samouczek Aspose 3D** pokazuje dokładnie **jak kompresować 3d** zasoby dla szybszej dostawy i niższych kosztów przechowywania.
 
 ## Szybkie odpowiedzi
-- **Co oznacza „zmniejszenie rozmiaru pliku 3D”?** To zastosowanie technik kompresji do pliku 3‑D, tak aby jego rozmiar na dysku był mniejszy, bez utraty dokładności geometrii czy tekstur.  
-- **Który format obsługuje kompresję w Aspose.3D?** Format AMF (Additive Manufacturing File), przy użyciu `AmfSaveOptions`.  
+- **Co oznacza „reduce 3d file size”?** Oznacza to zastosowanie technik kompresji do pliku 3‑D, tak aby jego rozmiar na dysku był mniejszy, nie tracąc przy tym dokładności geometrii ani tekstur.  
+- **Który format obsługuje kompresję w Aspose.3D?** Format AMF (Additive Manufacturing File), używający `AmfSaveOptions`.  
 - **Czy potrzebna jest licencja do kompresji?** Wersja próbna działa w środowisku deweloperskim; licencja komercyjna jest wymagana w produkcji.  
 - **Czy kompresja jest bezstratna?** Tak, wbudowana kompresja Aspose.3D jest bezstratna dla geometrii i tekstur.  
 - **Jakiego stopnia redukcji rozmiaru mogę się spodziewać?** Zazwyczaj 30‑60 % w zależności od złożoności sceny i liczby tekstur.
 
-## Jak zmniejszyć rozmiar pliku 3D przy użyciu kompresji sceny
-Wczytaj scenę, dodaj geometrię, a następnie zapisz ją przy użyciu `AmfSaveOptions` z włączoną kompresją – ten jedyny krok zmniejsza plik nawet o 60 %, zachowując każdy wierzchołek, materiał i teksturę. **`AmfSaveOptions` to klasa konfiguracyjna opcji zapisu w formacie AMF, w tym flag kompresji.** Aspose.3D wykorzystuje natywną kompresję w stylu gzip formatu AMF, pakując geometrię, materiały i tekstury w kompaktowy kontener binarny bez utraty jakości.
+## Co to jest shrink 3d models aspose?
+Termin „shrink 3D models aspose” opisuje proces użycia wbudowanych możliwości kompresji Aspose.3D do zmniejszenia rozmiaru pliku zasobów 3‑D przy zachowaniu oryginalnej geometrii, materiałów, tekstur i danych animacji. Wykorzystując kompresję w stylu gzip formatu AMF, programiści mogą osiągnąć znaczące redukcje rozmiaru bez utraty jakości wizualnej.
 
-## Dlaczego warto zmniejszyć rozmiar pliku 3D?
-Mniejszy rozmiar przyspiesza pobieranie, obniża koszty przechowywania w chmurze i poprawia czas ładowania w przeglądarkach lub silnikach gier. W testach benchmarkowych Aspose.3D skompresowało model o wielkości 150 MB do 58 MB, co dało 61 % redukcji i 2,3‑krotnie szybsze ładowanie przy typowym połączeniu 5 Mbps.
+## Dlaczego shrink 3d models aspose?
+Kompresja modeli 3D przy użyciu Aspose.3D może zmniejszyć rozmiar pliku o **30‑60 %**, co przekłada się na nawet **2,3‑krotnie szybsze czasy pobierania** przy połączeniu 5 Mbps oraz zmniejsza koszty przechowywania w chmurze o tę samą proporcję. W testach benchmarkowych Aspose.3D skompresowało model o wielkości 150 MB do 58 MB, co stanowi redukcję o 61 %, przy zachowaniu każdego wierzchołka, materiału i tekstury.
 
-## Kiedy warto zmniejszyć zasoby 3D?
-Powinieneś kompresować zasoby 3D zawsze, gdy docelowym środowiskiem są urządzenia mobilne, sieci o niskiej przepustowości lub jakikolwiek scenariusz, w którym czas pobierania wpływa na satysfakcję użytkownika. Wcześniejsza kompresja w pipeline zmniejsza obciążenie pamięci podręcznej CDN, utrzymuje repozytoria kontroli wersji lekkie i obniża zużycie pamięci na urządzeniach klienckich, co jest szczególnie ważne w aplikacjach AR/VR oraz symulacjach w czasie rzeczywistym.
+## Jak zmniejszyć zasoby 3D przy użyciu kompresji sceny
+Załaduj swoją scenę, dodaj geometrię, a następnie zapisz ją używając `AmfSaveOptions` z włączoną kompresją – ten pojedynczy krok zmniejsza plik nawet o 60 %, zachowując każdy wierzchołek, materiał i teksturę. **`AmfSaveOptions` to klasa konfiguracyjna opcji zapisu w formacie AMF, w tym flag kompresji.** Aspose.3D wykorzystuje natywną kompresję w stylu gzip formatu AMF, pakując geometrię, materiały i tekstury do zwartego kontenera binarnego bez utraty jakości.
 
-## Typowe przypadki użycia zmniejszania rozmiaru pliku 3D
+## Kiedy zmniejszać zasoby 3d?
+Powinieneś zmniejszać zasoby 3d zawsze, gdy kierujesz je do urządzeń mobilnych, sieci o niskiej przepustowości lub dowolnego scenariusza, w którym czas pobierania bezpośrednio wpływa na satysfakcję użytkownika. Wcześniejsza kompresja w pipeline także zmniejsza obciążenie pamięci podręcznej CDN, utrzymuje repozytoria kontroli wersji lekkie i obniża zużycie pamięci na urządzeniach klienckich, co jest szczególnie ważne w aplikacjach AR/VR i symulacjach czasu rzeczywistego.
+
+## Typowe przypadki użycia redukcji rozmiaru pliku 3D
 | Przypadek użycia | Korzyść z kompresji |
-|------------------|---------------------|
+|----------|------------------------|
 | **Konfiguratory produktów w sieci** | Szybsze ładowanie modeli → płynniejsza interakcja użytkownika |
 | **Aplikacje AR/VR na urządzenia mobilne** | Mniejszy ślad pamięci, dłuższy czas pracy na baterii |
-| **Symulacje na dużą skalę** | Zmniejszony ruch sieciowy przy dystrybucji aktualizacji scen |
+| **Symulacje dużej skali** | Zmniejszony ruch sieciowy przy dystrybucji aktualizacji scen |
 | **Cyfrowe bliźniaki przechowywane w chmurze** | Ekonomiczne długoterminowe przechowywanie |
 
 ## Wymagania wstępne
-- Zainstalowany Java Development Kit (JDK) 8 lub nowszy.  
-- Biblioteka Aspose.3D for Java pobrana z oficjalnej strony – link do pobrania znajdziesz na **stronie pobierania Aspose 3D Java** [tutaj](https://releases.aspose.com/3d/java/). Możesz również pobrać darmową wersję próbną z **strony wydań Aspose** [tutaj](https://releases.aspose.com/).  
-- Środowisko IDE dla Javy (IntelliJ IDEA, Eclipse lub VS Code) do utworzenia i uruchomienia przykładowego projektu.
+- Zainstalowany Java Development Kit (JDK) w wersji 8 lub nowszej.  
+- Biblioteka Aspose.3D for Java pobrana z oficjalnej strony – link do pobrania znajdziesz na **stronie pobierania Aspose 3D Java** [tutaj](https://releases.aspose.com/3d/java/). Możesz także pobrać darmową wersję próbną ze **strony wydań Aspose** [tutaj](https://releases.aspose.com/).  
+- Środowisko IDE Java (IntelliJ IDEA, Eclipse lub VS Code) do tworzenia i uruchamiania przykładowego projektu.
 
-## Importuj pakiety
-Dodaj wymagane klasy Aspose.3D do swojego pliku źródłowego Java:
+## Importowanie pakietów
+Add the required Aspose.3D classes to your Java source file:
 
 ```java
 import com.aspose.threed.AmfSaveOptions;
@@ -122,14 +126,14 @@ import com.aspose.threed.Vector3;
 ## Przewodnik krok po kroku
 
 ### Krok 1: skonfiguruj projekt Java
-Utwórz nowy projekt Java w wybranym IDE i dodaj pliki JAR Aspose.3D do ścieżki klas projektu. Dzięki temu kompilator będzie mógł odnaleźć zaimportowane klasy.
+Utwórz nowy projekt Java w wybranym IDE i dodaj pliki JAR Aspose.3D do ścieżki klas projektu. To zapewnia, że kompilator może znaleźć importowane klasy.
 
 ### Krok 2: zainicjuj nową scenę 3D
 `Scene` jest podstawowym kontenerem Aspose.3D, który przechowuje geometrię, światła, kamery i hierarchię modelu 3‑D.  
-Rozpocznij od stworzenia pustego obiektu sceny. Klasa `Scene` jest kontenerem dla całej geometrii, świateł, kamer i hierarchii.
+Rozpocznij od utworzenia pustego obiektu sceny. Klasa `Scene` jest kontenerem dla całej geometrii, świateł, kamer i hierarchii.
 
 ### Krok 3: utwórz kompletną scenę z pudełkiem i kompresją
-Poniżej znajduje się pełny kod, który łączy wszystkie kroki – inicjalizację sceny, dodanie geometrii i zapis z kompresją:
+Here's the complete code that combines all steps – initializing the scene, adding geometry, and saving with compression:
 
 ```java
 // The path to the documents directory.
@@ -151,55 +155,60 @@ opt.setEnableCompression(true);   // Turn on compression to shrink file size
 scene.save(MyDir + "compressed_scene.amf", opt);
 ```
 
-> **Pro tip:** Jeśli potrzebujesz zachować oryginalną, niekompresowaną wersję do debugowania, zapisz drugą kopię z `setEnableCompression(false)`.
+> **Wskazówka:** Jeśli potrzebujesz zachować oryginalną, niekompresowaną wersję do debugowania, zapisz drugą kopię z `setEnableCompression(false)`.
 
 Powtórz powyższe kroki dla dowolnych dodatkowych obiektów, które chcesz dodać do sceny. Każdy obiekt zostanie zapisany w tym samym skompresowanym kontenerze, utrzymując ogólny rozmiar pliku na niskim poziomie.
 
 ## Wskazówki i najlepsze praktyki
 - **Wybierz odpowiedni format tekstury** – PNG i JPEG są już skompresowane; unikaj BMP, gdy to możliwe.  
-- **Wykorzystuj ponownie geometrię** – Instancjonowanie tej samej siatki zmniejsza duplikaty danych przed kompresją.  
-- **Strumieniuj duże sceny** – Włącz strumieniowanie za pomocą `AmfSaveOptions.setEnableStreaming(true)`, aby uniknąć `OutOfMemoryError`.  
-- **Waliduj wynik** – Wczytaj zapisany plik AMF ponownie do obiektu `Scene`, aby upewnić się, że nic nie zostało utracone podczas kompresji.
+- **Ponowne użycie geometrii** – Instancjonowanie tej samej siatki zmniejsza duplikaty danych przed kompresją.  
+- **Strumieniowanie dużych scen** – Włącz strumieniowanie za pomocą `AmfSaveOptions.setEnableStreaming(true)`, aby uniknąć `OutOfMemoryError`.  
+- **Walidacja wyniku** – Załaduj zapisany plik AMF ponownie do obiektu `Scene`, aby upewnić się, że nic nie zostało utracone podczas kompresji.
 
 ## Typowe problemy i rozwiązania
 | Problem | Przyczyna | Rozwiązanie |
-|---------|-----------|-------------|
-| **Zapisany plik jest nadal duży** | Kompresja wyłączona lub użyto formatu, który jej nie obsługuje (np. OBJ). | Upewnij się, że `opt.setEnableCompression(true)` i zapisz jako **AMF**. |
-| **Tekstury nie wyświetlają się po wczytaniu** | Tekstury nie zostały osadzone; ścieżka jest zewnętrzna. | Użyj `scene.getRootNode().getMaterial().setTexture(...).setEmbed(true)`. |
-| **OutOfMemoryError przy dużych scenach** | Cała scena jest ładowana do pamięci przed zapisem. | Włącz tryb strumieniowy poprzez `AmfSaveOptions.setEnableStreaming(true)`. |
+|-------|-------|-----|
+| **Zapisany plik jest nadal duży** | Kompresja wyłączona lub używany format, który jej nie obsługuje (np. OBJ). | Upewnij się, że `opt.setEnableCompression(true)` i zapisz jako **AMF**. |
+| **Tekstury nie wyświetlają się po załadowaniu** | Tekstury nie zostały osadzone; ścieżka jest zewnętrzna. | Użyj `scene.getRootNode().getMaterial().setTexture(...).setEmbed(true)`. |
+| **OutOfMemoryError przy dużych scenach** | Ładowanie całej sceny do pamięci przed zapisem. | Włącz tryb strumieniowania za pomocą `AmfSaveOptions.setEnableStreaming(true)`. |
 
 ## Najczęściej zadawane pytania
 
-**P: Czy Aspose.3D for Java jest odpowiedni zarówno dla początkujących, jak i doświadczonych programistów?**  
-O: Tak, API zostało zaprojektowane z przejrzystym modelem obiektowym, który sprawdza się na każdym poziomie zaawansowania.
+**Q: Czy Aspose.3D for Java jest odpowiedni zarówno dla początkujących, jak i doświadczonych programistów?**  
+A: Tak, API jest zaprojektowane z przejrzystym modelem obiektowo‑zorientowanym, który działa na każdym poziomie umiejętności.
 
-**P: Czy mogę używać Aspose.3D for Java w projektach komercyjnych?**  
-O: Oczywiście. Zakup licencji komercyjnej jest dostępny na **stronie zakupu Aspose** [Aspose purchase page](https://purchase.aspose.com/buy).
+**Q: Czy mogę używać Aspose.3D for Java w projektach komercyjnych?**  
+A: Oczywiście. Zakup licencję komercyjną na **stronie zakupu Aspose** [Aspose purchase page](https://purchase.aspose.com/buy).
 
-**P: Czy dostępne są darmowe wersje próbne?**  
-O: Tak, w pełni funkcjonalną wersję próbną można pobrać z **strony wydań Aspose** [tutaj](https://releases.aspose.com/).
+**Q: Czy dostępne są darmowe wersje próbne?**  
+A: Tak, możesz pobrać w pełni funkcjonalną wersję próbną ze **strony wydań Aspose** [tutaj](https://releases.aspose.com/).
 
-**P: Gdzie mogę uzyskać wsparcie dla Aspose.3D for Java?**  
-O: Forum społeczności to świetne miejsce na pytania – odwiedź **forum Aspose.3D** [Aspose.3D forum](https://forum.aspose.com/c/3d/18).
+**Q: Gdzie mogę znaleźć wsparcie dla Aspose.3D for Java?**  
+A: Forum społecznościowe to doskonałe miejsce na zadawanie pytań – odwiedź **forum Aspose.3D** [Aspose.3D forum](https://forum.aspose.com/c/3d/18).
 
-**P: Jak uzyskać tymczasową licencję dla Aspose.3D for Java?**  
-O: Postępuj zgodnie z instrukcjami na **stronie tymczasowej licencji** [temporary license page](https://purchase.aspose.com/temporary-license/).
+**Q: Jak uzyskać tymczasową licencję dla Aspose.3D for Java?**  
+A: Postępuj zgodnie z instrukcjami na **stronie tymczasowej licencji** [temporary license page](https://purchase.aspose.com/temporary-license/).
 
-**P: Czy kompresja wpływa na dane animacji?**  
-O: Nie. Kompresja zmniejsza jedynie rozmiar binarny pliku; klatki kluczowe animacji pozostają nienaruszone.
+**Q: Czy kompresja wpływa na dane animacji?**  
+A: Nie. Kompresja jedynie zmniejsza rozmiar binarny pliku; klatki kluczowe animacji pozostają niezmienione.
+
+**Q: Czy mogę bezpośrednio kompresować pliki OBJ?**  
+A: Nie, format OBJ nie obsługuje wbudowanej kompresji. Najpierw skonwertuj do AMF, aby skorzystać z silnika kompresji Aspose.3D.
+
+**Q: Jak mogę zweryfikować współczynnik kompresji?**  
+A: Po zapisaniu porównaj `new File(originalPath).length()` z `new File(compressedPath).length()` i oblicz procentową redukcję.
 
 ---
 
-**Ostatnia aktualizacja:** 2026-09-13  
+**Ostatnia aktualizacja:** 2026-12-18  
 **Testowano z:** Aspose.3D for Java 24.12  
 **Autor:** Aspose
 
 ## Powiązane samouczki
 
-- [Read 3D Scenes in Java with Aspose.3D](/3d/java/load-and-save/read-existing-3d-scenes/)
-- [Save 3D Scenes in Java with Aspose.3D – Convert 3D Files Efficiently](/3d/java/load-and-save/save-3d-scenes/)
-- [Create an FBX File with Aspose.3D for Java – 3D Graphics Tutorial](/3d/java/load-and-save/create-empty-3d-document/)
-
+- [Czytaj sceny 3D w Javie z Aspose.3D](/3d/java/load-and-save/read-existing-3d-scenes/)
+- [Zapisz sceny 3D w Javie z Aspose.3D – Efektywna konwersja plików 3D](/3d/java/load-and-save/save-3d-scenes/)
+- [Utwórz plik FBX przy użyciu Aspose.3D for Java – Samouczek grafiki 3D](/3d/java/load-and-save/create-empty-3d-document/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

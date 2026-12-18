@@ -1,33 +1,34 @@
 ---
-date: 2026-09-13
-description: Ismerje meg, hogyan csökkenthető a 3D fájlméret, és hogyan tömöríthetők
-  a 3D eszközök ezzel az Aspose 3D Java oktatóval – egy átfogó útmutató a 3D eszközök
-  hatékony zsugorításához.
+date: 2026-12-18
+description: Tanulja meg, hogyan csökkenthetők a 3D modellek aspose az Aspose.3D for
+  Java használatával. Ez az útmutató bemutatja, hogyan tömöríthetőek a 3D eszközök,
+  csökkenthető a fájlméret akár 60 %-kal, miközben a minőség megmarad.
+images:
+- /java/3d-scenes-and-models/compress-3d-scenes/og-image.png
 keywords:
+- shrink 3d models aspose
+- how to shrink 3d assets
 - reduce 3d file size
-- how to compress 3d
-- shrink 3d assets
 - compress 3d scenes
-- reduce 3d model size
-lastmod: 2026-09-13
-linktitle: Csökkentse a 3D fájlméretet – tömörítse a jeleneteket az Aspose.3D for
-  Java segítségével
-og_description: Ismerje meg, hogyan csökkenthető a 3D fájlméret a jelenetek Aspose.3D
-  for Java általi tömörítésével. Ez az útmutató végigvezeti a jelenet létrehozásán,
-  objektumok hozzáadásán, és az AMF compression használatával történő mentésen, amely
-  akár 60%-kal is csökkentheti az eszközöket, miközben megőrzi a minőséget.
-og_image_alt: Guide showing compression of 3D scenes using Aspose.3D for Java
-og_title: Csökkentse a 3D fájlméretet – tömörítse a jeleneteket az Aspose.3D segítségével
+- 3d asset optimisation
+lastmod: 2026-12-18
+linktitle: 3D modellek aspose csökkentése – jelenetek tömörítése az Aspose.3D for
+  Java-val
+og_description: Tanulja meg, hogyan csökkenthetők a 3D modellek aspose az Aspose.3D
+  for Java segítségével. Kövesse a lépésről‑lépésre útmutatót a jelenetek tömörítéséhez,
+  a fájlméret akár 60 %-os csökkentéséhez és a vizuális hűség megőrzéséhez.
+og_image_alt: 'Developer guide: shrink 3D models aspose using Aspose.3D for Java'
+og_title: Hogyan csökkentsük a 3D modelleket aspose az Aspose.3D for Java segítségével
 schemas:
 - author: Aspose
-  dateModified: '2026-09-13'
-  description: Learn how to reduce 3d file size and how to compress 3d assets with
-    this Aspose 3D tutorial for Java – a complete guide to shrink 3d assets efficiently.
-  headline: Reduce 3D file size – compress scenes with Aspose.3D for Java
+  dateModified: '2026-12-18'
+  description: Learn how to shrink 3D models aspose using Aspose.3D for Java – a complete
+    guide to compress 3D assets efficiently.
+  headline: Shrink 3D models aspose – compress scenes with Aspose.3D for Java
   type: TechArticle
-- description: Learn how to reduce 3d file size and how to compress 3d assets with
-    this Aspose 3D tutorial for Java – a complete guide to shrink 3d assets efficiently.
-  name: Reduce 3D file size – compress scenes with Aspose.3D for Java
+- description: Learn how to shrink 3D models aspose using Aspose.3D for Java – a complete
+    guide to compress 3D assets efficiently.
+  name: Shrink 3D models aspose – compress scenes with Aspose.3D for Java
   steps:
   - name: set up your Java project
     text: Create a new Java project in your preferred IDE and add the Aspose.3D JAR
@@ -62,13 +63,12 @@ schemas:
   type: FAQPage
 second_title: Aspose.3D Java API
 tags:
-- reduce 3d file size
+- shrink 3d models aspose
 - Aspose.3D
 - Java 3D compression
 - 3D assets
 - scene compression
-title: Csökkentse a 3D fájlméretet – tömörítse a jeleneteket az Aspose.3D for Java
-  segítségével
+title: Hogyan csökkentsük a 3D modelleket aspose az Aspose.3D for Java segítségével
 url: /hu/java/3d-scenes-and-models/compress-3d-scenes/
 weight: 11
 ---
@@ -77,41 +77,44 @@ weight: 11
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# Csökkentse a 3D fájlméretet – tömörítse a jeleneteket az Aspose.3D for Java segítségével
+# Hogyan zsugorítsuk a 3D modelleket aspose az Aspose.3D for Java segítségével
 
-Ha 3D eszközöket szállít a weben, e-mailben, vagy felhő tárolóban, a nagy fájlméretek gyorsan szűk keresztmetszetté válhatnak. Ebben az útmutatóban megtanulja, **hogyan csökkentse a 3d fájlméretet** az Aspose.3D for Java segítségével 3D jelenetek tömörítésével. Végigvezetjük egy jelenet létrehozásán, objektumok hozzáadásán, transzformációk finomhangolásán, majd a jelenet mentésén a tömörítési beállításokkal, amelyek megőrzik a vizuális minőséget, miközben drámaian csökkentik a fájl méretét. Ez a lépésről‑lépésre **Aspose 3D útmutató** pontosan megmutatja, **hogyan tömörítse a 3d** eszközöket a gyorsabb szállítás és alacsonyabb tárolási költségek érdekében.
+Ha 3D eszközöket szállítasz a weben, e‑mailben, vagy felhőbuckets‑ben tárolod, a nagy fájlméretek gyorsan szűk keresztmetszetté válhatnak. Ebben az oktatóanyagban megtanulod, **hogyan zsugorítsuk a 3D modelleket aspose**, azaz 3D jelenetek tömörítését az Aspose.3D for Java használatával. Lépésről lépésre végigvezetünk egy jelenet létrehozásán, objektumok hozzáadásán, transzformációk finomhangolásán, majd a jelenet mentésén olyan tömörítési beállításokkal, amelyek megőrzik a vizuális minőséget, miközben drámaian csökkentik a fájl méretét. Ez a **Aspose 3D oktatóanyag** pontosan megmutatja, **hogyan tömörítsük a 3d** eszközöket a gyorsabb szállítás és az alacsonyabb tárolási költségek érdekében.
 
 ## Gyors válaszok
-- **Mi jelenti a „3d fájlméret csökkentése” kifejezést?** Azt jelenti, hogy tömörítési technikákat alkalmazunk egy 3‑D fájlra, hogy a lemezre írt mérete kisebb legyen anélkül, hogy a geometria vagy a textúra hűsége csökkenne.  
+- **Mit jelent a „3D fájlméret csökkentése”?** Azt jelenti, hogy tömörítési technikákat alkalmazunk egy 3‑D fájlra, hogy a lemezre írt mérete kisebb legyen, anélkül, hogy a geometria vagy a textúra hűsége csökkenne.  
 - **Melyik formátum támogatja a tömörítést az Aspose.3D‑ben?** Az AMF (Additive Manufacturing File) formátum, a `AmfSaveOptions` használatával.  
 - **Szükségem van licencre a tömörítéshez?** A próbaverzió fejlesztéshez működik; a termeléshez kereskedelmi licenc szükséges.  
-- **A tömörítés veszteségmentes?** Igen, az Aspose.3D beépített tömörítése geometria és textúrák esetén veszteségmentes.  
-- **Mekkora méretcsökkenésre számíthat?** Általában 30‑60 % a jelenet összetettségétől és a textúraszámtól függően.
+- **Veszteségmentes a tömörítés?** Igen, az Aspose.3D beépített tömörítése geometria és textúrák tekintetében veszteségmentes.  
+- **Mekkora méretcsökkentésre számíthatok?** Általában 30‑60 % a jelenet komplexitásától és a textúraszámtól függően.
 
-## Hogyan csökkentse a 3D fájlméretet a jelenet tömörítésével
-Töltse be a jelenetét, adjon hozzá geometriát, majd mentse el a `AmfSaveOptions` használatával, engedélyezve a tömörítést – ez az egyetlen lépés akár 60 %-kal is csökkentheti a fájlt, miközben minden csúcsot, anyagot és textúrát megőriz. **A `AmfSaveOptions` egy osztály, amely az AMF‑formátum mentési beállításait konfigurálja, beleértve a tömörítési jelzőket.** Az Aspose.3D az AMF formátum natív gzip‑stílusú tömörítését használja, a geometriát, anyagokat és textúrákat egy kompakt bináris tárolóba csomagolva, minőségveszteség nélkül.
+## Mi a shrink 3d models aspose?
+A „shrink 3D models aspose” kifejezés azt a folyamatot írja le, amikor az Aspose.3D beépített tömörítési képességeit használjuk a 3‑D eszközök fájlméretének csökkentésére, miközben az eredeti geometria, anyagok, textúrák és animációs adatok érintetlenek maradnak. Az AMF formátum gzip‑szerű tömörítésének kihasználásával a fejlesztők jelentős méretcsökkentést érhetnek el anélkül, hogy a vizuális minőség romlana.
 
-## Miért csökkentse a 3D fájlméretet?
-A fájlméret csökkentése felgyorsítja a letöltéseket, csökkenti a felhő tárolási díjakat, és javítja a futásidejű betöltést böngészőkben vagy játékmotorokban. Benchmark tesztekben az Aspose.3D egy 150 MB-os modellt 58 MB-ra tömörített, ami 61 % csökkenést és 2,3‑ször gyorsabb betöltési időt eredményezett egy tipikus 5 Mbps kapcsolat esetén.
+## Miért zsugorítsuk a 3d modelleket aspose?
+Az Aspose.3D‑vel történő 3D modellek tömörítése **30‑60 %**‑kal csökkentheti a fájlméretet, ami akár **2,3‑szoros gyorsabb letöltési időt** jelent egy 5 Mbps kapcsolat esetén, és ugyanilyen arányban csökkenti a felhő tárolási költségeket. Benchmark tesztekben az Aspose.3D egy 150 MB‑os modellt 58 MB‑ra tömörített, ami 61 % csökkenés, miközben minden vertex, anyag és textúra érintetlen maradt.
 
-## Mikor csökkentse a 3d eszközök méretét?
-A 3d eszközöket akkor kell csökkenteni, amikor mobil eszközökre, alacsony sávszélességű hálózatokra vagy bármilyen olyan szituációra céloz, ahol a letöltési idő közvetlenül befolyásolja a felhasználói elégedettséget. A korai csővezeték tömörítés csökkenti a CDN gyorsítótár nyomását, könnyűsúlyúvá teszi a verziókezelő tárolókat, és csökkenti a kliens eszközök memóriahasználatát, ami különösen fontos az AR/VR és valós‑idő szimulációs alkalmazásoknál.
+## Hogyan zsugorítsuk a 3D eszközöket a jelenet tömörítésével
+Töltsd be a jeleneted, adj hozzá geometriát, majd mentsd el a `AmfSaveOptions`‑szal, engedélyezve a tömörítést – ez az egyetlen lépés akár 60 %-kal is csökkentheti a fájlt, miközben megőrzi minden vertexet, anyagot és textúrát. **`AmfSaveOptions` egy osztály, amely az AMF‑formátum mentési beállításait konfigurálja, beleértve a tömörítési flag‑eket.** Az Aspose.3D az AMF formátum natív gzip‑szerű tömörítését használja, a geometriát, anyagokat és textúrákat egy kompakt bináris konténerbe csomagolva, minőségveszteség nélkül.
+
+## Mikor zsugorítsuk a 3d eszközöket?
+A 3d eszközöket akkor érdemes zsugorítani, amikor mobil eszközökre, alacsony sávszélességű hálózatokra vagy bármilyen olyan szituációra célozunk, ahol a letöltési idő közvetlenül befolyásolja a felhasználói elégedettséget. A korai pipeline tömörítés csökkenti a CDN cache nyomását, könnyűsúlyúvá teszi a verziókezelő tárolókat, és csökkenti a kliens eszközök memóriahasználatát, ami különösen fontos AR/VR és valós‑idő szimulációs alkalmazásoknál.
 
 ## Gyakori felhasználási esetek a 3D fájlméret csökkentésére
-| Felhasználási eset | A tömörítés előnye |
-|--------------------|---------------------|
-| **Web‑alapú termékkonfigurátorok** | Gyorsabb modellbetöltés → simább felhasználói interakció |
-| **AR/VR mobil alkalmazások** | Alacsonyabb memóriahasználat, hosszabb akkumulátor-élettartam |
-| **Nagy‑léptékű szimulációk** | Csökkent hálózati forgalom a jelenet frissítések terjesztésekor |
+| Használati eset | A tömörítés előnye |
+|-----------------|--------------------|
+| **Web‑alapú termékkonfigurátorok** | Gyorsabb modell betöltés → simább felhasználói interakció |
+| **AR/VR mobilalkalmazások** | Alacsonyabb memóriahasználat, hosszabb akkumulátor‑élettartam |
+| **Nagy‑léptékű szimulációk** | Csökkentett hálózati forgalom a jelenet frissítések terjesztésekor |
 | **Felhőben tárolt digitális ikrek** | Költséghatékony hosszú távú tárolás |
 
-## Előkövetelmények
-- Java Development Kit (JDK) 8 vagy újabb telepítve.  
-- Aspose.3D for Java könyvtár letöltve a hivatalos oldalról – a letöltési hivatkozást megtalálja a **Aspose 3D Java letöltési oldalon** [itt](https://releases.aspose.com/3d/java/). Ingyenes próbaverziót is letölthet az **Aspose kiadási oldalról** [itt](https://releases.aspose.com/).  
+## Előfeltételek
+- Java Development Kit (JDK) 8 vagy újabb telepítve.  
+- Aspose.3D for Java könyvtár letöltve a hivatalos oldalról – a **Aspose 3D Java letöltési oldal** [itt](https://releases.aspose.com/3d/java/) találod a letöltési hivatkozást. Ingyenes próbaverziót a **Aspose kiadások oldaláról** [itt](https://releases.aspose.com/) is letölthetsz.  
 - Java IDE (IntelliJ IDEA, Eclipse vagy VS Code) a minta projekt létrehozásához és futtatásához.
 
 ## Csomagok importálása
-Add the required Aspose.3D classes to your Java source file:
+Add hozzá a szükséges Aspose.3D osztályokat a Java forrásfájlodhoz:
 
 ```java
 import com.aspose.threed.AmfSaveOptions;
@@ -121,16 +124,16 @@ import com.aspose.threed.Transform;
 import com.aspose.threed.Vector3;
 ```
 
-## Lépés‑ről‑lépésre útmutató
+## Lépésről lépésre útmutató
 
 ### 1. lépés: állítsa be a Java projektet
-Hozzon létre egy új Java projektet a kedvenc IDE-jében, és adja hozzá az Aspose.3D JAR fájlokat a projekt osztályútvonalához. Ez biztosítja, hogy a fordító megtalálja az importált osztályokat.
+Hozz létre egy új Java projektet a kedvenc IDE‑dben, és add hozzá az Aspose.3D JAR fájlokat a projekt classpath‑jához. Ez biztosítja, hogy a fordító megtalálja az importált osztályokat.
 
-### 2. lépés: új 3D jelenet inicializálása
-`Scene` az Aspose.3D alapvető tárolója, amely a geometriát, fényeket, kamerákat és a hierarchiát tartalmazza egy 3‑D modellhez.  
-Kezdje egy üres jelenetobjektum létrehozásával. A `Scene` osztály a teljes geometria, fények, kamerák és hierarchia tárolója.
+### 2. lépés: inicializáljon egy új 3D jelenetet
+`Scene` az Aspose.3D alapvető tárolója, amely geometriát, fényeket, kamerákat és hierarchiát tartalmaz egy 3‑D modellhez.  
+Kezdj egy üres scene objektummal. A `Scene` osztály a teljes geometria, fények, kamerák és hierarchia tárolója.
 
-### 3. lépés: teljes jelenet létrehozása dobozzal és tömörítéssel
+### 3. lépés: hozza létre a teljes jelenetet dobozzal és tömörítéssel
 Itt a teljes kód, amely egyesíti az összes lépést – a jelenet inicializálását, geometria hozzáadását és a tömörítéssel való mentést:
 
 ```java
@@ -153,55 +156,58 @@ opt.setEnableCompression(true);   // Turn on compression to shrink file size
 scene.save(MyDir + "compressed_scene.amf", opt);
 ```
 
-> **Pro tipp:** Ha a hibakereséshez meg kell tartania az eredeti, tömörítetlen verziót, mentse el egy második példányban a `setEnableCompression(false)` használatával.
+> **Pro tip:** Ha a hibakereséshez meg kell tartanod az eredeti, tömörítetlen verziót, ments egy második példányt a `setEnableCompression(false)` használatával.
 
-Ismételje meg a fenti lépéseket minden további objektumra, amelyet a jelenetbe szeretne belefoglalni. Minden objektum ugyanabban a tömörített tárolóban lesz elhelyezve, így az összes fájlméret alacsony marad.
+Ismételd meg a fenti lépéseket minden további objektumnál, amelyet a jelenetbe szeretnél beletenni. Minden objektum ugyanabban a tömörített konténerben lesz tárolva, így a teljes fájlméret alacsony marad.
 
 ## Tippek és bevált gyakorlatok
-- **Válassza a megfelelő textúraformátumot** – a PNG és JPEG már tömörítve van; lehetőség szerint kerülje a BMP‑t.  
+- **Válassza a megfelelő textúraformátumot** – a PNG és JPEG már tömörítve van; kerüljük a BMP‑t, ha lehetséges.  
 - **Geometria újrahasználata** – ugyanannak a hálónak az példányosítása csökkenti a duplikált adatokat a tömörítés előtt.  
-- **Nagy jelenetek streamelése** – Engedélyezze a streaminget a `AmfSaveOptions.setEnableStreaming(true)` használatával, hogy elkerülje a `OutOfMemoryError` hibát.  
-- **Az eredmény ellenőrzése** – Töltse be a mentett AMF fájlt újra egy `Scene` objektumba, hogy biztosítsa, semmi sem veszett el a tömörítés során.
+- **Nagy jelenetek streamelése** – engedélyezze a streaminget a `AmfSaveOptions.setEnableStreaming(true)` használatával, hogy elkerülje az `OutOfMemoryError`‑t.  
+- **Az eredmény ellenőrzése** – töltse be a mentett AMF fájlt újra egy `Scene` objektumba, hogy biztos legyen, semmi sem veszett el a tömörítés során.
 
 ## Gyakori problémák és megoldások
 | Probléma | Ok | Megoldás |
 |----------|----|----------|
-| **A mentett fájl még mindig nagy** | A tömörítés le van tiltva vagy olyan formátumot használ, amely nem támogatja (pl. OBJ). | Győződjön meg róla, hogy `opt.setEnableCompression(true)` és mentse **AMF**‑ként. |
-| **A textúrák nem jelennek meg betöltés után** | A textúrák nem voltak beágyazva; az útvonal külső. | Használja a `scene.getRootNode().getMaterial().setTexture(...).setEmbed(true)`‑t. |
-| **OutOfMemoryError nagy jeleneteknél** | A teljes jelenet betöltése a memóriába mentés előtt. | Engedélyezze a streaming módot a `AmfSaveOptions.setEnableStreaming(true)` használatával. |
+| **A mentett fájl még mindig nagy** | A tömörítés le van tiltva, vagy olyan formátumot használsz, amely nem támogatja (pl. OBJ). | Győződj meg róla, hogy `opt.setEnableCompression(true)` és **AMF**‑ként mented. |
+| **A textúrák nem jelennek meg betöltés után** | A textúrák nincsenek beágyazva; az útvonal külső. | Használd a `scene.getRootNode().getMaterial().setTexture(...).setEmbed(true)`‑t. |
+| **OutOfMemoryError nagy jeleneteknél** | A teljes jelenet betöltése a memóriába a mentés előtt. | Engedélyezd a streaming módot a `AmfSaveOptions.setEnableStreaming(true)`‑val. |
 
-## Gyakran ismételt kérdések
+## Gyakran feltett kérdések
 
-**K: Alkalmas-e az Aspose.3D for Java kezdők és tapasztalt fejlesztők számára?**  
-V: Igen, az API egyértelmű objektum‑orientált modellre épül, amely minden szintű felhasználó számára működik.
+**Q: Az Aspose.3D for Java alkalmas kezdők és tapasztalt fejlesztők számára egyaránt?**  
+A: Igen, az API egyértelmű objektum‑orientált modellre épül, amely minden szintű felhasználó számára megfelelő.
 
-**K: Használhatom az Aspose.3D for Java‑t kereskedelmi projektekben?**  
-V: Természetesen. Vásároljon kereskedelmi licencet az **Aspose vásárlási oldalon** [Aspose vásárlási oldal](https://purchase.aspose.com/buy).
+**Q: Használhatom az Aspose.3D for Java‑t kereskedelmi projektekben?**  
+A: Természetesen. Vásárolj kereskedelmi licencet a **Aspose vásárlási oldalon** [Aspose purchase page](https://purchase.aspose.com/buy).
 
-**K: Van elérhető ingyenes próbaverzió?**  
-V: Igen, letölthet egy teljes funkcionalitású próbaverziót az **Aspose kiadási oldalról** [itt](https://releases.aspose.com/).
+**Q: Van ingyenes próbaverzió?**  
+A: Igen, letölthetsz egy teljes funkcionalitású próbaverziót a **Aspose kiadások oldaláról** [here](https://releases.aspose.com/).
 
-**K: Hol találok támogatást az Aspose.3D for Java‑hoz?**  
-V: A közösségi fórum nagyszerű hely kérdések feltevésére – látogassa meg az **Aspose 3D fórumot** [Aspose 3D fórum](https://forum.aspose.com/c/3d/18).
+**Q: Hol találok támogatást az Aspose.3D for Java‑hoz?**  
+A: A közösségi fórum nagyszerű hely kérdések feltevésére – látogasd meg a **Aspose.3D fórumot** [Aspose.3D forum](https://forum.aspose.com/c/3d/18).
 
-**K: Hogyan szerezhetek ideiglenes licencet az Aspose.3D for Java‑hoz?**  
-V: Kövesse a lépéseket az **ideiglenes licenc oldalon** [ideiglenes licenc oldal](https://purchase.aspose.com/temporary-license/).
+**Q: Hogyan szerezhetek ideiglenes licencet az Aspose.3D for Java‑hoz?**  
+A: Kövesd a **temporary license page** [temporary license page](https://purchase.aspose.com/temporary-license/) útmutatóját.
 
-**K: Befolyásolja a tömörítés az animációs adatokat?**  
-V: Nem. A tömörítés csak a fájl bináris méretét csökkenti; az animációs kulcskockák érintetlenek maradnak.
+**Q: A tömörítés befolyásolja az animációs adatokat?**  
+A: Nem. A tömörítés csak a fájl bináris méretét csökkenti; az animációs kulcskockák érintetlenek maradnak.
 
----
+**Q: Tömöríthetek OBJ fájlokat közvetlenül?**  
+A: Nem, az OBJ nem támogat beépített tömörítést. Először konvertáld AMF‑re, hogy az Aspose.3D tömörítési motorját használhasd.
 
-**Utolsó frissítés:** 2026-09-13  
-**Tesztelve ezzel:** Aspose.3D for Java 24.12  
+**Q: Hogyan ellenőrizhetem a tömörítési arányt?**  
+A: Mentés után hasonlítsd össze a `new File(originalPath).length()` és a `new File(compressedPath).length()` értékeket, majd számold ki a százalékos csökkenést.
+
+**Utolsó frissítés:** 2026-12-18  
+**Tesztelve:** Aspose.3D for Java 24.12  
 **Szerző:** Aspose
 
-## Kapcsolódó útmutatók
+## Kapcsolódó oktatóanyagok
 
-- [3D jelenetek olvasása Java-ban az Aspose.3D‑val](/3d/java/load-and-save/read-existing-3d-scenes/)
-- [3D jelenetek mentése Java-ban az Aspose.3D‑val – 3D fájlok hatékony konvertálása](/3d/java/load-and-save/save-3d-scenes/)
-- [FBX fájl létrehozása Aspose.3D for Java‑val – 3D grafikai útmutató](/3d/java/load-and-save/create-empty-3d-document/)
-
+- [3D jelenetek olvasása Java-ban az Aspose.3D](/3d/java/load-and-save/read-existing-3d-scenes/)
+- [3D jelenetek mentése Java-ban az Aspose.3D – 3D fájlok hatékony konvertálása](/3d/java/load-and-save/save-3d-scenes/)
+- [FBX fájl létrehozása az Aspose.3D for Java-val – 3D grafika oktatóanyag](/3d/java/load-and-save/create-empty-3d-document/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 
