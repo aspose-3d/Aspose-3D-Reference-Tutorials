@@ -1,35 +1,33 @@
 ---
-date: 2026-08-12
-description: How to generate 3d using Aspose.3D – create a cylinder with offset top
-  in Java, add child node, set offset top, generate 3D model, export OBJ, and evaluate
-  with a temporary license.
+date: 2026-12-23
+description: Learn how to use an Aspose temporary license to generate 3D offset cylinders
+  in Java, add child nodes, and export the model as OBJ.
 images:
 - /java/cylinders/creating-cylinders-with-offset-top/og-image.png
 keywords:
-- how to generate 3d
 - aspose temporary license
-- export obj file
-- set offset top
-- java 3d cylinder
-lastmod: 2026-08-12
-linktitle: How to generate 3d – create cylinder with offset top (Java)
-og_description: How to generate 3d with Aspose.3D for Java. Learn to offset cylinder
-  tops, add child nodes, and export OBJ using a temporary license.
-og_image_alt: Guide showing Java code to create a cylinder with offset top and export
-  OBJ using Aspose.3D
-og_title: How to generate 3d – create cylinder with offset top (Java)
+- aspose 3d java
+- offset cylinder java
+- export obj java
+- 3d scene generation
+lastmod: 2026-12-23
+linktitle: Create offset cylinders in Java with an Aspose temporary license
+og_description: Discover how an Aspose temporary license lets you create offset‑top
+  cylinders in Java with Aspose.3D, attach child nodes, and export the scene to OBJ
+  format for evaluation.
+og_image_alt: 'Developer guide: Java code to create a cylinder with offset top and
+  export OBJ using Aspose.3D'
+og_title: Create offset cylinders in Java with an Aspose temporary license
 schemas:
 - author: Aspose
-  dateModified: '2026-08-12'
-  description: How to generate 3d using Aspose.3D – create a cylinder with offset
-    top in Java, add child node, set offset top, generate 3D model, export OBJ, and
-    evaluate with a temporary license.
-  headline: How to generate 3d – create cylinder with offset top (Java)
+  dateModified: '2026-12-23'
+  description: Learn how to use an Aspose temporary license to generate 3D offset
+    cylinders in Java, add child nodes, and export the model as OBJ.
+  headline: Create offset cylinders in Java with an Aspose temporary license
   type: TechArticle
-- description: How to generate 3d using Aspose.3D – create a cylinder with offset
-    top in Java, add child node, set offset top, generate 3D model, export OBJ, and
-    evaluate with a temporary license.
-  name: How to generate 3d – create cylinder with offset top (Java)
+- description: Learn how to use an Aspose temporary license to generate 3D offset
+    cylinders in Java, add child nodes, and export the model as OBJ.
+  name: Create offset cylinders in Java with an Aspose temporary license
   steps:
   - name: Create a Java 3D scene
     text: '`Scene` is the top‑level container that holds all nodes, meshes, lights,
@@ -64,7 +62,7 @@ tags:
 - generate 3d
 - aspose.3d
 - java cylinder offset
-title: How to generate 3d – create cylinder with offset top (Java)
+title: Create offset cylinders in Java with an Aspose temporary license
 url: /java/cylinders/creating-cylinders-with-offset-top/
 weight: 11
 ---
@@ -73,7 +71,7 @@ weight: 11
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# How to generate 3d – create cylinder with offset top (Java)
+# Create offset cylinders in Java with an Aspose temporary license
 
 ## Introduction
 
@@ -88,16 +86,11 @@ If you’re looking to **create cylinder** objects with a custom offset top in a
 
 ## What is Aspose temporary license?
 
-An **aspose temporary license** is a short‑term, free evaluation key that unlocks the full feature set of Aspose.3D for Java during development and testing. It removes evaluation watermarks and allows you to generate 3D model files, such as OBJ, STL, or FBX, exactly as a paid license would.
+An Aspose temporary license is a free evaluation key that unlocks the full feature set of Aspose.3D for Java for a limited period, typically 30 days, and removes all evaluation watermarks. It can be used on any JVM‑compatible environment, allowing you to generate production‑ready 3D files during development and testing without purchasing a full license.
 
 ## Why use Aspose.3D for Java?
 
-Aspose.3D provides a high‑level, cross‑platform API that simplifies 3D creation and export. It includes built‑in exporters for more than 30 formats, supports scene‑graph hierarchies, and lets you focus on geometry rather than low‑level mesh handling.
-
-- **High‑level API:** No need to manage low‑level mesh data.  
-- **Cross‑platform:** Works on any JVM‑compatible environment.  
-- **Built‑in exporters:** Directly save to OBJ, STL, FBX, and more—Aspose.3D supports **30+** export formats.  
-- **Extensible:** Easily add child nodes, apply transformations, and integrate with other Java libraries.  
+Aspose.3D for Java provides a high‑level API that eliminates the need to manipulate low‑level mesh data, supports **30+** export formats, and runs on any JVM, making cross‑platform 3D generation fast and reliable. The library also offers built‑in scene‑graph hierarchies, so you can focus on geometry rather than plumbing.
 
 ## Prerequisites
 
@@ -111,6 +104,7 @@ Before we dive in, make sure you have:
 
 The following imports bring in the essential Aspose.3D classes needed to create and export a cylinder.
 
+Import the essential Aspose.3D classes such as `Scene`, `Cylinder`, `Node`, and `FileFormat` to work with 3‑D objects.  
 ```java
 import com.aspose.threed.Cylinder;
 import com.aspose.threed.FileFormat;
@@ -127,6 +121,7 @@ import java.io.IOException;
 
 `Scene` is the top‑level container that holds all nodes, meshes, lights, and cameras in a 3‑D environment.
 
+`Scene` represents the root container that holds all nodes, meshes, lights, and cameras in a 3‑D environment.  
 ```java
 // ExStart:1
 // Create a scene
@@ -138,6 +133,7 @@ Scene scene = new Scene();
 
 `Cylinder` represents a cylindrical mesh and provides properties such as radius, height, and offset.
 
+`Cylinder` defines a cylindrical mesh with properties for radius, height, and optional top offset.  
 ```java
 // ExStart:2
 // Initialize cylinder
@@ -151,6 +147,7 @@ cylinder1.setOffsetTop(new Vector3(5, 3, 0));
 
 `Node` is an element in the scene graph that can hold geometry and transformations.
 
+`Node` is an element in the scene graph that can contain geometry and apply transformations such as translation, rotation, or scaling.  
 ```java
 // ExStart:3
 // Create ChildNode
@@ -160,6 +157,9 @@ scene.getRootNode().createChildNode(cylinder1).getTransform().setTranslation(10,
 
 ### Step 4: Initialize a second cylinder (no offset)
 
+`Cylinder` can also be instantiated without an offset to create a standard straight‑sided shape.
+
+`Cylinder` can also be instantiated without an offset to create a standard straight‑sided shape.  
 ```java
 // ExStart:4
 // Initialize second cylinder without customized OffsetTop
@@ -169,6 +169,9 @@ Cylinder cylinder2 = new Cylinder(2, 2, 10, 20, 1, false);
 
 ### Step 5: Add child node Java – attach the second cylinder
 
+`Node` again allows grouping of geometry, enabling hierarchical scene construction.
+
+`Node` again allows grouping of geometry, enabling hierarchical scene construction.  
 ```java
 // ExStart:5
 // Create ChildNode
@@ -180,6 +183,7 @@ scene.getRootNode().createChildNode(cylinder2);
 
 `FileFormat` enumerates the supported export formats such as OBJ, STL, and FBX.
 
+`FileFormat` enumerates supported export formats such as OBJ, STL, and FBX for saving scenes.  
 ```java
 // ExStart:6
 // Save
@@ -189,7 +193,7 @@ scene.save("Your Document Directory" + "CustomizedOffsetTopCylinder.obj", FileFo
 
 ## How to generate 3d model and export OBJ in Java
 
-To generate a 3D model, load the scene, apply any required transformations, and then call `scene.save("path/CustomizedOffsetTopCylinder.obj", FileFormat.WAVEFRONTOBJ)`. The **aspose temporary license** removes the evaluation watermark, allowing you to produce production‑ready OBJ files without purchasing a full license.
+After constructing the scene, invoke `scene.save("path/CustomizedOffsetTopCylinder.obj", FileFormat.WAVEFRONTOBJ)`. This command writes a complete Wavefront OBJ file that includes all geometry, material definitions, and transformation data. Because a valid Aspose temporary license is applied, the exported file contains no evaluation watermarks and can be used directly in downstream applications or further processing.
 
 ## Real‑world use cases
 
@@ -224,21 +228,23 @@ A: Yes, an **aspose temporary license** can be obtained for evaluation **[tempor
 
 ---
 
-**Last updated:** 2026-08-12  
+**Last updated:** 2026-12-23  
 **Tested with:** Aspose.3D for Java 24.12 (latest)  
 **Author:** Aspose
 
 ---
 
-{{< blocks/products/products-backtop-button >}}
 
-## Related Tutorials
+
+## Related tutorials
 
 - [How to Create Cylinder Models with Aspose.3D for Java](/3d/java/cylinders/)
 - [How to create cylinder fan shape using Aspose.3D for Java](/3d/java/cylinders/creating-fan-cylinders/)
 - [Create Child Nodes and Export FBX in Java with Aspose.3D](/3d/java/geometry/build-node-hierarchies/)
 
-
 {{< /blocks/products/pf/tutorial-page-section >}}
+
 {{< /blocks/products/pf/main-container >}}
 {{< /blocks/products/pf/main-wrap-class >}}
+
+{{< blocks/products/products-backtop-button >}}
