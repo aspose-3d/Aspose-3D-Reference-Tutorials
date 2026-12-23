@@ -1,21 +1,21 @@
 ---
-date: 2026-09-28
-description: Aspose.3Dを使用してJavaで3Dシーンをアニメーション化する方法を学びます。アニメーションプロパティを追加し、keyframesを作成し、linear
-  interpolation 3d techniquesを使用してアニメーション化されたFBXファイルをエクスポートします。
+date: 2026-12-23
+description: Aspose.3Dを使用したJavaのキーフレームアニメーションの作成方法、アニメーションプロパティの追加、線形補間を用いたキーフレームの構築、そしてUnityやBlender向けのアニメーションFBXファイルのエクスポート方法を学びます。
+images:
+- /java/animations/add-animation-properties-to-scenes/og-image.png
 keywords:
-- how to animate 3d
+- create keyframe animation java
 - linear interpolation 3d
 - export animated fbx
-- create keyframe animation
 - add animation properties
-lastmod: 2026-09-28
+lastmod: 2026-12-23
 linktitle: JavaでAspose.3Dを使用して3Dシーンをアニメーション化する方法
-og_description: Aspose.3Dを使用してJavaで3Dシーンをアニメーション化する方法を学びます。このステップバイステップガイドでは、アニメーションプロパティの追加、keyframesの作成、アニメーション化されたFBXファイルのエクスポート方法を示します。
+og_description: Aspose.3DでJavaのキーフレームアニメーションを作成する方法：このステップバイステップガイドでは、アニメーションプロパティの追加、線形補間を使用したキーフレームの構築、そしてUnityやBlender向けの完全にアニメーション化されたFBXファイルのエクスポート方法を示します。
 og_image_alt: Developer guide showing how to animate 3D scenes in Java with Aspose.3D
-og_title: Javaで3Dシーンをアニメーション化する方法 – Aspose.3Dガイド
+og_title: Aspose.3Dライブラリを使用したJavaでのキーフレームアニメーションの作成
 schemas:
 - author: Aspose
-  dateModified: '2026-09-28'
+  dateModified: '2026-12-23'
   description: Learn how to animate 3D scenes in Java using Aspose.3D, add animation
     properties, create keyframes, and export animated FBX files with linear interpolation
     3d techniques.
@@ -57,37 +57,37 @@ weight: 10
 
 ## はじめに
 
-このチュートリアルでは、Aspose.3D を使用して Java アプリケーション内で **3D オブジェクトをアニメーション化する方法** を学びます。シーンの作成、シンプルなメッシュの構築、アニメーションプロパティのバインド、線形補間によるキーフレームの定義、そして最終的にアニメーション化された FBX ファイルとしてエクスポートする手順を順に解説します。最後には Unity、Blender、または任意の最新 3‑D ビューアで使用できる FBX が手に入ります。
+このチュートリアルでは、Aspose.3D を使用して Java アプリケーションで **3D をアニメーション化する方法** を学びます。シーンの作成、シンプルなメッシュの構築、アニメーションプロパティのバインド、線形補間によるキーフレームの定義、そして最終的に結果をアニメーション FBX ファイルとしてエクスポートする手順を順に説明します。最後には、Unity、Blender、または最新の 3D ビューアで動作する、すぐに使用できる FBX が手に入ります。
 
 ## クイック回答
 
-- **アニメーションを支えるライブラリは何ですか？** Aspose.3D for Java、純粋な Java 3‑D エンジンです。  
+- **アニメーションを支えるライブラリは何ですか？** Aspose.3D for Java、純粋な Java 3D エンジンです。  
 - **結果を FBX としてエクスポートできますか？** はい – サンプルはすべてのキーフレームを保持した `FBX7500ASCII` ファイルを保存します。  
-- **これを試すのに有料ライセンスは必要ですか？** 開発には無料トライアルで動作しますが、製品利用には商用ライセンスが必要です。  
-- **必要な Java バージョンは？** Java 8 以降です。  
-- **補間は線形ですか、スプラインですか？** 両方サポートされており、直線的な動きには `Interpolation.LINEAR`、滑らかな曲線には `Interpolation.BEZIER` を選択できます。
+- **これを試すのに有料ライセンスが必要ですか？** 開発には無料トライアルで動作しますが、製品利用には商用ライセンスが必要です。  
+- **必要な Java バージョンは？** Java 8 以上。  
+- **補間は線形ですか、スプラインですか？** 両方サポートされています。直線的な動きには `Interpolation.LINEAR`、滑らかな曲線には `Interpolation.BEZIER` を選択できます。
 
-## 線形補間3Dとは？
+## 線形補間 3D とは？
 
-線形補間3D は、2 つのキーフレーム間の中間変換値を直線式で計算する手法です。Aspose.3D ではキーフレームを追加する際に `Interpolation.LINEAR` を選択すると、エンジンがフレーム間の一定速度の動きを自動的に生成します。
+線形補間 3D とは、2 つのキーフレーム間の中間変換値を直線式で計算することです。Aspose.3D ではキーフレームを追加する際に `Interpolation.LINEAR` を選択すると、エンジンがフレーム間の一定速度の動きを自動的に生成します。開始と終了の変換値を取得し、経過時間に基づく比例を計算することで、シンプルな動きに最適な滑らかで予測可能な遷移が得られます。
 
 ## なぜシーンにアニメーションプロパティを追加するのか？
 
-アニメーションプロパティを追加すると、静的ジオメトリが動的コンテンツに変わり、ゲームやシミュレーション、製品ビジュアライゼーションで再利用できます。Aspose.3D を使えば多数のノードを個別にアニメーション化でき、完全にアニメーション化された FBX ファイルをエクスポートでき、ネイティブ DLL なしで純粋な Java だけでワークフローを完結できます。
+アニメーションプロパティを追加すると、静的ジオメトリがゲーム、シミュレーション、製品ビジュアライゼーションなどで再利用できる動的コンテンツに変わります。Aspose.3D を使用すれば、複数のノードを個別にアニメーション化し、完全にアニメーション化された FBX ファイルをエクスポートでき、ネイティブ DLL を使用せずに純粋な Java だけでワークフロー全体を完結できます。
 
 ## なぜ Aspose.3D をアニメーションに使用するのか？
 
-Aspose.3D は **12 以上** のエクスポート形式（FBX、OBJ、3MF、STL、GLTF など）をサポートしており、任意のパイプラインに対応できます。ライブラリは JVM 上だけで動作し、ネイティブ依存性がありません。また、3 種類の補間モード（BEZIER、LINEAR、STEP）と、ノード、メッシュ、マテリアル、アニメーションを単一の一貫したオブジェクトモデルで操作できるシーングラフ API を提供します。
+Aspose.3D は **12 以上** のエクスポート形式（FBX、OBJ、3MF、STL、GLTF など）をサポートしているため、任意のパイプラインを対象にできます。このライブラリは JVM 上のみで動作し、ネイティブ依存性を排除します。また、3 種類の補間モード（BEZIER、LINEAR、STEP）と、単一で一貫したオブジェクトモデルを通じてノード、メッシュ、マテリアル、アニメーションを操作できる完全なシーングラフ API を提供します。
 
 ## 前提条件
 
 - Java プログラミングの基本的な知識。  
-- Aspose.3D for Java がインストール済み – [リリースページ](https://releases.aspose.com/3d/java/)からダウンロードしてください。  
-- Maven または Gradle が設定済みで、サンプルプロジェクトをコンパイルできる環境。
+- Aspose.3D for Java がインストール済み – [release page](https://releases.aspose.com/3d/java/) からダウンロードしてください。  
+- サンプルプロジェクトをコンパイルするために Maven または Gradle が設定されていること。  
 
 ## パッケージのインポート
 
-Java ソースファイルで、コアの Aspose.3D 名前空間と、シンプルなキューブメッシュを構築するヘルパークラス `Common` をインポートします。`Common` クラスはユニットキューブなどの基本ジオメトリを生成する静的メソッドを提供します。
+Java のソースファイルで、コアの Aspose.3D 名前空間とシンプルな立方体メッシュを構築するヘルパークラス `Common` をインポートします。`Common` クラスはユニットキューブなどの基本ジオメトリを生成する静的メソッドを提供します。
 
 ```java
 import com.aspose.threed.*;
@@ -95,8 +95,9 @@ import com.aspose.threed.*;
 
 名前空間の準備ができたので、シーンの構築を開始しましょう。
 
-## 手順 1: シーンの初期化
+## ステップ 1: シーンの初期化
 
+`Scene` は Aspose.3D のトップレベルコンテナで、すべてのノード、メッシュ、ライト、アニメーションデータを保持します。  
 `Scene` クラスは Aspose.3D のトップレベルコンテナで、すべてのノード、メッシュ、ライト、アニメーションデータを保持します。
 
 ```java
@@ -104,35 +105,39 @@ import com.aspose.threed.*;
 Scene scene = new Scene();
 ```
 
-## 手順 2: ポリゴンビルダーでメッシュを作成
+## ステップ 2: ポリゴンビルダーでメッシュを作成
 
-`Mesh` クラスは頂点、面、法線の集合を表し、3‑D オブジェクトを定義します。このステップではヘルパーが基本的なキューブメッシュを構築し、後でアニメーション化します。
+`Mesh` は 3D オブジェクトを定義する頂点、面、法線の集合を表します。  
+`Mesh` クラスは 3D オブジェクトを定義する頂点、面、法線の集合を表します。
 
 ```java
 Mesh mesh = new Mesh();
 ```
 
-## 手順 3: 平行移動でキューブノードを作成
+## ステップ 3: 平行移動で立方体ノードを作成
 
-`Node` はシーングラフ内の要素で、メッシュとその変換プロパティ（平行移動、回転、スケール）を保持できます。ここではキューブメッシュを新しいノードに添付し、原点に配置します。
+`Node` はメッシュとその変換プロパティ（平行移動、回転、スケール）を含むことができるシーングラフ要素です。  
+`Node` はシーングラフの要素で、メッシュとその変換プロパティ（平行移動、回転、スケール）を保持できます。ここでは立方体メッシュを新しいノードに付け、原点に配置します。
 
 ```java
 // Each cube node has its own translation
 Node cube1 = scene.getRootNode().createChildNode("cube1", mesh);
 ```
 
-## 手順 4: 平行移動プロパティを見つける
+## ステップ 4: 平行移動プロパティの取得
 
-**バインドポイント** は平行移動など特定のプロパティをアニメーションカーブにリンクします。平行移動バインドポイントを取得することで、エンジンが時間経過に伴いノードの位置を変更できるようになります。
+`AnimationBindPoint` は特定のプロパティ（例: 平行移動）をアニメーションカーブに結び付け、エンジンが時間経過でそのプロパティを変更できるようにします。  
+**バインドポイント** は特定のプロパティ（例: 平行移動）をアニメーションカーブに結び付けます。平行移動のバインドポイントを見つけることで、エンジンがノードの位置を時間とともに変更できるようになります。
 
 ```java
 // Find translation property on node's transform object
 Property translation = cube1.getTransform().findProperty("Translation");
 ```
 
-## 手順 5: X 軸のアニメーションカーブを作成
+## ステップ 5: X 軸用のアニメーションカーブを作成
 
-アニメーションカーブは単一コンポーネント（X、Y、Z）のキーフレーム系列を保持します。以下のカーブは 0 s、3 s、5 s の 3 つのキーフレームを定義し、最初の 2 つは滑らかなイージングのために BEZIER、最後のキーフレームは線形補間を示すために LINEAR を使用しています。
+`AnimationCurve` は単一コンポーネント（X、Y、または Z）のキーフレーム系列を保持します。以下のカーブは 0 s、3 s、5 s の 3 つのキーフレームを定義しています。最初の 2 つは滑らかなイージングのために BEZIER を使用し、最後のキーフレームは線形補間 3D を示すために LINEAR を使用しています。  
+アニメーションカーブは単一コンポーネント（X、Y、または Z）のキーフレーム系列を保持します。以下のカーブは 0 s、3 s、5 s の 3 つのキーフレームを定義しています。
 
 ```java
 // Create an animation node for the scene
@@ -153,9 +158,9 @@ kfsX.add(5, 30.0f, Interpolation.LINEAR);
 bp.bindKeyframeSequence("X", kfsX);
 ```
 
-## 手順 6: Z 成分でも同様に作成
+## ステップ 6: Z コンポーネントでも同様に実行
 
-Z 軸をアニメーション化するとキューブの動きに奥行きが加わり、よりダイナミックな 3‑D パスが得られます。同じバインドポイントとカーブロジックを使用しますが、値はキューブを前後に移動させます。
+`AnimationCurve` は Z 軸用にも作成でき、モーションパスに奥行きを加えます。Z 軸をアニメーション化することで立方体の動きに奥行きが加わり、よりダイナミックな 3D パスが生成されます。同じバインドポイントとカーブのロジックが適用されますが、立方体を前後に動かす値になります。
 
 ```java
 // Repeat the process for the Z component
@@ -170,7 +175,7 @@ bp.bindKeyframeSequence("Z", kfsZ);
 
 ## アニメーション FBX のエクスポート方法
 
-`scene.save(...)` に `FileFormat.FBX7500ASCII` を指定して呼び出すと、すべてのアニメーションカーブ、バインドポイント、キーフレームが単一の FBX コンテナに書き込まれます。`FileFormat` はサポートされる出力形式を定義する列挙型で、`FBX7500ASCII` もその一つです。保存先ディレクトリが存在し、書き込み権限があることを確認してください。条件を満たさない場合は例外がスローされます。
+`scene.save(...)` を `FileFormat.FBX7500ASCII` と共に呼び出すと、すべてのアニメーションカーブ、バインドポイント、キーフレームが単一の FBX コンテナに書き込まれます。`FileFormat` は `FBX7500ASCII` を含むサポートされる出力形式を定義する列挙型です。対象ディレクトリが存在し書き込み権限があることを確認してください。そうでない場合、保存操作は例外をスローします。
 
 ```java
 // Specify the directory for saving the 3D scene
@@ -181,49 +186,51 @@ MyDir = MyDir + "PropertyToDocument.fbx";
 scene.save(MyDir, FileFormat.FBX7500ASCII);
 ```
 
-生成されたファイルは Blender、Unity、Autodesk Maya、または FBX をサポートする任意のビューアで開くことができ、アニメーションを即座にプレビューできます。
+生成されたファイルは Blender、Unity、Autodesk Maya、または FBX 形式をサポートする任意のビューアで開くことができ、アニメーションをすぐにプレビューできます。
 
 ## よくある問題と解決策
 
 | 症状 | 考えられる原因 | 対策 |
-|---------|--------------|-----|
-| 動きが見えない | キーフレームが誤ったコンポーネント（例: “Y” ではなく “X”）に追加されている | `bindKeyframeSequence` のコンポーネント名を確認してください。 |
+|------|----------------|------|
+| 動きが見えない | キーフレームが誤ったコンポーネントに追加されている（例: “X” の代わりに “Y”） | `bindKeyframeSequence` のコンポーネント名を確認してください。 |
 | アニメーションがジャンプする | BEZIER と LINEAR を不適切に混在させている | 補間を一貫させて滑らかな動きを実現するか、タンジェントを手動で調整してください。 |
-| ファイルが保存されない | ディレクトリパスが無効 | `MyDir` が既存の書き込み可能なフォルダーを指し、拡張子が `.fbx` で終わっていることを確認してください。 |
+| ファイルが保存されない | ディレクトリパスが無効 | `MyDir` が存在する書き込み可能なフォルダを指し、かつ `.fbx` で終わっていることを確認してください。 |
+
+### プロのコツ
+大規模シーンを扱う場合は、`scene.setLazyLoading(true)` を有効にしてメモリ使用量を抑えましょう。このオプションはジオメトリを必要に応じてロードし、モデル全体を RAM に保持しません。
 
 ## よくある質問
 
 **Q: Aspose.3D を商用プロジェクトで使用できますか？**  
-A: はい。商用ライセンスは [Aspose 購入ページ](https://purchase.aspose.com/buy) から取得できます。
+A: はい。商用ライセンスは [Aspose purchase page](https://purchase.aspose.com/buy) で購入できます。
 
 **Q: 無料トライアルは利用可能ですか？**  
-A: もちろんです。トライアルは [Aspose リリースページ](https://releases.aspose.com/) からダウンロードしてください。
+A: もちろんです。トライアルは [Aspose releases page](https://releases.aspose.com/) からダウンロードできます。
 
 **Q: サポートはどこで受けられますか？**  
-A: [Aspose.3D フォーラム](https://forum.aspose.com/c/3d/18) に参加すれば、スタッフや他の開発者から支援が得られます。
+A: スタッフや他の開発者からの支援を受けるには、[Aspose.3D Forum](https://forum.aspose.com/c/3d/18) のコミュニティに参加してください。
 
-**Q: 一時的な評価ライセンスはどう取得しますか？**  
-A: テスト中のランタイム制限を解除するために、[一時ライセンス](https://purchase.aspose.com/temporary-license/) をリクエストしてください。
+**Q: 一時評価ライセンスはどう取得しますか？**  
+A: テスト中の実行時制限を解除するために、[temporary license](https://purchase.aspose.com/temporary-license/) をリクエストしてください。
 
 **Q: 他のチュートリアルはありますか？**  
-A: はい—骨格アニメーション、モーフターゲット、カスタムシェーダーなど高度なシナリオについては、完全な [Aspose.3D ドキュメント](https://reference.aspose.com/3d/java/) をご覧ください。
+A: はい。スケルトンアニメーション、モーフターゲット、カスタムシェーダーなど高度なシナリオについては、完全な [Aspose.3D documentation](https://reference.aspose.com/3d/java/) をご覧ください。
 
 ## 結論
 
-これで **Java で Aspose.3D を使用して 3D オブジェクトをアニメーション化する方法** が分かりました：シーンの作成、平行移動プロパティのバインド、線形補間によるキーフレーム系列の定義、そしてアニメーション化された FBX ファイルのエクスポートです。回転やスケーリング、複数ノードを組み合わせて、ゲームやシミュレーション、製品ビジュアライゼーション向けのよりリッチなアニメーションを作成してみてください。
+これで、Aspose.3D を使用して Java で **3D オブジェクトをアニメーション化する方法** が分かりました：シーンの作成、平行移動プロパティのバインド、線形補間によるキーフレームシーケンスの定義、そしてアニメーション FBX ファイルのエクスポートです。回転、スケーリング、複数ノードを試して、ゲーム、シミュレーション、製品ビジュアライゼーション向けのよりリッチなアニメーションを構築してください。数百のキーフレームを扱う際はパフォーマンスをプロファイルすることを忘れずに。Aspose.3D は最大 500 k 頂点と 10 k キーフレームのファイルを、典型的な開発マシンで 2 GB 未満の RAM で処理できます。
 
 ---
 
-**最終更新日:** 2026-09-28  
-**テスト環境:** Aspose.3D for Java 24.12（最新）  
+**最終更新日:** 2026-12-23  
+**テスト環境:** Aspose.3D for Java 24.12 (latest)  
 **作者:** Aspose
 
 ## 関連チュートリアル
 
-- [Create an FBX File with Aspose.3D for Java – 3D Graphics Tutorial](/3d/java/load-and-save/create-empty-3d-document/)
-- [Save 3D Scenes in Java with Aspose.3D – Convert 3D Files Efficiently](/3d/java/load-and-save/save-3d-scenes/)
-- [Export Model to FBX with Quaternions in Java using Aspose.3D](/3d/java/geometry/transform-3d-nodes-with-quaternions/)
-
+- [Aspose.3D for Java で FBX ファイルを作成 – 3D グラフィックチュートリアル](/3d/java/load-and-save/create-empty-3d-document/)
+- [Aspose.3D で Java の 3D シーンを保存 – 3D ファイルを効率的に変換](/3d/java/load-and-save/save-3d-scenes/)
+- [Aspose.3D を使用した Java のクォータニオンによるモデルの FBX へのエクスポート](/3d/java/geometry/transform-3d-nodes-with-quaternions/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

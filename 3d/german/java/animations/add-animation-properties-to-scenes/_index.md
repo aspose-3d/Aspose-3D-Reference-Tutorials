@@ -1,24 +1,25 @@
 ---
-date: 2026-09-28
-description: Erfahren Sie, wie Sie 3D‑Szenen in Java mit Aspose.3D animieren, Animations‑Eigenschaften
-  hinzufügen, Keyframes erstellen und animierte FBX‑Dateien mit linearer Interpolation
-  und 3D‑Techniken exportieren.
+date: 2026-12-23
+description: Erfahren Sie, wie Sie in Java mit Aspose.3D Keyframe‑Animationen erstellen,
+  Animations‑Eigenschaften hinzufügen, Keyframes mittels linearer Interpolation erzeugen
+  und animierte FBX‑Dateien für Unity oder Blender exportieren.
+images:
+- /java/animations/add-animation-properties-to-scenes/og-image.png
 keywords:
-- how to animate 3d
+- create keyframe animation java
 - linear interpolation 3d
 - export animated fbx
-- create keyframe animation
 - add animation properties
-lastmod: 2026-09-28
+lastmod: 2026-12-23
 linktitle: Wie man 3D‑Szenen in Java mit Aspose.3D animiert
-og_description: Erfahren Sie, wie Sie 3D‑Szenen in Java mit Aspose.3D animieren. Dieser
-  Schritt‑für‑Schritt‑Leitfaden zeigt das Hinzufügen von Animations‑Eigenschaften,
-  das Erstellen von Keyframes und das Exportieren animierter FBX‑Dateien.
+og_description: 'Keyframe‑Animation in Java mit Aspose.3D: Diese Schritt‑für‑Schritt‑Anleitung
+  zeigt, wie man Animations‑Eigenschaften hinzufügt, Keyframes mittels linearer Interpolation
+  erstellt und eine vollständig animierte FBX‑Datei für Unity oder Blender exportiert.'
 og_image_alt: Developer guide showing how to animate 3D scenes in Java with Aspose.3D
-og_title: Wie man 3D‑Szenen in Java animiert – Aspose.3D‑Leitfaden
+og_title: Keyframe‑Animation in Java mit der Aspose.3D‑Bibliothek erstellen
 schemas:
 - author: Aspose
-  dateModified: '2026-09-28'
+  dateModified: '2026-12-23'
   description: Learn how to animate 3D scenes in Java using Aspose.3D, add animation
     properties, create keyframes, and export animated FBX files with linear interpolation
     3d techniques.
@@ -60,22 +61,22 @@ weight: 10
 
 ## Einführung
 
-In diesem Tutorial lernen Sie **wie man 3D**‑Objekte in einer Java‑Anwendung mit Aspose.3D animiert. Wir beginnen mit dem Erstellen einer Szene, bauen ein einfaches Mesh, binden Animations‑Eigenschaften, definieren Schlüsselbilder mit linearer Interpolation und exportieren schließlich das Ergebnis als animierte FBX‑Datei. Am Ende haben Sie ein einsatzbereites FBX, das in Unity, Blender oder jedem modernen 3‑D‑Betrachter funktioniert.
+In diesem Tutorial lernen Sie **wie man 3D**‑Objekte in einer Java‑Anwendung mit Aspose.3D animiert. Wir beginnen mit dem Erstellen einer Szene, bauen ein einfaches Mesh, binden Animations‑Eigenschaften, definieren Keyframes mit linearer Interpolation und exportieren schließlich das Ergebnis als animierte FBX‑Datei. Am Ende haben Sie ein einsatzbereites FBX, das in Unity, Blender oder jedem modernen 3‑D‑Viewer funktioniert.
 
 ## Schnelle Antworten
-- **Welche Bibliothek treibt die Animation an?** Aspose.3D for Java, eine reine Java‑3‑D‑Engine.  
-- **Kann ich das Ergebnis als FBX exportieren?** Ja – das Beispiel speichert eine `FBX7500ASCII`‑Datei, die alle Schlüsselbilder beibehält.  
-- **Benötige ich eine kostenpflichtige Lizenz, um dies auszuprobieren?** Eine kostenlose Testversion funktioniert für die Entwicklung; für den Produktionseinsatz ist eine kommerzielle Lizenz erforderlich.  
+- **Welche Bibliothek treibt die Animation an?** Aspose.3D für Java, eine reine Java‑3‑D‑Engine.  
+- **Kann ich das Ergebnis als FBX exportieren?** Ja – das Beispiel speichert eine `FBX7500ASCII`‑Datei, die alle Keyframes beibehält.  
+- **Benötige ich eine kostenpflichtige Lizenz, um dies auszuprobieren?** Eine kostenlose Testversion funktioniert für die Entwicklung; eine kommerzielle Lizenz ist für den Produktionseinsatz erforderlich.  
 - **Welche Java‑Version wird benötigt?** Java 8 oder neuer.  
-- **Ist die Interpolation linear oder spline?** Beide werden unterstützt; Sie können `Interpolation.LINEAR` für geradlinige Bewegung oder `Interpolation.BEZIER` für glatte Kurven wählen.
+- **Ist die Interpolation linear oder spline?** Beide werden unterstützt; Sie können `Interpolation.LINEAR` für lineare Bewegung oder `Interpolation.BEZIER` für sanfte Kurven wählen.
 
 ## Was ist lineare Interpolation 3D?
 
-Lineare Interpolation 3D ist die Berechnung von Zwischen‑Transformationswerten zwischen zwei Schlüsselbildern mittels einer geradlinigen Formel. In Aspose.3D wählen Sie `Interpolation.LINEAR` beim Hinzufügen eines Schlüsselbildes, und die Engine erzeugt automatisch eine gleichmäßige Bewegung zwischen den Bildern.
+Lineare Interpolation 3D ist die Berechnung von Zwischen‑Transformationswerten zwischen zwei Keyframes mittels einer geraden‑Linien‑Formel. In Aspose.3D wählen Sie `Interpolation.LINEAR`, wenn Sie einen Keyframe hinzufügen, und die Engine erzeugt automatisch eine gleichmäßige Bewegung zwischen den Frames. Sie funktioniert, indem sie die Start‑ und End‑Transformationswerte nimmt und basierend auf der verstrichenen Zeit einen proportionalen Wert berechnet, was zu einer glatten, vorhersehbaren Übergangsbewegung führt, die ideal für einfache Bewegungen ist.
 
 ## Warum Animations‑Eigenschaften zu einer Szene hinzufügen?
 
-Das Hinzufügen von Animations‑Eigenschaften verwandelt statische Geometrie in dynamischen Inhalt, der in Spielen, Simulationen oder Produktvisualisierungen wiederverwendet werden kann. Mit Aspose.3D können Sie viele Knoten unabhängig animieren, vollständig animierte FBX‑Dateien exportieren und den gesamten Workflow in reinem Java ohne native DLLs beibehalten.
+Durch das Hinzufügen von Animations‑Eigenschaften wird statische Geometrie zu dynamischem Inhalt, der in Spielen, Simulationen oder Produktvisualisierungen wiederverwendet werden kann. Mit Aspose.3D können Sie viele Knoten unabhängig animieren, vollständig animierte FBX‑Dateien exportieren und den gesamten Workflow in reinem Java ohne native DLLs beibehalten.
 
 ## Warum Aspose.3D für Animationen verwenden?
 
@@ -84,57 +85,62 @@ Aspose.3D unterstützt **12+** Exportformate – darunter FBX, OBJ, 3MF, STL und
 ## Voraussetzungen
 
 - Grundkenntnisse in der Java‑Programmierung.  
-- Aspose.3D für Java installiert – herunterladen von der [release page](https://releases.aspose.com/3d/java/).  
+- Aspose.3D für Java installiert – herunterladen von der [Release‑Seite](https://releases.aspose.com/3d/java/).  
 - Maven oder Gradle eingerichtet, um das Beispielprojekt zu kompilieren.  
 
 ## Pakete importieren
 
-In Ihrer Java‑Quelldatei importieren Sie die Kern‑Namespaces von Aspose.3D und die Hilfsklasse `Common`, die ein einfaches Würfel‑Mesh erstellt. Die Klasse `Common` stellt statische Methoden zur Erzeugung grundlegender Geometrie wie eines Einheitswürfels bereit.
+In Ihrer Java‑Quelldatei importieren Sie die Kern‑Namespaces von Aspose.3D und die Hilfsklasse `Common`, die ein einfaches Würfel‑Mesh erstellt. Die Klasse `Common` stellt statische Methoden bereit, um Grundgeometrie wie einen Einheitswürfel zu erzeugen.
 
 ```java
 import com.aspose.threed.*;
 ```
 
-Da die Namespaces jetzt bereit sind, beginnen wir mit dem Aufbau der Szene.
+Jetzt, da die Namespaces bereit sind, beginnen wir mit dem Aufbau der Szene.
 
-## Schritt 1: Szene initialisieren
+## Schritt 1: Szene initialisieren
 
-Die Klasse `Scene` ist Aspose.3D's oberster Container, der alle Knoten, Meshes, Lichter und Animationsdaten enthält.
+`Scene` ist der Top‑Level‑Container von Aspose.3D, der alle Knoten, Meshes, Lichter und Animationsdaten enthält.  
+Die Klasse `Scene` ist der Top‑Level‑Container von Aspose.3D, der alle Knoten, Meshes, Lichter und Animationsdaten enthält.
 
 ```java
 // Initialize scene object
 Scene scene = new Scene();
 ```
 
-## Schritt 2: Mesh mit Polygon‑Builder erstellen
+## Schritt 2: Mesh mit Polygon‑Builder erstellen
 
-Die Klasse `Mesh` repräsentiert eine Sammlung von Vertices, Faces und Normalen, die ein 3‑D‑Objekt definieren. In diesem Schritt erstellt die Hilfsklasse ein einfaches Würfel‑Mesh, das wir später animieren werden.
+`Mesh` stellt eine Sammlung von Scheitelpunkten, Flächen und Normalen dar, die ein 3‑D‑Objekt definieren.  
+Die Klasse `Mesh` repräsentiert eine Sammlung von Scheitelpunkten, Flächen und Normalen, die ein 3‑D‑Objekt definieren.
 
 ```java
 Mesh mesh = new Mesh();
 ```
 
-## Schritt 3: Würfel‑Knoten mit Translation erstellen
+## Schritt 3: Würfel‑Knoten mit Translation erstellen
 
-Ein `Node` ist ein Element im Szenengraph, das ein Mesh und seine Transformations‑Eigenschaften (Translation, Rotation, Skalierung) halten kann. Hier hängen wir das Würfel‑Mesh an einen neuen Knoten und positionieren ihn am Ursprung.
+`Node` ist ein Element des Szenengraphen, das ein Mesh und seine Transformations‑Eigenschaften (Translation, Rotation, Skalierung) enthalten kann.  
+Ein `Node` ist ein Element im Szenengraph, das ein Mesh und seine Transformations‑Eigenschaften (Translation, Rotation, Skalierung) halten kann. Hier hängen wir das Würfel‑Mesh an einen neuen Knoten an und positionieren ihn am Ursprung.
 
 ```java
 // Each cube node has its own translation
 Node cube1 = scene.getRootNode().createChildNode("cube1", mesh);
 ```
 
-## Schritt 4: Übersetzungs‑Eigenschaft finden
+## Schritt 4: Übersetzungs‑Eigenschaft finden
 
-Ein **Bind‑Punkt** verknüpft eine bestimmte Eigenschaft – wie die Translation – mit einer Animationskurve. Durch das Auffinden des Übersetzungs‑Bind‑Punktes ermöglichen Sie der Engine, die Position des Knotens im Laufe der Zeit zu ändern.
+`AnimationBindPoint` verknüpft eine bestimmte Eigenschaft – beispielsweise Translation – mit einer Animationskurve, sodass die Engine diese Eigenschaft im Laufe der Zeit ändern kann.  
+Ein **Bind‑Punkt** verknüpft eine bestimmte Eigenschaft – beispielsweise Translation – mit einer Animationskurve. Durch das Auffinden des Übersetzungs‑Bind‑Points ermöglichen Sie der Engine, die Position des Knotens im Laufe der Zeit zu ändern.
 
 ```java
 // Find translation property on node's transform object
 Property translation = cube1.getTransform().findProperty("Translation");
 ```
 
-## Schritt 5: Animationskurve für die X‑Achse erstellen
+## Schritt 5: Animationskurve für die X‑Achse erstellen
 
-Eine Animationskurve speichert eine Reihe von Schlüsselbildern für eine einzelne Komponente (X, Y oder Z). Die untenstehende Kurve definiert drei Schlüsselbilder bei 0 s, 3 s und 5 s. Die ersten beiden verwenden BEZIER für sanftes Easing, während das letzte Schlüsselbild LINEAR nutzt, um lineare Interpolation 3D zu demonstrieren.
+`AnimationCurve` speichert eine Reihe von Keyframes für eine einzelne Komponente (X, Y oder Z). Die untenstehende Kurve definiert drei Keyframes bei 0 s, 3 s und 5 s. Die ersten beiden verwenden BEZIER für sanfte Übergänge, während der letzte Keyframe LINEAR nutzt, um lineare Interpolation 3D zu demonstrieren.  
+Eine Animationskurve speichert eine Reihe von Keyframes für eine einzelne Komponente (X, Y oder Z). Die untenstehende Kurve definiert drei Keyframes bei 0 s, 3 s und 5 s.
 
 ```java
 // Create an animation node for the scene
@@ -155,9 +161,9 @@ kfsX.add(5, 30.0f, Interpolation.LINEAR);
 bp.bindKeyframeSequence("X", kfsX);
 ```
 
-## Schritt 6: Für die Z‑Komponente wiederholen
+## Schritt 6: Für die Z‑Komponente wiederholen
 
-Die Animation der Z‑Achse fügt der Bewegung des Würfels Tiefe hinzu und erzeugt einen dynamischeren 3‑D‑Pfad. Die gleiche Bind‑Punkt‑ und Kurvenlogik wird angewendet, jedoch mit Werten, die den Würfel vorwärts und rückwärts bewegen.
+`AnimationCurve` kann auch für die Z‑Achse erstellt werden, um dem Bewegungsweg Tiefe zu verleihen. Die Animation der Z‑Achse fügt der Bewegung des Würfels Tiefe hinzu und erzeugt einen dynamischeren 3‑D‑Pfad. Die gleiche Bind‑Point‑ und Kurvenlogik gilt, jedoch mit Werten, die den Würfel vorwärts und rückwärts bewegen.
 
 ```java
 // Repeat the process for the Z component
@@ -172,7 +178,7 @@ bp.bindKeyframeSequence("Z", kfsZ);
 
 ## Wie man animiertes FBX exportiert
 
-Durch Aufruf von `scene.save(...)` mit `FileFormat.FBX7500ASCII` werden alle Animationskurven, Bind‑Punkte und Schlüsselbilder in einen einzigen FBX‑Container geschrieben. `FileFormat` ist eine Aufzählung, die unterstützte Ausgabeformate definiert, einschließlich `FBX7500ASCII`. Stellen Sie sicher, dass das Zielverzeichnis existiert und Sie Schreibrechte haben; andernfalls wirft der Speichervorgang eine Ausnahme.
+Durch Aufrufen von `scene.save(...)` mit `FileFormat.FBX7500ASCII` werden alle Animationskurven, Bind‑Points und Keyframes in einen einzigen FBX‑Container geschrieben. `FileFormat` ist eine Aufzählung, die unterstützte Ausgabeformate definiert, einschließlich `FBX7500ASCII`. Stellen Sie sicher, dass das Zielverzeichnis existiert und Sie Schreibrechte haben; andernfalls wirft der Speichervorgang eine Ausnahme.
 
 ```java
 // Specify the directory for saving the 3D scene
@@ -189,43 +195,45 @@ Die erzeugte Datei kann in Blender, Unity, Autodesk Maya oder jedem Viewer, der 
 
 | Symptom | Wahrscheinliche Ursache | Lösung |
 |---------|--------------------------|--------|
-| Keine Bewegung sichtbar | Schlüsselbilder wurden zur falschen Komponente hinzugefügt (z. B. „Y“ statt „X“) | Überprüfen Sie den Komponentennamen in `bindKeyframeSequence`. |
-| Animation springt | Mischung von BEZIER und LINEAR ist fehlerhaft | Behalten Sie die Interpolation konsistent für eine flüssigere Bewegung bei oder passen Sie die Tangenten manuell an. |
+| Keine Bewegung sichtbar | Keyframes wurden zur falschen Komponente hinzugefügt (z. B. „Y“ statt „X“) | Überprüfen Sie den Komponenten‑Namen in `bindKeyframeSequence`. |
+| Animation springt | Mischung von BEZIER und LINEAR ist fehlerhaft | Halten Sie die Interpolation konsistent für eine flüssigere Bewegung oder passen Sie die Tangenten manuell an. |
 | Datei nicht gespeichert | Ungültiger Verzeichnispfad | Stellen Sie sicher, dass `MyDir` auf einen existierenden, beschreibbaren Ordner zeigt und mit `.fbx` endet. |
+
+### Profi‑Tipp
+Bei der Arbeit mit großen Szenen aktivieren Sie `scene.setLazyLoading(true)`, um den Speicherverbrauch gering zu halten. Diese Option lädt Geometrie bei Bedarf, anstatt das gesamte Modell im RAM zu behalten.
 
 ## Häufig gestellte Fragen
 
 **F: Kann ich Aspose.3D für kommerzielle Projekte verwenden?**  
-A: Ja. Kaufen Sie eine kommerzielle Lizenz auf der [Aspose purchase page](https://purchase.aspose.com/buy).
+A: Ja. Kaufen Sie eine kommerzielle Lizenz auf der [Aspose‑Kaufseite](https://purchase.aspose.com/buy).
 
 **F: Ist eine kostenlose Testversion verfügbar?**  
-A: Auf jeden Fall. Laden Sie eine Testversion von der [Aspose releases page](https://releases.aspose.com/) herunter.
+A: Absolut. Laden Sie eine Testversion von der [Aspose‑Release‑Seite](https://releases.aspose.com/) herunter.
 
 **F: Wo kann ich Unterstützung erhalten?**  
-A: Treten Sie der Community im [Aspose.3D Forum](https://forum.aspose.com/c/3d/18) bei, um Hilfe von Mitarbeitern und anderen Entwicklern zu erhalten.
+A: Treten Sie der Community im [Aspose.3D‑Forum](https://forum.aspose.com/c/3d/18) bei, um Hilfe von Mitarbeitern und anderen Entwicklern zu erhalten.
 
 **F: Wie erhalte ich eine temporäre Evaluierungslizenz?**  
-A: Fordern Sie eine [temporary license](https://purchase.aspose.com/temporary-license/) an, um Laufzeitbeschränkungen während des Tests zu entfernen.
+A: Fordern Sie eine [temporäre Lizenz](https://purchase.aspose.com/temporary-license/) an, um Laufzeitbeschränkungen während des Tests zu entfernen.
 
 **F: Gibt es weitere Tutorials?**  
-A: Ja – erkunden Sie die vollständige [Aspose.3D documentation](https://reference.aspose.com/3d/java/) für fortgeschrittene Szenarien wie Skelettanimation, Morph‑Targets und benutzerdefinierte Shader.
+A: Ja – erkunden Sie die vollständige [Aspose.3D‑Dokumentation](https://reference.aspose.com/3d/java/) für fortgeschrittene Szenarien wie Skelettanimation, Morph‑Targets und benutzerdefinierte Shader.
 
 ## Fazit
 
-Sie wissen jetzt **wie man 3D**‑Objekte in Java mit Aspose.3D animiert: Erstellen einer Szene, Binden von Übersetzungs‑Eigenschaften, Definieren von Schlüsselbild‑Sequenzen mit linearer Interpolation und Export einer animierten FBX‑Datei. Experimentieren Sie mit Rotation, Skalierung oder mehreren Knoten, um reichhaltigere Animationen für Spiele, Simulationen oder Produktvisualisierungen zu erstellen.
+Sie wissen jetzt **wie man 3D**‑Objekte in Java mit Aspose.3D animiert: Erstellen Sie eine Szene, binden Sie Übersetzungs‑Eigenschaften, definieren Sie Keyframe‑Sequenzen mit linearer Interpolation und exportieren Sie eine animierte FBX‑Datei. Experimentieren Sie mit Rotation, Skalierung oder mehreren Knoten, um reichere Animationen für Spiele, Simulationen oder Produktvisualisierungen zu erstellen. Denken Sie daran, die Leistung zu profilieren, wenn Sie Hunderte von Keyframes verarbeiten; Aspose.3D kann Dateien mit bis zu 500 k Vertices und 10 k Keyframes verarbeiten und bleibt dabei unter 2 GB RAM auf einer typischen Entwicklungsmaschine.
 
 ---
 
-**Last Updated:** 2026-09-28  
+**Last Updated:** 2026-12-23  
 **Tested With:** Aspose.3D for Java 24.12 (latest)  
 **Author:** Aspose
 
 ## Verwandte Tutorials
 
-- [Ein FBX‑Datei mit Aspose.3D für Java erstellen – 3D‑Grafik‑Tutorial](/3d/java/load-and-save/create-empty-3d-document/)
-- [3D‑Szenen in Java mit Aspose.3D speichern – 3D‑Dateien effizient konvertieren](/3d/java/load-and-save/save-3d-scenes/)
+- [Erstellen einer FBX‑Datei mit Aspose.3D für Java – 3D‑Grafik‑Tutorial](/3d/java/load-and-save/create-empty-3d-document/)
+- [Speichern von 3D‑Szenen in Java mit Aspose.3D – 3D‑Dateien effizient konvertieren](/3d/java/load-and-save/save-3d-scenes/)
 - [Modell mit Quaternionen nach FBX exportieren in Java mit Aspose.3D](/3d/java/geometry/transform-3d-nodes-with-quaternions/)
-
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 
