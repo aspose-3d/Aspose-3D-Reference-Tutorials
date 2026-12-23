@@ -1,32 +1,32 @@
 ---
-date: 2026-08-12
-description: Aspose.3D를 사용하여 3D를 생성하는 방법 – Java에서 오프셋 상단이 있는 실린더를 만들고, 자식 노드를 추가하고,
-  오프셋 상단을 설정하고, 3D 모델을 생성하고, OBJ로 내보내며, 임시 라이선스로 평가합니다.
+date: 2026-12-23
+description: Aspose 임시 라이선스를 사용하여 Java에서 3D 오프셋 실린더를 생성하고, 자식 노드를 추가하며, 모델을 OBJ 형식으로
+  내보내는 방법을 배웁니다.
+images:
+- /java/cylinders/creating-cylinders-with-offset-top/og-image.png
 keywords:
-- how to generate 3d
 - aspose temporary license
-- export obj file
-- set offset top
-- java 3d cylinder
-lastmod: 2026-08-12
-linktitle: 3D 생성 방법 – 오프셋 상단이 있는 실린더 만들기 (Java)
-og_description: Aspose.3D for Java를 사용한 3D 생성 방법. 실린더 상단을 오프셋하는 방법, 자식 노드 추가, 그리고
-  임시 라이선스로 OBJ 내보내기를 배웁니다.
-og_image_alt: Guide showing Java code to create a cylinder with offset top and export
-  OBJ using Aspose.3D
-og_title: 3D 생성 방법 – 오프셋 상단이 있는 실린더 만들기 (Java)
+- aspose 3d java
+- offset cylinder java
+- export obj java
+- 3d scene generation
+lastmod: 2026-12-23
+linktitle: Aspose 임시 라이선스로 Java에서 오프셋 실린더 생성
+og_description: Aspose 임시 라이선스를 사용하면 Aspose.3D와 함께 Java에서 오프셋‑탑 실린더를 생성하고, 자식 노드를
+  연결하며, 평가를 위해 씬을 OBJ 형식으로 내보낼 수 있는 방법을 알아보세요.
+og_image_alt: 'Developer guide: Java code to create a cylinder with offset top and
+  export OBJ using Aspose.3D'
+og_title: Aspose 임시 라이선스로 Java에서 오프셋 실린더 생성
 schemas:
 - author: Aspose
-  dateModified: '2026-08-12'
-  description: How to generate 3d using Aspose.3D – create a cylinder with offset
-    top in Java, add child node, set offset top, generate 3D model, export OBJ, and
-    evaluate with a temporary license.
-  headline: How to generate 3d – create cylinder with offset top (Java)
+  dateModified: '2026-12-23'
+  description: Learn how to use an Aspose temporary license to generate 3D offset
+    cylinders in Java, add child nodes, and export the model as OBJ.
+  headline: Create offset cylinders in Java with an Aspose temporary license
   type: TechArticle
-- description: How to generate 3d using Aspose.3D – create a cylinder with offset
-    top in Java, add child node, set offset top, generate 3D model, export OBJ, and
-    evaluate with a temporary license.
-  name: How to generate 3d – create cylinder with offset top (Java)
+- description: Learn how to use an Aspose temporary license to generate 3D offset
+    cylinders in Java, add child nodes, and export the model as OBJ.
+  name: Create offset cylinders in Java with an Aspose temporary license
   steps:
   - name: Create a Java 3D scene
     text: '`Scene` is the top‑level container that holds all nodes, meshes, lights,
@@ -61,7 +61,7 @@ tags:
 - generate 3d
 - aspose.3d
 - java cylinder offset
-title: 3D 생성 방법 – 오프셋 상단이 있는 실린더 만들기 (Java)
+title: Aspose 임시 라이선스로 Java에서 오프셋 실린더 생성
 url: /ko/java/cylinders/creating-cylinders-with-offset-top/
 weight: 11
 ---
@@ -70,42 +70,40 @@ weight: 11
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# 3D 모델 생성 방법 – 오프셋 상단이 있는 원통 만들기 (Java)
+# Java에서 Aspose 임시 라이선스로 오프셋 실린더 만들기
 
 ## 소개
 
-Java 기반 3D 씬에서 사용자 정의 오프셋 상단이 있는 **원통** 객체를 만들고 싶다면 Aspose.3D가 과정을 간단하게 해줍니다. 이 튜토리얼에서는 씬 설정부터 최종 모델을 OBJ 파일로 내보내는 단계까지 모두 안내하므로, 오프셋 상단 원통을 애플리케이션에 자신 있게 통합할 수 있습니다. 가이드가 끝날 때쯤이면 **aspose temporary license**를 사용하면 전체 구매 없이도 이러한 기능을 평가할 수 있다는 점을 이해하게 될 것입니다.
+Java 기반 3D 씬에서 맞춤형 오프셋 상단을 가진 **cylinder** 객체를 만들고 싶다면, Aspose.3D가 과정을 간단하게 해줍니다. 이 튜토리얼에서는 씬 설정부터 최종 모델을 OBJ 파일로 내보내는 단계까지 모두 안내하므로, 오프셋 상단 실린더를 애플리케이션에 자신 있게 통합할 수 있습니다. 가이드가 끝날 때쯤이면 **aspose temporary license**를 사용하면 전체 구매 없이도 이러한 기능을 평가할 수 있다는 것을 이해하게 될 것입니다.
 
 ## 빠른 답변
 - **사용된 라이브러리는?** Aspose.3D for Java  
-- **원통의 상단을 오프셋할 수 있나요?** 예, `setOffsetTop`을 사용합니다  
-- **Java에서 자식 노드를 추가하려면?** 루트 노드에서 `createChildNode`를 호출합니다  
+- **실린더의 상단을 오프셋할 수 있나요?** 예, `setOffsetTop` 사용  
+- **Java에서 자식 노드를 추가하려면?** 루트 노드에서 `createChildNode` 호출  
 - **어떤 형식으로 내보낼 수 있나요?** Wavefront OBJ (`export obj file`)  
-- **테스트에 라이선스가 필요합니까?** 평가용 **aspose temporary license**를 사용할 수 있습니다  
+- **테스트에 라이선스가 필요합니까?** 평가용 **aspose temporary license** 사용 가능  
 
 ## Aspose 임시 라이선스란?
 
-**aspose temporary license**는 개발 및 테스트 중에 Aspose.3D for Java의 전체 기능을 사용할 수 있게 해주는 단기 무료 평가 키입니다. 평가 워터마크를 제거하고 OBJ, STL, FBX와 같은 3D 모델 파일을 유료 라이선스와 동일하게 생성할 수 있습니다.
+Aspose 임시 라이선스는 제한된 기간(보통 30일) 동안 Aspose.3D for Java의 전체 기능을 사용할 수 있게 해주는 무료 평가 키이며, 모든 평가 워터마크를 제거합니다. JVM 호환 환경이라면 어디서든 사용할 수 있어, 전체 라이선스를 구매하지 않고도 개발 및 테스트 중에 프로덕션 수준의 3D 파일을 생성할 수 있습니다.
 
-## Java용 Aspose.3D를 사용하는 이유
+## 왜 Aspose.3D for Java를 사용해야 하나요?
 
-Aspose.3D는 3D 생성 및 내보내기를 단순화하는 고수준 크로스 플랫폼 API를 제공합니다. 30개 이상의 형식에 대한 내장 익스포터를 포함하고, 씬 그래프 계층 구조를 지원하며, 저수준 메쉬 처리를 신경 쓰지 않고도 기하학에 집중할 수 있게 해줍니다.
+Aspose.3D for Java는 저수준 메시 데이터를 직접 조작할 필요가 없는 고수준 API를 제공하며, **30+**개의 내보내기 형식을 지원하고 모든 JVM에서 실행되어 크로스 플랫폼 3D 생성이 빠르고 안정적입니다. 또한 라이브러리는 내장된 씬 그래프 계층 구조를 제공하므로, 복잡한 구현보다 기하학에 집중할 수 있습니다.
 
-- **고수준 API:** 저수준 메쉬 데이터를 관리할 필요가 없습니다.  
-- **크로스 플랫폼:** 모든 JVM 호환 환경에서 작동합니다.  
-- **내장 익스포터:** OBJ, STL, FBX 등으로 직접 저장할 수 있으며—Aspose.3D는 **30개 이상**의 내보내기 형식을 지원합니다.  
-- **확장 가능:** 자식 노드를 쉽게 추가하고, 변환을 적용하며, 다른 Java 라이브러리와 통합할 수 있습니다.  
+## 전제 조건
 
-## 사전 요구 사항
+시작하기 전에 다음이 준비되어 있는지 확인하십시오:
 
 - **Java Development Kit (JDK)** – 호환되는 버전이 설치되어 있어야 합니다.  
-- **Aspose.3D for Java 라이브러리** – 공식 사이트에서 최신 JAR을 다운로드합니다 **[Aspose.3D for Java 다운로드 페이지](https://releases.aspose.com/3d/java/)**.  
-- 원하는 IDE (Eclipse, IntelliJ IDEA, NetBeans 등).  
+- **Aspose.3D for Java library** – 공식 사이트에서 최신 JAR을 다운로드하십시오 **[Aspose.3D for Java download page](https://releases.aspose.com/3d/java/)**.  
+- 원하는 IDE(Eclipse, IntelliJ IDEA, NetBeans 등).
 
 ## 패키지 가져오기
 
-다음 import 문은 원통을 생성하고 내보내는 데 필요한 핵심 Aspose.3D 클래스를 가져옵니다.
+다음 import 문은 실린더를 생성하고 내보내는 데 필요한 핵심 Aspose.3D 클래스를 가져옵니다.
 
+`Scene`, `Cylinder`, `Node`, `FileFormat`와 같은 필수 Aspose.3D 클래스를 가져와 3‑D 객체를 작업합니다.  
 ```java
 import com.aspose.threed.Cylinder;
 import com.aspose.threed.FileFormat;
@@ -118,10 +116,11 @@ import java.io.IOException;
 
 ## 단계별 가이드
 
-### 단계 1: Java 3D 씬 만들기
+### Step 1: Java 3D 씬 만들기
 
-`Scene`은 3D 환경에서 모든 노드, 메쉬, 조명 및 카메라를 포함하는 최상위 컨테이너입니다.
+`Scene`은 3‑D 환경에서 모든 노드, 메시, 조명 및 카메라를 포함하는 최상위 컨테이너입니다.
 
+`Scene`은 3‑D 환경에서 모든 노드, 메시, 조명 및 카메라를 포함하는 루트 컨테이너를 나타냅니다.  
 ```java
 // ExStart:1
 // Create a scene
@@ -129,10 +128,11 @@ Scene scene = new Scene();
 // ExEnd:1
 ```
 
-### 단계 2: 오프셋 상단이 있는 원통 초기화
+### Step 2: 오프셋 상단이 있는 실린더 초기화
 
-`Cylinder`는 원통형 메쉬를 나타내며 반지름, 높이, 오프셋과 같은 속성을 제공합니다.
+`Cylinder`는 원통형 메쉬를 나타내며 반경, 높이 및 오프셋과 같은 속성을 제공합니다.
 
+`Cylinder`는 반경, 높이 및 선택적 상단 오프셋 속성을 가진 원통형 메쉬를 정의합니다.  
 ```java
 // ExStart:2
 // Initialize cylinder
@@ -142,10 +142,11 @@ cylinder1.setOffsetTop(new Vector3(5, 3, 0));
 // ExEnd:2
 ```
 
-### 단계 3: 자식 노드 추가 Java – 첫 번째 원통 연결
+### Step 3: Java에서 자식 노드 추가 – 첫 번째 실린더 연결
 
 `Node`는 기하학 및 변환을 보유할 수 있는 씬 그래프의 요소입니다.
 
+`Node`는 기하학을 포함하고 변환(예: 이동, 회전, 스케일)을 적용할 수 있는 씬 그래프의 요소입니다.  
 ```java
 // ExStart:3
 // Create ChildNode
@@ -153,8 +154,11 @@ scene.getRootNode().createChildNode(cylinder1).getTransform().setTranslation(10,
 // ExEnd:3
 ```
 
-### 단계 4: 두 번째 원통 초기화 (오프셋 없음)
+### Step 4: 두 번째 실린더 초기화 (오프셋 없음)
 
+`Cylinder`는 오프셋 없이도 인스턴스화하여 표준 직사각형 형태의 실린더를 만들 수 있습니다.
+
+`Cylinder`는 오프셋 없이도 인스턴스화하여 표준 직사각형 형태의 실린더를 만들 수 있습니다.  
 ```java
 // ExStart:4
 // Initialize second cylinder without customized OffsetTop
@@ -162,8 +166,11 @@ Cylinder cylinder2 = new Cylinder(2, 2, 10, 20, 1, false);
 // ExEnd:4
 ```
 
-### 단계 5: 자식 노드 추가 Java – 두 번째 원통 연결
+### Step 5: Java에서 자식 노드 추가 – 두 번째 실린더 연결
 
+`Node`는 다시 기하학을 그룹화하여 계층적 씬 구성을 가능하게 합니다.
+
+`Node`는 다시 기하학을 그룹화하여 계층적 씬 구성을 가능하게 합니다.  
 ```java
 // ExStart:5
 // Create ChildNode
@@ -171,10 +178,11 @@ scene.getRootNode().createChildNode(cylinder2);
 // ExEnd:5
 ```
 
-### 단계 6: Java OBJ 내보내기 – 씬을 OBJ로 저장
+### Step 6: Java에서 OBJ 내보내기 – 씬을 OBJ로 저장
 
 `FileFormat`은 OBJ, STL, FBX와 같은 지원되는 내보내기 형식을 열거합니다.
 
+`FileFormat`은 씬을 저장하기 위해 OBJ, STL, FBX와 같은 지원되는 내보내기 형식을 열거합니다.  
 ```java
 // ExStart:6
 // Save
@@ -184,13 +192,13 @@ scene.save("Your Document Directory" + "CustomizedOffsetTopCylinder.obj", FileFo
 
 ## Java에서 3D 모델을 생성하고 OBJ로 내보내는 방법
 
-3D 모델을 생성하려면 씬을 로드하고 필요한 변환을 적용한 뒤 `scene.save("path/CustomizedOffsetTopCylinder.obj", FileFormat.WAVEFRONTOBJ)`를 호출합니다. **aspose temporary license**는 평가 워터마크를 제거하여 전체 라이선스를 구매하지 않고도 프로덕션 수준의 OBJ 파일을 생성할 수 있게 합니다.
+씬을 구성한 후 `scene.save("path/CustomizedOffsetTopCylinder.obj", FileFormat.WAVEFRONTOBJ)`를 호출합니다. 이 명령은 모든 기하학, 재질 정의 및 변환 데이터를 포함한 완전한 Wavefront OBJ 파일을 작성합니다. 유효한 Aspose 임시 라이선스가 적용되어 있기 때문에, 내보낸 파일에는 평가 워터마크가 없으며 다운스트림 애플리케이션이나 추가 처리에 바로 사용할 수 있습니다.
 
 ## 실제 사용 사례
 
-- **건축 시각화:** 오프셋 상단 원통은 천장을 향해 가늘어지는 기둥을 모델링합니다.  
-- **기계 부품:** 상단 표면이 의도적으로 이동된 피스톤이나 기어 하우징을 만듭니다.  
-- **게임 자산:** 다양한 기둥 형태를 실시간으로 생성하여 수작업 메쉬 제작 필요성을 줄입니다.  
+- **건축 시각화:** 오프셋 상단 실린더는 천장을 향해 점점 가늘어지는 기둥을 모델링합니다.  
+- **기계 부품:** 상단 표면이 의도적으로 이동된 피스톤이나 기어 하우징을 생성합니다.  
+- **게임 자산:** 다양한 기둥 형태를 즉시 생성하여 수작업 메시 제작 필요성을 줄입니다.
 
 ## 일반적인 문제와 해결책
 
@@ -206,34 +214,34 @@ scene.save("Your Document Directory" + "CustomizedOffsetTopCylinder.obj", FileFo
 A: 예, Eclipse, IntelliJ IDEA, NetBeans 및 기타 IDE와 원활하게 작동합니다.
 
 **Q: 생성된 3D 객체에 텍스처를 적용할 수 있나요?**  
-A: 물론입니다! `Material` 클래스를 사용하여 텍스처와 표면 속성을 지정하십시오.
+A: 물론입니다! `Material` 클래스를 사용하여 텍스처와 표면 속성을 할당하십시오.
 
 **Q: Aspose.3D에 대한 라이선스 옵션이 있나요?**  
-A: 다양한 라이선스 모델이 제공되며, **[Aspose 구매 페이지](https://purchase.aspose.com/buy)**에서 확인할 수 있습니다.
+A: 다양한 라이선스 모델이 제공되며, **[Aspose purchase page](https://purchase.aspose.com/buy)**에서 확인할 수 있습니다.
 
 **Q: 도움을 받거나 경험을 공유하려면 어떻게 해야 하나요?**  
-A: 지원 및 토론을 위해 **[Aspose.3D 커뮤니티 포럼](https://forum.aspose.com/c/3d/18)**에 참여하십시오.
+A: 지원 및 토론을 위해 **[Aspose.3D community forum](https://forum.aspose.com/c/3d/18)**에 참여하십시오.
 
 **Q: 테스트용 임시 라이선스를 받을 수 있나요?**  
-A: 예, 평가를 위해 **aspose temporary license**를 **[임시 라이선스 요청 페이지](https://purchase.aspose.com/temporary-license/)**에서 받을 수 있습니다.
+A: 예, 평가용 **aspose temporary license**를 **[temporary license request page](https://purchase.aspose.com/temporary-license/)**에서 얻을 수 있습니다.
 
 ---
 
-**마지막 업데이트:** 2026-08-12  
+**마지막 업데이트:** 2026-12-23  
 **테스트 환경:** Aspose.3D for Java 24.12 (latest)  
 **작성자:** Aspose
 
 ---
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 
-- [Aspose.3D for Java로 원통 모델 만들기](/3d/java/cylinders/)
-- [Aspose.3D for Java를 사용하여 원통 팬 모양 만들기](/3d/java/cylinders/creating-fan-cylinders/)
+- [Aspose.3D for Java로 실린더 모델 만들기](/3d/java/cylinders/)
+- [Aspose.3D for Java를 사용해 실린더 팬 형태 만들기](/3d/java/cylinders/creating-fan-cylinders/)
 - [Aspose.3D와 함께 Java에서 자식 노드 생성 및 FBX 내보내기](/3d/java/geometry/build-node-hierarchies/)
 
-
 {{< /blocks/products/pf/tutorial-page-section >}}
+
 {{< /blocks/products/pf/main-container >}}
 {{< /blocks/products/pf/main-wrap-class >}}
+
+{{< blocks/products/products-backtop-button >}}

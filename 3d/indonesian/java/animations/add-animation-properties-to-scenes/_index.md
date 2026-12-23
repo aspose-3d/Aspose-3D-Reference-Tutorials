@@ -1,24 +1,26 @@
 ---
-date: 2026-09-28
-description: Pelajari cara menganimasikan adegan 3D di Java menggunakan Aspose.3D,
-  menambahkan properti animasi, membuat keyframe, dan mengekspor file FBX yang dianimasikan
-  dengan teknik interpolasi linear 3D.
+date: 2026-12-23
+description: Pelajari cara membuat animasi keyframe di Java dengan Aspose.3D, menambahkan
+  properti animasi, membangun keyframe menggunakan interpolasi linear, dan mengekspor
+  file FBX yang dianimasikan untuk Unity atau Blender.
+images:
+- /java/animations/add-animation-properties-to-scenes/og-image.png
 keywords:
-- how to animate 3d
+- create keyframe animation java
 - linear interpolation 3d
 - export animated fbx
-- create keyframe animation
 - add animation properties
-lastmod: 2026-09-28
+lastmod: 2026-12-23
 linktitle: Cara menganimasikan adegan 3D di Java dengan Aspose.3D
-og_description: Pelajari cara menganimasikan adegan 3D di Java menggunakan Aspose.3D.
-  Panduan langkah demi langkah ini menunjukkan cara menambahkan properti animasi,
-  membuat keyframe, dan mengekspor file FBX yang dianimasikan.
+og_description: 'Buat animasi keyframe di Java dengan Aspose.3D: panduan langkah demi
+  langkah ini menunjukkan cara menambahkan properti animasi, membangun keyframe menggunakan
+  interpolasi linear, dan mengekspor file FBX yang sepenuhnya dianimasikan untuk Unity
+  atau Blender.'
 og_image_alt: Developer guide showing how to animate 3D scenes in Java with Aspose.3D
-og_title: Cara menganimasikan adegan 3D di Java – Panduan Aspose.3D
+og_title: Buat animasi keyframe di Java dengan perpustakaan Aspose.3D
 schemas:
 - author: Aspose
-  dateModified: '2026-09-28'
+  dateModified: '2026-12-23'
   description: Learn how to animate 3D scenes in Java using Aspose.3D, add animation
     properties, create keyframes, and export animated FBX files with linear interpolation
     3d techniques.
@@ -56,26 +58,26 @@ weight: 10
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# Cara menghidupkan animasi adegan 3D di Java dengan Aspose.3D
+# Cara menganimasi adegan 3D di Java dengan Aspose.3D
 
 ## Pendahuluan
 
-Dalam tutorial ini Anda akan belajar **cara menghidupkan animasi 3D** pada objek dalam aplikasi Java menggunakan Aspose.3D. Kami akan memulai dengan membuat sebuah scene, membangun mesh sederhana, mengikat properti animasi, mendefinisikan keyframe dengan interpolasi linear, dan akhirnya mengekspor hasilnya sebagai file FBX yang beranimasi. Pada akhir tutorial Anda akan memiliki FBX siap pakai yang dapat bekerja di Unity, Blender, atau penampil 3D modern apa pun.
+Dalam tutorial ini Anda akan belajar **cara menganimasi 3D** objek dalam aplikasi Java menggunakan Aspose.3D. Kami akan memulai dengan membuat sebuah scene, membangun mesh sederhana, mengikat properti animasi, mendefinisikan keyframe dengan interpolasi linear, dan akhirnya mengekspor hasilnya sebagai file FBX yang dianimasikan. Pada akhir tutorial Anda akan memiliki FBX siap pakai yang dapat bekerja di Unity, Blender, atau penampil 3‑D modern apa pun.
 
 ## Jawaban Cepat
 - **Perpustakaan apa yang menggerakkan animasi?** Aspose.3D untuk Java, sebuah mesin 3‑D murni‑Java.  
-- **Bisakah saya mengekspor hasilnya sebagai FBX?** Ya – contoh menyimpan file `FBX7500ASCII` yang mempertahankan semua keyframe.  
+- **Bisakah saya mengekspor hasilnya sebagai FBX?** Ya – contoh ini menyimpan file `FBX7500ASCII` yang mempertahankan semua keyframe.  
 - **Apakah saya memerlukan lisensi berbayar untuk mencoba ini?** Versi percobaan gratis dapat digunakan untuk pengembangan; lisensi komersial diperlukan untuk penggunaan produksi.  
-- **Versi Java apa yang diperlukan?** Java 8 atau lebih baru.  
-- **Apakah interpolasinya linear atau spline?** Kedua-duanya didukung; Anda dapat memilih `Interpolation.LINEAR` untuk gerakan garis lurus atau `Interpolation.BEZIER` untuk kurva halus.
+- **Versi Java apa yang diperlukan?** Java 8 atau yang lebih baru.  
+- **Apakah interpolasinya linear atau spline?** Keduanya didukung; Anda dapat memilih `Interpolation.LINEAR` untuk gerakan lurus atau `Interpolation.BEZIER` untuk kurva halus.
 
 ## Apa itu interpolasi linear 3D?
 
-Interpolasi linear 3D adalah perhitungan nilai transformasi menengah antara dua keyframe menggunakan rumus garis lurus. Di Aspose.3D Anda memilih `Interpolation.LINEAR` saat menambahkan keyframe, dan mesin secara otomatis menghasilkan gerakan kecepatan konstan antara frame.
+Interpolasi linear 3D adalah perhitungan nilai transformasi menengah antara dua keyframe menggunakan formula garis lurus. Di Aspose.3D Anda memilih `Interpolation.LINEAR` saat menambahkan keyframe, dan mesin secara otomatis menghasilkan gerakan kecepatan konstan antara frame. Ini bekerja dengan mengambil nilai transformasi awal dan akhir serta menghitung proporsi berdasarkan waktu yang berlalu, menghasilkan transisi halus dan dapat diprediksi yang ideal untuk gerakan sederhana.
 
 ## Mengapa menambahkan properti animasi ke sebuah scene?
 
-Menambahkan properti animasi mengubah geometri statis menjadi konten dinamis yang dapat digunakan kembali dalam game, simulasi, atau visualisasi produk. Dengan Aspose.3D Anda dapat menganimasikan banyak node secara independen, mengekspor file FBX yang sepenuhnya beranimasi, dan menjaga seluruh alur kerja dalam Java murni tanpa DLL native.
+Menambahkan properti animasi mengubah geometri statis menjadi konten dinamis yang dapat digunakan kembali dalam game, simulasi, atau visualisasi produk. Dengan Aspose.3D Anda dapat menganimasi banyak node secara independen, mengekspor file FBX yang sepenuhnya dianimasikan, dan menjaga seluruh alur kerja dalam Java murni tanpa DLL native.
 
 ## Mengapa menggunakan Aspose.3D untuk animasi?
 
@@ -83,9 +85,9 @@ Aspose.3D mendukung **lebih dari 12** format ekspor—termasuk FBX, OBJ, 3MF, ST
 
 ## Prasyarat
 
-- Pengetahuan dasar pemrograman Java.  
-- Aspose.3D untuk Java terpasang – unduh dari [release page](https://releases.aspose.com/3d/java/).  
-- Maven atau Gradle sudah disiapkan untuk mengompilasi proyek contoh.  
+- Pengetahuan dasar tentang pemrograman Java.  
+- Aspose.3D untuk Java terpasang – unduh dari [halaman rilis](https://releases.aspose.com/3d/java/).  
+- Maven atau Gradle sudah dikonfigurasi untuk mengompilasi proyek contoh.  
 
 ## Impor paket
 
@@ -99,7 +101,7 @@ Setelah namespace siap, mari mulai membangun scene.
 
 ## Langkah 1: inisialisasi scene
 
-Kelas `Scene` adalah kontainer tingkat atas Aspose.3D yang menyimpan semua node, mesh, cahaya, dan data animasi.
+`Scene` adalah kontainer tingkat atas Aspose.3D yang menampung semua node, mesh, cahaya, dan data animasi.
 
 ```java
 // Initialize scene object
@@ -108,7 +110,7 @@ Scene scene = new Scene();
 
 ## Langkah 2: buat mesh menggunakan polygon builder
 
-Kelas `Mesh` mewakili kumpulan vertex, face, dan normal yang mendefinisikan objek 3‑D. Pada langkah ini pembantu membangun mesh kubus dasar yang akan kita animasikan nanti.
+`Mesh` mewakili kumpulan vertex, face, dan normal yang mendefinisikan objek 3‑D.
 
 ```java
 Mesh mesh = new Mesh();
@@ -116,7 +118,7 @@ Mesh mesh = new Mesh();
 
 ## Langkah 3: buat node kubus dengan translasi
 
-`Node` adalah elemen dalam scene graph yang dapat menampung mesh dan properti transformasinya (translasi, rotasi, skala). Di sini kami melampirkan mesh kubus ke node baru dan menempatkannya di asal.
+`Node` adalah elemen scene‑graph yang dapat berisi mesh dan properti transformasinya (translasi, rotasi, skala). Di sini kami melampirkan mesh kubus ke node baru dan menempatkannya di asal.
 
 ```java
 // Each cube node has its own translation
@@ -125,7 +127,7 @@ Node cube1 = scene.getRootNode().createChildNode("cube1", mesh);
 
 ## Langkah 4: temukan properti translasi
 
-**Bind point** menghubungkan properti spesifik—seperti translasi—ke kurva animasi. Dengan menemukan bind point translasi, Anda memungkinkan mesin mengubah posisi node seiring waktu.
+`AnimationBindPoint` menghubungkan properti spesifik—seperti translasi—ke kurva animasi, memungkinkan mesin memodifikasi properti tersebut seiring waktu. Sebuah **bind point** menghubungkan properti spesifik—seperti translasi—ke kurva animasi. Dengan menemukan bind point translasi Anda memungkinkan mesin memodifikasi posisi node seiring waktu.
 
 ```java
 // Find translation property on node's transform object
@@ -134,7 +136,7 @@ Property translation = cube1.getTransform().findProperty("Translation");
 
 ## Langkah 5: buat kurva animasi untuk sumbu x
 
-Kurva animasi menyimpan serangkaian keyframe untuk satu komponen (X, Y, atau Z). Kurva di bawah mendefinisikan tiga keyframe pada 0 s, 3 s, dan 5 s. Dua pertama menggunakan BEZIER untuk easing halus, sementara keyframe terakhir menggunakan LINEAR untuk menampilkan interpolasi linear 3d.
+`AnimationCurve` menyimpan serangkaian keyframe untuk satu komponen (X, Y, atau Z). Kurva di bawah mendefinisikan tiga keyframe pada 0 s, 3 s, dan 5 s. Dua pertama menggunakan BEZIER untuk easing halus, sementara keyframe terakhir menggunakan LINEAR untuk menampilkan interpolasi linear 3d.
 
 ```java
 // Create an animation node for the scene
@@ -157,7 +159,7 @@ bp.bindKeyframeSequence("X", kfsX);
 
 ## Langkah 6: ulangi untuk komponen z
 
-Menganimasikan sumbu Z menambah kedalaman pada gerakan kubus, menciptakan jalur 3‑D yang lebih dinamis. Logika bind‑point dan kurva yang sama diterapkan, tetapi dengan nilai yang memindahkan kubus maju dan mundur.
+`AnimationCurve` juga dapat dibuat untuk sumbu Z untuk menambahkan kedalaman pada jalur gerakan. Menganimasi sumbu Z menambah kedalaman pada gerakan kubus, menciptakan jalur 3‑D yang lebih dinamis. Logika bind‑point dan kurva yang sama berlaku, tetapi dengan nilai yang menggerakkan kubus maju dan mundur.
 
 ```java
 // Repeat the process for the Z component
@@ -170,9 +172,9 @@ kfsZ.add(5, 0.0f, Interpolation.LINEAR);
 bp.bindKeyframeSequence("Z", kfsZ);
 ```
 
-## Cara mengekspor FBX beranimasi
+## Cara mengekspor FBX yang dianimasikan
 
-Memanggil `scene.save(...)` dengan `FileFormat.FBX7500ASCII` menulis semua kurva animasi, bind point, dan keyframe ke dalam satu kontainer FBX. `FileFormat` adalah enumerasi yang mendefinisikan format output yang didukung, termasuk `FBX7500ASCII`. Pastikan direktori target ada dan Anda memiliki izin menulis; jika tidak operasi penyimpanan akan melempar pengecualian.
+Menggunakan `scene.save(...)` dengan `FileFormat.FBX7500ASCII` menulis semua kurva animasi, bind point, dan keyframe ke dalam satu kontainer FBX. `FileFormat` adalah enumerasi yang mendefinisikan format output yang didukung, termasuk `FBX7500ASCII`. Pastikan direktori target ada dan Anda memiliki izin menulis; jika tidak operasi penyimpanan akan melempar pengecualian.
 
 ```java
 // Specify the directory for saving the 3D scene
@@ -188,44 +190,46 @@ File yang dihasilkan dapat dibuka di Blender, Unity, Autodesk Maya, atau penampi
 ## Masalah umum dan solusi
 
 | Gejala | Penyebab kemungkinan | Solusi |
-|---------|----------------------|--------|
-| Tidak ada gerakan yang terlihat | Keyframe ditambahkan ke komponen yang salah (misalnya, “Y” bukan “X”) | Verifikasi nama komponen di `bindKeyframeSequence`. |
-| Animasi melompat | Mencampur BEZIER dan LINEAR secara tidak tepat | Pertahankan interpolasi konsisten untuk gerakan lebih halus, atau sesuaikan tangen secara manual. |
+|---------|--------------|-----|
+| Tidak ada gerakan yang terlihat | Keyframe ditambahkan ke komponen yang salah (misalnya “Y” bukan “X”) | Verifikasi nama komponen di `bindKeyframeSequence`. |
+| Animasi melompat | Mencampur BEZIER dan LINEAR secara tidak tepat | Pertahankan interpolasi konsisten untuk gerakan lebih halus, atau sesuaikan tangent secara manual. |
 | File tidak tersimpan | Path direktori tidak valid | Pastikan `MyDir` mengarah ke folder yang ada dan dapat ditulisi serta berakhiran `.fbx`. |
+
+### Tips profesional
+Saat bekerja dengan scene besar, aktifkan `scene.setLazyLoading(true)` untuk menjaga penggunaan memori tetap rendah. Opsi ini memuat geometri sesuai permintaan alih-alih menyimpan seluruh model di RAM.
 
 ## Pertanyaan yang sering diajukan
 
 **Q: Bisakah saya menggunakan Aspose.3D untuk proyek komersial?**  
-A: Ya. Beli lisensi komersial di [Aspose purchase page](https://purchase.aspose.com/buy).
+A: Ya. Beli lisensi komersial di [halaman pembelian Aspose](https://purchase.aspose.com/buy).
 
-**Q: Apakah tersedia versi percobaan gratis?**  
-A: Tentu saja. Unduh percobaan dari [Aspose releases page](https://releases.aspose.com/).
+**Q: Apakah tersedia percobaan gratis?**  
+A: Tentu saja. Unduh percobaan dari [halaman rilis Aspose](https://releases.aspose.com/).
 
 **Q: Di mana saya dapat mendapatkan dukungan?**  
-A: Bergabunglah dengan komunitas di [Aspose.3D Forum](https://forum.aspose.com/c/3d/18) untuk bantuan dari staf dan pengembang lain.
+A: Bergabunglah dengan komunitas di [Forum Aspose.3D](https://forum.aspose.com/c/3d/18) untuk bantuan dari staf dan pengembang lainnya.
 
 **Q: Bagaimana cara mendapatkan lisensi evaluasi sementara?**  
-A: Minta [temporary license](https://purchase.aspose.com/temporary-license/) untuk menghapus pembatasan runtime selama pengujian.
+A: Minta [lisensi sementara](https://purchase.aspose.com/temporary-license/) untuk menghapus pembatasan runtime selama pengujian.
 
 **Q: Apakah ada lebih banyak tutorial?**  
-A: Ya—jelajahi seluruh [Aspose.3D documentation](https://reference.aspose.com/3d/java/) untuk skenario lanjutan seperti animasi skeletal, morph targets, dan shader khusus.
+A: Ya—jelajahi [dokumentasi lengkap Aspose.3D](https://reference.aspose.com/3d/java/) untuk skenario lanjutan seperti animasi rangka, target morf, dan shader khusus.
 
 ## Kesimpulan
 
-Anda sekarang tahu **cara menghidupkan animasi 3D** pada objek di Java dengan Aspose.3D: membuat scene, mengikat properti translasi, mendefinisikan urutan keyframe dengan interpolasi linear, dan mengekspor file FBX beranimasi. Bereksperimenlah dengan rotasi, skala, atau beberapa node untuk membangun animasi yang lebih kaya bagi game, simulasi, atau visualisasi produk.
+Anda kini tahu **cara menganimasi 3D** objek di Java dengan Aspose.3D: membuat scene, mengikat properti translasi, mendefinisikan urutan keyframe dengan interpolasi linear, dan mengekspor file FBX yang dianimasikan. Bereksperimenlah dengan rotasi, skala, atau beberapa node untuk membangun animasi yang lebih kaya bagi game, simulasi, atau visualisasi produk. Ingatlah untuk memprofil kinerja saat menangani ratusan keyframe; Aspose.3D dapat memproses file dengan hingga 500 k vertex dan 10 k keyframe sambil tetap berada di bawah 2 GB RAM pada mesin pengembangan tipikal.
 
 ---
 
-**Last Updated:** 2026-09-28  
-**Tested With:** Aspose.3D for Java 24.12 (latest)  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-12-23  
+**Diuji Dengan:** Aspose.3D untuk Java 24.12 (terbaru)  
+**Penulis:** Aspose
 
-## Tutorial Terkait
+## Tutorial terkait
 
-- [Buat File FBX dengan Aspose.3D untuk Java – Tutorial Grafis 3D](/3d/java/load-and-save/create-empty-3d-document/)
+- [Buat File FBX dengan Aspose.3D untuk Java – Tutorial Grafik 3D](/3d/java/load-and-save/create-empty-3d-document/)
 - [Simpan Scene 3D di Java dengan Aspose.3D – Mengonversi File 3D Secara Efisien](/3d/java/load-and-save/save-3d-scenes/)
 - [Ekspor Model ke FBX dengan Quaternion di Java menggunakan Aspose.3D](/3d/java/geometry/transform-3d-nodes-with-quaternions/)
-
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

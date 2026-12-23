@@ -1,33 +1,32 @@
 ---
-date: 2026-08-12
-description: كيفية إنشاء 3d باستخدام Aspose.3D – إنشاء cylinder مع offset top في Java،
-  إضافة child node، تعيين offset top، إنشاء نموذج 3D، تصدير OBJ، وتقييم باستخدام temporary
-  license.
+date: 2026-12-23
+description: تعلم كيفية استخدام ترخيص مؤقت من Aspose لإنشاء أسطوانات 3D مُزاحة في
+  Java، إضافة عقد فرعية، وتصدير النموذج بصيغة OBJ.
+images:
+- /java/cylinders/creating-cylinders-with-offset-top/og-image.png
 keywords:
-- how to generate 3d
 - aspose temporary license
-- export obj file
-- set offset top
-- java 3d cylinder
-lastmod: 2026-08-12
-linktitle: كيفية إنشاء 3d – create cylinder with offset top (Java)
-og_description: كيفية إنشاء 3d باستخدام Aspose.3D for Java. تعلم إزاحة cylinder tops،
-  إضافة child nodes، وتصدير OBJ باستخدام temporary license.
-og_image_alt: Guide showing Java code to create a cylinder with offset top and export
-  OBJ using Aspose.3D
-og_title: كيفية إنشاء 3d – create cylinder with offset top (Java)
+- aspose 3d java
+- offset cylinder java
+- export obj java
+- 3d scene generation
+lastmod: 2026-12-23
+linktitle: إنشاء أسطوانات مُزاحة في Java باستخدام ترخيص مؤقت من Aspose
+og_description: اكتشف كيف يتيح لك ترخيص مؤقت من Aspose إنشاء أسطوانات مُزاحة‑قمة في
+  Java باستخدام Aspose.3D، ربط عقد فرعية، وتصدير المشهد إلى صيغة OBJ للتقييم.
+og_image_alt: 'Developer guide: Java code to create a cylinder with offset top and
+  export OBJ using Aspose.3D'
+og_title: إنشاء أسطوانات مُزاحة في Java باستخدام ترخيص مؤقت من Aspose
 schemas:
 - author: Aspose
-  dateModified: '2026-08-12'
-  description: How to generate 3d using Aspose.3D – create a cylinder with offset
-    top in Java, add child node, set offset top, generate 3D model, export OBJ, and
-    evaluate with a temporary license.
-  headline: How to generate 3d – create cylinder with offset top (Java)
+  dateModified: '2026-12-23'
+  description: Learn how to use an Aspose temporary license to generate 3D offset
+    cylinders in Java, add child nodes, and export the model as OBJ.
+  headline: Create offset cylinders in Java with an Aspose temporary license
   type: TechArticle
-- description: How to generate 3d using Aspose.3D – create a cylinder with offset
-    top in Java, add child node, set offset top, generate 3D model, export OBJ, and
-    evaluate with a temporary license.
-  name: How to generate 3d – create cylinder with offset top (Java)
+- description: Learn how to use an Aspose temporary license to generate 3D offset
+    cylinders in Java, add child nodes, and export the model as OBJ.
+  name: Create offset cylinders in Java with an Aspose temporary license
   steps:
   - name: Create a Java 3D scene
     text: '`Scene` is the top‑level container that holds all nodes, meshes, lights,
@@ -62,7 +61,7 @@ tags:
 - generate 3d
 - aspose.3d
 - java cylinder offset
-title: كيفية إنشاء 3d – create cylinder with offset top (Java)
+title: إنشاء أسطوانات مُزاحة في Java باستخدام ترخيص مؤقت من Aspose
 url: /ar/java/cylinders/creating-cylinders-with-offset-top/
 weight: 11
 ---
@@ -71,37 +70,34 @@ weight: 11
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# كيفية إنشاء 3d – إنشاء أسطوانة مع إزاحة القمة (Java)
+# إنشاء أسطوانات ذات إزاحة في Java باستخدام ترخيص Aspose مؤقت
 
 ## مقدمة
 
-إذا كنت تبحث عن **create cylinder** كائنات مع إزاحة قمة مخصصة في مشهد ثلاثي الأبعاد قائم على Java، فإن Aspose.3D يجعل العملية بسيطة. في هذا البرنامج التعليمي سنستعرض كل خطوة — من إعداد المشهد إلى تصدير النموذج النهائي كملف OBJ — حتى تتمكن من دمج أسطوانات بإزاحة القمة في تطبيقاتك بثقة. في نهاية الدليل ستفهم أيضًا كيف تسمح لك **aspose temporary license** بتقييم هذه الميزات دون الحاجة إلى شراء كامل.
+إذا كنت تبحث عن **إنشاء أسطوانة** مع إزاحة مخصصة للجزء العلوي في مشهد ثلاثي الأبعاد مبني على Java، فإن Aspose.3D يجعل العملية بسيطة. في هذا البرنامج التعليمي سنستعرض كل خطوة — من إعداد المشهد إلى تصدير النموذج النهائي كملف OBJ — حتى تتمكن من دمج أسطوانات ذات إزاحة علوية في تطبيقاتك بثقة. في نهاية الدليل ستفهم أيضًا كيف يسمح لك **ترخيص Aspose المؤقت** بتقييم هذه الميزات دون الحاجة إلى شراء كامل.
 
 ## إجابات سريعة
 - **ما المكتبة المستخدمة؟** Aspose.3D for Java  
-- **هل يمكنني إزاحة قمة الأسطوانة؟** نعم، عبر `setOffsetTop`  
+- **هل يمكنني إزاحة الجزء العلوي من الأسطوانة؟** نعم، عبر `setOffsetTop`  
 - **كيف يمكنني إضافة عقدة فرعية في Java؟** استدعِ `createChildNode` على العقدة الجذرية  
-- **إلى أي تنسيق يمكنني التصدير؟** Wavefront OBJ (`export obj file`)  
-- **هل أحتاج إلى ترخيص للاختبار؟** **aspose temporary license** متاح للتقييم  
+- **إلى أي صيغة يمكنني التصدير؟** Wavefront OBJ (`export obj file`)  
+- **هل أحتاج إلى ترخيص للاختبار؟** **ترخيص Aspose المؤقت** متاح للتقييم  
 
 ## ما هو ترخيص Aspose المؤقت؟
 
-**aspose temporary license** هو مفتاح تقييم قصير‑الأمد ومجاني يفتح مجموعة الميزات الكاملة لـ Aspose.3D for Java أثناء التطوير والاختبار. يزيل علامات مائية التقييم ويسمح لك بإنشاء ملفات نماذج ثلاثية الأبعاد، مثل OBJ أو STL أو FBX، تمامًا كما يفعل الترخيص المدفوع.
+ترخيص Aspose المؤقت هو مفتاح تقييم مجاني يفتح مجموعة الميزات الكاملة لـ Aspose.3D for Java لفترة محدودة، عادةً 30 يومًا، ويزيل جميع العلامات المائية للتقييم. يمكن استخدامه على أي بيئة متوافقة مع JVM، مما يتيح لك إنشاء ملفات ثلاثية الأبعاد جاهزة للإنتاج أثناء التطوير والاختبار دون الحاجة إلى شراء ترخيص كامل.
 
 ## لماذا تستخدم Aspose.3D for Java؟
 
-توفر Aspose.3D واجهة برمجة تطبيقات (API) عالية المستوى ومتعددة المنصات تُبسّط إنشاء وتصدير النماذج ثلاثية الأبعاد. تشمل مُصدِّرات مدمجة لأكثر من 30 تنسيقًا، وتدعم هياكل مشهد‑جراف، وتتيح لك التركيز على الهندسة بدلاً من التعامل مع الشبكات منخفضة المستوى.
-
-- **API عالي المستوى:** لا حاجة لإدارة بيانات الشبكة منخفضة المستوى.  
-- **متعدد المنصات:** يعمل على أي بيئة متوافقة مع JVM.  
-- **مُصدِّرات مدمجة:** حفظ مباشر إلى OBJ و STL و FBX وغيرها — تدعم Aspose.3D **30+** تنسيق تصدير.  
-- **قابل للتوسيع:** يمكنك بسهولة إضافة عقد فرعية، تطبيق التحويلات، والتكامل مع مكتبات Java الأخرى.  
+توفر Aspose.3D for Java واجهة برمجة تطبيقات عالية المستوى تُلغي الحاجة إلى التعامل مع بيانات الشبكة منخفضة المستوى، وتدعم **أكثر من 30** صيغة تصدير، وتعمل على أي JVM، مما يجعل توليد ثلاثي الأبعاد عبر الأنظمة السريعة والموثوقة. كما تقدم المكتبة هياكل مشهد مدمجة، بحيث يمكنك التركيز على الهندسة بدلاً من تفاصيل الأنابيب.
 
 ## المتطلبات المسبقة
 
+قبل أن نبدأ، تأكد من أن لديك:
+
 - **Java Development Kit (JDK)** – نسخة متوافقة مثبتة.  
-- **Aspose.3D for Java library** – حمّل أحدث ملف JAR من الموقع الرسمي **[Aspose.3D for Java download page](https://releases.aspose.com/3d/java/)**.  
-- بيئة تطوير متكاملة (IDE) من اختيارك (Eclipse، IntelliJ IDEA، NetBeans، إلخ).  
+- **Aspose.3D for Java library** – قم بتنزيل أحدث ملف JAR من الموقع الرسمي **[Aspose.3D for Java download page](https://releases.aspose.com/3d/java/)**.  
+- بيئة تطوير متكاملة (IDE) من اختيارك (Eclipse، IntelliJ IDEA، NetBeans، إلخ).
 
 ## استيراد الحزم
 
@@ -123,6 +119,8 @@ import java.io.IOException;
 
 `Scene` هو الحاوية العليا التي تحتفظ بجميع العقد، الشبكات، الأضواء، والكاميرات في بيئة ثلاثية الأبعاد.
 
+`Scene` يمثل الحاوية الجذرية التي تحتفظ بجميع العقد، الشبكات، الأضواء، والكاميرات في بيئة ثلاثية الأبعاد.
+
 ```java
 // ExStart:1
 // Create a scene
@@ -130,9 +128,11 @@ Scene scene = new Scene();
 // ExEnd:1
 ```
 
-### الخطوة 2: تهيئة أسطوانة مع إزاحة القمة
+### الخطوة 2: تهيئة أسطوانة بإزاحة علوية
 
-`Cylinder` يمثل شبكة أسطوانية ويوفر خصائص مثل نصف القطر، الارتفاع، والإزاحة.
+`Cylinder` يمثل شبكة أسطوانية ويوفر خصائص مثل القطر، الارتفاع، والإزاحة.
+
+`Cylinder` يحدد شبكة أسطوانية بخصائص للقطر، الارتفاع، وإزاحة علوية اختيارية.
 
 ```java
 // ExStart:2
@@ -145,7 +145,9 @@ cylinder1.setOffsetTop(new Vector3(5, 3, 0));
 
 ### الخطوة 3: إضافة عقدة فرعية في Java – إرفاق الأسطوانة الأولى
 
-`Node` هو عنصر في مخطط المشهد يمكنه احتواء الهندسة والتحويلات.
+`Node` هو عنصر في رسم المشهد يمكنه احتواء الهندسة والتحولات.
+
+`Node` هو عنصر في رسم المشهد يمكنه احتواء الهندسة وتطبيق التحولات مثل الإزاحة، الدوران، أو التحجيم.
 
 ```java
 // ExStart:3
@@ -156,6 +158,10 @@ scene.getRootNode().createChildNode(cylinder1).getTransform().setTranslation(10,
 
 ### الخطوة 4: تهيئة أسطوانة ثانية (بدون إزاحة)
 
+`Cylinder` يمكن أيضًا إنشاءه بدون إزاحة لإنشاء شكل قياسي مستقيم الجوانب.
+
+`Cylinder` يمكن أيضًا إنشاءه بدون إزاحة لإنشاء شكل قياسي مستقيم الجوانب.
+
 ```java
 // ExStart:4
 // Initialize second cylinder without customized OffsetTop
@@ -164,6 +170,8 @@ Cylinder cylinder2 = new Cylinder(2, 2, 10, 20, 1, false);
 ```
 
 ### الخطوة 5: إضافة عقدة فرعية في Java – إرفاق الأسطوانة الثانية
+
+`Node` مرة أخرى يسمح بتجميع الهندسة، مما يتيح بناء مشهد هرمي.
 
 ```java
 // ExStart:5
@@ -174,7 +182,9 @@ scene.getRootNode().createChildNode(cylinder2);
 
 ### الخطوة 6: تصدير OBJ في Java – حفظ المشهد كملف OBJ
 
-`FileFormat` يعدد صيغ التصدير المدعومة مثل OBJ و STL و FBX.
+`FileFormat` يعدد صيغ التصدير المدعومة مثل OBJ، STL، وFBX.
+
+`FileFormat` يعدد صيغ التصدير المدعومة مثل OBJ، STL، وFBX لحفظ المشاهد.
 
 ```java
 // ExStart:6
@@ -185,28 +195,28 @@ scene.save("Your Document Directory" + "CustomizedOffsetTopCylinder.obj", FileFo
 
 ## كيفية إنشاء نموذج ثلاثي الأبعاد وتصدير OBJ في Java
 
-لإنشاء نموذج ثلاثي الأبعاد، قم بتحميل المشهد، تطبيق أي تحويلات مطلوبة، ثم استدعِ `scene.save("path/CustomizedOffsetTopCylinder.obj", FileFormat.WAVEFRONTOBJ)`. **aspose temporary license** يزيل علامة مائية التقييم، مما يتيح لك إنتاج ملفات OBJ جاهزة للإنتاج دون الحاجة إلى شراء ترخيص كامل.
+بعد بناء المشهد، استدعِ `scene.save("path/CustomizedOffsetTopCylinder.obj", FileFormat.WAVEFRONTOBJ)`. هذا الأمر يكتب ملف Wavefront OBJ كامل يتضمن جميع الهندسات، تعريفات المواد، وبيانات التحويل. نظرًا لتطبيق ترخيص Aspose المؤقت الصالح، لا يحتوي الملف المصدر على أي علامات مائية للتقييم ويمكن استخدامه مباشرة في التطبيقات اللاحقة أو المعالجة الإضافية.
 
 ## حالات الاستخدام في العالم الحقيقي
 
-- **التصوير المعماري:** أسطوانات بإزاحة القمة تُنمذج الأعمدة التي تتناقص نحو السقف.  
-- **الأجزاء الميكانيكية:** إنشاء مكابس أو حاويات تروس حيث يتم إزاحة السطح العلوي عمدًا.  
-- **أصول الألعاب:** إنتاج أشكال أعمدة متنوعة بسرعة، مما يقلل الحاجة إلى شبكات مصممة يدويًا.
+- **التصوير المعماري:** أسطوانات ذات إزاحة علوية تمثل أعمدة تتناقص نحو السقف.  
+- **الأجزاء الميكانيكية:** إنشاء مكابس أو إقفال تروس حيث يتم إزاحة السطح العلوي عمدًا.  
+- **أصول الألعاب:** إنتاج أشكال أعمدة متنوعة بسرعة، مما يقلل الحاجة إلى شبكات مصنوعة يدويًا.
 
 ## المشكلات الشائعة والحلول
 
-| Issue | Reason | Fix |
+| المشكلة | السبب | الحل |
 |-------|--------|-----|
-| **ملف OBJ فارغ** | لم يتم حفظ المشهد بشكل صحيح أو المسار غير صحيح. | تحقق من وجود دليل الإخراج وأن لديك أذونات كتابة. |
-| **لم يتم تطبيق الإزاحة** | استخدام نسخة قديمة من Aspose.3D. | حدّث إلى أحدث مكتبة حيث يدعم `setOffsetTop`. |
-| **العقدة الفرعية غير مرئية** | لم يتم تطبيق التحويل. | تأكد من استدعاء `getTransform().setTranslation` بعد إنشاء العقدة الفرعية. |
+| **ملف OBJ فارغ** | لم يتم حفظ المشهد بشكل صحيح أو المسار غير صحيح. | تحقق من وجود دليل الإخراج وأن لديك صلاحيات الكتابة. |
+| **لم تُطبق الإزاحة** | استخدام نسخة قديمة من Aspose.3D. | حدّث إلى أحدث مكتبة حيث يدعم `setOffsetTop`. |
+| **العقدة الفرعية غير مرئية** | لم تُطبق التحولة. | تأكد من استدعاء `getTransform().setTranslation` بعد إنشاء العقدة الفرعية. |
 
 ## الأسئلة المتكررة
 
 **س: هل Aspose.3D متوافق مع بيئات تطوير Java المختلفة؟**  
-ج: نعم، يعمل بسلاسة مع Eclipse و IntelliJ IDEA و NetBeans وغيرها من بيئات التطوير.
+ج: نعم، يعمل بسلاسة مع Eclipse، IntelliJ IDEA، NetBeans، وغيرها من بيئات التطوير.
 
-**س: هل يمكنني تطبيق القوام على الكائنات ثلاثية الأبعاد التي تم إنشاؤها؟**  
+**س: هل يمكنني تطبيق القوام على الكائنات الثلاثية الأبعاد التي تم إنشاؤها؟**  
 ج: بالتأكيد! استخدم الفئة `Material` لتعيين القوام وخصائص السطح.
 
 **س: هل هناك خيارات ترخيص لـ Aspose.3D؟**  
@@ -216,22 +226,23 @@ scene.save("Your Document Directory" + "CustomizedOffsetTopCylinder.obj", FileFo
 ج: انضم إلى **[Aspose.3D community forum](https://forum.aspose.com/c/3d/18)** للحصول على الدعم والنقاش.
 
 **س: هل يتوفر ترخيص مؤقت للاختبار؟**  
-ج: نعم، يمكن الحصول على **aspose temporary license** للتقييم عبر **[temporary license request page](https://purchase.aspose.com/temporary-license/)**.
+ج: نعم، يمكن الحصول على **ترخيص Aspose المؤقت** للتقييم عبر **[temporary license request page](https://purchase.aspose.com/temporary-license/)**.
 
----
-
-**آخر تحديث:** 2026-08-12  
+**آخر تحديث:** 2026-12-23  
 **تم الاختبار مع:** Aspose.3D for Java 24.12 (latest)  
 **المؤلف:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
+---
 
 ## دروس ذات صلة
 
 - [كيفية إنشاء نماذج أسطوانية باستخدام Aspose.3D for Java](/3d/java/cylinders/)
-- [كيفية إنشاء شكل مروحة أسطوانة باستخدام Aspose.3D for Java](/3d/java/cylinders/creating-fan-cylinders/)
+- [كيفية إنشاء شكل مروحة أسطوانية باستخدام Aspose.3D for Java](/3d/java/cylinders/creating-fan-cylinders/)
 - [إنشاء عقد فرعية وتصدير FBX في Java باستخدام Aspose.3D](/3d/java/geometry/build-node-hierarchies/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
+
 {{< /blocks/products/pf/main-container >}}
 {{< /blocks/products/pf/main-wrap-class >}}
+
+{{< blocks/products/products-backtop-button >}}

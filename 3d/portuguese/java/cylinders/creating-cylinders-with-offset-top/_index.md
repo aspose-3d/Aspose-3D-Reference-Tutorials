@@ -1,33 +1,33 @@
 ---
-date: 2026-08-12
-description: Como gerar 3D usando Aspose.3D – criar um cilindro com offset top em
-  Java, adicionar child node, set offset top, gerar modelo 3D, exportar OBJ e avaliar
-  com uma temporary license.
+date: 2026-12-23
+description: Aprenda a usar uma licença temporária da Aspose para gerar cilindros
+  3D offset em Java, adicionar nós filhos e exportar o modelo como OBJ.
+images:
+- /java/cylinders/creating-cylinders-with-offset-top/og-image.png
 keywords:
-- how to generate 3d
 - aspose temporary license
-- export obj file
-- set offset top
-- java 3d cylinder
-lastmod: 2026-08-12
-linktitle: Como gerar 3D – criar cilindro com offset top (Java)
-og_description: Como gerar 3D com Aspose.3D para Java. Aprenda a offset cylinder tops,
-  add child nodes e exportar OBJ usando uma temporary license.
-og_image_alt: Guide showing Java code to create a cylinder with offset top and export
-  OBJ using Aspose.3D
-og_title: Como gerar 3D – criar cilindro com offset top (Java)
+- aspose 3d java
+- offset cylinder java
+- export obj java
+- 3d scene generation
+lastmod: 2026-12-23
+linktitle: Criar cilindros offset em Java com uma licença temporária da Aspose
+og_description: Descubra como uma licença temporária da Aspose permite criar cilindros
+  offset‑top em Java com Aspose.3D, anexar nós filhos e exportar a cena para o formato
+  OBJ para avaliação.
+og_image_alt: 'Developer guide: Java code to create a cylinder with offset top and
+  export OBJ using Aspose.3D'
+og_title: Criar cilindros offset em Java com uma licença temporária da Aspose
 schemas:
 - author: Aspose
-  dateModified: '2026-08-12'
-  description: How to generate 3d using Aspose.3D – create a cylinder with offset
-    top in Java, add child node, set offset top, generate 3D model, export OBJ, and
-    evaluate with a temporary license.
-  headline: How to generate 3d – create cylinder with offset top (Java)
+  dateModified: '2026-12-23'
+  description: Learn how to use an Aspose temporary license to generate 3D offset
+    cylinders in Java, add child nodes, and export the model as OBJ.
+  headline: Create offset cylinders in Java with an Aspose temporary license
   type: TechArticle
-- description: How to generate 3d using Aspose.3D – create a cylinder with offset
-    top in Java, add child node, set offset top, generate 3D model, export OBJ, and
-    evaluate with a temporary license.
-  name: How to generate 3d – create cylinder with offset top (Java)
+- description: Learn how to use an Aspose temporary license to generate 3D offset
+    cylinders in Java, add child nodes, and export the model as OBJ.
+  name: Create offset cylinders in Java with an Aspose temporary license
   steps:
   - name: Create a Java 3D scene
     text: '`Scene` is the top‑level container that holds all nodes, meshes, lights,
@@ -62,7 +62,7 @@ tags:
 - generate 3d
 - aspose.3d
 - java cylinder offset
-title: Como gerar 3D – criar cilindro com offset top (Java)
+title: Criar cilindros offset em Java com uma licença temporária da Aspose
 url: /pt/java/cylinders/creating-cylinders-with-offset-top/
 weight: 11
 ---
@@ -71,42 +71,38 @@ weight: 11
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# Como gerar 3d – criar cilindro com topo deslocado (Java)
+# Criar cilindros com deslocamento em Java com uma licença temporária Aspose
 
 ## Introdução
 
-Se você está procurando **criar cilindro** objetos com um topo deslocado personalizado em uma cena 3D baseada em Java, o Aspose.3D torna o processo simples. Neste tutorial vamos percorrer cada passo — desde a configuração da cena até a exportação do modelo final como um arquivo OBJ — para que você possa integrar cilindros com topo deslocado em suas aplicações com confiança. Ao final do guia você também entenderá como uma **licença temporária Aspose** permite avaliar esses recursos sem a necessidade de compra completa.
+Se você está procurando **criar cilindro** objetos com um topo deslocado personalizado em uma cena 3D baseada em Java, o Aspose.3D torna o processo simples. Neste tutorial, percorreremos cada passo — desde a configuração da cena até a exportação do modelo final como um arquivo OBJ — para que você possa integrar cilindros com topo deslocado em suas aplicações com confiança. Ao final do guia, você também entenderá como uma **aspose temporary license** permite avaliar esses recursos sem a necessidade de compra completa.
 
 ## Respostas rápidas
 - **Qual biblioteca é usada?** Aspose.3D for Java  
 - **Posso deslocar o topo de um cilindro?** Sim, via `setOffsetTop`  
 - **Como adiciono um nó filho em Java?** Chame `createChildNode` no nó raiz  
 - **Para qual formato posso exportar?** Wavefront OBJ (`export obj file`)  
-- **Preciso de uma licença para testes?** Uma **licença temporária Aspose** está disponível para avaliação  
+- **Preciso de uma licença para testes?** Uma **aspose temporary license** está disponível para avaliação  
 
-## O que é licença temporária Aspose?
+## O que é a licença temporária Aspose?
 
-Uma **licença temporária Aspose** é uma chave de avaliação de curto prazo e gratuita que desbloqueia o conjunto completo de recursos do Aspose.3D for Java durante o desenvolvimento e testes. Ela remove as marcas d'água de avaliação e permite gerar arquivos de modelo 3D, como OBJ, STL ou FBX, exatamente como faria uma licença paga.
+Uma licença temporária Aspose é uma chave de avaliação gratuita que desbloqueia o conjunto completo de recursos do Aspose.3D for Java por um período limitado, tipicamente 30 dias, e remove todas as marcas d'água de avaliação. Ela pode ser usada em qualquer ambiente compatível com JVM, permitindo gerar arquivos 3D prontos para produção durante o desenvolvimento e testes sem a necessidade de adquirir uma licença completa.
 
 ## Por que usar Aspose.3D para Java?
 
-O Aspose.3D fornece uma API de alto nível e multiplataforma que simplifica a criação e exportação 3D. Inclui exportadores integrados para mais de 30 formatos, suporta hierarquias de grafos de cena e permite que você se concentre na geometria em vez de lidar com malhas de baixo nível.
-
-- **API de alto nível:** Não é necessário gerenciar dados de malha de baixo nível.  
-- **Multiplataforma:** Funciona em qualquer ambiente compatível com JVM.  
-- **Exportadores integrados:** Salve diretamente em OBJ, STL, FBX e mais — o Aspose.3D suporta **30+** formatos de exportação.  
-- **Extensível:** Adicione facilmente nós filhos, aplique transformações e integre com outras bibliotecas Java.  
+O Aspose.3D for Java oferece uma API de alto nível que elimina a necessidade de manipular dados de malha de baixo nível, suporta **30+** formatos de exportação e roda em qualquer JVM, tornando a geração 3D multiplataforma rápida e confiável. A biblioteca também fornece hierarquias de grafo de cena incorporadas, permitindo que você se concentre na geometria em vez da infraestrutura.
 
 ## Pré-requisitos
 
 - **Java Development Kit (JDK)** – uma versão compatível instalada.  
-- **Biblioteca Aspose.3D for Java** – faça download do JAR mais recente no site oficial **[Aspose.3D for Java download page](https://releases.aspose.com/3d/java/)**.  
+- **Aspose.3D for Java library** – faça o download do JAR mais recente no site oficial **[Página de download do Aspose.3D para Java](https://releases.aspose.com/3d/java/)**.  
 - Uma IDE de sua escolha (Eclipse, IntelliJ IDEA, NetBeans, etc.).  
 
 ## Importar pacotes
 
 As importações a seguir trazem as classes essenciais do Aspose.3D necessárias para criar e exportar um cilindro.
 
+Importe as classes essenciais do Aspose.3D, como `Scene`, `Cylinder`, `Node` e `FileFormat`, para trabalhar com objetos 3‑D.  
 ```java
 import com.aspose.threed.Cylinder;
 import com.aspose.threed.FileFormat;
@@ -119,10 +115,11 @@ import java.io.IOException;
 
 ## Guia passo a passo
 
-### Passo 1: Criar uma cena 3D Java
+### Etapa 1: Criar uma cena 3D Java
 
-`Scene` é o contêiner de nível superior que contém todos os nós, malhas, luzes e câmeras em um ambiente 3D.
+`Scene` é o contêiner de nível superior que contém todos os nós, malhas, luzes e câmeras em um ambiente 3‑D.
 
+`Scene` representa o contêiner raiz que contém todos os nós, malhas, luzes e câmeras em um ambiente 3‑D.  
 ```java
 // ExStart:1
 // Create a scene
@@ -130,10 +127,11 @@ Scene scene = new Scene();
 // ExEnd:1
 ```
 
-### Passo 2: Inicializar cilindro com topo deslocado
+### Etapa 2: Inicializar cilindro com topo deslocado
 
 `Cylinder` representa uma malha cilíndrica e fornece propriedades como raio, altura e deslocamento.
 
+`Cylinder` define uma malha cilíndrica com propriedades para raio, altura e deslocamento opcional do topo.  
 ```java
 // ExStart:2
 // Initialize cylinder
@@ -143,10 +141,11 @@ cylinder1.setOffsetTop(new Vector3(5, 3, 0));
 // ExEnd:2
 ```
 
-### Passo 3: Adicionar nó filho Java – anexar o primeiro cilindro
+### Etapa 3: Adicionar nó filho Java – anexar o primeiro cilindro
 
 `Node` é um elemento no grafo da cena que pode conter geometria e transformações.
 
+`Node` é um elemento no grafo da cena que pode conter geometria e aplicar transformações como translação, rotação ou escala.  
 ```java
 // ExStart:3
 // Create ChildNode
@@ -154,8 +153,11 @@ scene.getRootNode().createChildNode(cylinder1).getTransform().setTranslation(10,
 // ExEnd:3
 ```
 
-### Passo 4: Inicializar um segundo cilindro (sem deslocamento)
+### Etapa 4: Inicializar um segundo cilindro (sem deslocamento)
 
+`Cylinder` também pode ser instanciado sem deslocamento para criar uma forma padrão de lados retos.
+
+`Cylinder` também pode ser instanciado sem deslocamento para criar uma forma padrão de lados retos.  
 ```java
 // ExStart:4
 // Initialize second cylinder without customized OffsetTop
@@ -163,8 +165,11 @@ Cylinder cylinder2 = new Cylinder(2, 2, 10, 20, 1, false);
 // ExEnd:4
 ```
 
-### Passo 5: Adicionar nó filho Java – anexar o segundo cilindro
+### Etapa 5: Adicionar nó filho Java – anexar o segundo cilindro
 
+`Node` novamente permite agrupar geometria, possibilitando a construção hierárquica da cena.
+
+`Node` novamente permite agrupar geometria, possibilitando a construção hierárquica da cena.  
 ```java
 // ExStart:5
 // Create ChildNode
@@ -172,10 +177,11 @@ scene.getRootNode().createChildNode(cylinder2);
 // ExEnd:5
 ```
 
-### Passo 6: Exportar OBJ em Java – salvar a cena como OBJ
+### Etapa 6: Exportar OBJ em Java – salvar a cena como OBJ
 
 `FileFormat` enumera os formatos de exportação suportados, como OBJ, STL e FBX.
 
+`FileFormat` enumera os formatos de exportação suportados, como OBJ, STL e FBX para salvar cenas.  
 ```java
 // ExStart:6
 // Save
@@ -185,9 +191,9 @@ scene.save("Your Document Directory" + "CustomizedOffsetTopCylinder.obj", FileFo
 
 ## Como gerar modelo 3d e exportar OBJ em Java
 
-Para gerar um modelo 3D, carregue a cena, aplique as transformações necessárias e então chame `scene.save("path/CustomizedOffsetTopCylinder.obj", FileFormat.WAVEFRONTOBJ)`. A **licença temporária Aspose** remove a marca d'água de avaliação, permitindo que você produza arquivos OBJ prontos para produção sem comprar uma licença completa.
+Após construir a cena, invoque `scene.save("path/CustomizedOffsetTopCylinder.obj", FileFormat.WAVEFRONTOBJ)`. Este comando grava um arquivo Wavefront OBJ completo que inclui toda a geometria, definições de material e dados de transformação. Como uma licença temporária Aspose válida está aplicada, o arquivo exportado não contém marcas d'água de avaliação e pode ser usado diretamente em aplicações subsequentes ou em processamento adicional.
 
-## Casos de uso reais
+## Casos de uso no mundo real
 
 - **Visualização arquitetônica:** Cilindros com topo deslocado modelam colunas que afinam em direção ao teto.  
 - **Peças mecânicas:** Crie pistões ou carcaças de engrenagens onde a superfície superior é intencionalmente deslocada.  
@@ -195,11 +201,11 @@ Para gerar um modelo 3D, carregue a cena, aplique as transformações necessári
 
 ## Problemas comuns e soluções
 
-| Problema | Razão | Solução |
-|-------|--------|-----|
-| **Arquivo OBJ está vazio** | Cena não salva corretamente ou caminho errado. | Verifique se o diretório de saída existe e se você tem permissão de escrita. |
-| **Deslocamento não aplicado** | Uso de uma versão antiga do Aspose.3D. | Atualize para a biblioteca mais recente onde `setOffsetTop` é suportado. |
-| **Nó filho não visível** | Transformação não aplicada. | Certifique‑se de chamar `getTransform().setTranslation` após criar o nó filho. |
+| Problema | Motivo | Correção |
+|----------|--------|----------|
+| **Arquivo OBJ está vazio** | Cena não salva corretamente ou caminho errado. | Verifique se o diretório de saída existe e se você tem permissões de escrita. |
+| **Deslocamento não aplicado** | Uso de uma versão mais antiga do Aspose.3D. | Atualize para a biblioteca mais recente onde `setOffsetTop` é suportado. |
+| **Nó filho não visível** | Transformação não aplicada. | Certifique-se de chamar `getTransform().setTranslation` após criar o nó filho. |
 
 ## Perguntas frequentes
 
@@ -210,30 +216,31 @@ A: Sim, funciona perfeitamente com Eclipse, IntelliJ IDEA, NetBeans e outras IDE
 A: Absolutamente! Use a classe `Material` para atribuir texturas e propriedades de superfície.
 
 **Q: Existem opções de licenciamento para o Aspose.3D?**  
-A: Diversos modelos de licenciamento estão disponíveis; você pode explorá‑los **[Aspose purchase page](https://purchase.aspose.com/buy)**.
+A: Vários modelos de licenciamento estão disponíveis; você pode explorá-los **[página de compra da Aspose](https://purchase.aspose.com/buy)**.
 
 **Q: Como posso obter ajuda ou compartilhar experiências?**  
-A: Participe do **[Aspose.3D community forum](https://forum.aspose.com/c/3d/18)** para suporte e discussões.
+A: Participe do **[fórum da comunidade Aspose.3D](https://forum.aspose.com/c/3d/18)** para suporte e discussão.
 
 **Q: Uma licença temporária está disponível para testes?**  
-A: Sim, uma **licença temporária Aspose** pode ser obtida para avaliação **[temporary license request page](https://purchase.aspose.com/temporary-license/)**.
+A: Sim, uma **aspose temporary license** pode ser obtida para avaliação **[página de solicitação de licença temporária](https://purchase.aspose.com/temporary-license/)**.
 
 ---
 
-**Last updated:** 2026-08-12  
-**Tested with:** Aspose.3D for Java 24.12 (latest)  
-**Author:** Aspose
+**Última atualização:** 2026-12-23  
+**Testado com:** Aspose.3D for Java 24.12 (latest)  
+**Autor:** Aspose
 
 ---
 
-{{< blocks/products/products-backtop-button >}}
-
-## Tutoriais Relacionados
+## Tutoriais relacionados
 
 - [Como criar modelos de cilindro com Aspose.3D para Java](/3d/java/cylinders/)
 - [Como criar forma de ventilador cilíndrico usando Aspose.3D para Java](/3d/java/cylinders/creating-fan-cylinders/)
 - [Criar nós filhos e exportar FBX em Java com Aspose.3D](/3d/java/geometry/build-node-hierarchies/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
+
 {{< /blocks/products/pf/main-container >}}
 {{< /blocks/products/pf/main-wrap-class >}}
+
+{{< blocks/products/products-backtop-button >}}
