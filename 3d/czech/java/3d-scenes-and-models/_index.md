@@ -164,7 +164,7 @@ Vkládání doménově specifických metadat (např. čísla dílů, simulační
 
 **Direct answer:** Připojte objekt `Property` k libovolnému uzlu pomocí `node.getProperties().add("PartId", "12345");`. Vlastnost cestuje se scénou a lze ji zpětně načíst pomocí `node.getProperties().get("PartId")`. To je užitečné pro BIM pipeline nebo systémy správy majetku.  
 
-Podrobné kroky jsou k dispozici v [Správa 3D vlastností](./manage-3d-properties-scenes/).
+Podrobné kroky jsou k dispozici v [Správa 3D vlastností](./managing-3d-properties-scenes/).
 
 ## Práce s 3D scénami a modely v Java tutoriálech
 ### [Upravit orientaci roviny pro přesné umístění 3D scény v Javě](./change-plane-orientation/)
@@ -175,7 +175,7 @@ Naučte se efektivně komprimovat 3D scény s Aspose 3D Java. Postupujte pod
 Prozkoumejte svět manipulace s 3D scénami v Javě pomocí Aspose 3D Java. Tento tutoriál vás provede získáváním informací krok po kroku.
 ### [Uložit 3D sítě do vlastních binárních formátů pro flexibilitu v Javě](./save-custom-mesh-formats/)
 Naučte se ukládat 3D sítě do vlastních binárních formátů pomocí Aspose 3D Java. Zvyšte flexibilitu v Java aplikacích s tímto krok‑za‑krokem tutoriálem.
-### [Práce s 3D vlastnostmi a vlastními daty v Java scénách pomocí Aspose 3D](./manage-3d-properties-scenes/)
+### [Práce s 3D vlastnostmi a vlastními daty v Java scénách pomocí Aspose 3D](./managing-3d-properties-scenes/)
 Vylepšete své Java aplikace pomocí Aspose 3D Java pro plynulou manipulaci s 3D vlastnostmi. Postupujte podle našeho tutoriálu pro krok‑za‑krokem vedení.
 
 ---

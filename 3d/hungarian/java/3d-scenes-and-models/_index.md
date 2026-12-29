@@ -168,7 +168,7 @@ A domén‑specifikus metaadatok (pl. alkatrész számok, szimulációs paramét
 
 **Közvetlen válasz:** Csatoljon egy `Property` objektumot bármely node‑hoz a `node.getProperties().add("PartId", "12345");` segítségével. A tulajdonság a jelenettel együtt utazik, és visszaolvasható a `node.getProperties().get("PartId")` metódussal. Ez hasznos BIM csővezetékek vagy eszközkezelő rendszerek számára.  
 
-A részletes lépések a [Managing 3D Properties](./manage‑3d‑properties‑scenes/) oldalon érhetők el.
+A részletes lépések a [Managing 3D Properties](./managing-3d-properties-scenes/) oldalon érhetők el.
 
 ## 3D jelenetek és modellek kezelése Java oktatóanyagokban
 
