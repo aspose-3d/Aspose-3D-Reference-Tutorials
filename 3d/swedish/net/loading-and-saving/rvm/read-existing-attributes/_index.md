@@ -52,7 +52,7 @@ Aspose.3D kommer att ladda den externa attributfilen`att-test.att` `att-test.att
 
 ## Steg 2: Ladda attributfilen manuellt
 
-``csharp
+```csharp
 FileFormat.RvmBinary.LoadAttributes(scen, "attribut-fil.att");
 ```
 

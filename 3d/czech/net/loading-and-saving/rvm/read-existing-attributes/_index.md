@@ -52,8 +52,8 @@ Aspose.3D načte soubor externích atributů`att-test.att` `att-test.attrib` neb
 
 ## Krok 2: Ručně načtěte soubor atributů
 
-``Ostrý
-FileFormat.RvmBinary.LoadAttributes(scene, "soubor-atributu.att");
+```csharp
+FileFormat.RvmBinary.LoadAttributes(scene, "attribute-file.att");
 ```
 
 If the attribute file has different name or in different directory, you can use this way to manually load the attribute file and apply attributes to the scene.

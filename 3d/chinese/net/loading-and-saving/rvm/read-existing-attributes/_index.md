@@ -52,7 +52,7 @@ Aspose.3D将加载外部属性文件`att-test.att` `att-test.attrib`或者`att-t
 
 ## 步骤2：手动加载属性文件
 
-``csharp
+```csharp
 FileFormat.RvmBinary.LoadAttributes(scene, "attribute-file.att");
 ```
 

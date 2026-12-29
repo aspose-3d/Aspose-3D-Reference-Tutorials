@@ -52,7 +52,7 @@ Aspose.3D sẽ tải tệp thuộc tính bên ngoài`att-test.att` `att-test.att
 
 ## Bước 2: Tải tệp thuộc tính theo cách thủ công
 
-``csharp
+```csharp
 FileFormat.RvmBinary.LoadAttribut (cảnh, "thuộc tính-file.att");
 ```
 

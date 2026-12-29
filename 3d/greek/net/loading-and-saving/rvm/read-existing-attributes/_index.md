@@ -52,7 +52,7 @@ Scene scene = Scene.FromFile("att-test.rvm");
 
 ## Βήμα 2: Μη αυτόματη φόρτωση του αρχείου χαρακτηριστικών
 
-`` απότομη
+```csharp
 FileFormat.RvmBinary.LoadAttributes(scene, "attribute-file.att");
 ```
 

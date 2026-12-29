@@ -52,7 +52,7 @@ Aspose.3D는 외부 속성 파일을 로드합니다.`att-test.att` `att-test.at
 
 ## 2단계: 속성 파일을 수동으로 로드
 
-``csharp
+```csharp
 FileFormat.RvmBinary.LoadAttributes(장면, "attribute-file.att");
 ```
 

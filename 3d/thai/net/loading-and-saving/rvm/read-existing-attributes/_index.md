@@ -52,8 +52,8 @@ Aspose.3D จะโหลดไฟล์แอตทริบิวต์ภา�
 
 ## ขั้นตอนที่ 2: โหลดไฟล์แอตทริบิวต์ด้วยตนเอง
 
-``ชาร์ป
-FileFormat.RvmBinary.LoadAttributes (ฉาก "attribute-file.att");
+```csharp
+FileFormat.RvmBinary.LoadAttributes(scene, "attribute-file.att");
 ```
 
 If the attribute file has different name or in different directory, you can use this way to manually load the attribute file and apply attributes to the scene.

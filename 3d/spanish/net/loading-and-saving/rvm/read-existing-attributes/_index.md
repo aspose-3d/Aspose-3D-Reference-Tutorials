@@ -52,7 +52,7 @@ Aspose.3D cargará el archivo de atributos externos`att-test.att` `att-test.attr
 
 ## Paso 2: cargar manualmente el archivo de atributos
 
-``csharp
+```csharp
 FileFormat.RvmBinary.LoadAttributes(escena, "atributo-archivo.att");
 ```
 

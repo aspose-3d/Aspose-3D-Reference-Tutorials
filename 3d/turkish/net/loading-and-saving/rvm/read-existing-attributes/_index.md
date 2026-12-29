@@ -52,8 +52,8 @@ Aspose.3D harici nitelik dosyasını yükleyecektir`att-test.att` `att-test.attr
 
 ## 2. Adım: Özellik dosyasını manuel olarak yükleyin
 
-"keskin"
-FileFormat.RvmBinary.LoadAttributes(scene, "öznitelik-dosyası.att");
+```csharp
+FileFormat.RvmBinary.LoadAttributes(scene, "attribute-file.att");
 ```
 
 If the attribute file has different name or in different directory, you can use this way to manually load the attribute file and apply attributes to the scene.

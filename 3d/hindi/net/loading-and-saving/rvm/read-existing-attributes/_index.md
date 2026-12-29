@@ -52,8 +52,8 @@ Aspose.3D बाहरी विशेषता फ़ाइल लोड कर
 
 ## चरण 2: विशेषता फ़ाइल को मैन्युअल रूप से लोड करें
 
-``सीशार्प
-FileFormat.RvmBinary.LoadAttributes(दृश्य, "विशेषता-फ़ाइल.att");
+```csharp
+FileFormat.RvmBinary.LoadAttributes(scene, "attribute-file.att");
 ```
 
 If the attribute file has different name or in different directory, you can use this way to manually load the attribute file and apply attributes to the scene.

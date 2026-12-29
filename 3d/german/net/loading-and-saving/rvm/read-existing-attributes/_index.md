@@ -52,7 +52,7 @@ Aspose.3D lädt die externe Attributdatei`att-test.att` `att-test.attrib` oder`a
 
 ## Schritt 2: Attributdatei manuell laden
 
-„scharf
+```csharp
 FileFormat.RvmBinary.LoadAttributes(scene, "attribute-file.att");
 ```
 

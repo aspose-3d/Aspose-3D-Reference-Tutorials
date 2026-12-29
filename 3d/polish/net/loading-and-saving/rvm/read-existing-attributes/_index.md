@@ -52,7 +52,7 @@ Aspose.3D załaduje zewnętrzny plik atrybutów`att-test.att` `att-test.attrib` 
 
 ## Krok 2: Ręcznie załaduj plik atrybutów
 
-``csharp
+```csharp
 FileFormat.RvmBinary.LoadAttributes(scena, "plik-atrybutów.att");
 ```
 

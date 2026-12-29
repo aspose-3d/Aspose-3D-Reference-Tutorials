@@ -52,8 +52,8 @@ Aspose.3D akan memuat file atribut eksternal`att-test.att` `att-test.attrib` ata
 
 ## Langkah 2: Muat file atribut secara manual
 
-`` tajam
-FileFormat.RvmBinary.LoadAttributes(adegan, "attribute-file.att");
+```csharp
+FileFormat.RvmBinary.LoadAttributes(scene, "attribute-file.att");
 ```
 
 If the attribute file has different name or in different directory, you can use this way to manually load the attribute file and apply attributes to the scene.

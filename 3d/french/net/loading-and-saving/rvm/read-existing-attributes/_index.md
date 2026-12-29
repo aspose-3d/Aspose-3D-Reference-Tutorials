@@ -52,8 +52,8 @@ Aspose.3D chargera le fichier d'attributs externe`att-test.att` `att-test.attrib
 
 ## Étape 2 : Charger manuellement le fichier d'attributs
 
-``cpointu
-FileFormat.RvmBinary.LoadAttributes(scene, "attribut-file.att");
+```csharp
+FileFormat.RvmBinary.LoadAttributes(scene, "attribute-file.att");
 ```
 
 If the attribute file has different name or in different directory, you can use this way to manually load the attribute file and apply attributes to the scene.

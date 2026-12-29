@@ -52,8 +52,8 @@ Aspose.3D は外部属性ファイルをロードします`att-test.att` `att-te
 
 ## ステップ 2: 属性ファイルを手動でロードする
 
-「CSシャープ」
-FileFormat.RvmBinary.LoadAttributes(シーン, "属性ファイル.att");
+```csharp
+FileFormat.RvmBinary.LoadAttributes(scene, "attribute-file.att");
 ```
 
 If the attribute file has different name or in different directory, you can use this way to manually load the attribute file and apply attributes to the scene.

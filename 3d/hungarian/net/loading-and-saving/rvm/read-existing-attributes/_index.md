@@ -52,7 +52,7 @@ Az Aspose.3D betölti a külső attribútumfájlt`att-test.att` `att-test.attrib
 
 ## 2. lépés: Az attribútumfájl manuális betöltése
 
-`` éles
+```csharp
 FileFormat.RvmBinary.LoadAttributes(scene, "attribute-file.att");
 ```
 

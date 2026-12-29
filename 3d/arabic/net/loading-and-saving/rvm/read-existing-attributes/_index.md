@@ -52,7 +52,7 @@ Scene scene = Scene.FromFile("att-test.rvm");
 
 ## الخطوة 2: تحميل ملف السمة يدويًا
 
-``csharp
+```csharp
 FileFormat.RvmBinary.LoadAttributes(scene, "attribute-file.att");
 ```
 
