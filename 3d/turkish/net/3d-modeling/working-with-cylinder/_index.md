@@ -128,16 +128,14 @@ Topluluk yardımı, kod örnekleri ve tartışmalar için **[Aspose.3D forumunu]
 ### Geçici lisans nasıl alınır?
 Geçici lisansınızı **[buradan](https://purchase.aspose.com/temporary-license/) ** temin edebilirsiniz.
 
-**Ek Soru & Cevap**
+### Modeli farklı bir formatta, örneğin STL olarak nasıl dışa aktarırım?
+`scene.Save` çağrısında `FileFormat.WavefrontOBJ` yerine `FileFormat.STL` kullanın.
 
-**S: Modeli farklı bir formatta, örneğin STL olarak nasıl dışa aktarırım?**  
-C: `scene.Save` çağrısında `FileFormat.WavefrontOBJ` yerine `FileFormat.STL` kullanın.
+### Silindirleri oluşturduktan sonra animasyon ekleyebilir miyim?
+Evet, Aspose.3D tarafından sağlanan `Animation` sınıflarını kullanarak düğüm dönüşümlerine anahtar‑çerçeve animasyonları ekleyebilirsiniz.
 
-**S: Silindirleri oluşturduktan sonra animasyon ekleyebilir miyim?**  
-C: Evet, Aspose.3D tarafından sağlanan `Animation` sınıflarını kullanarak düğüm dönüşümlerine anahtar‑çerçeve animasyonları ekleyebilirsiniz.
-
-**S: API .NET Core'u destekliyor mu?**  
-C: Kütüphane .NET Core, .NET 5+ ve .NET 6+ ile tamamen uyumludur.
+### API .NET Core'u destekliyor mu?
+Kütüphane .NET Core, .NET 5+ ve .NET 6+ ile tamamen uyumludur.
 
 ---
 

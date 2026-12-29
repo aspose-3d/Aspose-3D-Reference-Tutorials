@@ -98,12 +98,10 @@ A4: Evet, [buradan](https://releases.aspose.com/) ücretsiz deneme sürümü ala
 ### S5: Aspose.3D ile ilgili sorun yaşarsam nereden yardım alabilirim?
 A5: Topluluktan ve uzmanlardan yardım almak için [Aspose.3D forumunu](https://forum.aspose.com/c/3d/18) ziyaret edin.
 
-**Additional Q&A**
-
-**S: Algılama API'si şifreli veya parola korumalı dosyalarla çalışır mı?**  
+### Q6: Algılama API'si şifreli veya parola korumalı dosyalarla çalışır mı?
 C: API sadece dosya başlığını okur, bu yüzden başlığı gizleyen şifreleme algılamanın `UNKNOWN` döndürmesine neden olur. Dosyayı önce çözün.
 
-**S: Byte dizisinde saklanan bir dosyanın formatını algılayabilir miyim?**  
+### Q7: Byte dizisinde saklanan bir dosyanın formatını algılayabilir miyim?
 C: Evet, ham baytları doğrudan geçirmek için `FileFormat.detect(byte[] data)` aşırı yüklemesini kullanın.
 
 ## Sonuç

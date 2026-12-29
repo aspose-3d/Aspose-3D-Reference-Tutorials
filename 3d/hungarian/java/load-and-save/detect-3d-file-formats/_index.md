@@ -106,12 +106,10 @@ A4: Igen, a funkciókat ingyenes próbaverzióval is felfedezheti [innen](https:
 
 A5: Látogassa meg az [Aspose.3D fórumot](https://forum.aspose.com/c/3d/18), ahol a közösség és a szakértők nyújtanak támogatást.
 
-**További Q&A**
-
-**Q: A detection API működik titkosított vagy jelszóval védett fájlokkal?**  
+### Q6: A detection API működik titkosított vagy jelszóval védett fájlokkal?
 A: Az API csak a fájl fejlécét olvassa, ezért a fejlécet elrejtő titkosítás esetén a felismerés `UNKNOWN` értéket ad vissza. Előbb dekódolja a fájlt.
 
-**Q: Fel tudom ismerni egy byte‑tömbben tárolt fájl formátumát?**  
+### Q7: Fel tudom ismerni egy byte‑tömbben tárolt fájl formátumát?
 A: Igen, használja a `FileFormat.detect(byte[] data)` túlterhelést, amely közvetlenül a nyers bájtokat veszi át.
 
 ## Összegzés

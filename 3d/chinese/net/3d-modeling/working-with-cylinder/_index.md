@@ -128,16 +128,14 @@ scene.Save("Your Document Directory" + "CustomizedShearBottomCylinder.obj", File
 ### 如何获取临时许可证？
 获取临时许可证请前往 **[此处](https://purchase.aspose.com/temporary-license/) **。
 
-**附加问答**
+### 如何将模型导出为其他格式，例如 STL？
+在 `scene.Save` 调用中将 `FileFormat.WavefrontOBJ` 替换为 `FileFormat.STL`。
 
-**问：如何将模型导出为其他格式，例如 STL？**  
-答：在 `scene.Save` 调用中将 `FileFormat.WavefrontOBJ` 替换为 `FileFormat.STL`。
+### 创建圆柱体后可以为其添加动画吗？
+可以，使用 Aspose.3D 提供的 `Animation` 类为节点变换添加关键帧动画。
 
-**问：创建圆柱体后可以为其添加动画吗？**  
-答：可以，使用 Aspose.3D 提供的 `Animation` 类为节点变换添加关键帧动画。
-
-**问：API 是否支持 .NET Core？**  
-答：该库完全兼容 .NET Core、.NET 5+ 和 .NET 6+。
+### API 是否支持 .NET Core？
+该库完全兼容 .NET Core、.NET 5+ 和 .NET 6+。
 
 ---
 

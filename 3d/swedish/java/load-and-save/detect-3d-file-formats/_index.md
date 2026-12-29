@@ -107,12 +107,10 @@ A4: Ja, du kan utforska funktionerna i Aspose.3D genom att skaffa en gratis prov
 
 A5: Besök [Aspose.3D forum](https://forum.aspose.com/c/3d/18) för att få hjälp från communityn och experter.
 
-**Additional Q&A**
-
-**Q: Fungerar detekterings‑API:t med krypterade eller lösenordsskyddade filer?**  
+### Q6: Fungerar detekterings‑API:t med krypterade eller lösenordsskyddade filer?
 A: API:t läser bara filens header, så kryptering som döljer headern kommer att göra att detektering returnerar `UNKNOWN`. Dekryptera filen först.
 
-**Q: Kan jag detektera formatet på en fil som lagras i en byte‑array?**  
+### Q7: Kan jag detektera formatet på en fil som lagras i en byte‑array?
 A: Ja, använd överlagringen `FileFormat.detect(byte[] data)` för att skicka de råa bytena direkt.
 
 ## Slutsats

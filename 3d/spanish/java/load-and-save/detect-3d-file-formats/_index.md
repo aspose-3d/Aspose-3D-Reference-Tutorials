@@ -106,12 +106,10 @@ A4: Sí, puede explorar las características de Aspose.3D obteniendo una prueba 
 
 A5: Visite el [Aspose.3D forum](https://forum.aspose.com/c/3d/18) para buscar asistencia de la comunidad y expertos.
 
-**Preguntas y respuestas adicionales**
-
-**Q: ¿La API de detección funciona con archivos encriptados o protegidos con contraseña?**  
+### Q6: ¿La API de detección funciona con archivos encriptados o protegidos con contraseña?
 A: La API lee solo el encabezado del archivo, por lo que la encriptación que oculta el encabezado hará que la detección devuelva `UNKNOWN`. Desencripte el archivo primero.
 
-**Q: ¿Puedo detectar el formato de un archivo almacenado en un arreglo de bytes?**  
+### Q7: ¿Puedo detectar el formato de un archivo almacenado en un arreglo de bytes?
 A: Sí, use la sobrecarga `FileFormat.detect(byte[] data)` para pasar los bytes crudos directamente.
 
 ## Conclusión

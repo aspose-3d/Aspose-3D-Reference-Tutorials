@@ -106,12 +106,10 @@ En suivant ces étapes, vous avez intégré avec succès Aspose.3D dans votre pr
 
 **R5 :** Visitez le [forum Aspose.3D](https://forum.aspose.com/c/3d/18) pour solliciter l'assistance de la communauté et des experts.
 
-**Q&A supplémentaires**
-
-**Q : L'API de détection fonctionne‑t‑elle avec des fichiers chiffrés ou protégés par mot de passe ?**  
+### Q6: L'API de détection fonctionne‑t‑elle avec des fichiers chiffrés ou protégés par mot de passe ?
 **R :** L'API ne lit que l'en‑tête du fichier, donc un chiffrement qui masque l'en‑tête entraînera le retour de `UNKNOWN`. Déchiffrez le fichier au préalable.
 
-**Q : Puis‑je détecter le format d'un fichier stocké dans un tableau d'octets ?**  
+### Q7: Puis‑je détecter le format d'un fichier stocké dans un tableau d'octets ?
 **R :** Oui, utilisez la surcharge `FileFormat.detect(byte[] data)` pour passer directement les octets bruts.
 
 ## Conclusion

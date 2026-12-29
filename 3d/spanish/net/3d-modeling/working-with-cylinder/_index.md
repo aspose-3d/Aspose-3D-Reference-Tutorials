@@ -130,16 +130,14 @@ Visita el **[foro de Aspose.3D](https://forum.aspose.com/c/3d/18) ** para obtene
 ### ¿Cómo puedo obtener una licencia temporal?
 Obtén tu licencia temporal **[aquí](https://purchase.aspose.com/temporary-license/) **.
 
-**Preguntas y respuestas adicionales**
+### ¿Cómo exporto el modelo en un formato diferente, como STL?
+Reemplaza `FileFormat.WavefrontOBJ` por `FileFormat.STL` en la llamada a `scene.Save`.
 
-**P: ¿Cómo exporto el modelo en un formato diferente, como STL?**  
-R: Reemplaza `FileFormat.WavefrontOBJ` por `FileFormat.STL` en la llamada a `scene.Save`.
+### ¿Puedo animar los cilindros después de crearlos?
+Sí, puedes añadir animaciones de fotogramas clave a las transformaciones de nodos usando las clases `Animation` proporcionadas por Aspose.3D.
 
-**P: ¿Puedo animar los cilindros después de crearlos?**  
-R: Sí, puedes añadir animaciones de fotogramas clave a las transformaciones de nodos usando las clases `Animation` proporcionadas por Aspose.3D.
-
-**P: ¿La API es compatible con .NET Core?**  
-R: La biblioteca es totalmente compatible con .NET Core, .NET 5+ y .NET 6+.
+### ¿La API es compatible con .NET Core?
+La biblioteca es totalmente compatible con .NET Core, .NET 5+ y .NET 6+.
 
 ---
 

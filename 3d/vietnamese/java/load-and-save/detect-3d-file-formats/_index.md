@@ -106,12 +106,10 @@ A4: Có, bạn có thể khám phá các tính năng của Aspose.3D bằng các
 
 A5: Truy cập [diễn đàn Aspose.3D](https://forum.aspose.com/c/3d/18) để nhận sự hỗ trợ từ cộng đồng và các chuyên gia.
 
-**Câu hỏi & Trả lời bổ sung**
-
-**Q: API phát hiện có hoạt động với các tệp được mã hoá hoặc bảo vệ bằng mật khẩu không?**  
+### Q6: API phát hiện có hoạt động với các tệp được mã hoá hoặc bảo vệ bằng mật khẩu không?
 A: API chỉ đọc phần đầu tệp, vì vậy nếu việc mã hoá ẩn phần đầu sẽ khiến phát hiện trả về `UNKNOWN`. Bạn cần giải mã tệp trước.
 
-**Q: Tôi có thể phát hiện định dạng của tệp được lưu trong một mảng byte không?**  
+### Q7: Tôi có thể phát hiện định dạng của tệp được lưu trong một mảng byte không?
 A: Có, sử dụng overload `FileFormat.detect(byte[] data)` để truyền trực tiếp các byte thô.
 
 ## Kết luận

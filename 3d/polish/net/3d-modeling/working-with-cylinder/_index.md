@@ -130,16 +130,14 @@ Odwiedź **[forum Aspose.3D](https://forum.aspose.com/c/3d/18) **, aby uzyskać 
 ### Jak uzyskać tymczasową licencję?
 Uzyskaj tymczasową licencję **[tutaj](https://purchase.aspose.com/temporary-license/) **.
 
-**Dodatkowe pytania i odpowiedzi**
+### Jak wyeksportować model w innym formacie, np. STL?
+Zastąp `FileFormat.WavefrontOBJ` przez `FileFormat.STL` w wywołaniu `scene.Save`.
 
-**P: Jak wyeksportować model w innym formacie, np. STL?**  
-O: Zastąp `FileFormat.WavefrontOBJ` przez `FileFormat.STL` w wywołaniu `scene.Save`.
+### Czy mogę animować cylindry po ich utworzeniu?
+Tak, możesz dodać animacje klatek kluczowych do przekształceń węzłów przy użyciu klas `Animation` udostępnionych przez Aspose.3D.
 
-**P: Czy mogę animować cylindry po ich utworzeniu?**  
-O: Tak, możesz dodać animacje klatek kluczowych do przekształceń węzłów przy użyciu klas `Animation` udostępnionych przez Aspose.3D.
-
-**P: Czy API obsługuje .NET Core?**  
-O: Biblioteka jest w pełni kompatybilna z .NET Core, .NET 5+ oraz .NET 6+.
+### Czy API obsługuje .NET Core?
+Biblioteka jest w pełni kompatybilna z .NET Core, .NET 5+ oraz .NET 6+.
 
 ---
 

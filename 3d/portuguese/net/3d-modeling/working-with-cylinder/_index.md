@@ -128,16 +128,14 @@ Visite o **[fórum Aspose.3D](https://forum.aspose.com/c/3d/18) ** para ajuda da
 ### Como posso obter uma licença temporária?
 Obtenha sua licença temporária **[aqui](https://purchase.aspose.com/temporary-license/) **.
 
-**Q&A Adicionais**
+### Como exporto o modelo em um formato diferente, como STL?
+Substitua `FileFormat.WavefrontOBJ` por `FileFormat.STL` na chamada `scene.Save`.
 
-**Q: Como exporto o modelo em um formato diferente, como STL?**  
-A: Substitua `FileFormat.WavefrontOBJ` por `FileFormat.STL` na chamada `scene.Save`.
+### Posso animar os cilindros após a criação?
+Sim, você pode adicionar animações de quadros‑chave às transformações dos nós usando as classes `Animation` fornecidas pelo Aspose.3D.
 
-**Q: Posso animar os cilindros após a criação?**  
-A: Sim, você pode adicionar animações de quadros‑chave às transformações dos nós usando as classes `Animation` fornecidas pelo Aspose.3D.
-
-**Q: A API suporta .NET Core?**  
-A: A biblioteca é totalmente compatível com .NET Core, .NET 5+ e .NET 6+.
+### A API suporta .NET Core?
+A biblioteca é totalmente compatível com .NET Core, .NET 5+ e .NET 6+.
 
 ---
 

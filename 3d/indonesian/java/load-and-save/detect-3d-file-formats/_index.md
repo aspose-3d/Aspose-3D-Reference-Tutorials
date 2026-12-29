@@ -106,12 +106,10 @@ A4: Ya, Anda dapat menjelajahi fitur Aspose.3D dengan mendapatkan percobaan grat
 
 A5: Kunjungi [forum Aspose.3D](https://forum.aspose.com/c/3d/18) untuk meminta bantuan dari komunitas dan para ahli.
 
-**Tanya Jawab Tambahan**
-
-**T: Apakah API deteksi berfungsi dengan file terenkripsi atau dilindungi kata sandi?**
+### Q6: Apakah API deteksi berfungsi dengan file terenkripsi atau dilindungi kata sandi?
 A: API hanya membaca file header, sehingga enkripsi yang menyembunyikan header akan menyebabkan deteksi mengembalikan `UNKNOWN`. File dekripsi terlebih dahulu.
 
-**T: Bisakah saya mendeteksi format file yang disimpan dalam array byte?**
+### Q7: Bisakah saya mendeteksi format file yang disimpan dalam array byte?
 A: Ya, gunakan kelebihan `FileFormat.detect(byte[] data)` untuk langsung melewatkan byte mentah.
 
 ## Kesimpulan

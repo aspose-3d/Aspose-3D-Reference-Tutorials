@@ -107,12 +107,10 @@ A4: Ja, je kunt de functies van Aspose.3D verkennen door een gratis proefversie 
 
 A5: Bezoek het [Aspose.3D‑forum](https://forum.aspose.com/c/3d/18) om hulp te krijgen van de community en experts.
 
-**Aanvullende V&A**
-
-**V: Werkt de detectie‑API met versleutelde of met een wachtwoord beveiligde bestanden?**  
+### Q6: Werkt de detectie‑API met versleutelde of met een wachtwoord beveiligde bestanden?
 A: De API leest alleen de bestandsheader, dus encryptie die de header verbergt zal ertoe leiden dat detectie `UNKNOWN` retourneert. Decrypt het bestand eerst.
 
-**V: Kan ik het formaat van een bestand dat in een byte‑array is opgeslagen detecteren?**  
+### Q7: Kan ik het formaat van een bestand dat in een byte‑array is opgeslagen detecteren?
 A: Ja, gebruik de overload `FileFormat.detect(byte[] data)` om de ruwe bytes direct door te geven.
 
 ## Conclusie

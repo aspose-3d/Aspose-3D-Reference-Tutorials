@@ -138,20 +138,20 @@ Console.WriteLine("\nQuaternions concatenated successfully.\nFile saved at " + o
 
 ### Pertanyaan yang Sering Diajukan
 
-**Q: Apa itu quaternion dalam grafis 3D?**  
-A: Quaternion adalah bilangan empat‑dimensi yang mewakili rotasi tanpa mengalami gimbal lock, menjadikannya ideal untuk transformasi 3D yang halus.
+### Apa itu quaternion dalam grafis 3D?
+Quaternion adalah bilangan empat‑dimensi yang mewakili rotasi tanpa mengalami gimbal lock, menjadikannya ideal untuk transformasi 3D yang halus.
 
-**Q: Bisakah saya menggunakan Aspose.3D untuk .NET dengan perpustakaan .NET lain?**  
-A: Ya, Aspose.3D terintegrasi dengan mulus ke semua perpustakaan .NET, termasuk Unity, XNA, atau pipeline rendering khusus.
+### Bisakah saya menggunakan Aspose.3D untuk .NET dengan perpustakaan .NET lain?
+Ya, Aspose.3D terintegrasi dengan mulus ke semua perpustakaan .NET, termasuk Unity, XNA, atau pipeline rendering khusus.
 
-**Q: Apakah tersedia percobaan gratis untuk Aspose.3D untuk .NET?**  
-A: Ya, Anda dapat mengakses percobaan gratis [di sini](https://releases.aspose.com/).
+### Apakah tersedia percobaan gratis untuk Aspose.3D untuk .NET?
+Ya, Anda dapat mengakses percobaan gratis [di sini](https://releases.aspose.com/).
 
-**Q: Bagaimana saya dapat mendapatkan dukungan untuk Aspose.3D untuk .NET?**  
-A: Kunjungi [forum Aspose.3D](https://forum.aspose.com/c/3d/18) untuk dukungan komunitas dan diskusi.
+### Bagaimana saya dapat mendapatkan dukungan untuk Aspose.3D untuk .NET?
+Kunjungi [forum Aspose.3D](https://forum.aspose.com/c/3d/18) untuk dukungan komunitas dan diskusi.
 
-**Q: Bisakah saya menggunakan lisensi sementara untuk Aspose.3D untuk .NET?**  
-A: Ya, Anda dapat memperoleh lisensi sementara [di sini](https://purchase.aspose.com/temporary-license/).
+### Bisakah saya menggunakan lisensi sementara untuk Aspose.3D untuk .NET?
+Ya, Anda dapat memperoleh lisensi sementara [di sini](https://purchase.aspose.com/temporary-license/).
 
 ## Conclusion
 

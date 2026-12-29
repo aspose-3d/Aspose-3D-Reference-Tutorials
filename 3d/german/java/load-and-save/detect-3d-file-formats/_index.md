@@ -108,12 +108,10 @@ A4: Ja, Sie können die Funktionen von Aspose.3D erkunden, indem Sie eine kosten
 
 A5: Besuchen Sie das [Aspose.3D‑Forum](https://forum.aspose.com/c/3d/18), um Unterstützung von der Community und Experten zu erhalten.
 
-**Zusätzliche Fragen & Antworten**
-
-**Q: Funktioniert die Erkennungs‑API mit verschlüsselten oder passwortgeschützten Dateien?**  
+### Q6: Funktioniert die Erkennungs‑API mit verschlüsselten oder passwortgeschützten Dateien?
 A: Die API liest nur den Dateikopf, sodass eine Verschlüsselung, die den Header verbirgt, dazu führt, dass die Erkennung `UNKNOWN` zurückgibt. Entschlüsseln Sie die Datei zuerst.
 
-**Q: Kann ich das Format einer in einem Byte‑Array gespeicherten Datei erkennen?**  
+### Q7: Kann ich das Format einer in einem Byte‑Array gespeicherten Datei erkennen?
 A: Ja, verwenden Sie die Überladung `FileFormat.detect(byte[] data)`, um die rohen Bytes direkt zu übergeben.
 
 ## Fazit

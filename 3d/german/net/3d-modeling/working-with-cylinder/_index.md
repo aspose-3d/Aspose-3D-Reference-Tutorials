@@ -130,16 +130,14 @@ Besuchen Sie das **[Aspose.3D‑Forum](https://forum.aspose.com/c/3d/18) ** für
 ### Wie erhalte ich eine temporäre Lizenz?
 Holen Sie Ihre temporäre Lizenz **[hier](https://purchase.aspose.com/temporary-license/) **.
 
-**Zusätzliche Fragen & Antworten**
+### Wie exportiere ich das Modell in ein anderes Format, z. B. STL?
+Ersetzen Sie `FileFormat.WavefrontOBJ` durch `FileFormat.STL` im Aufruf von `scene.Save`.
 
-**F: Wie exportiere ich das Modell in ein anderes Format, z. B. STL?**  
-A: Ersetzen Sie `FileFormat.WavefrontOBJ` durch `FileFormat.STL` im Aufruf von `scene.Save`.
+### Kann ich die Zylinder nach der Erstellung animieren?
+Ja, Sie können Schlüsselbild‑Animationen zu Knoten‑Transformationen hinzufügen, indem Sie die von Aspose.3D bereitgestellten `Animation`‑Klassen nutzen.
 
-**F: Kann ich die Zylinder nach der Erstellung animieren?**  
-A: Ja, Sie können Schlüsselbild‑Animationen zu Knoten‑Transformationen hinzufügen, indem Sie die von Aspose.3D bereitgestellten `Animation`‑Klassen nutzen.
-
-**F: Unterstützt die API .NET Core?**  
-A: Die Bibliothek ist vollständig kompatibel mit .NET Core, .NET 5+ und .NET 6+.
+### Unterstützt die API .NET Core?
+Die Bibliothek ist vollständig kompatibel mit .NET Core, .NET 5+ und .NET 6+.
 
 ---
 

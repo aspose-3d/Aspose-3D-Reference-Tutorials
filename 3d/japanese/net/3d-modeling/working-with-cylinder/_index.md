@@ -127,16 +127,14 @@ scene.Save("Your Document Directory" + "CustomizedShearBottomCylinder.obj", File
 ### 一時ライセンスはどのように取得できますか？
 一時ライセンスは **[here](https://purchase.aspose.com/temporary-license/) ** で取得できます。
 
-**追加の Q&A**
+### モデルを STL のような別の形式でエクスポートするには？
+`scene.Save` 呼び出しで `FileFormat.WavefrontOBJ` を `FileFormat.STL` に置き換えます。
 
-**Q: モデルを STL のような別の形式でエクスポートするには？**  
-A: `scene.Save` 呼び出しで `FileFormat.WavefrontOBJ` を `FileFormat.STL` に置き換えます。
+### 作成後にシリンダーをアニメーションさせることはできますか？
+はい、Aspose.3D が提供する `Animation` クラスを使用して、ノード変換にキーフレームアニメーションを追加できます。
 
-**Q: 作成後にシリンダーをアニメーションさせることはできますか？**  
-A: はい、Aspose.3D が提供する `Animation` クラスを使用して、ノード変換にキーフレームアニメーションを追加できます。
-
-**Q: API は .NET Core をサポートしていますか？**  
-A: このライブラリは .NET Core、.NET 5 以降、.NET 6 以降と完全に互換性があります。
+### API は .NET Core をサポートしていますか？
+このライブラリは .NET Core、.NET 5 以降、.NET 6 以降と完全に互換性があります。
 
 ---
 

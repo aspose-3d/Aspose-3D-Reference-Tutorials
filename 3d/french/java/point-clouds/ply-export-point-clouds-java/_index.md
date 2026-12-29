@@ -148,15 +148,13 @@ A4: Yes, you can join discussions and get help at the [Aspose.3D forum](https://
 ### Q5: Where can I find detailed API documentation?
 A5: The full reference is available in the [documentation](https://reference.aspose.com/3d/java/) site.
 
-**Additional Q&A**
-
-**Q: Can I export a point cloud that contains color information?**  
+### Q6: Can I export a point cloud that contains color information?
 A: Yes, set vertex color properties on your geometry before calling `encode`; the PLY writer will include the color attributes automatically.
 
-**Q: Does Aspose.3D support binary PLY output?**  
+### Q7: Does Aspose.3D support binary PLY output?
 A: By default it writes ASCII PLY, but you can switch to binary by invoking `options.setBinary(true)`.
 
-**Q: How do I load a PLY file back into Java?**  
+### Q8: How do I load a PLY file back into Java?
 A: Use `Scene scene = new Scene(); scene.open("file.ply");` to read the file into a scene graph for further processing.
 
 ---
