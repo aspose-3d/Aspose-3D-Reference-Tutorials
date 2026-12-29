@@ -133,6 +133,6 @@ Addentrarsi nella grafica 3D con Aspose.3D per .NET apre porte a infinite possib
 
 ---
 
-**Last Updated:** 2026-04-12  
-**Tested With:** Aspose.3D 24.11 for .NET  
-**Author:** Aspose  
+**Ultimo aggiornamento:** 2026-04-12  
+**Testato con:** Aspose.3D 24.11 for .NET  
+**Autore:** Aspose  

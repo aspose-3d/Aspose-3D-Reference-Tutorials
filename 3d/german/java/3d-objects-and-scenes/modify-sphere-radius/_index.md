@@ -212,9 +212,9 @@ A: Absolut – ändern Sie einfach das `FileFormat`‑Enum beim Aufruf von `scen
 
 ---
 
-**Last Updated:** 2026-12-06  
-**Tested With:** Aspose.3D for Java 24.11  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-12-06  
+**Getestet mit:** Aspose.3D for Java 24.11  
+**Autor:** Aspose
 
 ## Verwandte Tutorials
 

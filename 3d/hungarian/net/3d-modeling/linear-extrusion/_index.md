@@ -84,6 +84,6 @@ A: Használja újra a geometriai objektumokat, korlátozza a csúcsok számát s
 
 ---
 
-**Last Updated:** 2026-03-21  
-**Tested With:** Aspose.3D for .NET (latest release)  
-**Author:** Aspose  
+**Utolsó frissítés:** 2026-03-21  
+**Tesztelve:** Aspose.3D for .NET (latest release)  
+**Szerző:** Aspose  

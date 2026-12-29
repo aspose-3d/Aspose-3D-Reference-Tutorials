@@ -94,6 +94,6 @@ Aspose.3D for .NET के साथ 3D एनीमेशन का जादू
 
 ---
 
-**Last Updated:** 2026-03-28  
-**Tested With:** Aspose.3D 24.11 for .NET  
-**Author:** Aspose  
+**अंतिम अपडेट:** 2026-03-28  
+**परीक्षण किया गया:** Aspose.3D 24.11 for .NET  
+**लेखक:** Aspose  

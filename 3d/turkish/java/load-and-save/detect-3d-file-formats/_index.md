@@ -110,6 +110,6 @@ Bu öğreticide, Java'da **3D dosyaları nasıl okunur** sorusunu Aspose.3D ile 
 
 ---
 
-**Last Updated:** 2026-03-02  
-**Tested With:** Aspose.3D 24.11 for Java  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-03-02  
+**Test Edilen Versiyon:** Aspose.3D 24.11 for Java  
+**Yazar:** Aspose  

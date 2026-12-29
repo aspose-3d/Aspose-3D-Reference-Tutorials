@@ -264,9 +264,9 @@ Sie wissen jetzt, wie man **FBX mit Texturen** in einer Java‑Anwendung mit Asp
 
 ---
 
-**Last Updated:** 2026-09-13  
-**Tested With:** Aspose.3D for Java latest release  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-09-13  
+**Getestet mit:** Aspose.3D for Java latest release  
+**Autor:** Aspose
 
 ## Verwandte Tutorials
 

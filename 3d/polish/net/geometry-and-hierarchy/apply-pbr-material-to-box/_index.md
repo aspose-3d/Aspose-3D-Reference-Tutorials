@@ -134,6 +134,6 @@ Zanurzenie się w grafikę 3D z Aspose.3D for .NET otwiera drzwi do nieograniczo
 
 ---
 
-**Last Updated:** 2026-04-12  
-**Tested With:** Aspose.3D 24.11 for .NET  
-**Author:** Aspose  
+**Ostatnia aktualizacja:** 2026-04-12  
+**Testowano z:** Aspose.3D 24.11 for .NET  
+**Autor:** Aspose  

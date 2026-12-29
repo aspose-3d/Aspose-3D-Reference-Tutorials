@@ -211,9 +211,9 @@ Aspose.3D **30+ आयात और निर्यात फ़ॉर्मे�
 
 ---  
 
-**Last Updated:** 2026-09-18  
-**Tested With:** Aspose.3D for Java 24.11  
-**Author:** Aspose
+**अंतिम अपडेट:** 2026-09-18  
+**परीक्षण किया गया:** Aspose.3D for Java 24.11  
+**लेखक:** Aspose
 
 ## संबंधित ट्यूटोरियल
 

@@ -149,6 +149,6 @@ A5: Az Aspose.3D több formátumot támogat, és a jeleneteket FBX formátumban 
 
 A6: Teljesen. A kvaternió minden képkockában való frissítésével és a `setRotation`-nal való újraalkalmazásával sima animációkat hozhatsz létre.
 
-**Last Updated:** 2026-02-12  
-**Tested With:** Aspose.3D for Java 24.11 (latest at time of writing)  
-**Author:** Aspose  
+**Utolsó frissítés:** 2026-02-12  
+**Tesztelve:** Aspose.3D for Java 24.11 (latest at time of writing)  
+**Szerző:** Aspose  

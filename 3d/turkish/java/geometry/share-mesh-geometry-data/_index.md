@@ -188,9 +188,9 @@ Tebrikler! Aspose.3D for Java kullanarak **mesh'i FBX'e dönüştürdünüz**, m
 
 ---
 
-**Last Updated:** 2026-05-19  
-**Tested With:** Aspose.3D 24.11 for Java  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-05-19  
+**Test Edilen Versiyon:** Aspose.3D 24.11 for Java  
+**Yazar:** Aspose  
 
 ## İlgili Öğreticiler
 

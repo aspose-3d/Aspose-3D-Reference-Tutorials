@@ -188,9 +188,9 @@ Parabéns! Você converteu com sucesso **mesh para FBX**, compartilhou dados de 
 
 ---
 
-**Last Updated:** 2026-05-19  
-**Tested With:** Aspose.3D 24.11 for Java  
-**Author:** Aspose  
+**Última atualização:** 2026-05-19  
+**Testado com:** Aspose.3D 24.11 for Java  
+**Autor:** Aspose  
 
 ## Tutoriais Relacionados
 

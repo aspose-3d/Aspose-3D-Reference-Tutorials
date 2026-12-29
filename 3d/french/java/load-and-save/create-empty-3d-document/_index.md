@@ -149,9 +149,9 @@ Vous venez d'apprendre **comment créer un fbx** de façon programmatique grâce
 
 ---
 
-**Last Updated:** 2026-06-18  
-**Tested With:** Aspose.3D for Java 24.10  
-**Author:** Aspose
+**Dernière mise à jour :** 2026-06-18  
+**Testé avec :** Aspose.3D for Java 24.10  
+**Auteur :** Aspose
 
 ## Tutoriels associés
 

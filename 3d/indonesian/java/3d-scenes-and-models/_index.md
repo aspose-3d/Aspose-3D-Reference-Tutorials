@@ -181,9 +181,9 @@ Tingkatkan aplikasi Java Anda dengan Aspose 3D Java untuk manipulasi propert
 
 ---
 
-**Last Updated:** 2026-08-12  
-**Tested With:** Aspose.3D for Java (latest release)  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-08-12  
+**Diuji Dengan:** Aspose.3D for Java (latest release)  
+**Penulis:** Aspose
 
 ## Pertanyaan yang Sering Diajukan
 

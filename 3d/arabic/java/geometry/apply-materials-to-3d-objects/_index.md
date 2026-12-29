@@ -263,9 +263,9 @@ Embedding the texture eliminates the need to ship separate image files alongside
 
 ---
 
-**Last Updated:** 2026-09-13  
-**Tested With:** Aspose.3D for Java latest release  
-**Author:** Aspose
+**آخر تحديث:** 2026-09-13  
+**تم الاختبار مع:** Aspose.3D for Java latest release  
+**المؤلف:** Aspose
 
 ## دروس ذات صلة
 

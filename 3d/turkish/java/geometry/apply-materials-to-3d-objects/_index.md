@@ -266,9 +266,9 @@ Artık Aspose.3D kullanarak Java uygulamasında **FBX'i dokularla dışa aktarma
 
 ---
 
-**Last Updated:** 2026-09-13  
-**Tested With:** Aspose.3D for Java latest release  
-**Author:** Aspose
+**Son Güncelleme:** 2026-09-13  
+**Test Edilen Versiyon:** Aspose.3D for Java latest release  
+**Yazar:** Aspose
 
 ## İlgili Eğitimler
 

@@ -169,6 +169,6 @@ A5: टेम्पररी लाइसेंस [here](https://purchase.aspos
 
 ---
 
-**Last Updated:** 2026-01-22  
-**Tested With:** Aspose.3D 24.11 for .NET  
-**Author:** Aspose  
+**अंतिम अपडेट:** 2026-01-22  
+**परीक्षण किया गया:** Aspose.3D 24.11 for .NET  
+**लेखक:** Aspose  

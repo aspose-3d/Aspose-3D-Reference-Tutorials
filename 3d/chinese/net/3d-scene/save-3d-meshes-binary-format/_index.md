@@ -194,6 +194,6 @@ A8: 实现匹配的二进制读取器，读取变换矩阵、顶点计数、索�
 
 ---
 
-**Last Updated:** 2026-03-28  
-**Tested With:** Aspose.3D 24.11 for .NET (latest at time of writing)  
-**Author:** Aspose  
+**最后更新：** 2026-03-28  
+**测试环境：** Aspose.3D 24.11 for .NET (latest at time of writing)  
+**作者：** Aspose  

@@ -196,6 +196,6 @@ Gefeliciteerd! Je hebt zojuist **hoe je een kubus kunt animeren** in een 3D‑sc
 
 ---
 
-**Last Updated:** 2026-03-28  
-**Tested With:** Aspose.3D 24.11 for .NET  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-03-28  
+**Getest met:** Aspose.3D 24.11 for .NET  
+**Auteur:** Aspose  

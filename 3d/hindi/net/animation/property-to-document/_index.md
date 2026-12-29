@@ -185,6 +185,6 @@ A9: प्रत्येक क्यूब के लिए अलग नो�
 
 ---
 
-**Last Updated:** 2026-03-28  
-**Tested With:** Aspose.3D 24.11 for .NET  
-**Author:** Aspose  
+**अंतिम अपडेट:** 2026-03-28  
+**परीक्षण किया गया:** Aspose.3D 24.11 for .NET  
+**लेखक:** Aspose  

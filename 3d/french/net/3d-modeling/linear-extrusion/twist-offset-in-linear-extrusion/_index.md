@@ -150,6 +150,6 @@ scene.Save("Your Output Directory" + "TwistOffsetInLinearExtrusion.obj", FileFor
 
 ---
 
-**Last Updated:** 2026-03-23  
-**Tested With:** Aspose.3D for .NET (latest release)  
-**Author:** Aspose  
+**Dernière mise à jour :** 2026-03-23  
+**Testé avec :** Aspose.3D for .NET (latest release)  
+**Auteur :** Aspose  

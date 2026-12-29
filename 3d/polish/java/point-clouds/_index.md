@@ -140,9 +140,9 @@ A: Włącz `LoadOptions.setStreaming(true)` i użyj `PointCloudBuilder` do przet
 
 ---
 
-**Last Updated:** 2026-07-04  
-**Tested With:** Aspose.3D for Java 24.11  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-07-04  
+**Testowano z:** Aspose.3D for Java 24.11  
+**Autor:** Aspose
 
 ## Powiązane samouczki
 

@@ -185,9 +185,9 @@ scene.save("output_point_cloud.drc", dracoOptions);   // Write compressed point 
 
 ---
 
-**Last Updated:** 2026-05-29  
-**Tested With:** Aspose.3D for Java 24.10  
-**Author:** Aspose  
+**Τελευταία ενημέρωση:** 2026-05-29  
+**Δοκιμή με:** Aspose.3D for Java 24.10  
+**Συγγραφέας:** Aspose  
 
 ```java
 import com.aspose.threed.DracoSaveOptions;

@@ -196,6 +196,6 @@ A: Implementujte odpovídající binární čtečku, která načte transformačn
 
 ---
 
-**Last Updated:** 2026-03-28  
+**Poslední aktualizace:** 2026-03-28  
 **Testováno s:** Aspose.3D 24.11 pro .NET (nejnovější v době psaní)  
 **Autor:** Aspose  

@@ -211,9 +211,9 @@ Het beheersen van **create child nodes**, **add mesh to node**, en **how to expo
 
 ---  
 
-**Last Updated:** 2026-09-18  
-**Tested With:** Aspose.3D for Java 24.11  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-09-18  
+**Getest met:** Aspose.3D for Java 24.11  
+**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 

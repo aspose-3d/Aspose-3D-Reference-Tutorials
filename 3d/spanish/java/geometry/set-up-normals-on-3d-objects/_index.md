@@ -169,9 +169,9 @@ Ahora dominas **cómo establecer normales** en una malla Java usando Aspose.3D. 
 
 ---
 
-**Last Updated:** 2026-05-19  
-**Tested With:** Aspose.3D 24.11 for Java  
-**Author:** Aspose  
+**Última actualización:** 2026-05-19  
+**Probado con:** Aspose.3D 24.11 for Java  
+**Autor:** Aspose  
 
 ```java
 System.out.println("\nNormals have been set up successfully on the cube.");

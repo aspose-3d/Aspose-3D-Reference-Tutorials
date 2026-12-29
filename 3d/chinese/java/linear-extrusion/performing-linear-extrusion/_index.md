@@ -129,6 +129,6 @@ A5: 有的，您可以在 [here](https://releases.aspose.com/) 获取免费试�
 
 ---
 
-**Last Updated:** 2026-02-25  
-**Tested With:** Aspose.3D 24.12 for Java  
-**Author:** Aspose  
+**最后更新：** 2026-02-25  
+**测试环境：** Aspose.3D 24.12 for Java  
+**作者：** Aspose  

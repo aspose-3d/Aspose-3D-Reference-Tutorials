@@ -155,6 +155,6 @@ Sie haben nun gesehen **wie man lineare Extrusion** mit Scheiben mit Aspose.3D f
 
 ---
 
-**Last Updated:** 2026-03-23  
-**Tested With:** Aspose.3D 24.11 for .NET (latest at time of writing)  
-**Author:** Aspose  
+**Zuletzt aktualisiert:** 2026-03-23  
+**Getestet mit:** Aspose.3D 24.11 for .NET (latest at time of writing)  
+**Autor:** Aspose  

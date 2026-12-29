@@ -204,9 +204,9 @@ A: 可能です。`new Scene("input.fbx")` でファイルをロードし、`sce
 
 ---
 
-**Last Updated:** 2026-12-06  
-**Tested With:** Aspose.3D for Java 24.11  
-**Author:** Aspose
+**最終更新日:** 2026-12-06  
+**テスト環境:** Aspose.3D for Java 24.11  
+**作者:** Aspose
 
 ## 関連チュートリアル
 

@@ -181,6 +181,6 @@ A5: Sì, ottieni una licenza temporanea [qui](https://purchase.aspose.com/tempor
 
 ---
 
-**Last Updated:** 2026-02-25  
-**Tested With:** Aspose.3D for Java 24.11 (latest)  
-**Author:** Aspose
+**Ultimo aggiornamento:** 2026-02-25  
+**Testato con:** Aspose.3D for Java 24.11 (latest)  
+**Autore:** Aspose

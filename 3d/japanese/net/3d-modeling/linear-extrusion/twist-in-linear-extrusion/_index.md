@@ -138,6 +138,6 @@ A: **[Aspose Forum](https://forum.aspose.com/c/3d/18)** で Aspose.3D コミュ�
 
 ---
 
-**Last Updated:** 2026-03-23  
-**Tested With:** Aspose.3D 24.11 for .NET  
-**Author:** Aspose  
+**最終更新日:** 2026-03-23  
+**テスト環境:** Aspose.3D 24.11 for .NET  
+**作者:** Aspose  

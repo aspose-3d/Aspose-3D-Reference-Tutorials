@@ -118,6 +118,6 @@ System.out.println("File Format: " + inputFormat.toString());
 
 ---
 
-**Last Updated:** 2026-03-02  
-**Tested With:** Aspose.3D 24.11 for Java  
-**Author:** Aspose  
+**آخر تحديث:** 2026-03-02  
+**تم الاختبار مع:** Aspose.3D 24.11 for Java  
+**المؤلف:** Aspose  

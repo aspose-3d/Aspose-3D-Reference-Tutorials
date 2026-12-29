@@ -167,6 +167,6 @@ A9: 本番環境での使用には有料の Aspose.3D ライセンスが必要�
 
 ---
 
-**Last Updated:** 2026-02-25  
-**Tested With:** Aspose.3D for Java 24.11 (latest)  
-**Author:** Aspose  
+**最終更新日:** 2026-02-25  
+**テスト環境:** Aspose.3D for Java 24.11 (latest)  
+**作者:** Aspose  

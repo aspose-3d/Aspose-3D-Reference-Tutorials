@@ -137,9 +137,9 @@ A: The library can stream‑process files up to 2 GB on a 64‑bit JVM, limite
 **Q: Are there any performance tips for handling massive point clouds?**  
 A: Enable `LoadOptions.setStreaming(true)` and use `PointCloudBuilder` to batch‑process points, which keeps peak memory under 300 MB even for 1‑million‑point clouds.
 
-**Last Updated:** 2026-07-04  
-**Tested With:** Aspose.3D for Java 24.11  
-**Author:** Aspose
+**อัปเดตล่าสุด:** 2026-07-04  
+**ทดสอบด้วย:** Aspose.3D for Java 24.11  
+**ผู้เขียน:** Aspose
 
 ## บทแนะนำที่เกี่ยวข้อง
 

@@ -224,9 +224,9 @@ Al completar este **java 3d graphics tutorial**, ahora sabes cómo **create 3d m
 
 ---
 
-**Last Updated:** 2026-06-13  
-**Tested With:** Aspose.3D for Java 24.11  
-**Author:** Aspose
+**Última actualización:** 2026-06-13  
+**Probado con:** Aspose.3D for Java 24.11  
+**Autor:** Aspose
 
 ## Tutoriales relacionados
 

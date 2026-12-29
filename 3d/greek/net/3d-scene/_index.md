@@ -84,6 +84,6 @@ weight: 21
 
 ---
 
-**Last Updated:** 2026-03-26  
-**Tested With:** Aspose.3D for .NET 24.11  
-**Author:** Aspose  
+**Τελευταία ενημέρωση:** 2026-03-26  
+**Δοκιμή με:** Aspose.3D for .NET 24.11  
+**Συγγραφέας:** Aspose  

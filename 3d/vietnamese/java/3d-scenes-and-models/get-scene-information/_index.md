@@ -205,9 +205,9 @@ A: Hoàn toàn có thể. Tải tệp bằng `new Scene("input.fbx")`, chỉnh s
 
 ---
 
-**Last Updated:** 2026-12-06  
-**Tested With:** Aspose.3D for Java 24.11  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-12-06  
+**Kiểm tra với:** Aspose.3D for Java 24.11  
+**Tác giả:** Aspose
 
 ## Các hướng dẫn liên quan
 

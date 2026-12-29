@@ -159,9 +159,9 @@ A: व्यापक दस्तावेज़ीकरण **[here](https://r
 
 ---
 
-**Last Updated:** 2026-07-04  
-**Tested With:** Aspose.3D for Java 24.12 (latest at time of writing)  
-**Author:** Aspose
+**अंतिम अपडेट:** 2026-07-04  
+**परीक्षण किया गया:** Aspose.3D for Java 24.12 (latest at time of writing)  
+**लेखक:** Aspose
 
 ## संबंधित ट्यूटोरियल
 

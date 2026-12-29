@@ -182,9 +182,9 @@ scene.save(MyDir + "PBR_Material_Box_Out.stl", FileFormat.STLASCII);
 **س:** كيف أحصل على ترخيص مؤقت للاختبار؟  
 **ج:** اطلب واحدًا عبر [رابط الترخيص المؤقت](https://purchase.aspose.com/temporary-license/).
 
-**Last Updated:** 2026-05-14  
-**Tested With:** Aspose.3D 24.12 (latest)  
-**Author:** Aspose  
+**آخر تحديث:** 2026-05-14  
+**تم الاختبار مع:** Aspose.3D 24.12 (latest)  
+**المؤلف:** Aspose  
 
 ## دروس ذات صلة
 

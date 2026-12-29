@@ -176,9 +176,9 @@ A: 你可以透過網站取得 [temporary license](https://purchase.aspose.com/t
 
 ---
 
-**Last Updated:** 2026-06-03  
-**Tested With:** Aspose.3D for Java 24.11 (latest at time of writing)  
-**Author:** Aspose
+**最後更新：** 2026-06-03  
+**測試環境：** Aspose.3D for Java 24.11 (latest at time of writing)  
+**作者：** Aspose
 
 ## 相關教學
 

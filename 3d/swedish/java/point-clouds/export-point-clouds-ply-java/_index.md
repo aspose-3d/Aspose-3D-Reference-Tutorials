@@ -186,9 +186,9 @@ A4: Besök Aspose.3D‑forumet [here](https://forum.aspose.com/c/3d/18) för com
 **Q5: Var kan jag köpa en licens för Aspose.3D för Java?**  
 A5: Köp Aspose.3D för Java [here](https://purchase.aspose.com/buy).
 
-**Last Updated:** 2026-07-09  
-**Tested With:** Aspose.3D for Java 24.11 (latest at time of writing)  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-07-09  
+**Testad med:** Aspose.3D for Java 24.11 (latest at time of writing)  
+**Författare:** Aspose
 
 ## Relaterade handledningar
 

@@ -264,9 +264,9 @@ Je weet nu hoe je **FBX met texturen exporteert** in een Java‑applicatie met A
 
 ---
 
-**Last Updated:** 2026-09-13  
-**Tested With:** Aspose.3D for Java latest release  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-09-13  
+**Getest met:** Aspose.3D for Java latest release  
+**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 

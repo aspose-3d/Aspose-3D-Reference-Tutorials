@@ -202,9 +202,9 @@ In deze tutorial hebben we laten zien hoe u **convert 3d file java** projecten k
 
 ---
 
-**Last Updated:** 2026-05-29  
-**Tested With:** Aspose.3D for Java 24.12 (latest at time of writing)  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-05-29  
+**Getest met:** Aspose.3D for Java 24.12 (latest at time of writing)  
+**Auteur:** Aspose  
 
 ## Gerelateerde tutorials
 

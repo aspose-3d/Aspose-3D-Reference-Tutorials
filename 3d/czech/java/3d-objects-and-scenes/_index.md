@@ -160,9 +160,9 @@ Nyní máte kompletní, produkčně připravený workflow pro **how to use Aspos
 
 ---
 
-**Last Updated:** 2026-10-29  
-**Tested With:** Aspose.3D for Java 24.11 (2025)  
-**Author:** Aspose  
+**Poslední aktualizace:** 2026-10-29  
+**Testováno s:** Aspose.3D for Java 24.11 (2025)  
+**Autor:** Aspose  
 
 ## Související tutoriály
 

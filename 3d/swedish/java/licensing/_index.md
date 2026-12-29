@@ -190,7 +190,7 @@ A: Efter att ha anropat `setLicense()`, prova en premium‑operation som högupp
 
 ---
 
-**Last Updated:** 2026-08-22  
+**Senast uppdaterad:** 2026-08-22  
 **Testad med:** Aspose.3D for Java 24.11 (latest at time of writing)  
 **Författare:** Aspose
 

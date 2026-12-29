@@ -205,9 +205,9 @@ A: Absolut. Ladda filen med `new Scene("input.fbx")`, ändra `scene.getAssetInfo
 
 ---
 
-**Last Updated:** 2026-12-06  
-**Tested With:** Aspose.3D for Java 24.11  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-12-06  
+**Testad med:** Aspose.3D for Java 24.11  
+**Författare:** Aspose
 
 ## Relaterade handledningar
 

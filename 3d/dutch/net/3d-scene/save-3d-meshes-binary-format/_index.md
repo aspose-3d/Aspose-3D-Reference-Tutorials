@@ -195,6 +195,6 @@ A8: Implementeer een bijpassende binaire lezer die de transformatiesmatrix, vert
 
 ---
 
-**Last Updated:** 2026-03-28  
-**Tested With:** Aspose.3D 24.11 for .NET (latest at time of writing)  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-03-28  
+**Getest met:** Aspose.3D 24.11 for .NET (latest at time of writing)  
+**Auteur:** Aspose  

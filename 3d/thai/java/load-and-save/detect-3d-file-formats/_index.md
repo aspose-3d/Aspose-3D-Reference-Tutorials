@@ -117,6 +117,6 @@ API เฉพาะเจาะจงของไฟล์เพื่อให�
 
 ---
 
-**Last Updated:** 2026-03-02  
-**Tested With:** Aspose.3D 24.11 for Java  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-03-02  
+**ทดสอบด้วย:** Aspose.3D 24.11 for Java  
+**ผู้เขียน:** Aspose  

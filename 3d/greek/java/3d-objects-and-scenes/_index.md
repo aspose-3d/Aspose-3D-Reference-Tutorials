@@ -164,9 +164,9 @@ weight: 33
 
 ---
 
-**Last Updated:** 2026-10-29  
-**Tested With:** Aspose.3D for Java 24.11 (2025)  
-**Author:** Aspose  
+**Τελευταία ενημέρωση:** 2026-10-29  
+**Δοκιμή με:** Aspose.3D for Java 24.11 (2025)  
+**Συγγραφέας:** Aspose  
 
 ## Σχετικά μαθήματα
 

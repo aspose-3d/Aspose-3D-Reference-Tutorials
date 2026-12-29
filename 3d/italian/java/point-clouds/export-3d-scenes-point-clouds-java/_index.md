@@ -166,9 +166,9 @@ A8: Attualmente solo OBJ è supportato per l'esportazione di nuvole di punti; pu
 
 ---
 
-**Last Updated:** 2026-07-09  
-**Tested With:** Aspose.3D for Java 24.12  
-**Author:** Aspose  
+**Ultimo aggiornamento:** 2026-07-09  
+**Testato con:** Aspose.3D for Java 24.12  
+**Autore:** Aspose  
 
 ## Tutorial Correlati
 

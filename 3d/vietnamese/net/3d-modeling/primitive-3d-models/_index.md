@@ -133,8 +133,8 @@ A5: Có, khám phá thêm các tutorial và ví dụ trong [documentation](https
 
 ---
 
-**Last Updated:** 2026-03-26  
-**Tested With:** Aspose.3D 24.11 for .NET  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-03-26  
+**Kiểm tra với:** Aspose.3D 24.11 for .NET  
+**Tác giả:** Aspose  
 
 ---

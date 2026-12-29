@@ -232,9 +232,9 @@ You now have a complete, production‑ready method for **splitting mesh by mater
 
 ---
 
-**Last Updated:** 2026-11-04  
-**Tested With:** Aspose.3D for Java 24.11  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-11-04  
+**Getest met:** Aspose.3D for Java 24.11  
+**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 

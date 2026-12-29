@@ -133,6 +133,6 @@ Aspose.3D for .NET ile 3D grafiklere adım atmak, sonsuz yaratıcı olasılıkla
 
 ---
 
-**Last Updated:** 2026-04-12  
-**Tested With:** Aspose.3D 24.11 for .NET  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-04-12  
+**Test Edilen Versiyon:** Aspose.3D 24.11 for .NET  
+**Yazar:** Aspose  

@@ -170,9 +170,9 @@ A5: समर्थन और चर्चा के लिए [Aspose.3D फ़
 
 ---
 
-**Last Updated:** 2026-05-19  
-**Tested With:** Aspose.3D 24.11 for Java  
-**Author:** Aspose  
+**अंतिम अपडेट:** 2026-05-19  
+**परीक्षण किया गया:** Aspose.3D 24.11 for Java  
+**लेखक:** Aspose  
 
 ```java
 System.out.println("\nNormals have been set up successfully on the cube.");

@@ -212,9 +212,9 @@ A: Rozhodně — stačí změnit výčtový typ `FileFormat` při volání `
 
 ---
 
-**Last Updated:** 2026-12-06  
-**Tested With:** Aspose.3D for Java 24.11  
-**Author:** Aspose
+**Poslední aktualizace:** 2026-12-06  
+**Testováno s:** Aspose.3D for Java 24.11  
+**Autor:** Aspose
 
 ## Související tutoriály
 

@@ -183,9 +183,9 @@ Tebrikler! Aspose.3D for Java kullanarak bir küreden **create draco point cloud
 
 ---
 
-**Last Updated:** 2026-05-29  
-**Tested With:** Aspose.3D for Java 24.10  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-05-29  
+**Test Edilen Versiyon:** Aspose.3D for Java 24.10  
+**Yazar:** Aspose  
 
 ```java
 import com.aspose.threed.DracoSaveOptions;

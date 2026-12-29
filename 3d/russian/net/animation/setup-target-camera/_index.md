@@ -142,6 +142,6 @@ scene.Save(output);
 
 ---
 
-**Last Updated:** 2026-04-08  
+**Последнее обновление:** 2026-04-08  
 **Тестировано с:** Aspose.3D 24.11 for .NET (latest at time of writing)  
 **Автор:** Aspose  

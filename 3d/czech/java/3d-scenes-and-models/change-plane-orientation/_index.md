@@ -199,9 +199,9 @@ Nastavením vlastního up‑vektoru můžete změnit orientaci roviny a vytvoři
 
 ---
 
-**Last Updated:** 2026-10-24  
-**Tested With:** Aspose.3D for Java 24.11  
-**Author:** Aspose
+**Poslední aktualizace:** 2026-10-24  
+**Testováno s:** Aspose.3D for Java 24.11  
+**Autor:** Aspose
 
 ## Související tutoriály
 

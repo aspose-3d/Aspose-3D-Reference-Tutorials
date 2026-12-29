@@ -223,9 +223,9 @@ Artık Java'da Aspose.3D ile **3D nesneleri nasıl canlandırılır** biliyorsun
 
 ---
 
-**Last Updated:** 2026-12-23  
-**Tested With:** Aspose.3D for Java 24.12 (latest)  
-**Author:** Aspose
+**Son Güncelleme:** 2026-12-23  
+**Test Edilen Versiyon:** Aspose.3D for Java 24.12 (latest)  
+**Yazar:** Aspose
 
 ## İlgili öğreticiler
 

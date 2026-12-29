@@ -181,9 +181,9 @@ Aspose 3D Java के साथ अपने Java एप्लिकेश�
 
 ---
 
-**Last Updated:** 2026-08-12  
-**Tested With:** Aspose.3D for Java (latest release)  
-**Author:** Aspose
+**अंतिम अपडेट:** 2026-08-12  
+**परीक्षण किया गया:** Aspose.3D for Java (latest release)  
+**लेखक:** Aspose
 
 ## अक्सर पूछे जाने वाले प्रश्न
 

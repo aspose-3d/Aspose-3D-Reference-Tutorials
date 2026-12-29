@@ -163,9 +163,9 @@ Ora disponi di un flusso di lavoro completo e pronto per la produzione per **com
 
 ---
 
-**Last Updated:** 2026-10-29  
-**Tested With:** Aspose.3D for Java 24.11 (2025)  
-**Author:** Aspose  
+**Ultimo aggiornamento:** 2026-10-29  
+**Testato con:** Aspose.3D for Java 24.11 (2025)  
+**Autore:** Aspose  
 
 ## Tutorial correlati
 

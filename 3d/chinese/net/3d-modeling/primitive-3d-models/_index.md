@@ -132,8 +132,8 @@ A5: 有，您可以在 [documentation](https://reference.aspose.com/3d/net/) 中
 
 ---
 
-**Last Updated:** 2026-03-26  
-**Tested With:** Aspose.3D 24.11 for .NET  
-**Author:** Aspose  
+**最后更新：** 2026-03-26  
+**测试环境：** Aspose.3D 24.11 for .NET  
+**作者：** Aspose  
 
 ---

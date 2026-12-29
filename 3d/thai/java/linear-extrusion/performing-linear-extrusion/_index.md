@@ -130,6 +130,6 @@ A5: มี, คุณสามารถเข้าถึง trial ฟรีไ�
 
 ---
 
-**Last Updated:** 2026-02-25  
-**Tested With:** Aspose.3D 24.12 for Java  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-02-25  
+**ทดสอบด้วย:** Aspose.3D 24.12 for Java  
+**ผู้เขียน:** Aspose  

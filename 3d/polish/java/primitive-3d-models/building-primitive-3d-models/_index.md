@@ -177,9 +177,9 @@ Teraz nauczyłeś się **eksportować scenę jako FBX** oraz **tworzyć cylinder
 
 ---
 
-**Last Updated:** 2026-06-03  
-**Tested With:** Aspose.3D for Java 24.11 (latest at time of writing)  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-06-03  
+**Testowano z:** Aspose.3D for Java 24.11 (latest at time of writing)  
+**Autor:** Aspose
 
 ## Powiązane samouczki
 

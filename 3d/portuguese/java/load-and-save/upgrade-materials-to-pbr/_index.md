@@ -162,9 +162,9 @@ Seguindo os passos acima, você agora sabe **como atualizar materiais 3d pbr** u
 
 ---
 
-**Last Updated:** 2026-07-04  
-**Tested With:** Aspose.3D 24.10 for Java  
-**Author:** Aspose  
+**Última atualização:** 2026-07-04  
+**Testado com:** Aspose.3D 24.10 for Java  
+**Autor:** Aspose  
 
 ---
 

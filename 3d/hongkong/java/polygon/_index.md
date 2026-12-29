@@ -127,9 +127,9 @@ A: OBJ、FBX、glTF 以及 STL（使用擴充 STL 格式時）皆會保留 Aspos
 
 ---
 
-**Last Updated:** 2026-07-17  
-**Tested With:** Aspose.3D for Java 23.10  
-**Author:** Aspose
+**最後更新：** 2026-07-17  
+**測試環境：** Aspose.3D for Java 23.10  
+**作者：** Aspose
 
 ## 相關教學
 

@@ -121,6 +121,6 @@ Ora sai **come capovolgere le coordinate** in una scena 3D usando Aspose.3D per 
 
 ---
 
-**Last Updated:** 2026-03-26  
-**Tested With:** Aspose.3D for .NET (latest release)  
-**Author:** Aspose  
+**Ultimo aggiornamento:** 2026-03-26  
+**Testato con:** Aspose.3D for .NET (latest release)  
+**Autore:** Aspose  

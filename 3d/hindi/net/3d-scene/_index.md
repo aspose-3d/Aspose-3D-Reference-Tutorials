@@ -82,6 +82,6 @@ A: Use `Scene.ToMemoryStream()` to get an in‑memory representation and inspect
 **Q: व्यावसायिक प्रोजेक्ट्स के लिए Aspose.3D कौन‑सा लाइसेंस मॉडल उपयोग करता है?**  
 A: Aspose offers perpetual and subscription licenses; a free developer trial is available for evaluation.
 
-**Last Updated:** 2026-03-26  
-**Tested With:** Aspose.3D for .NET 24.11  
-**Author:** Aspose  
+**अंतिम अपडेट:** 2026-03-26  
+**परीक्षण किया गया:** Aspose.3D for .NET 24.11  
+**लेखक:** Aspose  

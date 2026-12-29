@@ -119,6 +119,6 @@ In deze tutorial hebben we **hoe 3d te lezen** bestanden in Java behandeld door 
 
 ---
 
-**Last Updated:** 2026-03-02  
-**Tested With:** Aspose.3D 24.11 for Java  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-03-02  
+**Getest met:** Aspose.3D 24.11 for Java  
+**Auteur:** Aspose  

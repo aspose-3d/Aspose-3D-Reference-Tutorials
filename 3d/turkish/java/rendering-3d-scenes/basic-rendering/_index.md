@@ -200,9 +200,9 @@ A: Purchase the product **[here](https://purchase.aspose.com/buy)** for a full l
 
 ---
 
-**Last Updated:** 2026-06-08  
-**Tested With:** Aspose.3D for Java (latest release)  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-06-08  
+**Test Edilen Versiyon:** Aspose.3D for Java (latest release)  
+**Yazar:** Aspose  
 
 ## Related Tutorials
 

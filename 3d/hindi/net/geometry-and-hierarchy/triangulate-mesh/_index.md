@@ -144,6 +144,6 @@ A9: Aspose.3D .NET Framework 4.5+, .NET Core 3.1+, और .NET 5/6/7 के स�
 
 ---
 
-**Last Updated:** 2026-01-25  
-**Tested With:** Aspose.3D 24.11 for .NET  
-**Author:** Aspose  
+**अंतिम अपडेट:** 2026-01-25  
+**परीक्षण किया गया:** Aspose.3D 24.11 for .NET  
+**लेखक:** Aspose  

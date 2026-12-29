@@ -150,9 +150,9 @@ A: 키프레임 수를 적절히 유지하고, 가능한 경우 공유 애니메
 
 ---
 
-**Last Updated:** 2026-10-29  
-**Tested With:** Aspose.3D for Java 24.11  
-**Author:** Aspose
+**마지막 업데이트:** 2026-10-29  
+**테스트 환경:** Aspose.3D for Java 24.11  
+**작성자:** Aspose
 
 ## 관련 튜토리얼
 

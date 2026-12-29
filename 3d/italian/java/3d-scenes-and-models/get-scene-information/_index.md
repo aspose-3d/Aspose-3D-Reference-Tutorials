@@ -205,9 +205,9 @@ A: Assolutamente. Carica il file con `new Scene("input.fbx")`, modifica `scene.g
 
 ---
 
-**Last Updated:** 2026-12-06  
-**Tested With:** Aspose.3D for Java 24.11  
-**Author:** Aspose
+**Ultimo aggiornamento:** 2026-12-06  
+**Testato con:** Aspose.3D for Java 24.11  
+**Autore:** Aspose
 
 ## Tutorial correlati
 

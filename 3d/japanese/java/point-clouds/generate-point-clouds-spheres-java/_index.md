@@ -182,9 +182,9 @@ A: 詳細は [Aspose.3D Java ドキュメント](https://reference.aspose.com/3d
 
 ---
 
-**Last Updated:** 2026-05-29  
-**Tested With:** Aspose.3D for Java 24.10  
-**Author:** Aspose  
+**最終更新日:** 2026-05-29  
+**テスト環境:** Aspose.3D for Java 24.10  
+**作者:** Aspose  
 
 ```java
 import com.aspose.threed.DracoSaveOptions;

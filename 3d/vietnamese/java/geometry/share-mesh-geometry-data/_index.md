@@ -188,9 +188,9 @@ Chúc mừng! Bạn đã thành công **chuyển đổi mesh to FBX**, chia sẻ
 
 ---
 
-**Last Updated:** 2026-05-19  
-**Tested With:** Aspose.3D 24.11 for Java  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-05-19  
+**Kiểm tra với:** Aspose.3D 24.11 for Java  
+**Tác giả:** Aspose  
 
 ## Hướng Dẫn Liên Quan
 

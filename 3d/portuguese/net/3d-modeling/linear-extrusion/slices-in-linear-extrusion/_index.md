@@ -155,6 +155,6 @@ Agora você viu **como fazer extrusão linear** com fatias usando Aspose.3D para
 
 ---
 
-**Last Updated:** 2026-03-23  
-**Tested With:** Aspose.3D 24.11 for .NET (latest at time of writing)  
-**Author:** Aspose  
+**Última atualização:** 2026-03-23  
+**Testado com:** Aspose.3D 24.11 for .NET (latest at time of writing)  
+**Autor:** Aspose  

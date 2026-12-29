@@ -126,9 +126,9 @@ A: Handledningen “Open and manipulate VRML files in Java” som länkas ovan i
 
 ---
 
-**Last Updated:** 2026-08-22  
-**Tested With:** Aspose.3D for Java 24.11 (latest at time of writing)  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-08-22  
+**Testad med:** Aspose.3D for Java 24.11 (latest at time of writing)  
+**Författare:** Aspose
 
 ## Relaterade handledningar
 

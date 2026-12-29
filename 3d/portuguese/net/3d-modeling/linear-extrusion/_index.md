@@ -83,6 +83,6 @@ A: Reutilize objetos de geometria, limite o número de vértices por fatiamento 
 
 ---
 
-**Last Updated:** 2026-03-21  
-**Tested With:** Aspose.3D for .NET (latest release)  
-**Author:** Aspose  
+**Última atualização:** 2026-03-21  
+**Testado com:** Aspose.3D for .NET (latest release)  
+**Autor:** Aspose  

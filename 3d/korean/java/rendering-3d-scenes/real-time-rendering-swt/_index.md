@@ -225,9 +225,9 @@ Aspose.3D delivers high‑performance real‑time rendering by leveraging native
 
 ---
 
-**Last Updated:** 2026-06-08  
-**Tested With:** Aspose.3D Java API (latest release)  
-**Author:** Aspose
+**마지막 업데이트:** 2026-06-08  
+**테스트 환경:** Aspose.3D Java API (latest release)  
+**작성자:** Aspose
 
 ## Related Tutorials
 

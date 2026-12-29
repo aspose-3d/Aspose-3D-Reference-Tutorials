@@ -146,6 +146,6 @@ A: Kiểm tra lại việc thiết lập normal (xem “Setting Up Normals on Cu
 **Q: Có những cân nhắc về hiệu suất khi sử dụng nhiều ma trận biến đổi không?**  
 A: Hãy batch các phép biến đổi khi có thể và tái sử dụng các đối tượng ma trận để giảm việc cấp phát; hướng dẫn “Transforming Node by Transformation Matrix” bao gồm các mẹo thực hành tốt.
 
-**Last Updated:** 2026-03-31  
-**Tested With:** Aspose.3D for .NET (latest)  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-03-31  
+**Kiểm tra với:** Aspose.3D for .NET (latest)  
+**Tác giả:** Aspose

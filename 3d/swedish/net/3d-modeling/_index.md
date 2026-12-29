@@ -153,9 +153,9 @@ A: Nej. Aspose.3D är ett rent .NET‑bibliotek och körs på vilken maskin som 
 
 ---
 
-**Last updated:** 2026-08-07  
-**Tested with:** Aspose.3D 24.11 for .NET  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-08-07  
+**Testad med:** Aspose.3D 24.11 for .NET  
+**Författare:** Aspose
 
 ## Relaterade handledningar
 

@@ -205,9 +205,9 @@ A: สร้างอินสแตนซ์ `VertexElementUV` เพิ่ม�
 
 ---
 
-**Last Updated:** 2026-06-29  
-**Tested With:** Aspose.3D latest release (Java)  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-06-29  
+**ทดสอบด้วย:** Aspose.3D latest release (Java)  
+**ผู้เขียน:** Aspose  
 
 ## บทเรียนที่เกี่ยวข้อง
 

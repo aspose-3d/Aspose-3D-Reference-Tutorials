@@ -159,9 +159,9 @@ A: Use `Scene scene = new Scene(); scene.open("file.ply");` to read the file int
 
 ---
 
-**Last Updated:** 2026-06-03  
-**Tested With:** Aspose.3D for Java (latest release)  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-06-03  
+**Diuji Dengan:** Aspose.3D for Java (latest release)  
+**Penulis:** Aspose  
 
 ## Related Tutorials
 

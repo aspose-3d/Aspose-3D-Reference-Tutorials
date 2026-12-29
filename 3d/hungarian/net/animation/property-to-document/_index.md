@@ -195,6 +195,6 @@ Gratulálunk! Most már **tudod, hogyan animálj kockát** egy 3D jelenetben az 
 
 ---
 
-**Last Updated:** 2026-03-28  
-**Tested With:** Aspose.3D 24.11 for .NET  
-**Author:** Aspose  
+**Utolsó frissítés:** 2026-03-28  
+**Tesztelve:** Aspose.3D 24.11 for .NET  
+**Szerző:** Aspose  

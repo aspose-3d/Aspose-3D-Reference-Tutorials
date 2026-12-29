@@ -181,9 +181,9 @@ Explore a documentação completa da API para cenários avançados: [documentati
 
 ---
 
-**Last Updated:** 2026-08-07  
-**Tested With:** Aspose.3D 24.11 for Java  
-**Author:** Aspose
+**Última atualização:** 2026-08-07  
+**Testado com:** Aspose.3D 24.11 for Java  
+**Autor:** Aspose
 
 ## Tutoriais Relacionados
 

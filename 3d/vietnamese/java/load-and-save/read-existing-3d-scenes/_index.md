@@ -157,9 +157,9 @@ Chúc mừng! Bạn giờ đã biết cách **đọc 3d scene java** bằng Aspo
 
 ---
 
-**Last Updated:** 2026-07-04  
-**Tested With:** Aspose.3D for Java 24.12 (latest at time of writing)  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-07-04  
+**Kiểm tra với:** Aspose.3D for Java 24.12 (latest at time of writing)  
+**Tác giả:** Aspose
 
 ## Hướng dẫn liên quan
 

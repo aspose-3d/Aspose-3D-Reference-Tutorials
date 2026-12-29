@@ -210,9 +210,9 @@ scene.save("Your Document Directory" + "CustomizedShearBottomCylinder.obj", File
 
 ---
 
-**Last Updated:** 2026-10-13  
-**Tested With:** Aspose.3D 24.11 for Java  
-**Author:** Aspose
+**آخر تحديث:** 2026-10-13  
+**تم الاختبار مع:** Aspose.3D 24.11 for Java  
+**المؤلف:** Aspose
 
 ## دروس ذات صلة
 

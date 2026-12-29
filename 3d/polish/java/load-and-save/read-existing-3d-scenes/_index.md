@@ -161,9 +161,9 @@ Gratulacje! Teraz wiesz, jak **read 3d scene java** przy użyciu Aspose.3D, mody
 
 ---
 
-**Last Updated:** 2026-07-04  
-**Tested With:** Aspose.3D for Java 24.12 (latest at time of writing)  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-07-04  
+**Testowano z:** Aspose.3D for Java 24.12 (latest at time of writing)  
+**Autor:** Aspose
 
 ## Powiązane samouczki
 

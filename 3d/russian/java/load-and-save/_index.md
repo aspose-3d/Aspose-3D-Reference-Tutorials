@@ -139,9 +139,9 @@ SaveOptions конфигурирует параметры вывода, таки
 
 ---
 
-**Last Updated:** 2026-06-29  
-**Tested With:** Aspose.3D for Java (latest stable release)  
-**Author:** Aspose  
+**Последнее обновление:** 2026-06-29  
+**Тестировано с:** Aspose.3D for Java (latest stable release)  
+**Автор:** Aspose  
 
 ## Связанные учебные материалы
 

@@ -164,9 +164,9 @@ Bạn giờ đã biết **cách thay đổi hướng extrude** trong linear extr
 **Q:** Có giấy phép tạm thời cho việc thử nghiệm không?  
 **A:** Có — giấy phép tạm thời có thể được lấy [here](https://purchase.aspose.com/temporary-license/).
 
-**Last Updated:** 2026-08-02  
-**Tested With:** Aspose.3D for Java (latest release)  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-08-02  
+**Kiểm tra với:** Aspose.3D for Java (latest release)  
+**Tác giả:** Aspose
 
 ## Các hướng dẫn liên quan
 

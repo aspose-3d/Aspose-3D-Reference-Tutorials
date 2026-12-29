@@ -178,6 +178,6 @@ A9: Пройдитесь по `scene.RootNode.ChildNodes` и повторите 
 ### Q10: Поддерживает ли Aspose.3D .NET 6?
 A10: Да, библиотека полностью совместима с .NET 6 и более новыми версиями.
 
-**Last Updated:** 2026-03-28  
-**Tested With:** Aspose.3D 24.11 for .NET  
-**Author:** Aspose  
+**Последнее обновление:** 2026-03-28  
+**Тестировано с:** Aspose.3D 24.11 for .NET  
+**Автор:** Aspose  

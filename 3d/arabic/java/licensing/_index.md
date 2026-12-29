@@ -188,9 +188,9 @@ weight: 22
 
 ---
 
-**Last Updated:** 2026-08-22  
-**Tested With:** Aspose.3D for Java 24.11 (latest at time of writing)  
-**Author:** Aspose
+**آخر تحديث:** 2026-08-22  
+**تم الاختبار مع:** Aspose.3D for Java 24.11 (latest at time of writing)  
+**المؤلف:** Aspose
 
 ## دروس ذات صلة
 

@@ -151,6 +151,6 @@ Dengan mengikuti langkah‑langkah di atas Anda kini tahu **cara men-triangulasi
 
 ---
 
-**Last Updated:** 2026-05-24  
-**Tested With:** Aspose.3D for Java 24.11  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-05-24  
+**Diuji Dengan:** Aspose.3D for Java 24.11  
+**Penulis:** Aspose

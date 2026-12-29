@@ -190,9 +190,9 @@ A: Na het aanroepen van `setLicense()` kun je een premium‑operatie proberen, z
 
 ---
 
-**Last Updated:** 2026-08-22  
-**Tested With:** Aspose.3D for Java 24.11 (latest at time of writing)  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-08-22  
+**Getest met:** Aspose.3D for Java 24.11 (latest at time of writing)  
+**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 

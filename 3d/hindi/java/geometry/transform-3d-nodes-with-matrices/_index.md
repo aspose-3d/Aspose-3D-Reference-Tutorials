@@ -227,9 +227,9 @@ You’ve now mastered **how to concatenate matrices** to manipulate 3D nodes in 
 
 ---
 
-**Last Updated:** 2026-06-13  
-**Tested With:** Aspose.3D 24.11 for Java  
-**Author:** Aspose
+**अंतिम अपडेट:** 2026-06-13  
+**परीक्षण किया गया:** Aspose.3D 24.11 for Java  
+**लेखक:** Aspose
 
 ## Related Tutorials
 

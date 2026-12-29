@@ -149,9 +149,9 @@ Sie haben gerade gelernt, **wie man fbx** Dateien programmgesteuert mit einem **
 
 ---
 
-**Last Updated:** 2026-06-18  
-**Tested With:** Aspose.3D for Java 24.10  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-06-18  
+**Getestet mit:** Aspose.3D for Java 24.10  
+**Autor:** Aspose
 
 ## Verwandte Tutorials
 

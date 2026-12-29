@@ -177,7 +177,7 @@ Agora você aprendeu como **exportar cena como FBX** e como **criar cilindro 3D*
 
 ---
 
-**Last Updated:** 2026-06-03  
+**Última atualização:** 2026-06-03  
 **Testado com:** Aspose.3D for Java 24.11 (latest at time of writing)  
 **Autor:** Aspose
 

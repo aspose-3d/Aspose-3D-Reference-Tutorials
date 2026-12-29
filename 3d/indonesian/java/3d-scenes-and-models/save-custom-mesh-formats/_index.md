@@ -226,9 +226,9 @@ Anda kini memiliki pola produksi yang solid untuk **how to write binary** file y
 
 ---
 
-**Last Updated:** 2026-09-28  
-**Tested with:** Aspose.3D for Java 24.12 (latest at time of writing)  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-09-28  
+**Diuji Dengan:** Aspose.3D for Java 24.12 (latest at time of writing)  
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 

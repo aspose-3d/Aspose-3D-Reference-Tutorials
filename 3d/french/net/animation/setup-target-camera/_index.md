@@ -143,6 +143,6 @@ Vous avez maintenant appris comment **ajouter une caméra à la scène**, défin
 
 ---
 
-**Last Updated:** 2026-04-08  
-**Tested With:** Aspose.3D 24.11 for .NET (latest at time of writing)  
-**Author:** Aspose  
+**Dernière mise à jour :** 2026-04-08  
+**Testé avec :** Aspose.3D 24.11 for .NET (latest at time of writing)  
+**Auteur :** Aspose  

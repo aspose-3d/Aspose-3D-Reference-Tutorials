@@ -209,9 +209,9 @@ A: Puedes obtener una [licencia temporal](https://purchase.aspose.com/temporary-
 **Q: ¿Dónde compro una licencia completa de Aspose.3D para Java?**  
 A: Las opciones de compra están disponibles en la [página de compra de Aspose.3D](https://purchase.aspose.com/buy).
 
-**Last Updated:** 2026-10-13  
-**Tested With:** Aspose.3D 24.11 for Java  
-**Author:** Aspose
+**Última actualización:** 2026-10-13  
+**Probado con:** Aspose.3D 24.11 for Java  
+**Autor:** Aspose
 
 ## Tutoriales relacionados
 

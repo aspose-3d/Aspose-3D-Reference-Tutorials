@@ -166,9 +166,9 @@ scene.save(MyDir + "DirectionInLinearExtrusion.obj", FileFormat.WAVEFRONTOBJ);
 
 ---
 
-**Last Updated:** 2026-08-02  
-**Tested With:** Aspose.3D for Java (latest release)  
-**Author:** Aspose
+**อัปเดตล่าสุด:** 2026-08-02  
+**ทดสอบด้วย:** Aspose.3D for Java (latest release)  
+**ผู้เขียน:** Aspose
 
 ## บทแนะนำที่เกี่ยวข้อง
 

@@ -180,9 +180,9 @@ A: विस्तृत जानकारी के लिए [Aspose.3D Java 
 
 ---
 
-**Last Updated:** 2026-05-29  
-**Tested With:** Aspose.3D for Java 24.10  
-**Author:** Aspose  
+**अंतिम अपडेट:** 2026-05-29  
+**परीक्षण किया गया:** Aspose.3D for Java 24.10  
+**लेखक:** Aspose  
 
 ```java
 import com.aspose.threed.DracoSaveOptions;

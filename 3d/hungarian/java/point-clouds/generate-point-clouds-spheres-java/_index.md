@@ -184,9 +184,9 @@ Gratulálunk! Sikeresen **create draco point cloud** egy gömbből az Aspose.3D 
 
 ---
 
-**Last Updated:** 2026-05-29  
-**Tested With:** Aspose.3D for Java 24.10  
-**Author:** Aspose  
+**Utolsó frissítés:** 2026-05-29  
+**Tesztelve:** Aspose.3D for Java 24.10  
+**Szerző:** Aspose  
 
 ```java
 import com.aspose.threed.DracoSaveOptions;

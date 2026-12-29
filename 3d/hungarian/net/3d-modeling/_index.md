@@ -153,9 +153,9 @@ A: Természetesen. Használd a lineáris extrudálás funkciót egy 2‑D kör a
 **Q: Szükségem van dedikált grafikus kártyára az Aspose.3D használatához?**  
 A: Nem. Az Aspose.3D egy tiszta .NET könyvtár, amely bármely, a .NET futtatókörnyezet követelményeit teljesítő gépen fut; a GPU gyorsítás opcionális.
 
-**Last updated:** 2026-08-07  
-**Tested with:** Aspose.3D 24.11 for .NET  
-**Author:** Aspose
+**Utolsó frissítés:** 2026-08-07  
+**Tesztelve:** Aspose.3D 24.11 for .NET  
+**Szerző:** Aspose
 
 ## Related Tutorials
 

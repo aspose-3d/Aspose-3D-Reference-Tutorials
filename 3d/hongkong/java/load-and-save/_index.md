@@ -137,9 +137,9 @@ SaveOptions 用於設定儲存場景時的輸出選項，如格式、壓縮與�
 
 ---
 
-**Last Updated:** 2026-06-29  
-**Tested With:** Aspose.3D for Java (latest stable release)  
-**Author:** Aspose  
+**最後更新：** 2026-06-29  
+**測試環境：** Aspose.3D for Java (latest stable release)  
+**作者：** Aspose  
 
 ## 相關教學
 

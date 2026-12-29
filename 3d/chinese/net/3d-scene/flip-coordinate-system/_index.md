@@ -119,6 +119,6 @@ Console.WriteLine("\nCoordinate system has been flipped successfully.\nFile save
 
 ---
 
-**Last Updated:** 2026-03-26  
-**Tested With:** Aspose.3D for .NET (latest release)  
-**Author:** Aspose  
+**最后更新：** 2026-03-26  
+**测试环境：** Aspose.3D for .NET (latest release)  
+**作者：** Aspose  

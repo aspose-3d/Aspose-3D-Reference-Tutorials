@@ -221,9 +221,9 @@ Sie wissen jetzt **wie man 3D**‑Objekte in Java mit Aspose.3D animiert: Erstel
 
 ---
 
-**Last Updated:** 2026-12-23  
-**Tested With:** Aspose.3D for Java 24.12 (latest)  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-12-23  
+**Getestet mit:** Aspose.3D for Java 24.12 (latest)  
+**Autor:** Aspose
 
 ## Verwandte Tutorials
 

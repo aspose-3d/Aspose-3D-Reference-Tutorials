@@ -211,9 +211,9 @@ Das Beherrschen von **create child nodes**, **add mesh to node** und **how to ex
 
 ---  
 
-**Last Updated:** 2026-09-18  
-**Tested With:** Aspose.3D for Java 24.11  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-09-18  
+**Getestet mit:** Aspose.3D for Java 24.11  
+**Autor:** Aspose
 
 ## Verwandte Tutorials
 

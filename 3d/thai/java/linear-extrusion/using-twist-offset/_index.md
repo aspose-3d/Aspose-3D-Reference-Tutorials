@@ -194,9 +194,9 @@ A: มี, ดูที่ [documentation](https://reference.aspose.com/3d/java/
 
 ---
 
-**Last Updated:** 2026-06-29  
-**Tested With:** Aspose.3D for Java 24.11 (latest)  
-**Author:** Aspose
+**อัปเดตล่าสุด:** 2026-06-29  
+**ทดสอบด้วย:** Aspose.3D for Java 24.11 (latest)  
+**ผู้เขียน:** Aspose
 
 ## บทแนะนำที่เกี่ยวข้อง
 

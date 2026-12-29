@@ -79,6 +79,6 @@ Débloquez la puissance d'Aspose.3D pour .NET en appliquant une licence de mani�
 
 ---
 
-**Last Updated:** 2026-01-25  
-**Tested With:** Aspose.3D 24.11 for .NET  
-**Author:** Aspose
+**Dernière mise à jour :** 2026-01-25  
+**Testé avec :** Aspose.3D 24.11 for .NET  
+**Auteur :** Aspose

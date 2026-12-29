@@ -160,6 +160,6 @@ Trong hướng dẫn này chúng tôi đã trình bày **cách tạo cảnh kh�
 
 ---
 
-**Last Updated:** 2026-04-12  
-**Tested With:** Aspose.3D cho .NET 24.11 (phiên bản mới nhất tại thời điểm viết)  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-04-12  
+**Kiểm tra với:** Aspose.3D cho .NET 24.11 (phiên bản mới nhất tại thời điểm viết)  
+**Tác giả:** Aspose  

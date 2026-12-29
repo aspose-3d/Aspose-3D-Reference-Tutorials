@@ -177,9 +177,9 @@ A: Besök **[Aspose.3D forum](https://forum.aspose.com/c/3d/18)** för gemenskap
 
 ---
 
-**Last Updated:** 2026-08-12  
-**Tested With:** Aspose.3D for Java (latest release)  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-08-12  
+**Testad med:** Aspose.3D for Java (latest release)  
+**Författare:** Aspose  
 
 ## Relaterade handledningar
 

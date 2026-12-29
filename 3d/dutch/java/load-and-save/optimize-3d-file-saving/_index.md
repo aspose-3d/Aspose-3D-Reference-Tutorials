@@ -167,6 +167,6 @@ Door deze uitgebreide tutorial te volgen, heeft u geleerd hoe u **3D naar FBX ku
 
 ---
 
-**Last Updated:** 2026-02-25  
-**Tested With:** Aspose.3D for Java 24.11 (latest)  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-02-25  
+**Getest met:** Aspose.3D for Java 24.11 (latest)  
+**Auteur:** Aspose  

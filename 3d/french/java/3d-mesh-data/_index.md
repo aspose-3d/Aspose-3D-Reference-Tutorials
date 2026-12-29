@@ -161,9 +161,9 @@ R : Oui. Une licence d’essai vous permet d’explorer les fonctionnalités, 
 
 ---
 
-**Last updated:** 2026-09-03  
-**Tested with:** Aspose.3D for Java 24.11  
-**Author:** Aspose
+**Dernière mise à jour :** 2026-09-03  
+**Testé avec :** Aspose.3D for Java 24.11  
+**Auteur :** Aspose
 
 ## Tutoriels associés
 

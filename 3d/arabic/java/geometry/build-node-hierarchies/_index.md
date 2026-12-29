@@ -211,9 +211,9 @@ A: راجع [documentation](https://reference.aspose.com/3d/java/) للحصول 
 
 ---  
 
-**Last Updated:** 2026-09-18  
-**Tested With:** Aspose.3D for Java 24.11  
-**Author:** Aspose
+**آخر تحديث:** 2026-09-18  
+**تم الاختبار مع:** Aspose.3D for Java 24.11  
+**المؤلف:** Aspose
 
 ## دروس ذات صلة
 

@@ -207,9 +207,9 @@ A: Ja, Aspose.3D biedt `PolygonModifier.generateTangentBinormal(mesh)` die je ku
 
 ---
 
-**Last Updated:** 2026-11-17  
-**Tested With:** Aspose.3D for Java 24.11 (latest at time of writing)  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-11-17  
+**Getest met:** Aspose.3D for Java 24.11 (latest at time of writing)  
+**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 

@@ -180,9 +180,9 @@ A: Dočasnou licenci můžete získat [here](https://purchase.aspose.com/tempora
 
 ---
 
-**Last Updated:** 2026-05-14  
-**Tested With:** Aspose.3D for Java 24.11  
-**Author:** Aspose  
+**Poslední aktualizace:** 2026-05-14  
+**Testováno s:** Aspose.3D for Java 24.11  
+**Autor:** Aspose  
 
 ## Související tutoriály
 

@@ -206,9 +206,9 @@ Bằng cách thành thạo **aspose 3d render texture**, bạn mở ra một k�
 
 ---
 
-**Last Updated:** 2026-07-27  
-**Tested With:** Aspose.3D for Java 24.11 (latest at time of writing)  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-07-27  
+**Kiểm tra với:** Aspose.3D for Java 24.11 (latest at time of writing)  
+**Tác giả:** Aspose
 
 ```java
 import com.aspose.threed.*;

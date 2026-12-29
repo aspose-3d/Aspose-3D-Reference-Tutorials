@@ -203,9 +203,9 @@ Dans ce tutoriel, nous avons montré comment **convertir fichier 3d java** en ch
 
 ---
 
-**Last Updated:** 2026-05-29  
-**Tested With:** Aspose.3D for Java 24.12 (latest at time of writing)  
-**Author:** Aspose  
+**Dernière mise à jour :** 2026-05-29  
+**Testé avec :** Aspose.3D for Java 24.12 (latest at time of writing)  
+**Auteur :** Aspose  
 
 ## Tutoriels associés
 

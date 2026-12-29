@@ -148,8 +148,8 @@ A: Agrupa transformaciones cuando sea posible y reutiliza objetos de matriz para
 
 ---
 
-**Last Updated:** 2026-03-31  
-**Tested With:** Aspose.3D for .NET (latest)  
-**Author:** Aspose
+**Última actualización:** 2026-03-31  
+**Probado con:** Aspose.3D for .NET (latest)  
+**Autor:** Aspose
 
 ---

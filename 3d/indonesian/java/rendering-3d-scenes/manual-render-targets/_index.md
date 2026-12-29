@@ -205,9 +205,9 @@ Dengan menguasai **aspose 3d render texture**, Anda membuka teknik kuat untuk re
 
 ---
 
-**Last Updated:** 2026-07-27  
-**Tested With:** Aspose.3D for Java 24.11 (latest at time of writing)  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-07-27  
+**Diuji Dengan:** Aspose.3D for Java 24.11 (latest at time of writing)  
+**Penulis:** Aspose
 
 ```java
 import com.aspose.threed.*;

@@ -206,9 +206,9 @@ A: Да. Просто задайте нужную ширину и высоту �
 
 ---
 
-**Last Updated:** 2026-07-27  
-**Tested With:** Aspose.3D for Java 24.11 (latest at time of writing)  
-**Author:** Aspose
+**Последнее обновление:** 2026-07-27  
+**Тестировано с:** Aspose.3D for Java 24.11 (latest at time of writing)  
+**Автор:** Aspose
 
 ```java
 import com.aspose.threed.*;

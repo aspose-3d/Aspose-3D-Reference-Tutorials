@@ -140,6 +140,6 @@ A: Treten Sie der Aspose.3D‑Community im **[Aspose Forum](https://forum.aspose
 
 ---
 
-**Last Updated:** 2026-03-23  
-**Tested With:** Aspose.3D 24.11 for .NET  
-**Author:** Aspose  
+**Zuletzt aktualisiert:** 2026-03-23  
+**Getestet mit:** Aspose.3D 24.11 for .NET  
+**Autor:** Aspose  

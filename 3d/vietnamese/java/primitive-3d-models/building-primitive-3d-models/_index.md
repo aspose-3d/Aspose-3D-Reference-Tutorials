@@ -175,7 +175,7 @@ Bạn đã học cách **xuất cảnh dưới dạng FBX**, và cách **tạo h
 
 ---
 
-**Last Updated:** 2026-06-03  
+**Cập nhật lần cuối:** 2026-06-03  
 **Đã kiểm tra với:** Aspose.3D for Java 24.11 (latest at time of writing)  
 **Tác giả:** Aspose
 

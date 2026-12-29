@@ -212,9 +212,9 @@ A: はい、**[Aspose.3D Forum](https://forum.aspose.com/c/3d/18)** でディス
 
 ---
 
-**Last Updated:** 2026-11-17  
-**Tested With:** Aspose.3D for Java 24.12 (latest)  
-**Author:** Aspose
+**最終更新日:** 2026-11-17  
+**テスト環境:** Aspose.3D for Java 24.12 (latest)  
+**作者:** Aspose
 
 ## 関連チュートリアル
 

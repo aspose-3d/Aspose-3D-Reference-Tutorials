@@ -184,9 +184,9 @@ Parametri di materiale coerenti garantiscono che ogni modello generato abbia lo 
 
 ---
 
-**Last Updated:** 2026-05-14  
-**Tested With:** Aspose.3D 24.12 (latest)  
-**Author:** Aspose  
+**Ultimo aggiornamento:** 2026-05-14  
+**Testato con:** Aspose.3D 24.12 (latest)  
+**Autore:** Aspose  
 
 ## Tutorial correlati
 

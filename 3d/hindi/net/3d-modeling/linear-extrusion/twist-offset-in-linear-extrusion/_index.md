@@ -149,6 +149,6 @@ A7: एक twist extrusion की लंबाई के साथ प्रो�
 
 ---
 
-**Last Updated:** 2026-03-23  
-**Tested With:** Aspose.3D for .NET (latest release)  
-**Author:** Aspose  
+**अंतिम अपडेट:** 2026-03-23  
+**परीक्षण किया गया:** Aspose.3D for .NET (latest release)  
+**लेखक:** Aspose  

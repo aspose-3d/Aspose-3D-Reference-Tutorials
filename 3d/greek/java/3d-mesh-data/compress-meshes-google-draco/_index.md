@@ -216,9 +216,9 @@ A: Ναι, συμμετέχετε στη συζήτηση στο **[Aspose.3D Fo
 
 ---
 
-**Last Updated:** 2026-11-17  
-**Tested With:** Aspose.3D for Java 24.12 (latest)  
-**Author:** Aspose
+**Τελευταία ενημέρωση:** 2026-11-17  
+**Δοκιμή με:** Aspose.3D for Java 24.12 (latest)  
+**Συγγραφέας:** Aspose
 
 ## Σχετικά tutorials
 

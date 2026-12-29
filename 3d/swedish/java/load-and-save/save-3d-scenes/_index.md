@@ -202,8 +202,8 @@ I den här handledningen har vi visat hur du **konverterar 3d fil java**‑proje
 
 ---
 
-**Last Updated:** 2026-05-29  
-**Tested With:** Aspose.3D för Java 24.12 (latest at time of writing)  
+**Senast uppdaterad:** 2026-05-29  
+**Testad med:** Aspose.3D för Java 24.12 (latest at time of writing)  
 **Författare:** Aspose  
 
 ## Relaterade handledningar

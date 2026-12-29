@@ -216,9 +216,9 @@ In diesem Leitfaden haben wir gezeigt, wie man **die Größe von 3D‑Modellen**
 
 ---
 
-**Last Updated:** 2026-11-17  
-**Tested With:** Aspose.3D for Java 24.12 (latest)  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-11-17  
+**Getestet mit:** Aspose.3D for Java 24.12 (latest)  
+**Autor:** Aspose
 
 ## Verwandte Tutorials
 

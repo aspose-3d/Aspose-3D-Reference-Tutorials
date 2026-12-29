@@ -102,6 +102,6 @@ A: Open the exported file in a 3‑D viewer that displays vertex attributes (e.g
 
 ---
 
-**Last Updated:** 2026-03-18  
-**Tested With:** Aspose.3D for Java 24.11  
-**Author:** Aspose  
+**最後更新：** 2026-03-18  
+**測試環境：** Aspose.3D for Java 24.11  
+**作者：** Aspose  

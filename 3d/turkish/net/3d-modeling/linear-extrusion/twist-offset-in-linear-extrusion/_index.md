@@ -147,6 +147,6 @@ A6: Evet—Aspose.3D FBX, STL, 3MF ve daha birçok formatı destekler. `Save` ç
 
 A7: Twist, profilin ekstrüzyon uzunluğu boyunca kademeli olarak döndürülmesini sağlar; normal bir rotasyon ise tek bir sabit açı uygular. Offset, dönüş başlamadan önce bir translasyon kayması ekler.
 
-**Last Updated:** 2026-03-23  
-**Tested With:** Aspose.3D for .NET (latest release)  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-03-23  
+**Test Edilen Versiyon:** Aspose.3D for .NET (latest release)  
+**Yazar:** Aspose  

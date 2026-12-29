@@ -142,6 +142,6 @@ You’ve now learned how to **add a camera to a scene**, **add light to scene**,
 
 ---
 
-**Last Updated:** 2026-01-25  
-**Tested With:** Aspose.3D 24.11 for .NET  
-**Author:** Aspose
+**อัปเดตล่าสุด:** 2026-01-25  
+**ทดสอบด้วย:** Aspose.3D 24.11 for .NET  
+**ผู้เขียน:** Aspose

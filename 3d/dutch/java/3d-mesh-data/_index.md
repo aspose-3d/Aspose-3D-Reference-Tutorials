@@ -160,9 +160,9 @@ A: Ja. Een gratis proefversie laat je de functies verkennen, maar een geldige As
 
 ---
 
-**Last updated:** 2026-09-03  
-**Tested with:** Aspose.3D for Java 24.11  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-09-03  
+**Getest met:** Aspose.3D for Java 24.11  
+**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 

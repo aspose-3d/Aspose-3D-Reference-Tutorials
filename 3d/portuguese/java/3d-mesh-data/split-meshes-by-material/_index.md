@@ -232,9 +232,9 @@ Agora você tem um método completo e pronto para produção de **dividir malha 
 
 ---
 
-**Last Updated:** 2026-11-04  
-**Tested With:** Aspose.3D for Java 24.11  
-**Author:** Aspose
+**Última atualização:** 2026-11-04  
+**Testado com:** Aspose.3D for Java 24.11  
+**Autor:** Aspose
 
 ## Tutoriais relacionados
 

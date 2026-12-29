@@ -82,6 +82,6 @@ A: ジオメトリオブジェクトを再利用し、スライスごとの頂�
 
 ---
 
-**Last Updated:** 2026-03-21  
-**Tested With:** Aspose.3D for .NET (latest release)  
-**Author:** Aspose  
+**最終更新日:** 2026-03-21  
+**テスト環境:** Aspose.3D for .NET (latest release)  
+**作者:** Aspose  

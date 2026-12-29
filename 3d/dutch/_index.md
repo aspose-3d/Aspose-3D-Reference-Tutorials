@@ -158,6 +158,6 @@ A: Keep all texture files alongside the source model and use absolute paths when
 
 ---
 
-**Last Updated:** 2026-11-04  
-**Tested with:** Aspose.3D 24.11 (latest stable)  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-11-04  
+**Getest met:** Aspose.3D 24.11 (latest stable)  
+**Auteur:** Aspose

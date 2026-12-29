@@ -233,9 +233,9 @@ Artık Java'da Aspose.3D kullanarak **malzemeye göre mesh bölme** için tam, �
 
 ---
 
-**Last Updated:** 2026-11-04  
-**Tested With:** Aspose.3D for Java 24.11  
-**Author:** Aspose
+**Son Güncelleme:** 2026-11-04  
+**Test Edilen Versiyon:** Aspose.3D for Java 24.11  
+**Yazar:** Aspose
 
 ## İlgili öğreticiler
 

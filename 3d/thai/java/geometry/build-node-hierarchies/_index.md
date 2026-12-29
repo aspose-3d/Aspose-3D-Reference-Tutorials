@@ -211,9 +211,9 @@ Mastering **create child nodes**, **add mesh to node**, and **how to export FBX*
 
 ---  
 
-**Last Updated:** 2026-09-18  
-**Tested With:** Aspose.3D for Java 24.11  
-**Author:** Aspose
+**อัปเดตล่าสุด:** 2026-09-18  
+**ทดสอบด้วย:** Aspose.3D for Java 24.11  
+**ผู้เขียน:** Aspose
 
 ## บทแนะนำที่เกี่ยวข้อง
 

@@ -134,9 +134,9 @@ A: คุณสามารถรับใบอนุญาตชั่วค�
 
 ---
 
-**Last Updated:** 2026-10-29  
-**Tested With:** Aspose.3D for Java 24.11  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-10-29  
+**ทดสอบด้วย:** Aspose.3D for Java 24.11  
+**ผู้เขียน:** Aspose  
 
 ```java
 import com.aspose.threed.*;

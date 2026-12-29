@@ -83,6 +83,6 @@ Unlock the power of Aspose.3D for .NET by applying a license seamlessly. Follow 
 
 ---
 
-**Last Updated:** 2026-01-25  
-**Tested With:** Aspose.3D 24.11 for .NET  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-01-25  
+**Diuji Dengan:** Aspose.3D 24.11 for .NET  
+**Penulis:** Aspose

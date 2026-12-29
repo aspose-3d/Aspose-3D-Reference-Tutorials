@@ -162,9 +162,9 @@ Bạn giờ đã có một quy trình hoàn chỉnh, sẵn sàng cho sản xuấ
 
 ---
 
-**Last Updated:** 2026-10-29  
-**Tested With:** Aspose.3D for Java 24.11 (2025)  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-10-29  
+**Kiểm tra với:** Aspose.3D for Java 24.11 (2025)  
+**Tác giả:** Aspose  
 
 ## Hướng dẫn liên quan
 

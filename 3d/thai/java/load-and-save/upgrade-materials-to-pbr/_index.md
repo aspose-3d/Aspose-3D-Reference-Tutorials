@@ -165,9 +165,9 @@ A: เยี่ยมชม [this link](https://purchase.aspose.com/temporary-li
 
 ---
 
-**Last Updated:** 2026-07-04  
-**Tested With:** Aspose.3D 24.10 for Java  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-07-04  
+**ทดสอบด้วย:** Aspose.3D 24.10 for Java  
+**ผู้เขียน:** Aspose  
 
 ---
 

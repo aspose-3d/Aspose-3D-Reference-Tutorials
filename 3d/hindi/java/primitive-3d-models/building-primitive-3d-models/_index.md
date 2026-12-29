@@ -177,9 +177,9 @@ scene.save(myDir, FileFormat.FBX7500ASCII);
 
 ---
 
-**Last Updated:** 2026-06-03  
-**Tested With:** Aspose.3D for Java 24.11 (latest at time of writing)  
-**Author:** Aspose
+**अंतिम अपडेट:** 2026-06-03  
+**परीक्षण किया गया:** Aspose.3D for Java 24.11 (latest at time of writing)  
+**लेखक:** Aspose
 
 ## संबंधित ट्यूटोरियल
 

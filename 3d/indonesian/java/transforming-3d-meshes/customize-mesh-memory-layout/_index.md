@@ -168,9 +168,9 @@ A: Ya, lisensi sementara dapat diperoleh [temporary license purchase](https://pu
 
 ---
 
-**Last Updated:** 2026-08-12  
-**Tested With:** Aspose.3D for Java 24.12 (latest at time of writing)  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-08-12  
+**Diuji Dengan:** Aspose.3D for Java 24.12 (latest at time of writing)  
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 

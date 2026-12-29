@@ -130,9 +130,9 @@ A: The documentation provides platform‑specific examples for JavaFX, Swing, an
 
 ---
 
-**Last Updated:** 2026-08-02  
-**Tested With:** Aspose.3D 24.9 for Java  
-**Author:** Aspose  
+**Τελευταία ενημέρωση:** 2026-08-02  
+**Δοκιμή με:** Aspose.3D 24.9 for Java  
+**Συγγραφέας:** Aspose  
 
 ## Σχετικά Εκπαιδευτικά
 

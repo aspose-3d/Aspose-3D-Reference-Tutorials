@@ -137,9 +137,9 @@ SaveOptions configura as definições de saída como formato, compressão e incl
 **Q:** *Do I need any additional dependencies to work with Aspose.3D?*  
 **A:** Only the Aspose.3D for Java JAR is required; all other dependencies are bundled.
 
-**Last Updated:** 2026-06-29  
-**Tested With:** Aspose.3D for Java (latest stable release)  
-**Author:** Aspose  
+**Última atualização:** 2026-06-29  
+**Testado com:** Aspose.3D for Java (latest stable release)  
+**Autor:** Aspose  
 
 ## Tutoriais Relacionados
 

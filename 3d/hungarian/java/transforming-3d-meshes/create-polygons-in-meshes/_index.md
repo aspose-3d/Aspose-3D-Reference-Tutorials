@@ -178,9 +178,9 @@ A: Látogassa meg az **[Aspose.3D fórumot](https://forum.aspose.com/c/3d/18)** 
 
 ---
 
-**Last Updated:** 2026-08-12  
-**Tested With:** Aspose.3D for Java (latest release)  
-**Author:** Aspose  
+**Utolsó frissítés:** 2026-08-12  
+**Tesztelve:** Aspose.3D for Java (latest release)  
+**Szerző:** Aspose  
 
 ## Kapcsolódó útmutatók
 

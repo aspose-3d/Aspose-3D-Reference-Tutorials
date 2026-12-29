@@ -175,9 +175,9 @@ Ora hai imparato come **esportare la scena come FBX** e come **creare cilindri 3
 
 ---
 
-**Last Updated:** 2026-06-03  
-**Tested With:** Aspose.3D for Java 24.11 (latest at time of writing)  
-**Author:** Aspose
+**Ultimo aggiornamento:** 2026-06-03  
+**Testato con:** Aspose.3D for Java 24.11 (latest at time of writing)  
+**Autore:** Aspose
 
 ## Tutorial correlati
 

@@ -142,6 +142,6 @@ Tebrikler! Aspose.3D for .NET kullanarak bir 3‑D sahnede **how to triangulate 
 
 ---
 
-**Last Updated:** 2026-01-25  
-**Tested With:** Aspose.3D 24.11 for .NET  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-01-25  
+**Test Edilen Versiyon:** Aspose.3D 24.11 for .NET  
+**Yazar:** Aspose  

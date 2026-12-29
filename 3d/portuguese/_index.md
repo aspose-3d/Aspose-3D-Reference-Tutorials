@@ -159,6 +159,6 @@ A: Mantenha todos os arquivos de textura ao lado do modelo fonte e use caminhos 
 
 ---
 
-**Last Updated:** 2026-11-04  
-**Tested with:** Aspose.3D 24.11 (latest stable)  
-**Author:** Aspose
+**Última atualização:** 2026-11-04  
+**Testado com:** Aspose.3D 24.11 (latest stable)  
+**Autor:** Aspose

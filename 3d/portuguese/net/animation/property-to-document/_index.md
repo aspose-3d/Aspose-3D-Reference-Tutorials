@@ -197,6 +197,6 @@ Parabéns! Você acabou de dominar **como animar cubo** em uma cena 3D usando As
 
 ---
 
-**Last Updated:** 2026-03-28  
-**Tested With:** Aspose.3D 24.11 for .NET  
-**Author:** Aspose  
+**Última atualização:** 2026-03-28  
+**Testado com:** Aspose.3D 24.11 for .NET  
+**Autor:** Aspose  

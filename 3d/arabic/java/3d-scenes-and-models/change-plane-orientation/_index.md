@@ -195,9 +195,9 @@ try {
 
 ---
 
-**Last Updated:** 2026-10-24  
-**Tested With:** Aspose.3D for Java 24.11  
-**Author:** Aspose
+**آخر تحديث:** 2026-10-24  
+**تم الاختبار مع:** Aspose.3D for Java 24.11  
+**المؤلف:** Aspose
 
 ## دروس ذات صلة
 

@@ -107,6 +107,6 @@ Configura **l'animazione della camera**, anima le proprietà della mesh e orches
 
 ---
 
-**Last Updated:** 2026-03-28  
-**Tested With:** Aspose.3D 24.12 for .NET  
-**Author:** Aspose  
+**Ultimo aggiornamento:** 2026-03-28  
+**Testato con:** Aspose.3D 24.12 for .NET  
+**Autore:** Aspose  

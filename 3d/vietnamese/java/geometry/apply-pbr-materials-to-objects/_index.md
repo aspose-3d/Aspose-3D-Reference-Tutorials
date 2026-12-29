@@ -182,7 +182,7 @@ Các tham số vật liệu nhất quán đảm bảo mỗi mô hình được t
 **Q:** Làm sao để tôi có được giấy phép tạm thời để thử nghiệm?  
 **A:** Yêu cầu một giấy phép qua [liên kết giấy phép tạm thời](https://purchase.aspose.com/temporary-license/).
 
-**Last Updated:** 2026-05-14  
+**Cập nhật lần cuối:** 2026-05-14  
 **Kiểm tra với:** Aspose.3D 24.12 (latest)  
 **Tác giả:** Aspose  
 

@@ -140,9 +140,9 @@ A: Non. Aspose.3D est une bibliothèque pure .NET et fonctionne sur n’importe 
 
 ---
 
-**Last updated:** 2026-08-07  
-**Tested with:** Aspose.3D 24.11 for .NET  
-**Author:** Aspose
+**Dernière mise à jour :** 2026-08-07  
+**Testé avec :** Aspose.3D 24.11 for .NET  
+**Auteur :** Aspose
 
 ## Tutoriels associés
 

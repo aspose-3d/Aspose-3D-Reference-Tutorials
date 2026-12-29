@@ -107,6 +107,6 @@ Configure **animação de câmera**, anime propriedades da malha e orquestre cen
 
 ---
 
-**Last Updated:** 2026-03-28  
-**Tested With:** Aspose.3D 24.12 for .NET  
-**Author:** Aspose  
+**Última atualização:** 2026-03-28  
+**Testado com:** Aspose.3D 24.12 for .NET  
+**Autor:** Aspose  

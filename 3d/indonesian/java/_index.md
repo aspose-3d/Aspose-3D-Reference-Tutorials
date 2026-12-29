@@ -140,6 +140,6 @@ A: Terapkan penyederhanaan mesh, hapus vertex yang tidak terpakai, dan aktifkan 
 - [How to Position Camera and Initialize 3D Scene in Java | Aspose.3D Tutorial](/3d/java/animations/set-up-target-camera/)
 - [Reduce 3D File Size – Compress Scenes with Aspose.3D for Java](/3d/java/3d-scenes-and-models/compress-3d-scenes/)
 
-**Last Updated:** 2026-12-13  
-**Tested With:** Aspose.3D for Java 24.12 (latest release)  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-12-13  
+**Diuji Dengan:** Aspose.3D for Java 24.12 (latest release)  
+**Penulis:** Aspose

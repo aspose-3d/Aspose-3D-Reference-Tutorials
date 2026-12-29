@@ -221,9 +221,9 @@ A: Yes—explore the full [Aspose.3D documentation](https://reference.aspose.com
 
 ---
 
-**Last Updated:** 2026-12-23  
-**Tested With:** Aspose.3D for Java 24.12 (latest)  
-**Author:** Aspose
+**อัปเดตล่าสุด:** 2026-12-23  
+**ทดสอบด้วย:** Aspose.3D for Java 24.12 (latest)  
+**ผู้เขียน:** Aspose
 
 ## บทเรียนที่เกี่ยวข้อง
 

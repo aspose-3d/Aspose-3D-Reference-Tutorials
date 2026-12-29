@@ -216,9 +216,9 @@ I den här guiden demonstrerade vi hur man **minskar 3d-modellens storlek** geno
 
 ---
 
-**Last Updated:** 2026-11-17  
-**Tested With:** Aspose.3D for Java 24.12 (latest)  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-11-17  
+**Testad med:** Aspose.3D for Java 24.12 (latest)  
+**Författare:** Aspose
 
 ## Relaterade handledningar
 

@@ -157,6 +157,6 @@ A: A single Aspose.3D license covers all supported platforms, but you must refer
 **Q: How do I troubleshoot missing textures after conversion?**  
 A: Keep all texture files alongside the source model and use absolute paths when calling `scene.Save`, then verify the output folder contains the textures.
 
-**Last Updated:** 2026-11-04  
-**Tested with:** Aspose.3D 24.11 (latest stable)  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-11-04  
+**Testowano z:** Aspose.3D 24.11 (latest stable)  
+**Autor:** Aspose

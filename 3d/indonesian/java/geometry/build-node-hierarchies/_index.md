@@ -211,9 +211,9 @@ Menguasai **create child nodes**, **add mesh to node**, dan **how to export FBX*
 
 ---  
 
-**Last Updated:** 2026-09-18  
-**Tested With:** Aspose.3D for Java 24.11  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-09-18  
+**Diuji Dengan:** Aspose.3D for Java 24.11  
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 

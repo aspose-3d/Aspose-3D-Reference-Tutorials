@@ -137,9 +137,9 @@ A: Bạn có thể lấy giấy phép tạm thời từ [trang giấy phép tạ
 
 ---
 
-**Last Updated:** 2026-10-29  
-**Tested With:** Aspose.3D for Java 24.11  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-10-29  
+**Kiểm tra với:** Aspose.3D for Java 24.11  
+**Tác giả:** Aspose  
 
 ```java
 import com.aspose.threed.*;

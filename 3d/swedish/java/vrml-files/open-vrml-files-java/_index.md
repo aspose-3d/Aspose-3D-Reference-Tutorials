@@ -180,9 +180,9 @@ Utforska den fullständiga API‑dokumentationen för mer avancerade scenarier: 
 
 ---
 
-**Last Updated:** 2026-08-07  
-**Tested With:** Aspose.3D 24.11 for Java  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-08-07  
+**Testad med:** Aspose.3D 24.11 for Java  
+**Författare:** Aspose
 
 ## Relaterade handledningar
 

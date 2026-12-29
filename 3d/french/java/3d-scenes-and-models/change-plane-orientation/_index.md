@@ -199,9 +199,9 @@ En définissant un vecteur up personnalisé, vous pouvez modifier l'orientation 
 
 ---
 
-**Last Updated:** 2026-10-24  
-**Tested With:** Aspose.3D for Java 24.11  
-**Author:** Aspose
+**Dernière mise à jour :** 2026-10-24  
+**Testé avec :** Aspose.3D for Java 24.11  
+**Auteur :** Aspose
 
 ## Tutoriels associés
 

@@ -226,9 +226,9 @@ Du har nu ett robust, produktionsklart mönster för **how to write binary**‑f
 
 ---
 
-**Last Updated:** 2026-09-28  
-**Tested with:** Aspose.3D for Java 24.12 (latest at time of writing)  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-09-28  
+**Testad med:** Aspose.3D for Java 24.12 (latest at time of writing)  
+**Författare:** Aspose
 
 ## Relaterade handledningar
 

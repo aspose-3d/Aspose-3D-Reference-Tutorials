@@ -194,9 +194,9 @@ A: Ano, podívejte se do [documentation](https://reference.aspose.com/3d/java/) 
 
 ---
 
-**Last Updated:** 2026-06-29  
-**Tested With:** Aspose.3D for Java 24.11 (latest)  
-**Author:** Aspose
+**Poslední aktualizace:** 2026-06-29  
+**Testováno s:** Aspose.3D for Java 24.11 (latest)  
+**Autor:** Aspose
 
 ## Související tutoriály
 

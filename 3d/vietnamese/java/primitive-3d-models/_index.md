@@ -154,9 +154,9 @@ A: Tài liệu chi tiết có sẵn trên trang web chính thức của Aspose t
 
 ---  
 
-**Last Updated:** 2026-07-22  
-**Tested With:** Aspose.3D for Java 24.11  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-07-22  
+**Kiểm tra với:** Aspose.3D for Java 24.11  
+**Tác giả:** Aspose  
 
 ## Các hướng dẫn liên quan
 

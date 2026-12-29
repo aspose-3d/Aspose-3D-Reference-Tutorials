@@ -186,9 +186,9 @@ A: Rendering wordt afgehandeld door je eigen engine; Aspose.3D richt zich op bes
 
 ---
 
-**Last Updated:** 2026-07-22  
-**Tested With:** Aspose.3D for Java (latest version)  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-07-22  
+**Getest met:** Aspose.3D for Java (latest version)  
+**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 

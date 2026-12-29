@@ -161,9 +161,9 @@ Du har nu ett komplett, produktionsklart arbetsflöde för **how to use Aspose**
 
 ---
 
-**Last Updated:** 2026-10-29  
-**Tested With:** Aspose.3D for Java 24.11 (2025)  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-10-29  
+**Testad med:** Aspose.3D for Java 24.11 (2025)  
+**Författare:** Aspose  
 
 ## Relaterade handledningar
 

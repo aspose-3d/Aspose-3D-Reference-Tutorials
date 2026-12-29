@@ -131,6 +131,6 @@ Most már tudja, hogyan **hozzon létre 3d extrudálást Java‑val** az Aspose.
 
 ---
 
-**Last Updated:** 2026-02-25  
-**Tested With:** Aspose.3D 24.12 for Java  
-**Author:** Aspose  
+**Utolsó frissítés:** 2026-02-25  
+**Tesztelve:** Aspose.3D 24.12 for Java  
+**Szerző:** Aspose  

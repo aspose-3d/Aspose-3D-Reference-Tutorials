@@ -160,6 +160,6 @@ A: [여기](https://purchase.aspose.com/temporary-license/)에서 임시 라이�
 
 ---
 
-**Last Updated:** 2026-04-12  
-**Tested With:** Aspose.3D for .NET 24.11 (latest at time of writing)  
-**Author:** Aspose  
+**마지막 업데이트:** 2026-04-12  
+**테스트 환경:** Aspose.3D for .NET 24.11 (latest at time of writing)  
+**작성자:** Aspose  

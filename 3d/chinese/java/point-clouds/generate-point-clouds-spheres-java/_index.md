@@ -183,9 +183,9 @@ A: 请参考详细的 [Aspose.3D Java documentation](https://reference.aspose.co
 
 ---
 
-**Last Updated:** 2026-05-29  
-**Tested With:** Aspose.3D for Java 24.10  
-**Author:** Aspose  
+**最后更新：** 2026-05-29  
+**测试环境：** Aspose.3D for Java 24.10  
+**作者：** Aspose  
 
 ```java
 import com.aspose.threed.DracoSaveOptions;

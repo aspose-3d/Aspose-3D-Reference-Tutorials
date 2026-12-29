@@ -178,6 +178,6 @@ System.out.println("Property value: " + pdiffuse.getValue());
 
 ---
 
-**Last Updated:** 2026-12-13  
-**Tested With:** Aspose.3D for Java 24.11  
-**Author:** Aspose
+**마지막 업데이트:** 2026-12-13  
+**테스트 환경:** Aspose.3D for Java 24.11  
+**작성자:** Aspose

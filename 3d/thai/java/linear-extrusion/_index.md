@@ -156,6 +156,6 @@ A: แน่นอน – คุณสามารถสร้างวัตถ
 **Q: มีตัวอย่างโค้ดสำหรับการใช้ twist และ twist offset พร้อมกันหรือไม่?**  
 A: มี, บทแนะนำ “Applying Twist” และ “Using Twist Offset” แสดงวิธีตั้งค่าทั้งสองคุณสมบัติบนวัตถุ extrusion เดียว  
 
-**Last Updated:** 2026-05-24  
-**Tested With:** Aspose.3D for Java 24.11  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-05-24  
+**ทดสอบด้วย:** Aspose.3D for Java 24.11  
+**ผู้เขียน:** Aspose  

@@ -132,9 +132,9 @@ A: OBJ, FBX, glTF oraz STL (przy użyciu rozszerzonego formatu STL) zachowują d
 
 ---
 
-**Last Updated:** 2026-07-17  
-**Tested With:** Aspose.3D for Java 23.10  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-07-17  
+**Testowano z:** Aspose.3D for Java 23.10  
+**Autor:** Aspose
 
 ## Powiązane samouczki
 

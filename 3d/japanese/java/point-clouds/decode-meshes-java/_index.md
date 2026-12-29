@@ -183,9 +183,9 @@ A: できます。`Mesh` オブジェクトを取得したら、`mesh.save("outp
 **Q: ライブラリは GPU 加速レンダリングをサポートしていますか？**  
 A: レンダリングはご自身のエンジンで処理されます。Aspose.3D はファイル操作とメッシュ処理に焦点を当てており、レンダリング最適化はユーザー側に委ねられます。
 
-**Last Updated:** 2026-07-22  
-**Tested With:** Aspose.3D for Java (latest version)  
-**Author:** Aspose
+**最終更新日:** 2026-07-22  
+**テスト環境:** Aspose.3D for Java (latest version)  
+**作者:** Aspose
 
 ## 関連チュートリアル
 

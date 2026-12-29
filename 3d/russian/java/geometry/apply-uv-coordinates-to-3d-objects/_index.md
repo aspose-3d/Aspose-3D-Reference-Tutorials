@@ -203,8 +203,8 @@ A: Создайте дополнительные экземпляры `VertexEle
 
 ---
 
-**Last Updated:** 2026-06-29  
-**Tested With:** Aspose.3D latest release (Java)  
+**Последнее обновление:** 2026-06-29  
+**Тестировано с:** Aspose.3D latest release (Java)  
 **Автор:** Aspose
 
 ## Связанные руководства

@@ -153,9 +153,9 @@ A: No. Aspose.3D is a pure .NET library and runs on any machine that meets the .
 
 ---
 
-**Last updated:** 2026-08-07  
-**Tested with:** Aspose.3D 24.11 for .NET  
-**Author:** Aspose
+**อัปเดตล่าสุด:** 2026-08-07  
+**ทดสอบด้วย:** Aspose.3D 24.11 for .NET  
+**ผู้เขียน:** Aspose
 
 ## Related Tutorials
 

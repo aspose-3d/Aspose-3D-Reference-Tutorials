@@ -151,9 +151,9 @@ A: Giữ số lượng key‑frame ở mức hợp lý, tái sử dụng các tr
 
 ---
 
-**Last Updated:** 2026-10-29  
-**Tested With:** Aspose.3D for Java 24.11  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-10-29  
+**Kiểm tra với:** Aspose.3D for Java 24.11  
+**Tác giả:** Aspose
 
 ## Các hướng dẫn liên quan
 

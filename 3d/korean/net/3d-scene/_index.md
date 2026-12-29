@@ -85,6 +85,6 @@ A: Aspose는 영구 라이선스와 구독 라이선스를 제공하며, 평가�
 
 ---
 
-**Last Updated:** 2026-03-26  
-**Tested With:** Aspose.3D for .NET 24.11  
-**Author:** Aspose  
+**마지막 업데이트:** 2026-03-26  
+**테스트 환경:** Aspose.3D for .NET 24.11  
+**작성자:** Aspose  

@@ -264,9 +264,9 @@ Du vet nu hur du **exporterar FBX med texturer** i en Java‑applikation med Asp
 
 ---
 
-**Last Updated:** 2026-09-13  
-**Tested With:** Aspose.3D for Java latest release  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-09-13  
+**Testad med:** Aspose.3D for Java latest release  
+**Författare:** Aspose
 
 ## Relaterade handledningar
 

@@ -233,9 +233,9 @@ Anda kini memiliki metode lengkap dan siap produksi untuk **memisahkan mesh berd
 
 ---
 
-**Last Updated:** 2026-11-04  
-**Tested With:** Aspose.3D for Java 24.11  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-11-04  
+**Diuji Dengan:** Aspose.3D for Java 24.11  
+**Penulis:** Aspose
 
 ## Tutorial terkait
 

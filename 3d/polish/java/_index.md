@@ -143,6 +143,6 @@ O: Zastosuj uproszczenie siatki, usuń nieużywane wierzchołki i włącz kompre
 - [Jak ustawić kamerę i zainicjować scenę 3D w Javie | Tutorial Aspose.3D](/3d/java/animations/set-up-target-camera/)
 - [Zmniejsz rozmiar pliku 3D – Kompresuj sceny z Aspose.3D dla Javy](/3d/java/3d-scenes-and-models/compress-3d-scenes/)
 
-**Last Updated:** 2026-12-13  
-**Tested With:** Aspose.3D for Java 24.12 (latest release)  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-12-13  
+**Testowano z:** Aspose.3D for Java 24.12 (latest release)  
+**Autor:** Aspose

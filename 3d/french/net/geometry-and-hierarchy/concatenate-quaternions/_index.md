@@ -135,6 +135,6 @@ Vous savez maintenant **comment concaténer des quaternions** avec Aspose.3D pou
 
 ---
 
-**Last Updated:** 2026-01-17  
-**Tested With:** Aspose.3D 24.11 for .NET  
-**Author:** Aspose  
+**Dernière mise à jour :** 2026-01-17  
+**Testé avec :** Aspose.3D 24.11 for .NET  
+**Auteur :** Aspose  

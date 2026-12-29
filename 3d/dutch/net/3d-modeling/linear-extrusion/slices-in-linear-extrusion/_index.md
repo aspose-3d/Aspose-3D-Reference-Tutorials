@@ -155,6 +155,6 @@ Je hebt nu gezien **hoe lineaire extrusie** met slices werkt met Aspose.3D voor 
 
 ---
 
-**Last Updated:** 2026-03-23  
-**Tested With:** Aspose.3D 24.11 for .NET (latest at time of writing)  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-03-23  
+**Getest met:** Aspose.3D 24.11 for .NET (latest at time of writing)  
+**Auteur:** Aspose  

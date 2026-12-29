@@ -94,6 +94,6 @@ Entfesseln Sie die Magie der 3D‑Animation mit Aspose.3D für .NET. Richten Sie
 
 ---
 
-**Last Updated:** 2026-03-28  
-**Tested With:** Aspose.3D 24.11 for .NET  
-**Author:** Aspose  
+**Zuletzt aktualisiert:** 2026-03-28  
+**Getestet mit:** Aspose.3D 24.11 for .NET  
+**Autor:** Aspose  

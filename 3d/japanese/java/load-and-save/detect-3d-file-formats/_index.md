@@ -118,6 +118,6 @@ A: はい、`FileFormat.detect(byte[] data)` オーバーロードを使用し�
 
 ---
 
-**Last Updated:** 2026-03-02  
-**Tested With:** Aspose.3D 24.11 for Java  
-**Author:** Aspose  
+**最終更新日:** 2026-03-02  
+**テスト環境:** Aspose.3D 24.11 for Java  
+**作者:** Aspose  

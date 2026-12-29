@@ -168,9 +168,9 @@ A: Látogasd meg az [Aspose.3D fórum](https://forum.aspose.com/c/3d/18) közös
 **Q: Vásárolhatok ideiglenes licencet az Aspose.3D-hez?**  
 A: Igen, egy ideiglenes licencet a [ideiglenes licenc vásárlása](https://purchase.aspose.com/temporary-license/) oldalon szerezhetsz be.
 
-**Last Updated:** 2026-08-12  
-**Tested With:** Aspose.3D for Java 24.12 (latest at time of writing)  
-**Author:** Aspose
+**Utolsó frissítés:** 2026-08-12  
+**Tesztelve:** Aspose.3D for Java 24.12 (latest at time of writing)  
+**Szerző:** Aspose
 
 ## Kapcsolódó bemutatók
 

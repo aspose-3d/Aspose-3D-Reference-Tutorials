@@ -153,9 +153,9 @@ A: Detaljerad dokumentation finns på den officiella Aspose‑webbplatsen under 
 
 ---  
 
-**Last Updated:** 2026-07-22  
-**Tested With:** Aspose.3D for Java 24.11  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-07-22  
+**Testad med:** Aspose.3D for Java 24.11  
+**Författare:** Aspose  
 
 ## Relaterade handledningar
 

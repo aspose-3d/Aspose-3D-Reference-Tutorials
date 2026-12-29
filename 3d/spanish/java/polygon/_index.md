@@ -133,9 +133,9 @@ Aprende a generar coordenadas UV para modelos 3D Java usando Aspose.3D. Mejora e
 
 ---
 
-**Last Updated:** 2026-07-17  
-**Tested With:** Aspose.3D for Java 23.10  
-**Author:** Aspose
+**Última actualización:** 2026-07-17  
+**Probado con:** Aspose.3D for Java 23.10  
+**Autor:** Aspose
 
 ## Tutoriales Relacionados
 

@@ -177,8 +177,8 @@ A: 웹사이트를 통해 [temporary license](https://purchase.aspose.com/tempor
 
 ---
 
-**Last Updated:** 2026-06-03  
-**Tested With:** Aspose.3D for Java 24.11 (latest at time of writing)  
+**마지막 업데이트:** 2026-06-03  
+**테스트 환경:** Aspose.3D for Java 24.11 (latest at time of writing)  
 **작성자:** Aspose
 
 ## 관련 튜토리얼

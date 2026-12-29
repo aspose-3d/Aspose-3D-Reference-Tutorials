@@ -138,9 +138,9 @@ A: A könyvtár akár 2 GB-ig terjedő fájlokat is streaming módon feldolgoz
 **Q: Van-e teljesítménybeli tipp a hatalmas pontfelhők kezeléséhez?**  
 A: Engedélyezd a `LoadOptions.setStreaming(true)` beállítást, és használd a `PointCloudBuilder`‑t a pontok kötegelt feldolgozásához, amely a csúcspontok számától függetlenül 300 MB alatti csúcs memóriahasználatot biztosít még 1 millió pont esetén is.
 
-**Last Updated:** 2026-07-04  
-**Tested With:** Aspose.3D for Java 24.11  
-**Author:** Aspose
+**Utolsó frissítés:** 2026-07-04  
+**Tesztelve:** Aspose.3D for Java 24.11  
+**Szerző:** Aspose
 
 ## Kapcsolódó oktatóanyagok
 

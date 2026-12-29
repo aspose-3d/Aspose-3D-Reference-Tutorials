@@ -195,6 +195,6 @@ R8: Implemente um leitor binário correspondente que leia a matriz de transforma
 
 ---
 
-**Last Updated:** 2026-03-28  
+**Última atualização:** 2026-03-28  
 **Testado com:** Aspose.3D 24.11 para .NET (mais recente no momento da escrita)  
 **Autor:** Aspose  

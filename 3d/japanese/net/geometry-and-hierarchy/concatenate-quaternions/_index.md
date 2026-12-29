@@ -135,6 +135,6 @@ A: はい、[こちら](https://purchase.aspose.com/temporary-license/)から一
 
 ---
 
-**Last Updated:** 2026-01-17  
-**Tested With:** Aspose.3D 24.11 for .NET  
-**Author:** Aspose  
+**最終更新日:** 2026-01-17  
+**テスト環境:** Aspose.3D 24.11 for .NET  
+**作者:** Aspose  

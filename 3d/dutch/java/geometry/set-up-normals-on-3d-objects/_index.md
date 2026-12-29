@@ -171,9 +171,9 @@ Je hebt nu geleerd **hoe normals in te stellen** op een Java‑mesh met Aspose.3
 
 ---
 
-**Last Updated:** 2026-05-19  
-**Tested With:** Aspose.3D 24.11 for Java  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-05-19  
+**Getest met:** Aspose.3D 24.11 for Java  
+**Auteur:** Aspose  
 
 ```java
 System.out.println("\nNormals have been set up successfully on the cube.");

@@ -118,6 +118,6 @@ Trong hướng dẫn này, chúng ta đã tìm hiểu **how to read 3d** các t�
 
 ---
 
-**Last Updated:** 2026-03-02  
-**Tested With:** Aspose.3D 24.11 for Java  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-03-02  
+**Kiểm tra với:** Aspose.3D 24.11 for Java  
+**Tác giả:** Aspose  

@@ -93,8 +93,8 @@ Odkryj magię animacji 3D z Aspose.3D dla .NET. Bez wysiłku skonfiguruj cele i 
 
 ---
 
-**Last Updated:** 2026-03-28  
-**Tested With:** Aspose.3D 24.11 for .NET  
-**Author:** Aspose  
+**Ostatnia aktualizacja:** 2026-03-28  
+**Testowano z:** Aspose.3D 24.11 for .NET  
+**Autor:** Aspose  
 
 ---

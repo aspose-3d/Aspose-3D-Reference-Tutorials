@@ -186,9 +186,9 @@ A: 렌더링은 사용자의 엔진이 담당합니다. Aspose.3D는 파일 조�
 
 ---
 
-**Last Updated:** 2026-07-22  
-**Tested With:** Aspose.3D for Java (latest version)  
-**Author:** Aspose
+**마지막 업데이트:** 2026-07-22  
+**테스트 환경:** Aspose.3D for Java (latest version)  
+**작성자:** Aspose
 
 ## 관련 튜토리얼
 

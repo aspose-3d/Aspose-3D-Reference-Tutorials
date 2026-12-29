@@ -155,6 +155,6 @@ Bạn đã thấy **cách thực hiện linear extrusion** với slices bằng A
 
 ---
 
-**Last Updated:** 2026-03-23  
-**Tested With:** Aspose.3D 24.11 for .NET (latest at time of writing)  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-03-23  
+**Kiểm tra với:** Aspose.3D 24.11 for .NET (latest at time of writing)  
+**Tác giả:** Aspose  

@@ -154,9 +154,9 @@ A: Nein. Aspose.3D ist eine reine .NET‑Bibliothek und läuft auf jedem Rechner
 
 ---
 
-**Last updated:** 2026-08-07  
-**Tested with:** Aspose.3D 24.11 for .NET  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-08-07  
+**Getestet mit:** Aspose.3D 24.11 for .NET  
+**Autor:** Aspose
 
 ## Verwandte Tutorials
 

@@ -219,9 +219,9 @@ Du vet nu **hur man animerar 3D**‑objekt i Java med Aspose.3D: skapa en scen, 
 
 ---
 
-**Last Updated:** 2026-12-23  
-**Tested With:** Aspose.3D for Java 24.12 (latest)  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-12-23  
+**Testad med:** Aspose.3D for Java 24.12 (latest)  
+**Författare:** Aspose
 
 ## Relaterade handledningar
 

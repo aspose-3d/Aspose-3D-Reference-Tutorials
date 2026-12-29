@@ -153,9 +153,9 @@ A: Documentação detalhada está disponível no site oficial da Aspose na seç�
 
 ---  
 
-**Last Updated:** 2026-07-22  
-**Tested With:** Aspose.3D for Java 24.11  
-**Author:** Aspose  
+**Última atualização:** 2026-07-22  
+**Testado com:** Aspose.3D for Java 24.11  
+**Autor:** Aspose  
 
 ## Tutoriais Relacionados
 

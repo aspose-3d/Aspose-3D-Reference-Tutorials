@@ -209,9 +209,9 @@ A4: The documentation is available [tutaj](https://reference.aspose.com/3d/java/
 
 A5: Yes, you can obtain a temporary license [tutaj](https://purchase.aspose.com/temporary-license/).
 
-**Last Updated:** 2026-06-03  
+**Ostatnia aktualizacja:** 2026-06-03  
 **Testowano z:** Aspose.3D for Java 24.11 (latest at time of writing)  
-**Author:** Aspose
+**Autor:** Aspose
 
 ## Powiązane samouczki
 

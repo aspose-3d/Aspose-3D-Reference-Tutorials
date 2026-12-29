@@ -165,9 +165,9 @@ A: The Aspose.3D GitHub repository and the official documentation site provide r
 
 ---
 
-**Last Updated:** 2026-08-17  
-**Tested With:** Aspose.3D for Java 24.12  
-**Author:** Aspose
+**Последнее обновление:** 2026-08-17  
+**Тестировано с:** Aspose.3D for Java 24.12  
+**Автор:** Aspose
 
 ## Связанные руководства
 

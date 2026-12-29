@@ -182,9 +182,9 @@ A: Je kunt een tijdelijke licentie krijgen [hier](https://purchase.aspose.com/te
 
 ---
 
-**Last Updated:** 2026-05-14  
-**Tested With:** Aspose.3D voor Java 24.11  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-05-14  
+**Getest met:** Aspose.3D voor Java 24.11  
+**Auteur:** Aspose  
 
 ## Gerelateerde Tutorials
 

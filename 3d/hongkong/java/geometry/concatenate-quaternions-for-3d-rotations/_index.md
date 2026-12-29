@@ -151,6 +151,6 @@ A6: 完全可以。只要在每一幀更新四元數並使用 `setRotation` 重�
 
 ---
 
-**Last Updated:** 2026-02-12  
-**Tested With:** Aspose.3D for Java 24.11 (latest at time of writing)  
-**Author:** Aspose  
+**最後更新：** 2026-02-12  
+**測試環境：** Aspose.3D for Java 24.11 (latest at time of writing)  
+**作者：** Aspose  

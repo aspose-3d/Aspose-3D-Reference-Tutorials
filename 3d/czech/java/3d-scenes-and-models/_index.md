@@ -180,9 +180,9 @@ Vylepšete své Java aplikace pomocí Aspose 3D Java pro plynulou manipulaci
 
 ---
 
-**Last Updated:** 2026-08-12  
-**Tested With:** Aspose.3D for Java (latest release)  
-**Author:** Aspose
+**Poslední aktualizace:** 2026-08-12  
+**Testováno s:** Aspose.3D for Java (latest release)  
+**Autor:** Aspose
 
 ## Často kladené otázky
 

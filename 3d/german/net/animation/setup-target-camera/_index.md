@@ -142,6 +142,6 @@ Sie haben nun gelernt, **wie man eine Kamera zur Szene hinzufügt**, ihr Ziel se
 
 ---
 
-**Last Updated:** 2026-04-08  
-**Tested With:** Aspose.3D 24.11 for .NET (latest at time of writing)  
-**Author:** Aspose  
+**Zuletzt aktualisiert:** 2026-04-08  
+**Getestet mit:** Aspose.3D 24.11 for .NET (latest at time of writing)  
+**Autor:** Aspose  

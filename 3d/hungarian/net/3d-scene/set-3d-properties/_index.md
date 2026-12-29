@@ -178,6 +178,6 @@ A9: Iterálj a `scene.RootNode.ChildNodes`‑on, és ismételd meg a tulajdonsá
 ### K10: Támogatja-e az Aspose.3D a .NET 6‑ot?
 A10: Igen, a könyvtár teljes mértékben kompatibilis a .NET 6‑tal és újabb verziókkal.
 
-**Last Updated:** 2026-03-28  
-**Tested With:** Aspose.3D 24.11 for .NET  
-**Author:** Aspose  
+**Utolsó frissítés:** 2026-03-28  
+**Tesztelve:** Aspose.3D 24.11 for .NET  
+**Szerző:** Aspose  

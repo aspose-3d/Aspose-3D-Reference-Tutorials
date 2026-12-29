@@ -152,7 +152,7 @@ A: Rozhodně. Použijte funkci lineární extruze na 2‑D kruhový tvar; API vy
 **Q: Potřebuji dedikovanou grafickou kartu pro práci s Aspose.3D?**  
 A: Ne. Aspose.3D je čistá .NET knihovna a běží na jakémkoli počítači, který splňuje požadavky .NET runtime; akcelerace GPU je volitelná.
 
-**Last updated:** 2026-08-07  
+**Poslední aktualizace:** 2026-08-07  
 **Testováno s:** Aspose.3D 24.11 for .NET  
 **Autor:** Aspose
 

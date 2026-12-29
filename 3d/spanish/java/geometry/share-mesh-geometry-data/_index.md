@@ -188,9 +188,9 @@ Sí, puedes crear una nueva `Scene`, añadir los nodos deseados y luego guardar 
 
 ---
 
-**Last Updated:** 2026-05-19  
-**Tested With:** Aspose.3D 24.11 for Java  
-**Author:** Aspose  
+**Última actualización:** 2026-05-19  
+**Probado con:** Aspose.3D 24.11 for Java  
+**Autor:** Aspose  
 
 ## Tutoriales relacionados
 

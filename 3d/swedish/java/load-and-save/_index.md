@@ -137,9 +137,9 @@ SaveOptions konfigurerar utdatainställningar såsom format, kompression och fun
 
 ---
 
-**Last Updated:** 2026-06-29  
-**Tested With:** Aspose.3D för Java (senaste stabila versionen)  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-06-29  
+**Testad med:** Aspose.3D för Java (senaste stabila versionen)  
+**Författare:** Aspose  
 
 ## Relaterade handledningar
 

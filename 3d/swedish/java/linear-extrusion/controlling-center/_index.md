@@ -224,9 +224,9 @@ Genom att slutföra denna **java 3d graphics tutorial** vet du nu hur du **creat
 
 ---
 
-**Last Updated:** 2026-06-13  
-**Tested With:** Aspose.3D for Java 24.11  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-06-13  
+**Testad med:** Aspose.3D for Java 24.11  
+**Författare:** Aspose
 
 ## Relaterade handledningar
 

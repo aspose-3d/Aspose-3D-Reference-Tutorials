@@ -186,7 +186,7 @@ A: Rendering hanteras av din egen motor; Aspose.3D fokuserar på filmanipulation
 
 ---
 
-**Last Updated:** 2026-07-22  
+**Senast uppdaterad:** 2026-07-22  
 **Testat med:** Aspose.3D för Java (senaste version)  
 **Författare:** Aspose
 

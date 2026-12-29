@@ -217,9 +217,9 @@ Ora sai **come animare oggetti 3D** in Java con Aspose.3D: creare una scena, col
 
 ---
 
-**Last Updated:** 2026-12-23  
-**Tested With:** Aspose.3D for Java 24.12 (latest)  
-**Author:** Aspose
+**Ultimo aggiornamento:** 2026-12-23  
+**Testato con:** Aspose.3D for Java 24.12 (latest)  
+**Autore:** Aspose
 
 ## Tutorial correlati
 

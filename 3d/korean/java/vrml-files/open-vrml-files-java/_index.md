@@ -179,9 +179,9 @@ A: 전체 라이선스는 여기에서 구매할 수 있습니다: [여기](http
 
 ---
 
-**Last Updated:** 2026-08-07  
-**Tested With:** Aspose.3D 24.11 for Java  
-**Author:** Aspose
+**마지막 업데이트:** 2026-08-07  
+**테스트 환경:** Aspose.3D 24.11 for Java  
+**작성자:** Aspose
 
 ## 관련 튜토리얼
 

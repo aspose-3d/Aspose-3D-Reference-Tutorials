@@ -169,6 +169,6 @@ A5: รับใบอนุญาตชั่วคราวได้จาก 
 
 ---
 
-**Last Updated:** 2026-01-22  
-**Tested With:** Aspose.3D 24.11 for .NET  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-01-22  
+**ทดสอบด้วย:** Aspose.3D 24.11 for .NET  
+**ผู้เขียน:** Aspose  

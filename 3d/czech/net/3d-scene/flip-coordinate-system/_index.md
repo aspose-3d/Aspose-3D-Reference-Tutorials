@@ -121,6 +121,6 @@ Nyní víte **jak převrátit souřadnice** ve 3D scéně pomocí Aspose.3D pro 
 
 ---
 
-**Last Updated:** 2026-03-26  
+**Poslední aktualizace:** 2026-03-26  
 **Testováno s:** Aspose.3D for .NET (latest release)  
 **Autor:** Aspose  

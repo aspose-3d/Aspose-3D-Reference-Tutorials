@@ -203,9 +203,9 @@ In diesem Tutorial haben wir **wie man UV-Koordinaten erzeugt** und sie einem 3â
 
 ---
 
-**Last Updated:** 2026-06-29  
-**Tested With:** Aspose.3D latest release (Java)  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-06-29  
+**Getestet mit:** Aspose.3D latest release (Java)  
+**Autor:** Aspose
 
 ## Verwandte Tutorials
 

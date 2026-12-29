@@ -194,6 +194,6 @@ Gratulujeme! Právě jste zvládli **jak animovat krychli** ve 3D scéně pomoc�
 
 ---
 
-**Last Updated:** 2026-03-28  
-**Tested With:** Aspose.3D 24.11 for .NET  
-**Author:** Aspose  
+**Poslední aktualizace:** 2026-03-28  
+**Testováno s:** Aspose.3D 24.11 for .NET  
+**Autor:** Aspose  

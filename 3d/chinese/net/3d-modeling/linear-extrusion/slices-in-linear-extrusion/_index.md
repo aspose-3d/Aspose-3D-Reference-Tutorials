@@ -154,6 +154,6 @@ A5: 可以，在 [here](https://purchase.aspose.com/temporary-license/) 获取�
 
 ---
 
-**Last Updated:** 2026-03-23  
-**Tested With:** Aspose.3D 24.11 for .NET (latest at time of writing)  
-**Author:** Aspose  
+**最后更新：** 2026-03-23  
+**测试环境：** Aspose.3D 24.11 for .NET (latest at time of writing)  
+**作者：** Aspose  

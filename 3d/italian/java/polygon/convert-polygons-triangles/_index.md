@@ -149,9 +149,9 @@ Ora sai **how to triangulate mesh** con Aspose.3D per Java, trasformando poligon
 
 ---
 
-**Last Updated:** 2026-06-03  
-**Tested With:** Aspose.3D for Java 24.11 (latest)  
-**Author:** Aspose
+**Ultimo aggiornamento:** 2026-06-03  
+**Testato con:** Aspose.3D for Java 24.11 (latest)  
+**Autore:** Aspose
 
 ## Tutorial correlati
 

@@ -232,9 +232,9 @@ Bạn đã có một phương pháp hoàn chỉnh, sẵn sàng cho môi trườn
 
 ---
 
-**Last Updated:** 2026-11-04  
-**Tested With:** Aspose.3D for Java 24.11  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-11-04  
+**Kiểm tra với:** Aspose.3D for Java 24.11  
+**Tác giả:** Aspose
 
 ## Các hướng dẫn liên quan
 

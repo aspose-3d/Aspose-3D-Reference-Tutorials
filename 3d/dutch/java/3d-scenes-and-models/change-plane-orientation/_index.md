@@ -196,9 +196,9 @@ Door een aangepaste up‑vector in te stellen, kun je de vlakoriëntatie wijzige
 
 ---
 
-**Last Updated:** 2026-10-24  
-**Tested With:** Aspose.3D for Java 24.11  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-10-24  
+**Getest met:** Aspose.3D for Java 24.11  
+**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 

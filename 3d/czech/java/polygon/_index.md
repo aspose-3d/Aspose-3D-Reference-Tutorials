@@ -129,9 +129,9 @@ A: OBJ, FBX, glTF a STL (při použití rozšířeného STL formátu) všechny z
 
 ---
 
-**Last Updated:** 2026-07-17  
-**Tested With:** Aspose.3D for Java 23.10  
-**Author:** Aspose
+**Poslední aktualizace:** 2026-07-17  
+**Testováno s:** Aspose.3D for Java 23.10  
+**Autor:** Aspose
 
 ## Související tutoriály
 

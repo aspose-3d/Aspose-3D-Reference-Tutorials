@@ -166,9 +166,9 @@ s.getRootNode().createChildNode("box1", box).setMaterial(mat);
 
 ---
 
-**Last Updated:** 2026-07-04  
-**Tested With:** Aspose.3D 24.10 for Java  
-**Author:** Aspose  
+**अंतिम अपडेट:** 2026-07-04  
+**परीक्षण किया गया:** Aspose.3D 24.10 for Java  
+**लेखक:** Aspose  
 
 ---
 

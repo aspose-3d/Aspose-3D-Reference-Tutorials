@@ -164,9 +164,9 @@ A: [this link](https://purchase.aspose.com/temporary-license/)에서 임시 라�
 
 ---
 
-**Last Updated:** 2026-07-04  
-**Tested With:** Aspose.3D 24.10 for Java  
-**Author:** Aspose  
+**마지막 업데이트:** 2026-07-04  
+**테스트 환경:** Aspose.3D 24.10 for Java  
+**작성자:** Aspose  
 
 ---
 

@@ -118,6 +118,6 @@ A: हाँ, ओवरलोड `FileFormat.detect(byte[] data)` का उप�
 
 ---
 
-**Last Updated:** 2026-03-02  
-**Tested With:** Aspose.3D 24.11 for Java  
-**Author:** Aspose  
+**अंतिम अपडेट:** 2026-03-02  
+**परीक्षण किया गया:** Aspose.3D 24.11 for Java  
+**लेखक:** Aspose  

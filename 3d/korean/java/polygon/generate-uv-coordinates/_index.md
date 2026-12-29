@@ -206,9 +206,9 @@ A4: 문서는 [here](https://reference.aspose.com/3d/java/)에서 확인할 수 
 
 A5: 네, 임시 라이선스를 [here](https://purchase.aspose.com/temporary-license/)에서 얻을 수 있습니다.
 
-**Last Updated:** 2026-06-03  
-**Tested With:** Aspose.3D for Java 24.11 (작성 시 최신 버전)  
-**Author:** Aspose
+**마지막 업데이트:** 2026-06-03  
+**테스트 환경:** Aspose.3D for Java 24.11 (작성 시 최신 버전)  
+**작성자:** Aspose
 
 ## 관련 튜토리얼
 

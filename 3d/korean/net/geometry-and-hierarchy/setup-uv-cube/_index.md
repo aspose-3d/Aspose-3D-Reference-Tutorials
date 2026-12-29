@@ -132,8 +132,8 @@ A: 예, 임시 라이선스는 [여기](https://purchase.aspose.com/temporary-li
 
 ---
 
-**Last Updated:** 2026-01-22  
-**Tested With:** Aspose.3D for .NET (latest stable release)  
-**Author:** Aspose  
+**마지막 업데이트:** 2026-01-22  
+**테스트 환경:** Aspose.3D for .NET (latest stable release)  
+**작성자:** Aspose  
 
 ---

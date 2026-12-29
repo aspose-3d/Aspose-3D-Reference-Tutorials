@@ -149,9 +149,9 @@ Anda baru saja mempelajari **how to create fbx** file secara programatis menggun
 
 ---
 
-**Last Updated:** 2026-06-18  
-**Tested With:** Aspose.3D for Java 24.10  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-06-18  
+**Diuji Dengan:** Aspose.3D for Java 24.10  
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 

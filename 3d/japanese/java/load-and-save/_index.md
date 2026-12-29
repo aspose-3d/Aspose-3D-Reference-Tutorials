@@ -135,9 +135,9 @@ SaveOptionsは、シーンを保存する際の形式、圧縮、機能の含有
 **Q:** *Aspose.3Dを使用するために追加の依存関係は必要ですか？*  
 **A:** 必要なのはAspose.3D for JavaのJARだけです。他の依存関係はすべてバンドルされています。
 
-**Last Updated:** 2026-06-29  
-**Tested With:** Aspose.3D for Java (latest stable release)  
-**Author:** Aspose  
+**最終更新日:** 2026-06-29  
+**テスト環境:** Aspose.3D for Java (latest stable release)  
+**作者:** Aspose  
 
 ## 関連チュートリアル
 

@@ -174,9 +174,9 @@ V: Igen. Hozzon létre egy `Animation` objektumot, adjon kulcsképkockákat a cs
 
 ---
 
-**Last Updated:** 2026-05-19  
-**Tested With:** Aspose.3D 24.11 for Java  
-**Author:** Aspose
+**Utolsó frissítés:** 2026-05-19  
+**Tesztelve:** Aspose.3D 24.11 for Java  
+**Szerző:** Aspose
 
 ## Kapcsolódó útmutatók
 

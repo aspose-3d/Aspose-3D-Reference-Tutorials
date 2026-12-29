@@ -203,9 +203,9 @@ A: 서로 다른 `TextureMapping` 값(예: `NORMAL`, `SPECULAR`)을 가진 추�
 
 ---
 
-**Last Updated:** 2026-06-29  
-**Tested With:** Aspose.3D 최신 릴리스 (Java)  
-**Author:** Aspose
+**마지막 업데이트:** 2026-06-29  
+**테스트 환경:** Aspose.3D 최신 릴리스 (Java)  
+**작성자:** Aspose
 
 ## 관련 튜토리얼
 

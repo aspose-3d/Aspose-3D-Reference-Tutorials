@@ -159,6 +159,6 @@ A: 请在 [此处](https://purchase.aspose.com/temporary-license/) 获取临时�
 
 ---
 
-**Last Updated:** 2026-04-12  
-**Tested With:** Aspose.3D for .NET 24.11 (latest at time of writing)  
-**Author:** Aspose  
+**最后更新：** 2026-04-12  
+**测试环境：** Aspose.3D for .NET 24.11 (latest at time of writing)  
+**作者：** Aspose  

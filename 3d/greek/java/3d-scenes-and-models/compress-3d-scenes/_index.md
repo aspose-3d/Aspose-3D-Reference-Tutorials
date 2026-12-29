@@ -194,9 +194,9 @@ A: Όχι, το OBJ δεν υποστηρίζει ενσωματωμένη συ�
 **Q: Πώς μπορώ να επαληθεύσω το λόγο συμπίεσης;**  
 A: Μετά την αποθήκευση, συγκρίνετε `new File(originalPath).length()` με `new File(compressedPath).length()` και υπολογίστε το ποσοστό μείωσης.
 
-**Last Updated:** 2026-12-18  
-**Tested With:** Aspose.3D for Java 24.12  
-**Author:** Aspose
+**Τελευταία ενημέρωση:** 2026-12-18  
+**Δοκιμή με:** Aspose.3D for Java 24.12  
+**Συγγραφέας:** Aspose
 
 ## Σχετικοί οδηγοί
 

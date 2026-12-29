@@ -192,6 +192,6 @@ Console.WriteLine("\nAnimation property added successfully to document.\nFile sa
 
 ---
 
-**Last Updated:** 2026-03-28  
-**Tested With:** Aspose.3D 24.11 for .NET  
-**Author:** Aspose  
+**آخر تحديث:** 2026-03-28  
+**تم الاختبار مع:** Aspose.3D 24.11 for .NET  
+**المؤلف:** Aspose  

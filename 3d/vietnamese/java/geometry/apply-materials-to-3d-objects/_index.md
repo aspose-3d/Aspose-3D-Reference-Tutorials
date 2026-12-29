@@ -264,7 +264,7 @@ Bạn đã biết cách **xuất FBX với texture** trong một ứng dụng Ja
 
 ---
 
-**Last Updated:** 2026-09-13  
+**Cập nhật lần cuối:** 2026-09-13  
 **Đã kiểm tra với:** Aspose.3D for Java latest release  
 **Tác giả:** Aspose
 

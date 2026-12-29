@@ -154,9 +154,9 @@ Esplora il mondo della modellazione 3D con Aspose.3D per .NET. Crea modelli prim
 
 ---
 
-**Last updated:** 2026-08-07  
-**Tested with:** Aspose.3D 24.11 for .NET  
-**Author:** Aspose
+**Ultimo aggiornamento:** 2026-08-07  
+**Testato con:** Aspose.3D 24.11 for .NET  
+**Autore:** Aspose
 
 ## Tutorial correlati
 

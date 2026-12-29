@@ -161,6 +161,6 @@ A: Получите временную лицензию [здесь](https://pur
 
 ---
 
-**Last Updated:** 2026-04-12  
-**Tested With:** Aspose.3D for .NET 24.11 (latest at time of writing)  
-**Author:** Aspose  
+**Последнее обновление:** 2026-04-12  
+**Тестировано с:** Aspose.3D for .NET 24.11 (latest at time of writing)  
+**Автор:** Aspose  

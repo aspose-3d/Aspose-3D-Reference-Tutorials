@@ -142,6 +142,6 @@ Du har nu lärt dig hur man **lägger till kamera i scenen**, sätter dess mål 
 
 ---
 
-**Last Updated:** 2026-04-08  
-**Tested With:** Aspose.3D 24.11 for .NET (latest at time of writing)  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-04-08  
+**Testad med:** Aspose.3D 24.11 for .NET (latest at time of writing)  
+**Författare:** Aspose  

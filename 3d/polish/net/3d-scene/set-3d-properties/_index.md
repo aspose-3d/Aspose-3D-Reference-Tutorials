@@ -178,6 +178,6 @@ A9: Przejdź pętlą przez `scene.RootNode.ChildNodes` i powtórz kroki modyfika
 ### Pytanie 10: Czy Aspose.3D obsługuje .NET 6?
 A10: Tak, biblioteka jest w pełni kompatybilna z .NET 6 i nowszymi wersjami.
 
-**Last Updated:** 2026-03-28  
-**Tested With:** Aspose.3D 24.11 for .NET  
-**Author:** Aspose  
+**Ostatnia aktualizacja:** 2026-03-28  
+**Testowano z:** Aspose.3D 24.11 for .NET  
+**Autor:** Aspose  

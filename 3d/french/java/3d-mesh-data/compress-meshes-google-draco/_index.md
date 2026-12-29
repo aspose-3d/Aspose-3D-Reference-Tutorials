@@ -218,9 +218,9 @@ Dans ce guide, nous avons montré comment **réduire la taille d’un modèle 3D
 
 ---
 
-**Last Updated:** 2026-11-17  
-**Tested With:** Aspose.3D for Java 24.12 (latest)  
-**Author:** Aspose
+**Dernière mise à jour :** 2026-11-17  
+**Testé avec :** Aspose.3D for Java 24.12 (latest)  
+**Auteur :** Aspose
 
 ## Tutoriels associés
 

@@ -141,6 +141,6 @@ A: 可於[此處](https://purchase.aspose.com/temporary-license/)取得臨時授
 
 ---
 
-**Last Updated:** 2026-04-08  
+**最後更新：** 2026-04-08  
 **測試版本：** Aspose.3D 24.11 for .NET（撰寫時的最新版本）  
 **作者：** Aspose  

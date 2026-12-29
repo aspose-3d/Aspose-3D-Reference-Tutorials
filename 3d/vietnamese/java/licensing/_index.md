@@ -190,9 +190,9 @@ A: Sau khi gọi `setLicense()`, thử một thao tác cao cấp như render đ�
 
 ---
 
-**Last Updated:** 2026-08-22  
-**Tested With:** Aspose.3D for Java 24.11 (latest at time of writing)  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-08-22  
+**Kiểm tra với:** Aspose.3D for Java 24.11 (latest at time of writing)  
+**Tác giả:** Aspose
 
 ## Các hướng dẫn liên quan
 

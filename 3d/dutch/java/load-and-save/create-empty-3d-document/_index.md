@@ -149,9 +149,9 @@ Je hebt zojuist geleerd **how to create fbx** bestanden programmatisch te maken 
 
 ---
 
-**Last Updated:** 2026-06-18  
-**Tested With:** Aspose.3D for Java 24.10  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-06-18  
+**Getest met:** Aspose.3D for Java 24.10  
+**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 

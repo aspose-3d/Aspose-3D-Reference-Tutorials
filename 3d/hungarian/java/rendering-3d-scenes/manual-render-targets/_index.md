@@ -205,9 +205,9 @@ Az **aspose 3d render texture** elsajátításával egy erőteljes technikát ny
 
 ---
 
-**Last Updated:** 2026-07-27  
-**Tested With:** Aspose.3D for Java 24.11 (latest at time of writing)  
-**Author:** Aspose
+**Utolsó frissítés:** 2026-07-27  
+**Tesztelve:** Aspose.3D for Java 24.11 (latest at time of writing)  
+**Szerző:** Aspose
 
 ```java
 import com.aspose.threed.*;

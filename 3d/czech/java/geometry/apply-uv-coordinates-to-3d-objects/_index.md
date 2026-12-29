@@ -205,9 +205,9 @@ V tomto tutoriálu jsme pokryli **jak generovat UV souřadnice** a připojit je 
 
 ---
 
-**Last Updated:** 2026-06-29  
-**Tested With:** Aspose.3D latest release (Java)  
-**Author:** Aspose
+**Poslední aktualizace:** 2026-06-29  
+**Testováno s:** Aspose.3D latest release (Java)  
+**Autor:** Aspose
 
 ## Související tutoriály
 

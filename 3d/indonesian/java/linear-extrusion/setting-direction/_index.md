@@ -168,9 +168,9 @@ Anda kini mengetahui **cara mengubah arah ekstrusi** dalam ekstrusi linear, cara
 
 ---
 
-**Last Updated:** 2026-08-02  
-**Tested With:** Aspose.3D for Java (latest release)  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-08-02  
+**Diuji Dengan:** Aspose.3D for Java (latest release)  
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 

@@ -143,6 +143,6 @@ A: Áp dụng giảm độ phức tạp mesh, loại bỏ các đỉnh không d�
 - [How to Position Camera and Initialize 3D Scene in Java | Aspose.3D Tutorial](/3d/java/animations/set-up-target-camera/)
 - [Reduce 3D File Size – Compress Scenes with Aspose.3D for Java](/3d/java/3d-scenes-and-models/compress-3d-scenes/)
 
-**Last Updated:** 2026-12-13  
-**Tested With:** Aspose.3D for Java 24.12 (latest release)  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-12-13  
+**Kiểm tra với:** Aspose.3D for Java 24.12 (latest release)  
+**Tác giả:** Aspose

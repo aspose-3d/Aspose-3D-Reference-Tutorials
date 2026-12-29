@@ -174,9 +174,9 @@ A: Verify that texture file paths are absolute or correctly resolved relative to
 
 ---
 
-**Last Updated:** 2026-06-08  
-**Tested With:** Aspose.3D 23.12 for Java  
-**Author:** Aspose  
+**آخر تحديث:** 2026-06-08  
+**تم الاختبار مع:** Aspose.3D 23.12 for Java  
+**المؤلف:** Aspose  
 
 ## Related Tutorials
 

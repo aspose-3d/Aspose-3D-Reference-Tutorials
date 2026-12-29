@@ -133,8 +133,8 @@ A5: Tak, przeglądaj więcej samouczków i przykładów w [dokumentacji](https:/
 
 ---
 
-**Last Updated:** 2026-03-26  
-**Tested With:** Aspose.3D 24.11 for .NET  
-**Author:** Aspose  
+**Ostatnia aktualizacja:** 2026-03-26  
+**Testowano z:** Aspose.3D 24.11 for .NET  
+**Autor:** Aspose  
 
 ---

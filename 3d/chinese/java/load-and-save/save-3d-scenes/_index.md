@@ -201,9 +201,9 @@ A: 可以，您可以在 **[here](https://purchase.aspose.com/temporary-license/
 
 ---
 
-**Last Updated:** 2026-05-29  
-**Tested With:** Aspose.3D for Java 24.12 (latest at time of writing)  
-**Author:** Aspose  
+**最后更新：** 2026-05-29  
+**测试环境：** Aspose.3D for Java 24.12 (latest at time of writing)  
+**作者：** Aspose  
 
 ## 相关教程
 

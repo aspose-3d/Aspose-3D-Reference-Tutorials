@@ -187,7 +187,7 @@ A: Il rendering è gestito dal tuo motore; Aspose.3D si concentra sulla manipola
 
 ---
 
-**Last Updated:** 2026-07-22  
+**Ultimo aggiornamento:** 2026-07-22  
 **Testato con:** Aspose.3D for Java (latest version)  
 **Autore:** Aspose
 

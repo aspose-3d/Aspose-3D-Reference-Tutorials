@@ -266,9 +266,9 @@ Teraz wiesz, jak **wyeksportować FBX z teksturami** w aplikacji Java przy użyc
 
 ---
 
-**Last Updated:** 2026-09-13  
-**Tested With:** Aspose.3D for Java latest release  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-09-13  
+**Testowano z:** Aspose.3D for Java latest release  
+**Autor:** Aspose
 
 ## Powiązane samouczki
 

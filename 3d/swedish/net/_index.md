@@ -107,6 +107,6 @@ Ställ in **camera animation**, animera mesh‑egenskaper och orkestrera dynamis
 
 ---
 
-**Last Updated:** 2026-03-28  
-**Tested With:** Aspose.3D 24.12 for .NET  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-03-28  
+**Testad med:** Aspose.3D 24.12 for .NET  
+**Författare:** Aspose  

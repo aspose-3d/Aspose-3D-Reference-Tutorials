@@ -167,6 +167,6 @@ A9: 公式の Aspose.3D ドキュメントとサンプルリポジトリに豊�
 
 ---
 
-**Last Updated:** 2026-01-20  
-**Tested With:** Aspose.3D 24.12 for .NET  
-**Author:** Aspose  
+**最終更新日:** 2026-01-20  
+**テスト環境:** Aspose.3D 24.12 for .NET  
+**作者:** Aspose  

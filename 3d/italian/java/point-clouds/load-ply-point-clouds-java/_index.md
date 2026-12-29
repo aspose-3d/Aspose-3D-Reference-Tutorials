@@ -185,9 +185,9 @@ A: Sì – richiedi una licenza temporanea **[qui](https://purchase.aspose.com/t
 
 ---
 
-**Last Updated:** 2026-07-09  
-**Tested With:** Aspose.3D for Java 24.11  
-**Author:** Aspose  
+**Ultimo aggiornamento:** 2026-07-09  
+**Testato con:** Aspose.3D for Java 24.11  
+**Autore:** Aspose  
 
 ## Tutorial correlati
 

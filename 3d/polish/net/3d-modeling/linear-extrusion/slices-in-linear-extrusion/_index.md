@@ -155,6 +155,6 @@ Teraz zobaczyłeś **jak wykonać liniową ekstruzję** z przekrojami przy użyc
 
 ---
 
-**Last Updated:** 2026-03-23  
-**Tested With:** Aspose.3D 24.11 for .NET (latest at time of writing)  
-**Author:** Aspose  
+**Ostatnia aktualizacja:** 2026-03-23  
+**Testowano z:** Aspose.3D 24.11 for .NET (latest at time of writing)  
+**Autor:** Aspose  

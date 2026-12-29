@@ -165,9 +165,9 @@ A: Aspose.3D GitHub रिपॉज़िटरी और आधिकारि�
 
 ---
 
-**Last Updated:** 2026-08-17  
-**Tested With:** Aspose.3D for Java 24.12  
-**Author:** Aspose
+**अंतिम अपडेट:** 2026-08-17  
+**परीक्षण किया गया:** Aspose.3D for Java 24.12  
+**लेखक:** Aspose
 
 ## संबंधित ट्यूटोरियल्स
 

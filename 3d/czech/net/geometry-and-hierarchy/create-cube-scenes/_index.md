@@ -160,6 +160,6 @@ V tomto průvodci jsme ukázali **jak vytvořit scény s krychlí** krok za krok
 
 ---
 
-**Last Updated:** 2026-04-12  
-**Tested With:** Aspose.3D for .NET 24.11 (latest at time of writing)  
-**Author:** Aspose  
+**Poslední aktualizace:** 2026-04-12  
+**Testováno s:** Aspose.3D for .NET 24.11 (latest at time of writing)  
+**Autor:** Aspose  

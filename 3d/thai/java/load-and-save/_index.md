@@ -136,9 +136,9 @@ SaveOptions กำหนดการตั้งค่าการส่งอ�
 **Q:** *Do I need any additional dependencies to work with Aspose.3D?*  
 **A:** Only the Aspose.3D for Java JAR is required; all other dependencies are bundled.
 
-**Last Updated:** 2026-06-29  
-**Tested With:** Aspose.3D for Java (latest stable release)  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-06-29  
+**ทดสอบด้วย:** Aspose.3D for Java (latest stable release)  
+**ผู้เขียน:** Aspose  
 
 ## บทแนะนำที่เกี่ยวข้อง
 

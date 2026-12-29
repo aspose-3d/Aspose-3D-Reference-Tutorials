@@ -122,9 +122,9 @@ Aspose.3D มอบพลังให้คุณก้าวข้ามขอ�
 **ถาม: ฉันจะหา ตัวอย่างเพิ่มเติมเกี่ยวกับการจัดการฉากก่อนการแปลงได้จากที่ไหน?**  
 **ตอบ:** บทเรียน “Open and manipulate VRML files in Java” ที่ลิงก์ด้านบนมีโค้ดตัวอย่างโดยละเอียด  
 
-**Last Updated:** 2026-08-22  
-**Tested With:** Aspose.3D for Java 24.11 (latest at time of writing)  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-08-22  
+**ทดสอบด้วย:** Aspose.3D for Java 24.11 (latest at time of writing)  
+**ผู้เขียน:** Aspose  
 
 ## บทแนะนำที่เกี่ยวข้อง
 

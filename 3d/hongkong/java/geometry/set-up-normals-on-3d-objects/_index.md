@@ -168,9 +168,9 @@ A5: 請前往 [Aspose.3D 論壇](https://forum.aspose.com/c/3d/18) 獲得支援�
 
 ---
 
-**Last Updated:** 2026-05-19  
-**Tested With:** Aspose.3D 24.11 for Java  
-**Author:** Aspose  
+**最後更新：** 2026-05-19  
+**測試環境：** Aspose.3D 24.11 for Java  
+**作者：** Aspose  
 
 ```java
 System.out.println("\nNormals have been set up successfully on the cube.");

@@ -164,9 +164,9 @@ A: Úložiště Aspose.3D na GitHubu a oficiální dokumentační stránka posky
 
 ---
 
-**Last Updated:** 2026-08-17  
-**Tested With:** Aspose.3D for Java 24.12  
-**Author:** Aspose
+**Poslední aktualizace:** 2026-08-17  
+**Testováno s:** Aspose.3D for Java 24.12  
+**Autor:** Aspose
 
 ## Související tutoriály
 - [Jak upgradovat 3D materiály na PBR v Javě s Aspose.3D](/3d/java/load-and-save/upgrade-materials-to-pbr/)

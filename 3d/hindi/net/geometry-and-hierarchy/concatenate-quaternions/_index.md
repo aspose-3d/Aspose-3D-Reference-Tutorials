@@ -135,6 +135,6 @@ A: हाँ, आप एक टेम्पररी लाइसेंस [य�
 
 ---
 
-**Last Updated:** 2026-01-17  
-**Tested With:** Aspose.3D 24.11 for .NET  
-**Author:** Aspose  
+**अंतिम अपडेट:** 2026-01-17  
+**परीक्षण किया गया:** Aspose.3D 24.11 for .NET  
+**लेखक:** Aspose  

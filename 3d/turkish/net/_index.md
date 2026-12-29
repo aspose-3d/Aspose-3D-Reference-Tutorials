@@ -107,6 +107,6 @@ Gerçekçi gölgeler ekleyin, **fisheye lens effect** ile deney yapın ve aydın
 
 ---
 
-**Last Updated:** 2026-03-28  
-**Tested With:** Aspose.3D 24.12 for .NET  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-03-28  
+**Test Edilen Versiyon:** Aspose.3D 24.12 for .NET  
+**Yazar:** Aspose  

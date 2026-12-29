@@ -145,8 +145,8 @@ A5: Có, bạn có thể lấy giấy phép tạm thời [here](https://purchase
 
 ---
 
-**Last Updated:** 2026-01-22  
-**Tested With:** Aspose.3D for .NET (latest stable release)  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-01-22  
+**Kiểm tra với:** Aspose.3D for .NET (latest stable release)  
+**Tác giả:** Aspose  
 
 ---

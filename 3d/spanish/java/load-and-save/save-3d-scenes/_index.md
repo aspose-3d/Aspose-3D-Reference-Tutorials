@@ -203,7 +203,7 @@ En este tutorial demostramos cómo **convertir archivo 3d java** proyectos carga
 
 ---
 
-**Last Updated:** 2026-05-29  
+**Última actualización:** 2026-05-29  
 **Probado con:** Aspose.3D for Java 24.12 (latest at time of writing)  
 **Autor:** Aspose  
 

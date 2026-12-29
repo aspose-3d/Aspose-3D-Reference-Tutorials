@@ -166,9 +166,9 @@ A: The Java garbage collector handles most resources, but you can explicitly cal
 
 ---
 
-**Last Updated:** 2026-06-13  
-**Tested With:** Aspose.3D 23.12 for Java  
-**Author:** Aspose  
+**最后更新：** 2026-06-13  
+**测试环境：** Aspose.3D 23.12 for Java  
+**作者：** Aspose  
 
 ## Related Tutorials
 

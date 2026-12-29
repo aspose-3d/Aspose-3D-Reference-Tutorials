@@ -224,9 +224,9 @@ A: Απόλυτα – τα ερωτήματα λειτουργούν πάνω σ
 
 ---
 
-**Last Updated:** 2026-10-03  
-**Tested With:** Aspose.3D for Java 24.11  
-**Author:** Aspose  
+**Τελευταία ενημέρωση:** 2026-10-03  
+**Δοκιμή με:** Aspose.3D for Java 24.11  
+**Συγγραφέας:** Aspose  
 
 ```java
 import com.aspose.threed.*;

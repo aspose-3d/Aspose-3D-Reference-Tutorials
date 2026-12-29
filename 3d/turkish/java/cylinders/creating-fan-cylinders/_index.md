@@ -184,9 +184,9 @@ C: Evet, satın almadan önce bir [free trial](https://releases.aspose.com/) ke�
 **S: Test için geçici lisans nasıl alınır?**  
 C: Geliştirme sırasında tam işlevselliği açmak için [buradan](https://purchase.aspose.com/temporary-license/) bir lisans edinin.
 
-**Last Updated:** 2026-08-02  
-**Tested With:** Aspose.3D 24.11 for Java  
-**Author:** Aspose
+**Son Güncelleme:** 2026-08-02  
+**Test Edilen Versiyon:** Aspose.3D 24.11 for Java  
+**Yazar:** Aspose
 
 ## İlgili Eğitimler
 

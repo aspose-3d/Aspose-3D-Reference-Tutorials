@@ -189,9 +189,9 @@ A5 : Achetez Aspose.3D pour Java [here](https://purchase.aspose.com/buy).
 
 ---
 
-**Last Updated:** 2026-07-09  
-**Tested With:** Aspose.3D for Java 24.11 (latest at time of writing)  
-**Author:** Aspose
+**Dernière mise à jour :** 2026-07-09  
+**Testé avec :** Aspose.3D for Java 24.11 (latest at time of writing)  
+**Auteur :** Aspose
 
 ## Tutoriels associés
 

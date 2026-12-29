@@ -159,9 +159,9 @@ A: Полная документация доступна **[здесь](https:/
 
 ---
 
-**Last Updated:** 2026-07-04  
-**Tested With:** Aspose.3D for Java 24.12 (latest at time of writing)  
-**Author:** Aspose
+**Последнее обновление:** 2026-07-04  
+**Тестировано с:** Aspose.3D for Java 24.12 (latest at time of writing)  
+**Автор:** Aspose
 
 ## Связанные руководства
 

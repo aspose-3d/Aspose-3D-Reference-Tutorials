@@ -196,8 +196,8 @@ CODE_BLOCK_PLACEHOLDER_6_END
 ---
 
 **अंतिम अपडेट:** 2026-06-29  
-**Tested With:** Aspose.3D for Java 24.11 (latest)  
-**Author:** Aspose
+**परीक्षण किया गया:** Aspose.3D for Java 24.11 (latest)  
+**लेखक:** Aspose
 
 ## संबंधित ट्यूटोरियल
 

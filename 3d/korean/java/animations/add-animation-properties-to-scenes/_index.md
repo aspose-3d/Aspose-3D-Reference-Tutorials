@@ -219,9 +219,9 @@ A: 예—뼈대 애니메이션, 모프 타깃, 커스텀 셰이더 등 고급 �
 
 ---
 
-**Last Updated:** 2026-12-23  
-**Tested With:** Aspose.3D for Java 24.12 (latest)  
-**Author:** Aspose
+**마지막 업데이트:** 2026-12-23  
+**테스트 환경:** Aspose.3D for Java 24.12 (latest)  
+**작성자:** Aspose
 
 ## 관련 튜토리얼
 

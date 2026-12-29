@@ -183,9 +183,9 @@ scene.save(MyDir + "PBR_Material_Box_Out.stl", FileFormat.STLASCII);
 
 ---
 
-**Last Updated:** 2026-05-14  
-**Tested With:** Aspose.3D 24.12 (latest)  
-**Author:** Aspose  
+**最終更新日:** 2026-05-14  
+**テスト環境:** Aspose.3D 24.12 (latest)  
+**作者:** Aspose  
 
 ## 関連チュートリアル
 

@@ -232,9 +232,9 @@ Ahora dispones de un método completo y listo para producción para **dividir la
 
 ---
 
-**Last Updated:** 2026-11-04  
-**Tested With:** Aspose.3D for Java 24.11  
-**Author:** Aspose
+**Última actualización:** 2026-11-04  
+**Probado con:** Aspose.3D for Java 24.11  
+**Autor:** Aspose
 
 ## Tutoriales relacionados
 

@@ -166,9 +166,9 @@ A: सामुदायिक समर्थन के लिए [Aspose.3D fo
 **Q: क्या मैं Aspose.3D के लिए अस्थायी लाइसेंस खरीद सकता हूँ?**  
 A: हाँ, एक अस्थायी लाइसेंस [temporary license purchase](https://purchase.aspose.com/temporary-license/) से प्राप्त किया जा सकता है।
 
-**Last Updated:** 2026-08-12  
-**Tested With:** Aspose.3D for Java 24.12 (latest at time of writing)  
-**Author:** Aspose
+**अंतिम अपडेट:** 2026-08-12  
+**परीक्षण किया गया:** Aspose.3D for Java 24.12 (latest at time of writing)  
+**लेखक:** Aspose
 
 ## संबंधित ट्यूटोरियल
 

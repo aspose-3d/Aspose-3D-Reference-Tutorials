@@ -118,6 +118,6 @@ Ebben a bemutatóban megtanultuk, **hogyan olvassunk 3d** fájlokat Java‑ban a
 
 ---
 
-**Last Updated:** 2026-03-02  
-**Tested With:** Aspose.3D 24.11 for Java  
-**Author:** Aspose  
+**Utolsó frissítés:** 2026-03-02  
+**Tesztelve:** Aspose.3D 24.11 for Java  
+**Szerző:** Aspose  
