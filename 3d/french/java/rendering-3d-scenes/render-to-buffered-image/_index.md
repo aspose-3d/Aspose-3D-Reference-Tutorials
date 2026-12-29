@@ -7,10 +7,6 @@ weight: 12
 url: /fr/java/rendering-3d-scenes/render-to-buffered-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rendre des scènes 3D en images tamponnées pour un traitement ultérieur en Java
 
 ## Introduction
@@ -112,9 +108,3 @@ Toutes nos félicitations! Vous avez appris avec succès à utiliser Aspose.3D p
 ### Q5 : Existe-t-il des options de rendu supplémentaires disponibles ?
 
  A5 : Oui, explorez la documentation Aspose.3D[ici](https://reference.aspose.com/3d/java/) pour des informations complètes sur les options de rendu.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

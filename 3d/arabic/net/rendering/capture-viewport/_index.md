@@ -7,10 +7,6 @@ weight: 11
 url: /ar/net/rendering/capture-viewport/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التقاط منافذ العرض في مشاهد ثلاثية الأبعاد
 
 ## مقدمة
@@ -130,9 +126,3 @@ renderer.Render(rt);
 ### س5: كيف يمكنني طلب المساعدة أو المشاركة في المجتمع؟
 
  ج5: انضم إلى مجتمع Aspose.3D على[منتدى الدعم](https://forum.aspose.com/c/3d/18) للمساعدة والتعاون.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

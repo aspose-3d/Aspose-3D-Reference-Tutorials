@@ -7,10 +7,6 @@ weight: 10
 url: /tr/net/loading-and-saving/cancellation-token/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # CancellationToken'ı kullanma
 
 ## giriiş
@@ -126,9 +122,3 @@ Tebrikler! 3D belgelerin yüklenmesini yönetmek için Aspose.3D for .NET'i Canc
 ### S5: Aspose.3D for .NET'in en son sürümü nedir?
 
  Cevap5: Kontrol ederek güncel kalın[indirme sayfası](https://releases.aspose.com/3d/net/) son sürüm için.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

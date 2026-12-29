@@ -7,10 +7,6 @@ weight: 20
 url: /de/net/geometry-and-hierarchy/transformation-node-quaternion/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Transformierender Knoten durch Quaternion
 
 ## Einführung
@@ -127,10 +123,3 @@ A1: Quaternionen sind mathematische Einheiten, die zur Darstellung von Rotatione
 ### F5: Wie erhalte ich eine temporäre Lizenz für Aspose.3D?
 
  A5: Besorgen Sie sich eine temporäre Lizenz[Hier](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

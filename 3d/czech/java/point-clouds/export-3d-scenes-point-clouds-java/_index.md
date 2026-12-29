@@ -44,10 +44,6 @@ url: /cs/java/point-clouds/export-3d-scenes-point-clouds-java/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Export 3D scén jako bodové mraky s Aspose.3D pro Java
 
 ## Úvod
@@ -176,15 +172,8 @@ A: V současné době je pro export bodových mraků podporován pouze OBJ; poku
 **Testováno s:** Aspose.3D for Java 24.12  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Související tutoriály
 
 - [Jak převést mesh na bodový mrak v Javě s Aspose.3D](/3d/java/point-clouds/create-point-clouds-java/)
 - [Jak exportovat PLY – bodové mraky s Aspose.3D pro Java](/3d/java/point-clouds/export-point-clouds-ply-java/)
 - [Import PLY souboru v Javě – Načíst PLY bodové mraky bez problémů](/3d/java/point-clouds/load-ply-point-clouds-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

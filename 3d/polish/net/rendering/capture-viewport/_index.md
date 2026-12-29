@@ -7,10 +7,6 @@ weight: 11
 url: /pl/net/rendering/capture-viewport/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Przechwytywanie rzutni w scenach 3D
 
 ## Wstęp
@@ -130,9 +126,3 @@ Odpowiedź 2: Chociaż Aspose.3D jest przeznaczony głównie do grafiki i wizual
 ### P5: Jak mogę szukać pomocy lub uczestniczyć w społeczności?
 
  A5: Dołącz do społeczności Aspose.3D na[forum wsparcia](https://forum.aspose.com/c/3d/18) za pomoc i współpracę.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

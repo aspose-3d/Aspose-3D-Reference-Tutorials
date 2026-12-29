@@ -7,10 +7,6 @@ weight: 11
 url: /zh/net/loading-and-saving/create-empty-3d-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 创建空 3D 文档
 
 ## 介绍
@@ -90,9 +86,3 @@ A1：是的，Aspose.3D for .NET 提供了一个用户友好的界面，无论�
 ### Q5：哪里可以购买 Aspose.3D for .NET？
 
  A5：您可以购买图书馆[这里](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

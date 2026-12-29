@@ -7,10 +7,6 @@ weight: 10
 url: /nl/net/meshes/convert-polygons-to-triangles/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Veelhoeken omzetten in driehoeken
 
 ## Invoering
@@ -58,9 +54,3 @@ Concluderend biedt Aspose.3D voor .NET een naadloze oplossing voor het converter
  U kunt een tijdelijke licentie krijgen[hier](https://purchase.aspose.com/temporary-license/).
 ### 5. Waar kan ik Aspose.3D voor .NET kopen?
  U kunt Aspose.3D kopen[hier](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

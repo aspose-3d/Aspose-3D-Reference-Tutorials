@@ -10,10 +10,6 @@ url: /tr/java/transforming-3d-meshes/generate-tangent-binormal-data/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java'da 3D Mesh'ler için Mesh'i Üçgenleştirme ve Tangent ve Binormal Verilerini Oluşturma
 
 Gerçekçi 3‑D grafikler oluşturmak genellikle **mesh'in nasıl üçgenleştirileceği** ve ardından doğru gölgelendirme için mesh tangent'lerinin hesaplanmasına bağlıdır. Bu öğreticide adım adım bir mesh'i nasıl üçgenleştireceğinizi, tangent ve binormal verilerini nasıl oluşturacağınızı ve güncellenmiş sahneyi nasıl kaydedeceğinizi öğreneceksiniz — tümü **Aspose.3D Java** kullanılarak. Sonunda, herhangi bir Java tabanlı 3‑D işlem hattına ekleyebileceğiniz sağlam, üretim‑hazır bir iş akışına sahip olacaksınız.
@@ -61,7 +57,6 @@ MyDir = MyDir + "document.fbx";
 Scene scene = new Scene();
 scene.open(MyDir);
 ````
-
 
 > **Pro ipucu:** `"Your Document Directory"` ifadesini makinenizdeki mutlak yol ile değiştirin ve dosya adının düzenlemek istediğiniz gerçek FBX dosyasıyla eşleştiğinden emin olun.
 
@@ -114,10 +109,3 @@ C: Vertex özniteliklerini gösteren bir 3‑D görüntüleyicide (ör. Blender)
 **Son Güncelleme:** 2026-03-18  
 **Test Edilen Versiyon:** Aspose.3D for Java 24.11  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

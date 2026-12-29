@@ -53,10 +53,6 @@ url: /zh/java/geometry/create-3d-cube-scene/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 3D 图形教程：使用 Aspose.3D 创建 3D 立方体场景
 
 ## 介绍
@@ -192,11 +188,3 @@ System.out.println("\nCube Scene created successfully.\nFile saved at " + MyDir)
 - [使用 Aspose.3D 在 Java 中创建 3D 场景 - 应用 PBR 材质](/3d/java/geometry/apply-pbr-materials-to-objects/)
 - [java 3d graphics tutorial – 连接矩阵 Aspose.3D](/3d/java/geometry/transform-3d-nodes-with-matrices/)
 - [在 Java 中创建动画 3D 场景 – Aspose.3D 教程](/3d/java/animations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

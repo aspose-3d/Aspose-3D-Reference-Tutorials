@@ -9,10 +9,6 @@ url: /vi/net/geometry-and-hierarchy/transformation-node-matrix/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Áp Dụng Ma Trận Biến Đổi cho Một Node
 
 ## Introduction
@@ -135,10 +131,3 @@ Chúng ta chọn định dạng FBX cho ví dụ này, thực tế **chuyển đ
 
 Bạn đã học cách **áp dụng ma trận biến đổi** cho một node, tạo mesh box, và **chuyển đổi cảnh sang FBX** bằng Asp các ứng dụng 3 tương tác, quy trình01-22  
 **Kiểm thử với:** Aspose.3D 24**Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

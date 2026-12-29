@@ -68,10 +68,6 @@ url: /ar/java/3d-scenes-and-models/
 weight: 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تصدير obj وإنشاء مشهد 3D في Java باستخدام Aspose 3D
 
 ## مقدمة
@@ -195,10 +191,3 @@ weight: 29
 - [كيفية تغيير اتجاه المستوى وتصدير OBJ في Java](/3d/java/3d-scenes-and-models/change-plane-orientation/)
 - [تقليل حجم ملف 3D – ضغط المشاهد باستخدام Aspose.3D for Java](/3d/java/3d-scenes-and-models/compress-3d-scenes/)
 - [قراءة مشهد 3D Java - تحميل مشاهد 3D موجودة بسهولة باستخدام Aspose.3D](/3d/java/load-and-save/read-existing-3d-scenes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

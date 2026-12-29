@@ -7,10 +7,6 @@ weight: 14
 url: /tr/net/loading-and-saving/pdf/extract-raw-3d-contents/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ham 3D İçeriği PDF'den Çıkarma
 
 ## giriiş
@@ -96,9 +92,3 @@ Cevap1: Evet, Aspose.3D çok çeşitli 3D dosya formatlarını destekler, bu da 
 ### S5: Aspose.3D için herhangi bir belge mevcut mu?
 
  A5: Evet, belgeler bulunabilir[Burada](https://reference.aspose.com/3d/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -59,10 +59,6 @@ url: /pt/java/linear-extrusion/specifying-slices/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar Extrusão 3D com Fatias – Aspose.3D para Java
 
 ## Introdução
@@ -182,10 +178,3 @@ A: Sim, uma licença temporária pode ser obtida [aqui](https://purchase.aspose.
 **Última atualização:** 2026-05-24  
 **Testado com:** Aspose.3D for Java 24.11 (mais recente no momento da escrita)  
 **Autor:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

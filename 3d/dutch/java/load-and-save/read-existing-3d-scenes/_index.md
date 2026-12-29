@@ -37,10 +37,6 @@ url: /nl/java/load-and-save/read-existing-3d-scenes/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lees 3D Scene Java: Laad Bestaande 3D Scènes moeiteloos met Aspose.3D
 
 ## Inleiding
@@ -172,11 +168,3 @@ Gefeliciteerd! Je weet nu hoe je **read 3d scene java**‑bestanden kunt lezen m
 - [convert 3d file java – Sla 3D‑scènes op met Aspose.3D](/3d/java/load-and-save/save-3d-scenes/)
 - [Hoe 3D‑bestanden te lezen in Java met Aspose.3D](/3d/java/load-and-save/detect-3d-file-formats/)
 - [Sla gerenderde 3D‑scènes op als afbeeldingsbestanden met Aspose.3D voor Java](/3d/java/rendering-3d-scenes/render-to-file/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

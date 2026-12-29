@@ -7,10 +7,6 @@ weight: 14
 url: /ar/net/rendering/render-scene-cubemap/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تقديم المشهد في Cubemap مع ستة وجوه
 
 ## مقدمة
@@ -92,9 +88,3 @@ cubemap.Save(fileNames, ImageFormat.Png);
 قطعاً! يدعم Aspose.3D عرض المشاهد المتحركة ثلاثية الأبعاد.
 ### س: أين يمكنني العثور على وثائق مفصلة؟
  الرجوع إلى[وثائق Aspose.3D](https://reference.aspose.com/3d/net/) للحصول على معلومات متعمقة.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

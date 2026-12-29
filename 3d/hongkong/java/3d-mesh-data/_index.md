@@ -70,10 +70,6 @@ url: /zh-hant/java/3d-mesh-data/
 weight: 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中減少 3D 檔案大小並依材質分割網格
 
 ## 簡介
@@ -169,10 +165,3 @@ A: 是。免費試用可讓您探索功能，但正式上線必須擁有有效�
 - [減少 3D 模型大小：在 Java 中使用 Draco 建立球體網格](/3d/java/3d-mesh-data/compress-meshes-google-draco/)
 - [如何在 Java 中計算網格法線並加入法線（使用 Aspose.3D）](/3d/java/3d-mesh-data/generate-mesh-data/)
 - [減少 3D 檔案大小 – 使用 Aspose.3D for Java 壓縮場景](/3d/java/3d-scenes-and-models/compress-3d-scenes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

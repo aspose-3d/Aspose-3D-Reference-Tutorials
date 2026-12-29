@@ -7,10 +7,6 @@ weight: 28
 url: /id/net/materials/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bahan
 
 ## Perkenalan
@@ -37,9 +33,3 @@ Buka potensi Aspose.3D untuk .NET sekarang juga. Unduh perpustakaannya, jelajahi
 Buat pemandangan 3D yang memukau dengan tekstur tertanam menggunakan Aspose.3D untuk .NET. Ikuti panduan langkah demi langkah kami untuk hasil yang menakjubkan.
 ### [Membuang Tekstur Tersemat](./dump-embedded-textures/)
 Buka rahasia tekstur yang disematkan dalam model 3D dengan Aspose.3D untuk .NET. Pelajari panduan langkah demi langkah kami untuk integrasi yang lancar. Unduh uji coba gratis Anda sekarang!
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

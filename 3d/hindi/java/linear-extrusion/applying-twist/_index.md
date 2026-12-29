@@ -66,10 +66,6 @@ url: /hi/java/linear-extrusion/applying-twist/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose 3D Java: ट्विस्ट एक्सट्रूज़न के साथ 3D सीन बनाएं
 
 इस **java 3d scene** ट्यूटोरियल में आप सीखेंगे कि **3D सीन कैसे बनाएं**, एक *लाइनर एक्सट्रूज़न ट्विस्ट* लागू करें, और अंत में **Aspose 3D Java** का उपयोग करके **OBJ Java** फ़ाइलें **एक्सपोर्ट** करें। चाहे आप गेम एसेट, CAD प्रोटोटाइप, या विज़ुअल इफ़ेक्ट बना रहे हों, एक्सट्रूज़न के दौरान ट्विस्ट जोड़ने से आपके मॉडल को एक गतिशील, स्पायरल‑जैसा रूप मिलता है जो साधारण एक्सट्रूज़न से संभव नहीं है।
@@ -249,10 +245,3 @@ scene.save(MyDir + "TwistInLinearExtrusion.obj", FileFormat.WAVEFRONTOBJ);
 - [Aspose.3D for Java का उपयोग करके लाइनर एक्सट्रूज़न में ट्विस्ट ऑफ़सेट के साथ 3D सीन कैसे बनाएं](/3d/java/linear-extrusion/using-twist-offset/)
 - [Aspose.3D for Java के साथ लाइनर एक्सट्रूज़न में दिशा कैसे सेट करें](/3d/java/linear-extrusion/setting-direction/)
 - [Aspose.3D के साथ 3D एक्सट्रूज़न Java बनाएं](/3d/java/linear-extrusion/performing-linear-extrusion/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -53,10 +53,6 @@ url: /zh-hant/java/animations/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中使用相機路徑動畫 3D 物件
 
 ## 簡介
@@ -163,10 +159,3 @@ A: 保持關鍵影格數量在合理範圍，盡可能重複使用共享的動�
 - [如何在 Java 中定位相機與初始化 3D 場景 | Aspose.3D 教程](/3d/java/animations/set-up-target-camera/)
 - [線性插值 3D - 如何在 Java 中動畫化 3D 場景 – 使用 Aspose.3D 新增動畫屬性](/3d/java/animations/add-animation-properties-to-scenes/)
 - [如何在 Java 中匯出場景至 FBX 並取得 3D 場景資訊](/3d/java/3d-scenes-and-models/get-scene-information/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

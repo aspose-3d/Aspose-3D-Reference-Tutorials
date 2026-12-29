@@ -42,10 +42,6 @@ url: /tr/java/point-clouds/generate-point-clouds-spheres-java/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java'da Kürelerden Aspose 3D Nokta Bulutu Oluşturma
 
 ## Giriş
@@ -226,15 +222,8 @@ FileFormat.DRACO.encode(sphere, "Your Document Directory" + "sphere.drc", opt);
 // ExEnd:5
 ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## İlgili Eğitimler
 
 - [Java'da Aspose.3D ile Mesh'i Nokta Bulutuna Dönüştürme](/3d/java/point-clouds/create-point-clouds-java/)
 - [Aspose.3D for Java ile PLY - Nokta Bulutlarını Dışa Aktarma](/3d/java/point-clouds/export-point-clouds-ply-java/)
 - [Java'da Küre Mesh'i Oluşturma – Google Draco ile 3D Mesh'leri Sıkıştırma](/3d/java/3d-mesh-data/compress-meshes-google-draco/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -7,10 +7,6 @@ weight: 12
 url: /de/net/meshes/convert-primitive-to-mesh/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konvertieren eines parametrischen Grundelements in ein Netz
 
 ## Einführung
@@ -26,7 +22,6 @@ Die Grundformen von Aspose.3D dienen als Bausteine für die prozedurale Modellie
 Unabhängig davon, ob Sie 3D-Visualisierungen, Simulationen oder Spielressourcen erstellen, bieten die Grundelemente von Aspose.3D eine solide Grundlage für die prozedurale Modellierung. Mit der Möglichkeit, Grundelemente programmgesteuert zu definieren und zu bearbeiten, können Sie Ihre Pipeline zur Erstellung von 3D-Inhalten optimieren und beeindruckende 3D-Modelle effizient erstellen.
 
 In diesem Tutorial erfahren Sie, wie Sie mit Aspose.3D primitive Formen wie Quader, Kugeln, Zylinder und Pyramiden in 3D-Netze umwandeln und so komplexe 3D-Modelle programmgesteuert erstellen können.
-
 
 ## Voraussetzungen
 Bevor Sie mit dem Tutorial beginnen, stellen Sie sicher, dass die folgenden Voraussetzungen erfüllt sind:
@@ -79,9 +74,3 @@ Ja, Aspose.3D unterstützt eine Vielzahl von .NET-Frameworks und gewährleistet 
  Ja, erkunden Sie Aspose.3D mit dem[Kostenlose Testphase](https://releases.aspose.com/) um seine Fähigkeiten zu erleben, bevor Sie eine Verpflichtung eingehen.
 ### Kann ich zu Testzwecken eine temporäre Lizenz erhalten?
  Ja, sichern Sie sich ein[temporäre Lizenz](https://purchase.aspose.com/temporary-license/) Aspose.3D umfassend zu bewerten.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

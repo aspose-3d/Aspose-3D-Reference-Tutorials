@@ -8,10 +8,6 @@ url: /zh/net/license/
 weight: 36
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # License
 
 ## Introduction
@@ -71,13 +67,6 @@ weight: 36
 A: 当然——可以将 `.lic` 文件设为嵌入资源，然后通过流加载。
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ## License Tutorials
 ### [Applying License to Aspose.3D for .NET](./apply-license/)

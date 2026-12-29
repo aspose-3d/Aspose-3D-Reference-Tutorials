@@ -62,10 +62,6 @@ url: /es/java/cylinders/creating-cylinders-with-sheared-bottom/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo crear un cilindro sesgado en Java con Aspose.3D
 
 ## Introducción
@@ -222,9 +218,3 @@ A: Las opciones de compra están disponibles en la [página de compra de Aspose.
 - [Crear escena 3D Java con Aspose 3D Java](/3d/java/3d-scenes-and-models/)
 - [tutorial de gráficos 3d java – Concatenar matrices Aspose.3D](/3d/java/geometry/transform-3d-nodes-with-matrices/)
 - [Tutorial de gráficos 3D Java - Crear una escena de cubo 3D con Aspose.3D](/3d/java/geometry/create-3d-cube-scene/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

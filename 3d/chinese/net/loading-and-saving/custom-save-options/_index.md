@@ -7,10 +7,6 @@ weight: 21
 url: /zh/net/loading-and-saving/custom-save-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 自定义保存选项
 
 ## 介绍
@@ -137,9 +133,3 @@ A4：是的，您可以免费试用[这里](https://releases.aspose.com/).
 ### Q5：如何获得Aspose.3D的临时许可证？
 
  A5：获得临时许可证[这里](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

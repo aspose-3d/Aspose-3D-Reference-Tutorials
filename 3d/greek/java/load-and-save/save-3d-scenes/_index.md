@@ -58,10 +58,6 @@ url: /el/java/load-and-save/save-3d-scenes/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # μετατροπή αρχείου 3d java – Αποθήκευση 3D σκηνών με Aspose.3D for Java
 
 ## Εισαγωγή
@@ -211,15 +207,8 @@ A: Ναι, μπορείτε να αγοράσετε προσωρινή άδει�
 **Δοκιμή Με:** Aspose.3D for Java 24.12 (τελευταία τη στιγμή της συγγραφής)  
 **Συγγραφέας:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Σχετικά Μαθήματα
 
 - [Δημιουργία 3D Εγγράφου Java – Εργασία με 3D Αρχεία (Δημιουργία, Φόρτωση, Αποθήκευση & Μετατροπή)](/3d/java/load-and-save/)
 - [Ανάγνωση 3D Σκηνής Java - Φόρτωση Υπάρχουσων 3D Σκηνών Απρόσκοπτα με Aspose.3D](/3d/java/load-and-save/read-existing-3d-scenes/)
 - [Μείωση Μεγέθους 3D Αρχείου – Συμπίεση Σκηνών με Aspose.3D for Java](/3d/java/3d-scenes-and-models/compress-3d-scenes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

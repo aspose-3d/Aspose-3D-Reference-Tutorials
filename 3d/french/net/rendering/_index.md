@@ -7,10 +7,6 @@ weight: 30
 url: /fr/net/rendering/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Le rendu
 
 ## Introduction
@@ -22,12 +18,10 @@ url: /fr/net/rendering/
 
 [Lire le tutoriel : Tutoriel sur la projection et la réception d'ombres](./cast-receive-shadows/)
 
-
 ## Capturer des fenêtres dans des scènes 3D
 Dans ce didacticiel, nous avons exploré le processus de capture de fenêtres dans des scènes 3D à l'aide d'Aspose.3D pour .NET. En tirant parti de ses puissantes fonctionnalités, vous pouvez élever vos projets graphiques 3D vers de nouveaux sommets, en offrant des expériences visuelles captivantes.
 
 [Lire le didacticiel : Capturer des fenêtres dans des scènes 3D](./capture-viewport/)
-
 
 ## Rendu d'une image de modèle 3D à partir d'une caméra
 ### [Tutoriel de rendu d'image de modèle 3D](./render-3d-model-image/)
@@ -61,9 +55,3 @@ Améliorez vos scènes 3D avec Aspose.3D pour .NET ! Apprenez à appliquer un e
 Apprenez à créer de superbes vues panoramiques 3D à l'aide d'Aspose.3D pour .NET. Suivez notre guide étape par étape pour un rendu de scène immersif.
 ### [Rendu de la scène dans Cubemap avec six faces](./render-scene-cubemap/)
 Créez de superbes cubesmaps avec Aspose.3D pour .NET. Suivez notre guide étape par étape pour restituer des scènes 3D en captivantes cubesmaps à six faces.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

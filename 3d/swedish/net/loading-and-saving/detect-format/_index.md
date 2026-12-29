@@ -7,10 +7,6 @@ weight: 12
 url: /sv/net/loading-and-saving/detect-format/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Upptäcker format
 
 ## Introduktion
@@ -99,9 +95,3 @@ S1: Ja, Aspose.3D stöder ett brett utbud av 3D-filformat, vilket ger flexibilit
 ### F5: Kan jag prova Aspose.3D gratis innan jag köper?
 
  A5: Visst! Ladda ner den kostnadsfria testversionen från[Aspose.3D-släpp](https://releases.aspose.com/) att uppleva dess kapacitet på egen hand.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

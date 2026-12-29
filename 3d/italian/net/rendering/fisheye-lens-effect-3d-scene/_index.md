@@ -7,10 +7,6 @@ weight: 12
 url: /it/net/rendering/fisheye-lens-effect-3d-scene/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Applicazione dell'effetto lente fisheye con Aspose.3D per .NET
 
 ## introduzione
@@ -83,9 +79,3 @@ Un campo visivo di 360 gradi garantisce una proiezione sferica completa, creando
 La dimensione della scena 3D è limitata principalmente dalle risorse di sistema. Assicurati che il tuo hardware sia in grado di gestire le dimensioni della scena.
 ### Posso utilizzare un formato di output diverso anziché PNG per il risultato dell'effetto fisheye?
 Sì, puoi modificare il codice per salvare l'output in diversi formati di immagine in base alle tue esigenze.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

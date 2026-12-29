@@ -7,10 +7,6 @@ date: 2026-03-28
 description: "Learn how to apply PBR, convert text to mesh, change plane orientation, flip coordinate system, and create fisheye lens effects with Aspose.3D for .NET tutorials."
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Apply PBR – Convert Text to Mesh with Aspose.3D for .NET
 
 ## Introduction
@@ -112,10 +108,3 @@ Set up **camera animation**, animate mesh properties, and orchestrate dynamic sc
 **Last Updated:** 2026-03-28  
 **Tested With:** Aspose.3D 24.12 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

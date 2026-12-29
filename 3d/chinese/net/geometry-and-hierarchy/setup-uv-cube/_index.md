@@ -7,10 +7,6 @@ weight: 18
 url: /zh/net/geometry-and-hierarchy/setup-uv-cube/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在立方体上设置 UV
 
 ## 介绍
@@ -125,9 +121,3 @@ A4：访问支持论坛[这里](https://forum.aspose.com/c/3d/18).
 ### Q5：有临时许可证吗？
 
  A5：是的，您可以获得临时许可证[这里](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

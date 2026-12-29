@@ -59,10 +59,6 @@ url: /hi/java/linear-extrusion/specifying-slices/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 3D एक्सट्रूज़न को स्लाइस के साथ बनाएं – Aspose.3D for Java
 
 ## परिचय
@@ -189,11 +185,3 @@ A: हाँ, एक टेम्पररी लाइसेंस [here](https
 - [Aspose.3D के साथ 3D एक्सट्रूज़न जावा बनाएं](/3d/java/linear-extrusion/performing-linear-extrusion/)
 - [Aspose.3D for Java के साथ लीनियर एक्सट्रूज़न में दिशा कैसे सेट करें](/3d/java/linear-extrusion/setting-direction/)
 - [Aspose.3D for Java में लीनियर एक्सट्रूज़न के साथ ट्विस्ट के साथ 3D सीन बनाएं](/3d/java/linear-extrusion/applying-twist/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

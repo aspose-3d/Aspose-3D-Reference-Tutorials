@@ -45,10 +45,6 @@ url: /el/java/linear-extrusion/setting-direction/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αλλαγή Κατεύθυνσης Εξώθησης σε 3D Μοντέλα – Aspose.3D Java
 
 ## Εισαγωγή
@@ -173,15 +169,8 @@ scene.save(MyDir + "DirectionInLinearExtrusion.obj", FileFormat.WAVEFRONTOBJ);
 **Δοκιμή Με:** Aspose.3D for Java (latest release)  
 **Συγγραφέας:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Σχετικά Μαθήματα
 
 - [Πώς να Εξωθήσετε Σχήμα - Δημιουργία 3D Μοντέλων με Γραμμική Εξώθηση σε Java](/3d/java/linear-extrusion/)
 - [Δημιουργία 3D Εξώθησης Java με Aspose.3D](/3d/java/linear-extrusion/performing-linear-extrusion/)
 - [Java 3D Graphics Tutorial – Κέντρο στη Γραμμική Εξώθηση](/3d/java/linear-extrusion/controlling-center/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

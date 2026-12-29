@@ -9,10 +9,6 @@ url: /nl/net/license/
 weight: 36
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # License
 
 ## Introduction
@@ -71,13 +67,6 @@ A: Yes, each application domain must load the license at runtime.
 A: Absolutely – embed the `.lic` via a stream.
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ## License Tutorials
 ### [Applying License to Aspose.3D for .NET](./apply-license/)

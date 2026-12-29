@@ -7,10 +7,6 @@ weight: 16
 url: /hu/net/geometry-and-hierarchy/node-hierarchy/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # A csomóponti hierarchia megértése
 
 ## Bevezetés
@@ -135,9 +131,3 @@ A4: Abszolút! Az Aspose.3D sokoldalú, játékfejlesztési projektekbe integrá
 ### 5. kérdés: Mi a különbség az ideiglenes és a teljes licenc között?
 
 5. válasz: Az ideiglenes licenc rövid távú hozzáférést biztosít értékelési célokra, míg a teljes licenc korlátlan használatot tesz lehetővé.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -49,10 +49,6 @@ url: /de/java/vrml-files/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # VRML nach OBJ in Java mit Aspose.3D
 
 ## Einleitung
@@ -138,10 +134,3 @@ A: Das „VRML‑Dateien öffnen und mit Aspose.3D manipulieren“-Tutorial oben
 - [Wie man eine 3D‑Szene in Java mit Aspose.3D erstellt – VRML‑Erkundung](/3d/java/vrml-files/open-vrml-files-java/)
 - [3D‑Szenen in Java mit Aspose.3D speichern – 3D‑Dateien effizient konvertieren](/3d/java/load-and-save/save-3d-scenes/)
 - [3D‑Dokument in Java erstellen – Arbeiten mit 3D‑Dateien (Erstellen, Laden, Speichern & Konvertieren)](/3d/java/load-and-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 30
 url: /tr/net/rendering/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # İşleme
 
 ## giriiş
@@ -22,12 +18,10 @@ url: /tr/net/rendering/
 
 [Eğiticiyi okuyun: Gölgeleri Oluşturma ve Alma Eğitimi](./cast-receive-shadows/)
 
-
 ## 3D Sahnelerde Görüntü Alanlarını Yakalama
 Bu eğitimde Aspose.3D for .NET'i kullanarak 3D sahnelerde görünüm yakalama sürecini araştırdık. Güçlü özelliklerinden yararlanarak, 3D grafik projelerinizi yeni boyutlara taşıyarak büyüleyici görsel deneyimler sağlayabilirsiniz.
 
 [Eğiticiyi okuyun: 3B Sahnelerde Görünüm Pencerelerini Yakalama](./capture-viewport/)
-
 
 ## Kameradan 3D Model Görüntüsü Oluşturma
 ### [3D Model Görüntüsü Oluşturma Eğitimi](./render-3d-model-image/)
@@ -61,9 +55,3 @@ Aspose.3D for .NET ile 3D render dünyasını keşfedin. Adım adım kılavuzumu
 Aspose.3D for .NET'i kullanarak büyüleyici 3D panorama görünümlerini nasıl oluşturacağınızı öğrenin. Sürükleyici sahne oluşturma için adım adım kılavuzumuzu izleyin.
 ### [Sahneyi Altı Yüzlü Küp Haritasına Dönüştürme](./render-scene-cubemap/)
 Aspose.3D for .NET ile etkileyici küp haritaları oluşturun. 3B sahneleri büyüleyici altı yüzlü küp haritalarına dönüştürmek için adım adım kılavuzumuzu izleyin.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

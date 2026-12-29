@@ -52,10 +52,6 @@ url: /pl/java/load-and-save/upgrade-materials-to-pbr/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ulepsz materiały 3D PBR w Javie z Aspose.3D
 
 ## Wprowadzenie
@@ -174,18 +170,11 @@ Postępując zgodnie z powyższymi krokami, teraz wiesz **jak zaktualizować mat
 
 ---
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Powiązane samouczki
 
 - [Utwórz sześcian 3D w Javie i zastosuj materiały PBR z Aspose.3D](/3d/java/geometry/)
 - [Utwórz dokument 3D w Javie – Praca z plikami 3D (tworzenie, ładowanie, zapisywanie i konwersja)](/3d/java/load-and-save/)
 - [Zapisz wyrenderowane sceny 3D do plików graficznych z Aspose.3D dla Javy](/3d/java/rendering-3d-scenes/render-to-file/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```java
 // ExStart:SaveInGLTF

@@ -7,10 +7,6 @@ weight: 20
 url: /hu/net/meshes/generate-data-for-meshes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Normál adatok generálása hálókhoz
 
 ## Bevezetés
@@ -72,9 +68,3 @@ Igen, az Aspose.3D különféle 3D formátumokat támogat, beleértve az FBX-et,
  A teljes körű dokumentáció elérhető[itt](https://reference.aspose.com/3d/net/).
 ### Mi a teendő, ha licencet kell vásárolnom az Aspose.3D-hez?
  Engedélyt vásárolhat a[vásárlási oldal](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

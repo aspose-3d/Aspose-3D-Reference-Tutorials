@@ -7,10 +7,6 @@ weight: 13
 url: /fr/java/rendering-3d-scenes/render-to-file/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Enregistrez des scènes 3D rendues dans des fichiers image avec Aspose.3D pour Java
 
 ## Introduction
@@ -97,9 +93,3 @@ Toutes nos félicitations! Vous avez enregistré avec succès une scène 3D rend
 ### Q5 : Puis-je essayer Aspose.3D pour Java avant d'acheter ?
 
  A5 : Certainement ! Téléchargez la version d'essai gratuite[ici](https://releases.aspose.com/) pour expérimenter les capacités de première main.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

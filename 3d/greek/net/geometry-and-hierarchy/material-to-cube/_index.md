@@ -7,10 +7,6 @@ weight: 14
 url: /el/net/geometry-and-hierarchy/material-to-cube/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εφαρμογή υλικού στον κύβο
 
 ## Εισαγωγή
@@ -142,9 +138,3 @@ A3: Ναι, το Aspose.3D παρέχει ολοκληρωμένη υποστή�
 ### Ε5: Πώς μπορώ να λάβω υποστήριξη για τυχόν ζητήματα ή απορίες;
 
  A5: Επισκεφθείτε το[Aspose.3D φόρουμ](https://forum.aspose.com/c/3d/18) να συνδεθείτε με την κοινότητα και να αναζητήσετε βοήθεια.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

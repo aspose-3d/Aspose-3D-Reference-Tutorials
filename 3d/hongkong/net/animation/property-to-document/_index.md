@@ -9,10 +9,6 @@ url: /zh-hant/net/animation/property-to-document/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 3D 場景中使用 Aspose.3D for .NET 動畫化立方體
 
 ## 介紹
@@ -198,10 +194,3 @@ A5：是的，你可在 [此處](https://purchase.aspose.com/temporary-license/)
 **Last Updated:** 2026-03-28  
 **Tested With:** Aspose.3D 24.11 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

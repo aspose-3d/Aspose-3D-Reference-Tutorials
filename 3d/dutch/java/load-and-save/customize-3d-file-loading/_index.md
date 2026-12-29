@@ -11,10 +11,6 @@ url: /nl/java/load-and-save/customize-3d-file-loading/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Coördinatensysteem omkeren – 3D-bestandsladen aanpassen in Java met Aspose.3D
 
 In het voortdurend evoluerende landschap van 3D-ontwerp en -ontwikkeling is **het omkeren van het coördinatensysteem** bij het importeren van modellen een veelvoorkomende eis. Of je nu assets converteert van een rechtshandig naar een linkshandig systeem of modellen moet afstemmen op de asconventies van je engine, Aspose.3D voor Java geeft je fijnmazige controle. Deze tutorial leidt je stap voor stap door het **aanpassen van 3D-import** met behulp van Aspose.3D’s `LoadOptions`, en behandelt de populairste formaten zoals 3DS, OBJ, STL, U3D, glTF, PLY, X en optioneel FBX.
@@ -187,10 +183,3 @@ A5: Ja, verkrijg een tijdelijke licentie [hier](https://purchase.aspose.com/temp
 **Laatst bijgewerkt:** 2026-02-25  
 **Getest met:** Aspose.3D for Java 24.11 (latest)  
 **Auteur:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

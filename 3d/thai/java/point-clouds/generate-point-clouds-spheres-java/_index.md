@@ -42,10 +42,6 @@ url: /th/java/point-clouds/generate-point-clouds-spheres-java/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง Point Cloud Aspose 3D จากทรงกลมใน Java
 
 ## บทนำ
@@ -226,15 +222,8 @@ FileFormat.DRACO.encode(sphere, "Your Document Directory" + "sphere.drc", opt);
 // ExEnd:5
 ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [วิธีแปลง Mesh เป็น Point Cloud ใน Java ด้วย Aspose.3D](/3d/java/point-clouds/create-point-clouds-java/)
 - [วิธีส่งออก PLY - Point Clouds ด้วย Aspose.3D for Java](/3d/java/point-clouds/export-point-clouds-ply-java/)
 - [วิธีสร้าง Mesh ทรงกลมใน Java – บีบอัด Mesh 3D ด้วย Google Draco](/3d/java/3d-mesh-data/compress-meshes-google-draco/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

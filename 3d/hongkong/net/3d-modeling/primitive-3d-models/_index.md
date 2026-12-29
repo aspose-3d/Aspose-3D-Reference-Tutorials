@@ -8,10 +8,6 @@ url: /zh-hant/net/3d-modeling/primitive-3d-models/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.3D 建立 3D 方塊與圓柱模型
 
 ## 介紹
@@ -139,10 +135,3 @@ A5: 有，請在 [documentation](https://reference.aspose.com/3d/net/) 中探索
 **最後更新：** 2026-03-26  
 **測試環境：** Aspose.3D 24.11 for .NET  
 **作者：** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

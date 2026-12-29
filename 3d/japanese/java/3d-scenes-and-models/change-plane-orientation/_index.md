@@ -69,10 +69,6 @@ url: /ja/java/3d-scenes-and-models/change-plane-orientation/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OBJ をエクスポートし、Java で平面の向きを変更する方法
 
 ## はじめに
@@ -212,10 +208,3 @@ A: もちろんです。`Scene.save` メソッドは FBX、STL など複数の�
 - [Aspose.3D を使用した Java でクォータニオンを使って FBX にモデルをエクスポート](/3d/java/geometry/transform-3d-nodes-with-quaternions/)
 - [Aspose.3D で Java の PLY ファイルをエクスポートする方法 – how to export ply](/3d/java/point-clouds/ply-export-point-clouds-java/)
 - [Aspose.3D で Java の 3D シーンを保存 – 3D ファイルを効率的に変換](/3d/java/load-and-save/save-3d-scenes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

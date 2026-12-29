@@ -7,10 +7,6 @@ weight: 12
 url: /ja/net/rendering/fisheye-lens-effect-3d-scene/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.3D for .NET を使用した魚眼レンズ効果の適用
 
 ## 導入
@@ -83,9 +79,3 @@ renderer.Execute(fisheye, final);
 3D シーンのサイズは主にシステム リソースによって制限されます。ハードウェアがシーンのサイズを処理できることを確認してください。
 ### 魚眼効果の結果に PNG の代わりに別の出力形式を使用できますか?
 はい、コードを変更して、要件に基づいて出力をさまざまな画像形式で保存できます。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

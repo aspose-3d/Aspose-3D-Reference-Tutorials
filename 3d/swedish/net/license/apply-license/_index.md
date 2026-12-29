@@ -10,10 +10,6 @@ url: /sv/net/license/apply-license/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Applicera licens för Aspose.3D för .NET
 
 ## Introduktion
@@ -163,10 +159,3 @@ Du vet nu **hur du applicerar Aspose**-licensiering på flera sätt – med en f
 **Last Updated:** 2026-01-25  
 **Tested With:** Aspose.3D 24.11 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

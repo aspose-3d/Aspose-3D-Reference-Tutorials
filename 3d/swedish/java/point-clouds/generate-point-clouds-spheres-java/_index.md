@@ -42,10 +42,6 @@ url: /sv/java/point-clouds/generate-point-clouds-spheres-java/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Generera Aspose 3D-punktmoln från sfärer i Java
 
 ## Introduktion
@@ -226,15 +222,8 @@ FileFormat.DRACO.encode(sphere, "Your Document Directory" + "sphere.drc", opt);
 // ExEnd:5
 ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Relaterade handledningar
 
 - [Hur man konverterar mesh till punktmoln i Java med Aspose.3D](/3d/java/point-clouds/create-point-clouds-java/)
 - [Hur man exporterar PLY - punktmoln med Aspose.3D för Java](/3d/java/point-clouds/export-point-clouds-ply-java/)
 - [Hur man skapar sfär‑mesh i Java – komprimerar 3D‑mesh med Google Draco](/3d/java/3d-mesh-data/compress-meshes-google-draco/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -7,10 +7,6 @@ weight: 14
 url: /vi/net/loading-and-saving/draco/encode-scene-as-point-cloud/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cảnh mã hóa dưới dạng Point Cloud
 
 ## Giới thiệu
@@ -66,9 +62,3 @@ Có, bạn có thể khám phá Aspose.3D với bản dùng thử miễn phí. T
  Truy cập diễn đàn Aspose.3D[đây](https://forum.aspose.com/c/3d/18) để được cộng đồng hỗ trợ và thảo luận.
 ### Tôi có cần giấy phép tạm thời để thử nghiệm không?
  Có, nếu bạn đang thử nghiệm thư viện, bạn có thể xin giấy phép tạm thời[đây](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

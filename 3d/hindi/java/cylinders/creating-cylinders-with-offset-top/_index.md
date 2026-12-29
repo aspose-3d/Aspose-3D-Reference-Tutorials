@@ -67,10 +67,6 @@ url: /hi/java/cylinders/creating-cylinders-with-offset-top/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java में Aspose अस्थायी लाइसेंस के साथ ऑफ़सेट सिलेंडर बनाएं
 
 ## परिचय
@@ -233,10 +229,3 @@ scene.save("Your Document Directory" + "CustomizedOffsetTopCylinder.obj", FileFo
 - [Aspose.3D for Java के साथ सिलेंडर मॉडल कैसे बनाएं](/3d/java/cylinders/)
 - [Aspose.3D for Java का उपयोग करके सिलेंडर फैन आकार कैसे बनाएं](/3d/java/cylinders/creating-fan-cylinders/)
 - [Java में Aspose.3D के साथ चाइल्ड नोड बनाएं और FBX एक्सपोर्ट करें](/3d/java/geometry/build-node-hierarchies/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

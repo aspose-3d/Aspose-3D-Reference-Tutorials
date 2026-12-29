@@ -7,10 +7,6 @@ weight: 10
 url: /ja/net/3d-modeling/linear-extrusion/center-in-linear-extrusion/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 線形押出の中心
 
 ## 導入
@@ -115,10 +111,3 @@ A1: Aspose.3D は主に、C# や VB.NET などの .NET 言語をサポートし�
 ### Q5: Aspose.3D for .NET ライセンスはどこで購入できますか?
 
  A5: ライセンスを購入する[ここ](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

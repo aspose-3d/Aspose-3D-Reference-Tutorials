@@ -9,10 +9,6 @@ url: /id/net/3d-modeling/working-with-cylinder/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Membuat Silinder dengan Shear Bottom – Aspose.3D untuk .NET
 
 ## Perkenalan
@@ -149,10 +145,3 @@ A: Perpustakaan ini sepenuhnya kompatibel dengan .NET Core, .NET 5+, dan .NET 6+
 **Terakhir Diperbarui:** 26-03-2026
 **Diuji Dengan:** Aspose.3D untuk .NET (rilis terbaru)
 **Penulis:** Beranggapan  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

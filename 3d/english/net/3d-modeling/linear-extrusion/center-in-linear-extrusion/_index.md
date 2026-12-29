@@ -7,10 +7,6 @@ weight: 10
 url: /net/3d-modeling/linear-extrusion/center-in-linear-extrusion/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Center in Linear Extrusion
 
 ## Introduction
@@ -154,10 +150,3 @@ Congratulations! You’ve now learned **how to use Aspose** to perform centered 
 **Last Updated:** 2026-03-21  
 **Tested With:** Aspose.3D for .NET (latest release)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

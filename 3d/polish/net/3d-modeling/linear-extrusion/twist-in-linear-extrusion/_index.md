@@ -9,10 +9,6 @@ url: /pl/net/3d-modeling/linear-extrusion/twist-in-linear-extrusion/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak stworzyć ekstruzję z obrotem w ekstruzji liniowej
 
 ## Wprowadzenie
@@ -146,10 +142,3 @@ O: Dołącz do społeczności Aspose.3D na **[Aspose Forum](https://forum.aspose
 **Ostatnia aktualizacja:** 2026-03-23  
 **Testowano z:** Aspose.3D 24.11 for .NET  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

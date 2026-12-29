@@ -50,10 +50,6 @@ url: /pl/java/cylinders/creating-fan-cylinders/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak stworzyć kształt wentylatora cylindrycznego przy użyciu Aspose.3D dla Javy
 
 ## Wprowadzenie
@@ -200,11 +196,3 @@ O: Uzyskaj ją [tutaj](https://purchase.aspose.com/temporary-license/), aby odbl
 - [Jak tworzyć modele cylindrów przy użyciu Aspose.3D dla Javy](/3d/java/cylinders/)
 - [Tymczasowa licencja Aspose – Utwórz cylinder z przesuniętym wierzchołkiem (Java)](/3d/java/cylinders/creating-cylinders-with-offset-top/)
 - [Jak zmienić orientację płaszczyzny i wyeksportować OBJ w Javie](/3d/java/3d-scenes-and-models/change-plane-orientation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -9,10 +9,6 @@ url: /pl/net/3d-modeling/linear-extrusion/slices-in-linear-extrusion/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wykonać liniową ekstruzję z przekrojami przy użyciu Aspose.3D dla .NET
 
 ## Wprowadzenie
@@ -162,10 +158,3 @@ Teraz zobaczyłeś **jak wykonać liniową ekstruzję** z przekrojami przy użyc
 **Last Updated:** 2026-03-23  
 **Tested With:** Aspose.3D 24.11 for .NET (latest at time of writing)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

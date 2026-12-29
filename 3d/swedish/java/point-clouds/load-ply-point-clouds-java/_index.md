@@ -72,10 +72,6 @@ url: /sv/java/point-clouds/load-ply-point-clouds-java/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # visualisera ply-punktmoln – Ladda PLY-filer i Java
 
 ## Introduktion
@@ -192,15 +188,8 @@ A: Ja – begär en tillfällig licens **[här](https://purchase.aspose.com/temp
 **Testat med:** Aspose.3D for Java 24.11  
 **Författare:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Relaterade handledningar
 
 - [Hur man konverterar mesh till punktmoln i Java med Aspose.3D](/3d/java/point-clouds/create-point-clouds-java/)
 - [Hur man exporterar PLY – punktmoln med Aspose.3D för Java](/3d/java/point-clouds/export-point-clouds-ply-java/)
 - [Generera Aspose 3D‑punktmoln från sfärer i Java](/3d/java/point-clouds/generate-point-clouds-spheres-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

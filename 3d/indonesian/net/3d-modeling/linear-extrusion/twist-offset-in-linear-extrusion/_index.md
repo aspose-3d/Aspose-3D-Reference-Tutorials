@@ -9,10 +9,6 @@ url: /id/net/3d-modeling/linear-extrusion/twist-offset-in-linear-extrusion/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menambahkan Twist pada Linear Extrusion menggunakan Aspose.3D untuk .NET
 
 ## Pendahuluan
@@ -156,10 +152,3 @@ A7: Twist memutar profil secara bertahap sepanjang panjang extrusion, sedangkan 
 **Terakhir Diperbarui:** 2026-03-23  
 **Diuji Dengan:** Aspose.3D untuk .NET (rilis terbaru)  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

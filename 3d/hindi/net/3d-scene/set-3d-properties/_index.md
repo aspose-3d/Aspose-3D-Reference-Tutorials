@@ -10,10 +10,6 @@ url: /hi/net/3d-scene/set-3d-properties/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 3D दृश्यों में Aspose.3D के साथ सामग्री गुणों की सूची बनाएं
 
 ## परिचय
@@ -198,10 +194,3 @@ A: हाँ, यह लाइब्रेरी .NET 6 और उसके �
 **अंतिम अपडेट:** 2026-03-28  
 **परीक्षण किया गया:** Aspose.3D 24.11 for .NET  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

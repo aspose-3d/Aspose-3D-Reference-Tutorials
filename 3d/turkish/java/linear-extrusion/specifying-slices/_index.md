@@ -59,10 +59,6 @@ url: /tr/java/linear-extrusion/specifying-slices/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 3D Dilimlerle Ekstrüzyon Oluşturma – Aspose.3D for Java
 
 ## Giriş
@@ -180,10 +176,3 @@ C: Yes, a temporary license can be obtained [here](https://purchase.aspose.com/t
 **Son Güncelleme:** 2026-05-24  
 **Test Edilen Versiyon:** Aspose.3D for Java 24.11 (latest at time of writing)  
 **Yazar:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

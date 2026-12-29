@@ -7,10 +7,6 @@ weight: 11
 url: /hu/net/loading-and-saving/create-empty-3d-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Üres 3D-s dokumentum létrehozása
 
 ## Bevezetés
@@ -90,9 +86,3 @@ Gratulálunk! Most hozta létre első üres 3D-s dokumentumát az Aspose.3D for 
 ### 5. kérdés: Hol vásárolhatom meg az Aspose.3D-t .NET-hez?
 
  V5: Megvásárolhatja a könyvtárat[itt](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

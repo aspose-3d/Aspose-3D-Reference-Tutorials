@@ -7,10 +7,6 @@ weight: 14
 url: /nl/net/geometry-and-hierarchy/material-to-cube/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Materiaal op kubus aanbrengen
 
 ## Invoering
@@ -142,9 +138,3 @@ A3: Ja, Aspose.3D biedt uitgebreide ondersteuning voor het maken en manipuleren 
 ### Vraag 5: Hoe kan ik ondersteuning krijgen voor eventuele problemen of vragen?
 
  A5: Bezoek de[Aspose.3D-forum](https://forum.aspose.com/c/3d/18) om verbinding te maken met de gemeenschap en hulp te zoeken.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

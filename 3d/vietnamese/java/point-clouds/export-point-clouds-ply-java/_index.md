@@ -65,10 +65,6 @@ url: /vi/java/point-clouds/export-point-clouds-ply-java/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Chuyển Đổi Đám Mây Điểm Sang PLY với Aspose.3D cho Java
 
 ## Giới thiệu
@@ -203,9 +199,3 @@ A5: Mua Aspose.3D cho Java [here](https://purchase.aspose.com/buy).
 - [Cách Chuyển Đổi Lưới Sang Đám Mây Điểm trong Java với Aspose.3D](/3d/java/point-clouds/create-point-clouds-java/)
 - [Tạo Đám Mây Điểm Aspose 3D từ Các Hình Cầu trong Java](/3d/java/point-clouds/generate-point-clouds-spheres-java/)
 - [Nhập Tệp PLY Java – Tải Đám Mây Điểm PLY Một Cách Liền Mạch](/3d/java/point-clouds/load-ply-point-clouds-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

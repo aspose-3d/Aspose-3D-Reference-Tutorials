@@ -7,10 +7,6 @@ weight: 13
 url: /ar/net/rendering/render-panorama-view/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # يمكنك تقديم صور بانورامية ثلاثية الأبعاد بسهولة باستخدام Aspose.3D لـ .NET
 
 ## مقدمة
@@ -94,9 +90,3 @@ renderer.Execute(equirectangular, final);
 نعم، من خلال دمج Aspose.3D for .NET في مشروع الويب .NET الخاص بك.
 ### س: هل يوجد منتدى مجتمعي لدعم Aspose.3D؟
  نعم قم بزيارة[منتدى Aspose.3D](https://forum.aspose.com/c/3d/18) لدعم المجتمع.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

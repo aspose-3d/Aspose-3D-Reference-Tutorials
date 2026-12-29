@@ -9,10 +9,6 @@ url: /ko/net/3d-modeling/working-with-cylinder/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Shear Bottom이 있는 실린더 만들기 – Aspose.3D for .NET
 
 ## 소개
@@ -149,10 +145,3 @@ A: 이 라이브러리는 .NET Core, .NET 5+, .NET 6+와 완전히 호환됩니�
 **마지막 업데이트:** 2026-03-26
 **테스트 환경:** .NET용 Aspose.3D(최신 릴리스)
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

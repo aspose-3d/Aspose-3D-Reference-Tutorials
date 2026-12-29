@@ -39,10 +39,6 @@ url: /de/java/geometry/share-mesh-geometry-data/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mesh in FBX konvertieren und Materialfarbe in Java 3D festlegen
 
 ## Einführung
@@ -198,16 +194,8 @@ Herzlichen Glückwunsch! Sie haben erfolgreich **Mesh in FBX konvertiert**, Mesh
 **Getestet mit:** Aspose.3D 24.11 for Java  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Verwandte Tutorials
 
 - [Wie man Mesh nach Material in Java mit Aspose.3D aufteilt](/3d/java/3d-mesh-data/split-meshes-by-material/)
 - [Textur‑FBX in Java einbetten – Materialien auf 3D‑Objekte mit Aspose.3D anwenden](/3d/java/geometry/apply-materials-to-3d-objects/)
 - [Wie man Szene nach FBX exportiert und 3D‑Szeneninformationen in Java abruft](/3d/java/3d-scenes-and-models/get-scene-information/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -7,10 +7,6 @@ weight: 14
 url: /it/net/loading-and-saving/draco/encode-scene-as-point-cloud/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Codifica della scena come nuvola di punti
 
 ## introduzione
@@ -66,9 +62,3 @@ Sì, puoi esplorare Aspose.3D con una prova gratuita. Scaricalo[Qui](https://rel
  Visita il forum Aspose.3D[Qui](https://forum.aspose.com/c/3d/18) per il supporto e le discussioni della comunità.
 ### Ho bisogno di una licenza temporanea per i test?
  Sì, se stai testando la libreria, puoi ottenere una licenza temporanea[Qui](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -10,10 +10,6 @@ url: /de/net/geometry-and-hierarchy/triangulate-mesh/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Mesh in Aspose.3D für .NET trianguliert
 
 ## Einleitung
@@ -143,10 +139,3 @@ Herzlichen Glückwunsch! Sie haben erfolgreich **wie man Mesh trianguliert** in 
 **Zuletzt aktualisiert:** 2026-01-25  
 **Getestet mit:** Aspose.3D 24.11 für .NET  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

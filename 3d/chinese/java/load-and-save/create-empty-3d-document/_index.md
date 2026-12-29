@@ -31,10 +31,6 @@ url: /zh/java/load-and-save/create-empty-3d-document/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何创建 FBX：使用 Aspose.3D 的 Java 3D 图形教程
 
 ## 介绍
@@ -161,10 +157,3 @@ A5: 活跃的社区论坛位于 [here](https://forum.aspose.com/c/3d/18)，您�
 - [Create 3D Document Java – Working with 3D Files (Create, Load, Save & Convert)](/3d/java/load-and-save/)
 - [Java 3D Graphics Tutorial - Create a 3D Cube Scene with Aspose.3D](/3d/java/geometry/create-3d-cube-scene/)
 - [How to Convert FBX to Mesh and Write Binary Files in Java](/3d/java/3d-scenes-and-models/save-custom-mesh-formats/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

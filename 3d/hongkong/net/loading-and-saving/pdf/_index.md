@@ -7,10 +7,6 @@ weight: 27
 url: /zh-hant/net/loading-and-saving/pdf
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adobe PDF 支援
 
 ## 介紹
@@ -33,15 +29,8 @@ Aspose.3D 使用戶能夠無縫開啟加密的 3D PDF 文件，確保安全存�
 
 Aspose.3D 使用戶能夠輕鬆地將 3D 場景儲存到 PDF 檔案中，從而將 3D 內容無縫整合到文件中。借助此功能，使用者可以創建充滿迷人 3D 視覺效果的動態互動式 PDF，從而增強溝通和演示功能。
 
-
 ## 準備好開始了嗎？
 
 使用 Aspose.3D for .NET 踏上無限可能的旅程。無論您是新手還是經驗豐富的開發人員，我們的教程都適合所有技能水平。改變您的 3D 建模體驗 - 使用 Aspose.3D for .NET 探索、建立和創新。
 
 準備好提升您的 3D 建模技能了嗎？開始探索教學。釋放 Aspose.3D for .NET 的全部潛力，輕鬆雕刻您的 3D 傑作。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

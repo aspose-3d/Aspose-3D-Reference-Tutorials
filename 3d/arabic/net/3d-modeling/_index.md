@@ -49,10 +49,6 @@ url: /ar/net/3d-modeling/
 weight: 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء نماذج أسطوانات ثلاثية الأبعاد
 
 ## مقدمة
@@ -161,15 +157,8 @@ weight: 28
 **تم الاختبار مع:** Aspose.3D 24.11 for .NET  
 **المؤلف:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 
 - [تغيير اتجاه السطح في المشاهد ثلاثية الأبعاد – Aspose.3D for .NET](/3d/net/3d-modeling/change-plane-orientation/)
 - [كيفية حفظ الشبكة – دليل المشهد ثلاثي الأبعاد مع Aspose.3D for .NET](/3d/net/3d-scene/)
 - [كيفية إنشاء شبكة – العمل مع بيانات هندسة الشبكة](/3d/net/geometry-and-hierarchy/mesh-geometry-data/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

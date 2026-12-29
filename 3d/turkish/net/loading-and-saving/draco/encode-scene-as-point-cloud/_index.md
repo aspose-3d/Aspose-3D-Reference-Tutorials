@@ -7,10 +7,6 @@ weight: 14
 url: /tr/net/loading-and-saving/draco/encode-scene-as-point-cloud/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sahneyi Nokta Bulutu olarak kodlama
 
 ## giriiş
@@ -66,9 +62,3 @@ Evet, Aspose.3D'yi ücretsiz deneme sürümüyle keşfedebilirsiniz. İndir[Bura
  Aspose.3D forumunu ziyaret edin[Burada](https://forum.aspose.com/c/3d/18) topluluk desteği ve tartışmalar için.
 ### Test için geçici bir lisansa ihtiyacım var mı?
  Evet, kitaplığı test ediyorsanız geçici bir lisans alabilirsiniz[Burada](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -42,10 +42,6 @@ url: /th/java/point-clouds/export-3d-scenes-point-clouds-java/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ส่งออกฉาก 3D เป็นเมฆจุดด้วย Aspose.3D สำหรับ Java
 
 ## บทนำ
@@ -171,15 +167,8 @@ A: ปัจจุบันรองรับเฉพาะ OBJ สำหรั
 **ทดสอบด้วย:** Aspose.3D for Java 24.12  
 **ผู้เขียน:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [วิธีแปลง Mesh เป็นเมฆจุดใน Java ด้วย Aspose.3D](/3d/java/point-clouds/create-point-clouds-java/)
 - [วิธีส่งออก PLY - เมฆจุดด้วย Aspose.3D for Java](/3d/java/point-clouds/export-point-clouds-ply-java/)
 - [นำเข้าไฟล์ PLY Java – โหลดเมฆจุด PLY อย่างราบรื่น](/3d/java/point-clouds/load-ply-point-clouds-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

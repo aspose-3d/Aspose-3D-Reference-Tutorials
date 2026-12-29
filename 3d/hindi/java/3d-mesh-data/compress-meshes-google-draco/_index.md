@@ -77,10 +77,6 @@ url: /hi/java/3d-mesh-data/compress-meshes-google-draco/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा स्फीयर मेष और ड्रैको के साथ 3डी मॉडल आकार कैसे कम करें
 
 ## परिचय
@@ -229,10 +225,3 @@ A: हाँ, **[Aspose.3D Forum](https://forum.aspose.com/c/3d/18)** पर च
 - [3D फ़ाइल आकार कम करें – Aspose.3D for Java के साथ सीन संकुचित करें](/3d/java/3d-scenes-and-models/compress-3d-scenes/)
 - [Aspose.3D for Java का उपयोग करके स्फीयर से Draco पॉइंट क्लाउड जेनरेट करें](/3d/java/point-clouds/generate-point-clouds-spheres-java/)
 - [Aspose.3D का उपयोग करके जावा में अनुकूलित रेंडरिंग के लिए मेष को त्रिकोणीय बनाने के तरीके सीखें](/3d/java/geometry/triangulate-meshes-for-optimized-rendering/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

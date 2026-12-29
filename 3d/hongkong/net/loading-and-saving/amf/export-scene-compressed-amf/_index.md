@@ -7,10 +7,6 @@ weight: 11
 url: /zh-hant/net/loading-and-saving/amf/export-scene-compressed-amf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將 3D 場景匯出為壓縮的 AMF 格式
 
 ## 介紹
@@ -104,9 +100,3 @@ A4：Aspose.3D 旨在處理不同複雜程度的場景，並且沒有嚴格的�
 ### Q5：我可以在哪裡找到更多支持和社區討論？
 
  A5：訪問[Aspose.3D 論壇](https://forum.aspose.com/c/3d/18)以尋求支持和討論。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

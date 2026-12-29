@@ -7,10 +7,6 @@ weight: 10
 url: /hu/net/3d-modeling/linear-extrusion/center-in-linear-extrusion/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Középpontja a lineáris extrudálásban
 
 ## Bevezetés
@@ -115,10 +111,3 @@ Gratulálunk! Sikeresen elsajátította a lineáris extrudálás művészetét a
 ### 5. kérdés: Hol vásárolhatom meg az Aspose.3D for .NET licencet?
 
  V5: Vásárolja meg a licencét[itt](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 15
 url: /nl/net/meshes/convert-sphere-mesh-triangle-memory-layout/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bolgaas omzetten in driehoekig gaas met aangepaste geheugenindeling
 
 ## Invoering
@@ -80,9 +76,3 @@ A: Ja, Aspose.3D voor .NET is compatibel met verschillende .NET-frameworks.
  A: Verken de Aspose.3D voor .NET-documentatie en[GitHub-opslagplaats](https://github.com/aspose-3d/Aspose.3D-for-.NET) voor voorbeeldprojecten.
 ### Vraag: Is er een actieve community voor Aspose.3D voor .NET-ondersteuning?
  A: Ja, sluit je aan bij de[Aspose.3D voor .NET-forum](https://forum.aspose.com/c/3d/18) om hulp te krijgen van de gemeenschap.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

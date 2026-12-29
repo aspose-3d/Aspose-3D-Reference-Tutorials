@@ -7,10 +7,6 @@ weight: 15
 url: /it/net/meshes/convert-sphere-mesh-triangle-memory-layout/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Conversione di mesh sferiche in mesh triangolari con layout di memoria personalizzato
 
 ## introduzione
@@ -80,9 +76,3 @@ R: Sì, Aspose.3D per .NET è compatibile con vari framework .NET.
  A: Esplora la documentazione di Aspose.3D per .NET e[Repositorio GitHub](https://github.com/aspose-3d/Aspose.3D-for-.NET) per progetti campione.
 ### D: Esiste una comunità attiva per Aspose.3D per il supporto .NET?
  R: Sì, unisciti a[Aspose.3D per il forum .NET](https://forum.aspose.com/c/3d/18) per ottenere assistenza dalla comunità.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

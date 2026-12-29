@@ -7,10 +7,6 @@ weight: 10
 url: /id/net/3d-modeling/linear-extrusion/center-in-linear-extrusion/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pusatkan dalam Ekstrusi Linier
 
 ## Perkenalan
@@ -115,10 +111,3 @@ A1: Aspose.3D terutama mendukung bahasa .NET seperti C# dan VB.NET.
 ### Q5: Di mana saya dapat membeli lisensi Aspose.3D untuk .NET?
 
  A5: Beli lisensi Anda[Di Sini](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

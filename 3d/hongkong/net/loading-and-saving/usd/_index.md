@@ -7,10 +7,6 @@ weight: 27
 url: /zh-hant/net/loading-and-saving/usd
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OpenUSD 支持
 
 ## 介紹
@@ -30,9 +26,3 @@ Aspose.3D 有助於無縫存取 USDZ 檔案中嵌入的紋理資料。此功能�
 使用 Aspose.3D for .NET 踏上無限可能的旅程。無論您是新手還是經驗豐富的開發人員，我們的教程都適合所有技能水平。改變您的 3D 建模體驗 - 使用 Aspose.3D for .NET 探索、建立和創新。
 
 準備好提升您的 3D 建模技能了嗎？開始探索教學。釋放 Aspose.3D for .NET 的全部潛力，輕鬆雕刻您的 3D 傑作。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

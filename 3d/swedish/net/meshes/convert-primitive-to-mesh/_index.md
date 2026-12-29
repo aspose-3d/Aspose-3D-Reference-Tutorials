@@ -7,10 +7,6 @@ weight: 12
 url: /sv/net/meshes/convert-primitive-to-mesh/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konvertera parametrisk primitiv till mesh
 
 ## Introduktion
@@ -26,7 +22,6 @@ Aspose.3D:s primitiva former fungerar som byggstenar för procedurmodellering, v
 Oavsett om du skapar 3D-visualiseringar, simuleringar eller speltillgångar, ger Aspose.3Ds primitiver en solid grund för procedurmodellering. Med förmågan att definiera och manipulera primitiver programmatiskt kan du effektivisera din pipeline för att skapa 3D-innehåll och bygga imponerande 3D-modeller effektivt.
 
 I den här handledningen kommer du att lära dig hur du konverterar primitiva former som lådor, sfärer, cylindrar och pyramider till 3D-nät med Aspose.3D, vilket gör att du kan skapa komplexa 3D-modeller programmatiskt.
-
 
 ## Förutsättningar
 Innan du dyker in i handledningen, se till att du har följande förutsättningar på plats:
@@ -79,9 +74,3 @@ Ja, Aspose.3D stöder ett brett utbud av .NET-ramverk, vilket säkerställer kom
  Ja, utforska Aspose.3D med[gratis provperiod](https://releases.aspose.com/) att uppleva dess kapacitet innan du gör ett åtagande.
 ### Kan jag få en tillfällig licens för teständamål?
  Ja, säker a[tillfällig licens](https://purchase.aspose.com/temporary-license/) för att utvärdera Aspose.3D heltäckande.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

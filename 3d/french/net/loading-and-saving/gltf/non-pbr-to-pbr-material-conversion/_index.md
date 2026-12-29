@@ -7,10 +7,6 @@ weight: 16
 url: /fr/net/loading-and-saving/gltf/non-pbr-to-pbr-material-conversion/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Conversion de matériaux non PBR en PBR
 
 ## Introduction
@@ -111,9 +107,3 @@ A1 : Oui, Aspose.3D prend en charge une large gamme de formats de fichiers 3D, o
 ### Q5 : Existe-t-il un essai gratuit ?
 
  A5 : Oui, vous pouvez explorer une version d'essai gratuite[ici](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

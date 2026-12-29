@@ -68,10 +68,6 @@ url: /pl/java/point-clouds/decode-meshes-java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chmura punktów do siatki – Dekodowanie siatek przy użyciu Aspose.3D Java
 
 ## Wprowadzenie
@@ -201,11 +197,3 @@ O: Renderowanie jest obsługiwane przez Twój własny silnik; Aspose.3D koncentr
 - [Jak przekonwertować siatkę na chmurę punktów w Javie przy użyciu Aspose.3D](/3d/java/point-clouds/create-point-clouds-java/)
 - [Jak tworzyć wielokąty w siatkach 3D – samouczek Java z Aspose.3D](/3d/java/transforming-3d-meshes/create-polygons-in-meshes/)
 - [Jak obliczyć wektory normalne siatki i dodać je do siatek 3D w Javie (z użyciem Aspose.3D)](/3d/java/3d-mesh-data/generate-mesh-data/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

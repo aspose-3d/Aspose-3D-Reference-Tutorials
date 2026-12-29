@@ -72,10 +72,6 @@ url: /tr/java/point-clouds/load-ply-point-clouds-java/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ply nokta bulutunu görselleştir – Java'da PLY Dosyalarını Yükle
 
 ## Giriş
@@ -194,15 +190,8 @@ Bu kılavuzu izleyerek artık Aspose.3D kullanarak Java'da **visualize ply point
 **Test Edilen:** Aspose.3D for Java 24.11  
 **Yazar:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## İlgili Öğreticiler
 
 - [Java'da Aspose.3D ile Mesh'i Nokta Bulutuna Dönüştürme](/3d/java/point-clouds/create-point-clouds-java/)
 - [Aspose.3D for Java ile PLY - Nokta Bulutlarını Dışa Aktarma](/3d/java/point-clouds/export-point-clouds-ply-java/)
 - [Java'da Sferlerden Aspose 3D Nokta Bulutu Oluşturma](/3d/java/point-clouds/generate-point-clouds-spheres-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

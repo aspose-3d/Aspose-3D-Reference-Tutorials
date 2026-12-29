@@ -7,10 +7,6 @@ weight: 18
 url: /ar/net/geometry-and-hierarchy/setup-uv-cube/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إعداد الأشعة فوق البنفسجية على المكعب
 
 ## مقدمة
@@ -125,9 +121,3 @@ A1: Aspose.3D for .NET هي مكتبة قوية للنمذجة ثلاثية ال
 ### س5: هل التراخيص المؤقتة متاحة؟
 
  ج5: نعم، يمكنك الحصول على ترخيص مؤقت[هنا](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

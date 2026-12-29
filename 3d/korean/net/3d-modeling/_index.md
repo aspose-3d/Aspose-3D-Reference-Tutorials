@@ -49,10 +49,6 @@ url: /ko/net/3d-modeling/
 weight: 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 3D 실린더 모델 만들기
 
 ## 소개
@@ -160,15 +156,8 @@ A: No. Aspose.3D is a pure .NET library and runs on any machine that meets the .
 **테스트 대상:** Aspose.3D 24.11 for .NET  
 **작성자:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 
 - [3D 씬에서 평면 방향 변경 – Aspose.3D for .NET](/3d/net/3d-modeling/change-plane-orientation/)
 - [메시 저장 방법 – Aspose.3D for .NET 3D 씬 가이드](/3d/net/3d-scene/)
 - [메시 만들기 – 메시 기하 데이터 작업](/3d/net/geometry-and-hierarchy/mesh-geometry-data/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

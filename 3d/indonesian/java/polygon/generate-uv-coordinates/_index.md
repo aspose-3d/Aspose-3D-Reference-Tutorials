@@ -65,10 +65,6 @@ url: /id/java/polygon/generate-uv-coordinates/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Membuat Koordinat UV Java – Menghasilkan UV untuk Model 3D
 
 ## Pendahuluan
@@ -222,9 +218,3 @@ A5: Ya, Anda dapat memperoleh lisensi sementara [here](https://purchase.aspose.c
 - [Cara Membuat UV – Terapkan Koordinat UV ke Objek 3D dalam Java dengan Aspose.3D](/3d/java/geometry/apply-uv-coordinates-to-3d-objects/)
 - [Buat Pemetaan UV Java – Manipulasi Poligon dalam Model 3D dengan Java](/3d/java/polygon/)
 - [Cara Mengekspor OBJ - Memodifikasi Orientasi Plane untuk Penempatan Scene 3D yang Presisi dalam Java](/3d/java/3d-scenes-and-models/change-plane-orientation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -39,10 +39,6 @@ url: /th/java/geometry/share-mesh-geometry-data/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลง Mesh เป็น FBX และตั้งค่าสีวัสดุใน Java 3D
 
 ## บทนำ
@@ -197,16 +193,8 @@ A: ได้, คุณสามารถสร้าง `Scene` ใหม่, �
 **Tested With:** Aspose.3D 24.11 for Java  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [วิธีแยก Mesh ตามวัสดุใน Java ด้วย Aspose.3D](/3d/java/3d-mesh-data/split-meshes-by-material/)
 - [ฝังเทกซ์เจอร์ FBX ใน Java – ใช้วัสดุกับวัตถุ 3D ด้วย Aspose.3D](/3d/java/geometry/apply-materials-to-3d-objects/)
 - [วิธีส่งออกฉากเป็น FBX และดึงข้อมูลฉาก 3D ใน Java](/3d/java/3d-scenes-and-models/get-scene-information/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

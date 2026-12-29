@@ -71,10 +71,6 @@ url: /pt/java/3d-scenes-and-models/change-plane-orientation/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como exportar OBJ e mudar a orientação do plano em Java
 
 ## Introdução
@@ -210,10 +206,3 @@ Ao definir um vetor up personalizado, você pode mudar a orientação do plano p
 - [Exportar modelo para FBX com quaternions em Java usando Aspose.3D](/3d/java/geometry/transform-3d-nodes-with-quaternions/)
 - [Aprenda a exportar arquivos PLY em Java com Aspose.3D – como exportar ply](/3d/java/point-clouds/ply-export-point-clouds-java/)
 - [Salvar cenas 3D em Java com Aspose.3D – Converter arquivos 3D eficientemente](/3d/java/load-and-save/save-3d-scenes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 15
 url: /id/net/loading-and-saving/custom-load-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Opsi Pemuatan Khusus
 
 ## Perkenalan
@@ -189,9 +185,3 @@ A4: Ya, Anda dapat menjelajahi kemampuan Aspose.3D untuk .NET dengan mengunduh[u
 ### Q5: Di mana saya dapat mencari dukungan untuk Aspose.3D untuk .NET?
 
  A5: Kunjungi[Forum Aspose.3D](https://forum.aspose.com/c/3d/18) untuk dukungan dan bantuan masyarakat.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

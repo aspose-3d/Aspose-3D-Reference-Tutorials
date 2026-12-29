@@ -70,10 +70,6 @@ url: /ru/java/point-clouds/decode-meshes-java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Облако точек в полигональную сетку – Декодирование сеток с Aspose.3D Java
 
 ## Введение
@@ -203,10 +199,3 @@ A: Рендеринг обрабатывается вашим собственн
 - [Как конвертировать сетку в облако точек в Java с Aspose.3D](/3d/java/point-clouds/create-point-clouds-java/)
 - [Как создавать полигоны в 3D сетках – учебник Java с Aspose.3D](/3d/java/transforming-3d-meshes/create-polygons-in-meshes/)
 - [Как вычислять нормали сетки и добавлять их в 3D сетки в Java (используя Aspose.3D)](/3d/java/3d-mesh-data/generate-mesh-data/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

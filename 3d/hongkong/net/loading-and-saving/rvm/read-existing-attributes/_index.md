@@ -7,10 +7,6 @@ weight: 18
 url: /zh-hant/net/loading-and-saving/rvm/read-existing-attributes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 屬性的閱讀場景
 
 ## 介紹
@@ -40,15 +36,12 @@ using Aspose.ThreeD;
 
 這些命名空間將為我們的 3D 操作提供必要的建構塊。
 
-
-
 ## 步驟1：載入RVM文件
 ```csharp
 Scene scene = Scene.FromFile("att-test.rvm");
 ```
 
 Aspose.3D將載入外部屬性文件`att-test.att` `att-test.attrib`或者`att-test.txt`如果它存在於同一目錄中，則自動。
-
 
 ## 步驟2：手動載入屬性文件
 
@@ -85,9 +78,3 @@ A4: You can acquire a temporary license [here](https://buy.aspose.com/temporary-
 ### Q5: Where can I purchase Aspose.3D for .NET?
 
 A5: Visit the [purchase page](https://buy.aspose.com/buy）取得完整版本的 Aspose.3D。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

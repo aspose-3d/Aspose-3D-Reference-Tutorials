@@ -68,10 +68,6 @@ url: /vi/java/3d-scenes-and-models/
 weight: 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách xuất obj và tạo cảnh 3D trong Java với Aspose 3D
 
 ## Giới thiệu
@@ -210,10 +206,3 @@ Nâng cao các ứng dụng Java của bạn với Aspose 3D Java để thao
 - [Cách thay đổi hướng mặt phẳng và xuất OBJ trong Java](/3d/java/3d-scenes-and-models/change-plane-orientation/)
 - [Giảm kích thước tệp 3D – Nén cảnh với Aspose.3D cho Java](/3d/java/3d-scenes-and-models/compress-3d-scenes/)
 - [Đọc cảnh 3D Java - Tải nhanh các cảnh 3D hiện có với Aspose.3D](/3d/java/load-and-save/read-existing-3d-scenes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

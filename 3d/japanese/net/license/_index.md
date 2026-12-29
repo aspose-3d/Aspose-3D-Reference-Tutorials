@@ -8,10 +8,6 @@ url: /ja/net/license/
 weight: 36
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ライセンス
 
 ## はじめに
@@ -58,13 +54,6 @@ A: `SetLicense`い。は実として埋め込む方法はありますか？**
 A: もちろんです。`.lic` ファイルを埋め込みリソースとしてプロジェクトに追加し、ストリーム経由でロードできます。
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ## ライセ [Aspose.3D for .NET へのライセンス適用](./apply-license/)
 ライセンスをシームレスに適用して Aspose.3D for .NET のパガイドをご覧ください。

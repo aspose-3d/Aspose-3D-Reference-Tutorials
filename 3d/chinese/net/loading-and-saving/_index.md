@@ -7,10 +7,6 @@ weight: 27
 url: /zh/net/loading-and-saving/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 加载和保存
 
 ## 介绍
@@ -53,7 +49,6 @@ url: /zh/net/loading-and-saving/
 ### 将 3D 保存为 PDF
 探索适用于 .NET 的 Aspose.3D。您的无缝 3D 建模和渲染首选库。轻松将 3D 模型保存为 PDF 格式。[阅读更多](./pdf/save-3d-in-pdf/)
 
-
 ## [斯坦福三角格式 - PLY](ply)
 ### 直接将网格编码为 PLY 格式
 将网格数据直接编码为 PLY 文件，简化保存 3D 模型的过程。[阅读更多](ply/encode-mesh)
@@ -63,12 +58,10 @@ url: /zh/net/loading-and-saving/
 ### 将场景编码为 Draco 作为点云
 将网格编码为 PLY 格式的点云，从而实现 3D 数据的高效表示。[阅读更多](ply/export-to-ply-point-cloud)
 
-
 ## [Aveva PDMS RVM 支持](rvm)
 
 ### 读取 3D 场景的 RVM 属性
 从外部文件读取属性并将其无缝集成到 RVM 场景中。[阅读更多](./rvm/read-existing-attributes/)
-
 
 ## [谷歌德拉科支持](draco)
 ### 直接将网格编码为 Draco 格式
@@ -91,7 +84,6 @@ glTF 导出期间的压缩支持，优化文件大小而不影响视觉质量。
 ### 非 PBR 到 PBR 材质转换
 在 glTF 导出期间将非 PBR（基于物理的渲染）材质转换为 PBR 材质。[阅读更多](./gltf/non-pbr-to-pbr-material-conversion)
 
-
 ## [Autodesk FBX 支持](fbx)
 ### 将纹理嵌入到 FBX 文件
 将纹理直接嵌入到 FBX 文件中。此功能通过在 FBX 文件本身中包含纹理数据来简化 3D 资源打包过程。
@@ -111,9 +103,3 @@ glTF 导出期间的压缩支持，优化文件大小而不影响视觉质量。
 ### 将嵌入纹理从 USDZ 加载到内存
 
 访问 USDZ 文件中嵌入的纹理数据。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

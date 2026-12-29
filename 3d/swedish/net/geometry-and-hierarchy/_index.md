@@ -9,10 +9,6 @@ url: /sv/net/geometry-and-hierarchy/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Geometri och hierarki
 
 ## Introduktion
@@ -153,10 +149,3 @@ A: Batch‑transformera där det är möjligt och återanvänd matrisobjekt för
 **Senast uppdaterad:** 2026-03-31  
 **Testad med:** Aspose.3D för .NET (senaste)  
 **Författare:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

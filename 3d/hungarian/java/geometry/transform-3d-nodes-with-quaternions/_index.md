@@ -39,10 +39,6 @@ url: /hu/java/geometry/transform-3d-nodes-with-quaternions/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Modell konvertálása FBX-re kvaterniókkal Java-ban az Aspose.3D használatával
 
 ## Bevezetés
@@ -187,11 +183,3 @@ V: Igen. Hozzon létre egy `Animation` objektumot, adjon kulcsképkockákat a cs
 - [Hogyan exportáljunk jelenetet FBX-be és nyerjünk ki 3D jelenet információt Java-ban](/3d/java/3d-scenes-and-models/get-scene-information/)
 - [3D konvertálása FBX-re és a mentés optimalizálása Java-ban az Aspose.3D-val](/3d/java/load-and-save/optimize-3d-file-saving/)
 - [Mesh létrehozása Aspose Java – 3D csomópontok transzformálása Euler szögekkel](/3d/java/geometry/transform-3d-nodes-with-euler-angles/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

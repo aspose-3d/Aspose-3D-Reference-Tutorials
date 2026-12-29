@@ -7,10 +7,6 @@ weight: 11
 url: /zh-hant/net/rendering/capture-viewport/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 捕捉 3D 場景中的視窗
 
 ## 介紹
@@ -130,9 +126,3 @@ A4：是的，您可以免費試用[這裡](https://releases.aspose.com/).
 ### Q5：我如何尋求協助或參與社區？
 
  A5：加入 Aspose.3D 社區[支援論壇](https://forum.aspose.com/c/3d/18)尋求幫助和合作。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

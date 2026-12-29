@@ -70,10 +70,6 @@ url: /it/java/3d-scenes-and-models/save-custom-mesh-formats/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come convertire FBX in mesh e scrivere file binari in Java
 
 ## Introduzione
@@ -239,11 +235,3 @@ Ora disponi di un modello solido e pronto per la produzione per **how to write b
 - [Salva scene 3D in Java con Aspose.3D – Converti file 3D in modo efficiente](/3d/java/load-and-save/save-3d-scenes/)
 - [Impara come triangolare le mesh per il rendering ottimizzato in Java usando Aspose.3D](/3d/java/geometry/triangulate-meshes-for-optimized-rendering/)
 - [Converti mesh in FBX e imposta il colore del materiale in Java 3D usando Aspose.3D](/3d/java/geometry/share-mesh-geometry-data/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

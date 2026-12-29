@@ -74,10 +74,6 @@ url: /zh-hant/java/3d-mesh-data/compress-meshes-google-draco/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Java 球體網格和 Draco 減少 3D 模型大小
 
 ## 介紹
@@ -226,10 +222,3 @@ A: 是的，請加入 **[Aspose.3D Forum](https://forum.aspose.com/c/3d/18)** �
 - [減少 3D 檔案大小 – 使用 Aspose.3D for Java 壓縮場景](/3d/java/3d-scenes-and-models/compress-3d-scenes/)
 - [使用 Aspose.3D for Java 從球體產生 Draco 點雲](/3d/java/point-clouds/generate-point-clouds-spheres-java/)
 - [學習如何在 Java 中使用 Aspose.3D 進行網格三角化以優化渲染](/3d/java/geometry/triangulate-meshes-for-optimized-rendering/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

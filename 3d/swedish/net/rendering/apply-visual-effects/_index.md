@@ -7,10 +7,6 @@ weight: 10
 url: /sv/net/rendering/apply-visual-effects/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tillämpa visuella effekter i 3D-vyportar
 
 ## Introduktion
@@ -185,9 +181,3 @@ S4: Aspose.3D tillhandahåller en mängd inbyggda efterbehandlingseffekter, och 
 ### F5: Kan jag använda Aspose.3D för kommersiella projekt?
 
  S5: Ja, du kan använda Aspose.3D för kommersiella ändamål. Referera till[köpsidan](https://purchase.aspose.com/buy) för licensinformation.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

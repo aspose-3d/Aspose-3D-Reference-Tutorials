@@ -66,10 +66,6 @@ url: /vi/java/linear-extrusion/applying-twist/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose 3D Java: tạo cảnh 3D với twist extrusion
 
 Trong tutorial **java 3d scene** này, bạn sẽ học cách **tạo một cảnh 3D**, áp dụng *linear extrusion twist*, và cuối cùng **xuất file OBJ Java** bằng **Aspose 3D Java**. Dù bạn đang xây dựng tài sản cho trò chơi, nguyên mẫu CAD, hay hiệu ứng hình ảnh, việc thêm xoắn trong quá trình extrusion sẽ cho mô hình của bạn một vẻ ngoài động, dạng xoắn ốc mà không thể đạt được với extrusion thông thường.
@@ -248,11 +244,3 @@ scene.save(MyDir + "TwistInLinearExtrusion.obj", FileFormat.WAVEFRONTOBJ);
 - [Cách tạo scene 3d với Twist Offset trong Linear Extrusion bằng Aspose.3D cho Java](/3d/java/linear-extrusion/using-twist-offset/)
 - [Cách đặt hướng trong Linear Extrusion với Aspose.3D cho Java](/3d/java/linear-extrusion/setting-direction/)
 - [Tạo 3D Extrusion Java với Aspose.3D](/3d/java/linear-extrusion/performing-linear-extrusion/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

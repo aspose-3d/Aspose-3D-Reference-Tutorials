@@ -7,10 +7,6 @@ weight: 30
 url: /pl/net/rendering/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wykonanie
 
 ## Wstęp
@@ -22,12 +18,10 @@ Czy jesteś gotowy, aby wyruszyć w ekscytującą podróż do świata renderowan
 
 [Przeczytaj samouczek: Samouczek rzucania i odbierania cieni](./cast-receive-shadows/)
 
-
 ## Przechwytywanie rzutni w scenach 3D
 tym samouczku zbadaliśmy proces przechwytywania rzutni w scenach 3D przy użyciu Aspose.3D dla .NET. Wykorzystując jego zaawansowane funkcje, możesz wznieść swoje projekty graficzne 3D na nowy poziom, zapewniając urzekające wrażenia wizualne.
 
 [Przeczytaj samouczek: Przechwytywanie rzutni w scenach 3D](./capture-viewport/)
-
 
 ## Renderowanie obrazu modelu 3D z kamery
 ### [Samouczek renderowania obrazu modelu 3D](./render-3d-model-image/)
@@ -61,9 +55,3 @@ Ulepsz swoje sceny 3D dzięki Aspose.3D dla .NET! Dowiedz się, jak krok po krok
 Dowiedz się, jak tworzyć wspaniałe widoki panoramiczne 3D za pomocą Aspose.3D dla .NET. Postępuj zgodnie z naszym przewodnikiem krok po kroku, aby uzyskać wciągające renderowanie scen.
 ### [Renderowanie sceny do mapy kostki z sześcioma ścianami](./render-scene-cubemap/)
 Twórz wspaniałe mapy kostek za pomocą Aspose.3D dla .NET. Postępuj zgodnie z naszym przewodnikiem krok po kroku dotyczącym renderowania scen 3D w urzekające mapy sześcianów o sześciu ściankach.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

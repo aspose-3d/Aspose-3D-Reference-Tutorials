@@ -7,10 +7,6 @@ weight: 11
 url: /ar/net/loading-and-saving/ply/decode-mesh/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # فك تشفير الشبكة من تنسيق PLY
 
 ## مقدمة
@@ -63,9 +59,3 @@ Console.WriteLine($"Mesh Triangles: {mesh.Triangles.Count}");
 ج: بالتأكيد! الاستيلاء على الخاص بك[تجربة مجانية](https://releases.aspose.com/) واستمتع بتجربة سحر Aspose.3D بشكل مباشر.
 ### س: كيف يمكنني الحصول على ترخيص مؤقت للاختبار الممتد؟
  زيارة[هذا الرابط](https://purchase.aspose.com/temporary-license/) لتأمين ترخيص مؤقت لتجربة تجريبية غامرة.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

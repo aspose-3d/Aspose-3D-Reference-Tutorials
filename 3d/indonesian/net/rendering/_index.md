@@ -7,10 +7,6 @@ weight: 30
 url: /id/net/rendering/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Render
 
 ## Perkenalan
@@ -22,12 +18,10 @@ Apakah Anda siap untuk memulai perjalanan mengasyikkan ke dunia rendering 3D? Ti
 
 [Baca tutorialnya: Tutorial Casting dan Penerimaan Bayangan](./cast-receive-shadows/)
 
-
 ## Menangkap Area Pandang dalam Pemandangan 3D
 Dalam tutorial ini, kami menjelajahi proses menangkap area pandang dalam adegan 3D menggunakan Aspose.3D untuk .NET. Dengan memanfaatkan fitur-fitur canggihnya, Anda dapat meningkatkan proyek grafis 3D Anda ke tingkat yang lebih tinggi, memberikan pengalaman visual yang menawan.
 
 [Baca tutorialnya: Menangkap Area Pandang dalam Pemandangan 3D](./capture-viewport/)
-
 
 ## Merender Gambar Model 3D dari Kamera
 ### [Tutorial Render Gambar Model 3D](./render-3d-model-image/)
@@ -61,9 +55,3 @@ Sempurnakan adegan 3D Anda dengan Aspose.3D untuk .NET! Pelajari cara menerapkan
 Pelajari cara membuat tampilan panorama 3D yang menakjubkan menggunakan Aspose.3D untuk .NET. Ikuti panduan langkah demi langkah kami untuk rendering pemandangan yang imersif.
 ### [Merender Adegan menjadi Peta Kubus dengan Enam Wajah](./render-scene-cubemap/)
 Buat peta kubus yang menakjubkan dengan Aspose.3D untuk .NET. Ikuti panduan langkah demi langkah kami untuk merender adegan 3D menjadi peta kubus bermuka enam yang menawan.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

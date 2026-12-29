@@ -10,10 +10,6 @@ url: /tr/net/3d-modeling/linear-extrusion/performing-linear-extrusion/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Doğrusal Ekstrüzyon Yapma
 
 ## Giriş:
@@ -133,10 +129,3 @@ A5: Elbette! Aspose.3D'nin yeteneklerini doğrudan deneyimlemek için ücretsiz 
 **Son Güncelleme:** 2026-03-23  
 **Test Edilen:** Aspose.3D for .NET (latest release)  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

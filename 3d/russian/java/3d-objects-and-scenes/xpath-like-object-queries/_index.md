@@ -60,10 +60,6 @@ url: /ru/java/3d-objects-and-scenes/xpath-like-object-queries/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Выбор объектов по имени в сцене Java 3D – запросы, похожие на XPath, с Aspose.3D
 
 ## Введение  
@@ -228,13 +224,6 @@ A: Абсолютно — запросы работают с статическ�
 **Тестировано с:** Aspose.3D for Java 24.11  
 **Автор:** Aspose  
 
-
-
-
-
-
-
-
 ```java
 import com.aspose.threed.*;
 
@@ -247,11 +236,3 @@ import java.util.List;
 - [Как использовать XPath для изменения радиуса сферы в Java с Aspose.3D](/3d/java/3d-objects-and-scenes/)
 - [Чтение 3D сцен в Java с Aspose.3D](/3d/java/load-and-save/read-existing-3d-scenes/)
 - [Применение геометрических преобразований к узлу с использованием Aspose.3D Java API](/3d/java/geometry/expose-geometric-transformations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

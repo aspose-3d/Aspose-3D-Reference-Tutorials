@@ -7,10 +7,6 @@ weight: 17
 url: /hi/net/geometry-and-hierarchy/setup-normals-cube/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # क्यूब पर नॉर्मल्स सेट करना
 
 ## परिचय
@@ -106,9 +102,3 @@ A1: हाँ, Aspose.3D विभिन्न 3D फ़ाइल स्वर�
 ### Q5: क्या Aspose.3D सीखने के लिए कोई अतिरिक्त संसाधन हैं?
 
  A5: व्यापक अन्वेषण करें[प्रलेखन](https://reference.aspose.com/3d/net/) अधिक सुविधाएँ और युक्तियाँ खोजने के लिए।
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

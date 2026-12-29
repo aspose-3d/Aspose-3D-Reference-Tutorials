@@ -34,10 +34,6 @@ url: /hu/java/point-clouds/create-point-clouds-java/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 3D háló konvertálása pontfelhővé Java-ban az Aspose 3D API-val
 
 Sok grafikai, szimulációs és adat‑vizualizációs projektben szükség van egy 3D háló pontfelhővé alakítására. Ez az útmutató megmutatja, hogyan **konvertálhatja a hálót pontfelhővé** az **Aspose 3D API** Java számára, majd mentse az eredményt egy kompakt DRACO fájlba. A végére egy kész‑használatra pontfelhő fájlt kap, amelyet néhány kódsorral betáplálhat renderelő motorokba, AI folyamatokba vagy AR/VR alkalmazásokba.
@@ -134,15 +130,8 @@ A: Részletes API referencia elérhető itt [documentation](https://reference.
 **Tesztelve ezzel:** Aspose.3D Java 24.12  
 **Szerző:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó oktatóanyagok
 
 - [aspose 3d pontfelhő - 3D jelenetek exportálása pontfelhőként az Aspose.3D for Java segítségével](/3d/java/point-clouds/export-3d-scenes-point-clouds-java/)
 - [Aspose 3D pontfelhő generálása gömbökből Java-ban](/3d/java/point-clouds/generate-point-clouds-spheres-java/)
 - [PLY fájl importálása Java – PLY pontfelhők zökkenőmentes betöltése](/3d/java/point-clouds/load-ply-point-clouds-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -7,10 +7,6 @@ weight: 19
 url: /th/net/geometry-and-hierarchy/transformation-node-euler-angles/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การแปลงโหนดโดยออยเลอร์แองเกิลส์
 
 ## การแนะนำ
@@ -49,7 +45,6 @@ Scene scene = new Scene();
 ```
 
  เริ่มต้นด้วยการสร้างฉาก 3 มิติใหม่โดยใช้`Scene` ระดับ.
-
 
 ## ขั้นตอนที่ 2: สร้าง Mesh โดยใช้กล่องดั้งเดิม
 
@@ -119,9 +114,3 @@ A1: Aspose.3D รองรับไฟล์ 3D รูปแบบต่าง�
 ### Q5: ต้องการความช่วยเหลือหรือมีคำถามเฉพาะเจาะจง?
 
  A5: เยี่ยมชม[ฟอรั่ม Aspose.3D](https://forum.aspose.com/c/3d/18) เพื่อสนับสนุนชุมชน
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -66,10 +66,6 @@ url: /cs/java/point-clouds/decode-meshes-java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bodový mrak na síť – Dekódování sítí pomocí Aspose.3D Java
 
 ## Úvod
@@ -199,10 +195,3 @@ A: Renderování je zajištěno vaším vlastním enginem; Aspose.3D se zaměřu
 - [Jak převést síť na bodový mrak v Javě s Aspose.3D](/3d/java/point-clouds/create-point-clouds-java/)
 - [Jak vytvořit polygon v 3D sítích – Java tutoriál s Aspose.3D](/3d/java/transforming-3d-meshes/create-polygons-in-meshes/)
 - [Jak vypočítat normály sítě a přidat normály do 3D sítí v Javě (pomocí Aspose.3D)]( /3d/java/3d-mesh-data/generate-mesh-data/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

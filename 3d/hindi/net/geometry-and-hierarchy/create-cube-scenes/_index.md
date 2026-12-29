@@ -15,10 +15,6 @@ url: /hi/net/geometry-and-hierarchy/create-cube-scenes/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.3D for .NET के साथ क्यूब सीन कैसे बनाएं
 
 ## परिचय
@@ -168,10 +164,3 @@ A: एक अस्थायी लाइसेंस [यहाँ](https://pur
 **अंतिम अपडेट:** 2026-04-12  
 **परीक्षण किया गया:** Aspose.3D for .NET 24.11 (latest at time of writing)  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

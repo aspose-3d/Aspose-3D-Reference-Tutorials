@@ -9,10 +9,6 @@ url: /hi/net/3d-modeling/primitive-3d-models/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.3D के साथ 3D बॉक्स और सिलिंडर मॉडल बनाएं
 
 ## परिचय
@@ -142,10 +138,3 @@ A5: हाँ, अधिक ट्यूटोरियल और उदाह�
 **Author:** Aspose  
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 13
 url: /ar/net/geometry-and-hierarchy/expose-geometric-transformation/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعريض التحول الهندسي
 
 ## مقدمة
@@ -104,9 +100,3 @@ Console.WriteLine(n.EvaluateGlobalTransform(false));
 ### س5: كيف يمكنني شراء Aspose.3D لـ .NET؟
 
  ج5: لشراء Aspose.3D لـ .NET، قم بزيارة[صفحة الشراء](https://purchase.aspose.com/buy) على موقع Aspose.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

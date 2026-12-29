@@ -7,10 +7,6 @@ weight: 12
 url: /fr/net/meshes/convert-primitive-to-mesh/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Conversion d'une primitive paramétrique en maillage
 
 ## Introduction
@@ -26,7 +22,6 @@ Les formes primitives d'Aspose.3D servent d'éléments de base pour la modélisa
 Que vous créiez des visualisations 3D, des simulations ou des éléments de jeu, les primitives d'Aspose.3D constituent une base solide pour la modélisation procédurale. Avec la possibilité de définir et de manipuler des primitives par programme, vous pouvez rationaliser votre pipeline de création de contenu 3D et créer efficacement des modèles 3D impressionnants.
 
 Dans ce didacticiel, vous apprendrez à convertir des formes primitives telles que des boîtes, des sphères, des cylindres et des pyramides en maillages 3D à l'aide d'Aspose.3D, vous permettant ainsi de créer des modèles 3D complexes par programmation.
-
 
 ## Conditions préalables
 Avant de plonger dans le didacticiel, assurez-vous que les conditions préalables suivantes sont remplies :
@@ -79,9 +74,3 @@ Oui, Aspose.3D prend en charge une large gamme de frameworks .NET, garantissant 
  Oui, explorez Aspose.3D avec le[essai gratuit](https://releases.aspose.com/) expérimenter ses capacités avant de s’engager.
 ### Puis-je obtenir une licence temporaire à des fins de test ?
  Oui, sécurisez un[permis temporaire](https://purchase.aspose.com/temporary-license/) pour évaluer Aspose.3D de manière globale.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 27
 url: /fr/net/loading-and-saving/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chargement et sauvegarde
 
 ## Introduction
@@ -53,7 +49,6 @@ Explorez les possibilités illimitées du développement 3D avec Aspose.3D pour 
 ### Enregistrer la 3D au format PDF
  Explorez Aspose.3D pour .NET. Votre bibliothèque incontournable pour une modélisation et un rendu 3D fluides. Enregistrez sans effort des modèles 3D au format PDF.[En savoir plus](./pdf/save-3d-in-pdf/)
 
-
 ## [Format Triangle de Stanford - PLY](ply)
 ### Encoder directement un mesh au format PLY
  Encodage direct des données de maillage dans des fichiers PLY, rationalisant le processus de sauvegarde des modèles 3D.[En savoir plus](ply/encode-mesh)
@@ -63,12 +58,10 @@ Explorez les possibilités illimitées du développement 3D avec Aspose.3D pour 
 ### Encoder la scène dans Draco sous forme de nuage de points
 Encodez les maillages sous forme de nuages de points au format PLY, permettant une représentation efficace des données 3D.[En savoir plus](ply/export-to-ply-point-cloud)
 
-
 ## [Prise en charge Aveva PDMS RVM](rvm)
 
 ### Lecture des attributs RVM sur une scène 3D
  Lire les attributs d'un fichier externe et les intégrer de manière transparente dans la scène RVM.[En savoir plus](./rvm/read-existing-attributes/)
-
 
 ## [Assistance Google Draco](draco)
 ### Encoder directement un mesh au format Draco
@@ -91,7 +84,6 @@ Exportez les données utilisateur personnalisées vers des fichiers glTF, enrich
 ### Conversion de matériaux non PBR en PBR
  Conversion de matériaux non PBR (Physically Based Rendering) en matériaux PBR lors de l'exportation glTF.[En savoir plus](./gltf/non-pbr-to-pbr-material-conversion)
 
-
 ## [Prise en charge d'Autodesk FBX](fbx)
 ### Intégrer des textures dans un fichier FBX
 Intégrez des textures directement dans des fichiers FBX. Cette fonctionnalité rationalise le processus de packaging des ressources 3D en incluant les données de texture dans le fichier FBX lui-même.
@@ -111,9 +103,3 @@ Exportez les métadonnées telles que les propriétés de la scène, les attribu
 ### Charger les textures intégrées de USDZ vers la mémoire
 
 Accès aux données de texture intégrées dans les fichiers USDZ.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

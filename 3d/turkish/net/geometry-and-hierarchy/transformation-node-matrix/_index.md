@@ -7,10 +7,6 @@ weight: 21
 url: /tr/net/geometry-and-hierarchy/transformation-node-matrix/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Düğümün Dönüşüm Matrisine Göre Dönüştürülmesi
 
 ## giriiş
@@ -118,9 +114,3 @@ Cevap2: Evet, ilgili matrisleri çarparak ve sonucu düğüme uygulayarak birden
 ### S5: Nereden yardım alabilirim veya Aspose.3D topluluğuyla bağlantı kurabilirim?
 
  A5: ziyaret edin[Aspose.3D forumu](https://forum.aspose.com/c/3d/18) Aspose.3D'yi kullanarak sorular sormak, deneyimleri paylaşmak ve diğer geliştiricilerle bağlantı kurmak için.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

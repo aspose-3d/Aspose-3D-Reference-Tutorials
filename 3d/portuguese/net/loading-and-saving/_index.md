@@ -7,10 +7,6 @@ weight: 27
 url: /pt/net/loading-and-saving/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Carregando e salvando
 
 ## Introdução
@@ -53,7 +49,6 @@ Explore as possibilidades ilimitadas de desenvolvimento 3D com Aspose.3D for .NE
 ### Salvando 3D em PDF
  Explore Aspose.3D para .NET. Sua biblioteca ideal para modelagem e renderização 3D perfeitas. Salve facilmente modelos 3D em PDF.[Consulte Mais informação](./pdf/save-3d-in-pdf/)
 
-
 ## [Formato Triângulo Stanford - PLY](ply)
 ### Codifique uma malha diretamente no formato PLY
  Codificação direta de dados de malha em arquivos PLY, agilizando o processo de salvamento de modelos 3D.[Consulte Mais informação](ply/encode-mesh)
@@ -63,12 +58,10 @@ Explore as possibilidades ilimitadas de desenvolvimento 3D com Aspose.3D for .NE
 ### Codifique a cena em Draco como nuvem de pontos
 Codifique malhas como nuvens de pontos no formato PLY, permitindo a representação eficiente de dados 3D.[Consulte Mais informação](ply/export-to-ply-point-cloud)
 
-
 ## [Suporte Aveva PDMS RVM](rvm)
 
 ### Lendo atributos RVM para cena 3D
  Ler atributos de um arquivo externo e integrá-los perfeitamente à cena RVM.[Consulte Mais informação](./rvm/read-existing-attributes/)
-
 
 ## [Suporte do Google Draco](draco)
 ### Codifique uma malha diretamente no formato Draco
@@ -91,7 +84,6 @@ Exporte dados personalizados do usuário para arquivos glTF, enriquecendo os mod
 ### Conversão de material não PBR em PBR
  Conversão de materiais não PBR (Physically Based Rendering) em materiais PBR durante a exportação de glTF.[Consulte Mais informação](./gltf/non-pbr-to-pbr-material-conversion)
 
-
 ## [Suporte Autodesk FBX](fbx)
 ### Incorporar texturas ao arquivo FBX
 Incorpore texturas diretamente em arquivos FBX. Esse recurso agiliza o processo de empacotamento de ativos 3D, incluindo dados de textura no próprio arquivo FBX.
@@ -111,9 +103,3 @@ Exporte metadados, como propriedades da cena, atributos de objetos e outros dado
 ### Carregar texturas incorporadas do USDZ para a memória
 
 Acesso a dados de textura incorporados em arquivos USDZ.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

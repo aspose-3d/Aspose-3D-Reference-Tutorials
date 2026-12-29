@@ -82,10 +82,6 @@ url: /pl/java/3d-objects-and-scenes/modify-sphere-radius/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz sferę 3D i wyeksportuj do OBJ
 
 ## Wprowadzenie
@@ -221,9 +217,3 @@ A: Oczywiście — wystarczy zmienić enum `FileFormat` przy wywołaniu `scene.s
 - [Jak ustawić normalne na obiektach 3D w Javie przy użyciu Aspose.3D Java API](/3d/java/geometry/set-up-normals-on-3d-objects/)
 - [Jak osadzić teksturę w FBX w Javie – zastosować materiały do obiektów 3D przy użyciu Aspose.3D](/3d/java/geometry/apply-materials-to-3d-objects/)
 - [Jak zmienić orientację płaszczyzny i wyeksportować OBJ w Javie](/3d/java/3d-scenes-and-models/change-plane-orientation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

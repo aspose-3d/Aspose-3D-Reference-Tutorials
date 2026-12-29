@@ -42,10 +42,6 @@ url: /ko/java/point-clouds/export-3d-scenes-point-clouds-java/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.3D for Java를 사용하여 3D 씬을 포인트 클라우드로 내보내기
 
 ## 소개
@@ -174,15 +170,8 @@ A: 현재 포인트 클라우드 내보내기는 OBJ만 지원합니다; 필요�
 **테스트 환경:** Aspose.3D for Java 24.12  
 **작성자:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 
 - [Java에서 Aspose.3D를 사용하여 메쉬를 포인트 클라우드로 변환하는 방법](/3d/java/point-clouds/create-point-clouds-java/)
 - [Aspose.3D for Java를 사용하여 PLY - 포인트 클라우드 내보내기](/3d/java/point-clouds/export-point-clouds-ply-java/)
 - [Java에서 PLY 파일 가져오기 – PLY 포인트 클라우드 원활히 로드](/3d/java/point-clouds/load-ply-point-clouds-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

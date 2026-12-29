@@ -7,10 +7,6 @@ weight: 10
 url: /zh-hant/net/loading-and-saving/cancellation-token/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 CancellationToken
 
 ## 介紹
@@ -126,9 +122,3 @@ A3：加入社區討論[Aspose.3D 論壇](https://forum.aspose.com/c/3d/18).
 ### Q5：Aspose.3D for .NET 的最新版本是什麼？
 
  A5：查看最新信息[下載頁面](https://releases.aspose.com/3d/net/)取得最新版本。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

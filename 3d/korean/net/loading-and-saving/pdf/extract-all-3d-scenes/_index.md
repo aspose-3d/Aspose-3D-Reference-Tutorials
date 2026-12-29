@@ -7,10 +7,6 @@ weight: 13
 url: /ko/net/loading-and-saving/pdf/extract-all-3d-scenes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 모든 3D 장면 추출
 
 ## 소개
@@ -99,9 +95,3 @@ A2: 물론이죠! Aspose.3D는 기본 장면부터 복잡한 3D 디자인까지 
 ### Q5: 도움이 필요하거나 Aspose.3D 커뮤니티에 연결하고 싶으십니까?
 
  A5: 지원 포럼을 방문하세요.[여기](https://forum.aspose.com/c/3d/18).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 14
 url: /ru/net/loading-and-saving/draco/encode-scene-as-point-cloud/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Кодирование сцены как облака точек
 
 ## Введение
@@ -66,9 +62,3 @@ FileFormat.Draco.Encode(sphere, outputPath + outputFileName, saveOptions);
  Посетите форум Aspose.3D[здесь](https://forum.aspose.com/c/3d/18) за поддержку сообщества и обсуждения.
 ### Нужна ли мне временная лицензия для тестирования?
  Да, если вы тестируете библиотеку, вы можете получить временную лицензию.[здесь](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

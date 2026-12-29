@@ -7,10 +7,6 @@ weight: 14
 url: /vi/net/loading-and-saving/pdf/extract-raw-3d-contents/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trích xuất nội dung 3D thô từ PDF
 
 ## Giới thiệu
@@ -96,9 +92,3 @@ Câu trả lời 1: Có, Aspose.3D hỗ trợ nhiều định dạng tệp 3D, g
 ### Câu hỏi 5: Có tài liệu nào dành cho Aspose.3D không?
 
  A5: Có, tài liệu có thể được tìm thấy[đây](https://reference.aspose.com/3d/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

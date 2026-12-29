@@ -53,10 +53,6 @@ url: /th/java/load-and-save/upgrade-materials-to-pbr/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # อัปเกรดวัสดุ 3D PBR ใน Java ด้วย Aspose.3D
 
 ## บทนำ
@@ -175,18 +171,11 @@ A: เยี่ยมชม [this link](https://purchase.aspose.com/temporary-li
 
 ---
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [สร้าง 3D Cube ด้วย Java และใช้วัสดุ PBR กับ Aspose.3D](/3d/java/geometry/)
 - [สร้างเอกสาร 3D ด้วย Java – ทำงานกับไฟล์ 3D (สร้าง, โหลด, บันทึก & แปลง)](/3d/java/load-and-save/)
 - [บันทึกฉาก 3D ที่เรนเดอร์เป็นไฟล์ภาพด้วย Aspose.3D สำหรับ Java](/3d/java/rendering-3d-scenes/render-to-file/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```java
 // ExStart:SaveInGLTF

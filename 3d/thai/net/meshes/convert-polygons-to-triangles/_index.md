@@ -7,10 +7,6 @@ weight: 10
 url: /th/net/meshes/convert-polygons-to-triangles/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การแปลงรูปหลายเหลี่ยมเป็นรูปสามเหลี่ยม
 
 ## การแนะนำ
@@ -58,9 +54,3 @@ scene.Save("Your Output Directory" + "triangulated_out.fbx", FileFormat.FBX7400A
  คุณสามารถรับใบอนุญาตชั่วคราวได้[ที่นี่](https://purchase.aspose.com/temporary-license/).
 ### 5. ฉันจะซื้อ Aspose.3D สำหรับ .NET ได้ที่ไหน
  คุณสามารถซื้อ Aspose.3D ได้[ที่นี่](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

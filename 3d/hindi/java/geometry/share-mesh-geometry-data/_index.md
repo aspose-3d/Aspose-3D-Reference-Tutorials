@@ -39,10 +39,6 @@ url: /hi/java/geometry/share-mesh-geometry-data/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # मेश को FBX में बदलें और Java 3D में मैटेरियल रंग सेट करें
 
 ## परिचय
@@ -198,16 +194,8 @@ A: हाँ, आप एक नया `Scene` बना सकते हैं, 
 **परीक्षण किया गया:** Aspose.3D 24.11 for Java  
 **लेखक:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## संबंधित ट्यूटोरियल
 
 - [Java में Aspose.3D का उपयोग करके मैटेरियल द्वारा मेश को विभाजित कैसे करें](/3d/java/3d-mesh-data/split-meshes-by-material/)
 - [Java में टेक्सचर FBX एम्बेड करें – Aspose.3D के साथ 3D ऑब्जेक्ट्स पर मैटेरियल लागू करें](/3d/java/geometry/apply-materials-to-3d-objects/)
 - [Java में सीन को FBX में एक्सपोर्ट कैसे करें और 3D सीन जानकारी प्राप्त करें](/3d/java/3d-scenes-and-models/get-scene-information/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

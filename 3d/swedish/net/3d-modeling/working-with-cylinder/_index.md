@@ -9,10 +9,6 @@ url: /sv/net/3d-modeling/working-with-cylinder/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man skapar en cylinder med shear bottom – Aspose.3D för .NET
 
 ## Introduktion
@@ -149,10 +145,3 @@ A: Biblioteket är fullt kompatibelt med .NET Core, .NET 5+ och .NET 6+.
 **Senast uppdaterad:** 2026-03-26  
 **Testad med:** Aspose.3D för .NET (senaste release)  
 **Författare:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

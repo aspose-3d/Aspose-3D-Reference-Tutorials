@@ -11,10 +11,6 @@ url: /ru/java/transforming-3d-meshes/generate-tangent-binormal-data/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как триангулировать сетку и генерировать данные тангенса и бинормали для 3D‑моделей в Java
 
 Создание реалистичной 3‑D графики часто зависит от **how to triangulate mesh** и последующего вычисления тангенсов сетки для правильного затенения. В этом руководстве вы шаг за шагом узнаете, как триангулировать сетку, генерировать данные тангенса и бинормали и сохранять обновлённую сцену — всё с помощью **Aspose.3D Java**. К концу вы получите надёжный, готовый к продакшну рабочий процесс, который можно интегрировать в любой 3‑D конвейер на Java.
@@ -62,7 +58,6 @@ MyDir = MyDir + "document.fbx";
 Scene scene = new Scene();
 scene.open(MyDir);
 ````
-
 
 > **Pro tip:** Замените `"Your Document Directory"` на абсолютный путь на вашей машине и убедитесь, что имя файла соответствует реальному FBX‑файлу, который вы собираетесь редактировать.
 
@@ -115,10 +110,3 @@ A: Откройте экспортированный файл в 3‑D‑про�
 **Последнее обновление:** 2026-03-18  
 **Тестировано с:** Aspose.3D for Java 24.11  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

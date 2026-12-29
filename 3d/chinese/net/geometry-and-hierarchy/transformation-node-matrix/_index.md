@@ -7,10 +7,6 @@ weight: 21
 url: /zh/net/geometry-and-hierarchy/transformation-node-matrix/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 通过变换矩阵变换节点
 
 ## 介绍
@@ -118,9 +114,3 @@ A2：是的，您可以通过将各自的矩阵相乘并将结果应用到节点
 ### Q5：我可以在哪里寻求帮助或与 Aspose.3D 社区联系？
 
  A5：访问[Aspose.3D 论坛](https://forum.aspose.com/c/3d/18)使用 Aspose.3D 提出问题、分享经验并与其他开发人员联系。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

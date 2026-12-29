@@ -58,10 +58,6 @@ url: /hu/java/load-and-save/save-3d-scenes/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 3D fájl konvertálása Java-ban – 3D jelenetek mentése az Aspose.3D for Java-val
 
 ## Bevezetés
@@ -211,14 +207,8 @@ Ebben az útmutatóban bemutattuk, hogyan **convert 3d file java** projekteket l
 **Tesztelve ezzel:** Aspose.3D for Java 24.12 (latest at time of writing)  
 **Szerző:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó útmutatók
 
 - [3D dokumentum létrehozása Java – 3D fájlok kezelése (létrehozás, betöltés, mentés és konvertálás)](/3d/java/load-and-save/)
 - [3D jelenet olvasása Java - Létező 3D jelenetek könnyed betöltése az Aspose.3D-val](/3d/java/load-and-save/read-existing-3d-scenes/)
 - [3D fájl méretének csökkentése – Jelenetek tömörítése az Aspose.3D for Java-val](/3d/java/3d-scenes-and-models/compress-3d-scenes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

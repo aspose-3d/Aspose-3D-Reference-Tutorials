@@ -9,10 +9,6 @@ url: /vi/net/geometry-and-hierarchy/concatenate-quaternions/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Nối Nhiều Quaternion với Aspose.3D cho .NET
 
 ## Introduction
@@ -143,10 +139,3 @@ Bây giờ bạn đã biết **cách nối quaternion** bằng Aspose.3D cho .NE
 **Last Updated:** 2026-01-17  
 **Tested With:** Aspose.3D 24.11 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

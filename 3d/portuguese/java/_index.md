@@ -52,10 +52,6 @@ url: /pt/java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar animação de quadros‑chave, comprimir dados de malha com Aspose.3D
 
 Se você está procurando **como criar animação de quadros‑chave** em Java enquanto mantém suas cenas leves, chegou ao lugar certo. Este hub reúne os tutoriais mais completos do Aspose.3D para Java, desde os fundamentos de licenciamento até compressão avançada de malhas e animação de quadros‑chave. Seja construindo uma animação 3D em tempo real, uma vitrine de produto ou uma simulação científica, estes guias passo a passo ajudarão você a oferecer movimento suave e tempos de carregamento rápidos.
@@ -150,10 +146,3 @@ A: Aplique simplificação de malha, remova vértices não usados e habilite a c
 **Última atualização:** 2026-12-13  
 **Testado com:** Aspose.3D for Java 24.12 (última versão)  
 **Autor:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

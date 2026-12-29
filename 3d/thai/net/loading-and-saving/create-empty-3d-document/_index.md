@@ -7,10 +7,6 @@ weight: 11
 url: /th/net/loading-and-saving/create-empty-3d-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การสร้างเอกสาร 3 มิติเปล่า
 
 ## การแนะนำ
@@ -90,9 +86,3 @@ Console.WriteLine("\nAn empty 3D document created successfully.\nFile saved at "
 ### คำถามที่ 5: ฉันจะซื้อ Aspose.3D สำหรับ .NET ได้ที่ไหน
 
  A5: คุณสามารถซื้อห้องสมุดได้[ที่นี่](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

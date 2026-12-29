@@ -52,10 +52,6 @@ url: /vi/java/geometry/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo khối lập phương 3D Java với Aspose.3D và áp dụng vật liệu PBR
 
 ## Giới thiệu về việc tạo khối lập phương 3D Java và áp dụng vật liệu PBR
@@ -190,10 +186,3 @@ A: Kho lưu trữ Aspose.3D trên GitHub và trang tài liệu chính thức cun
 - [Cách nâng cấp vật liệu 3D lên PBR trong Java với Aspose.3D](/3d/java/load-and-save/upgrade-materials-to-pbr/)
 - [Cách nhúng Texture vào FBX với Java – Áp dụng vật liệu cho các đối tượng 3D bằng Aspose.3D](/3d/java/geometry/apply-materials-to-3d-objects/)
 - [Hướng dẫn đồ họa 3D Java - Tạo cảnh khối lập phương 3D với Aspose.3D](/3d/java/geometry/create-3d-cube-scene/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -8,10 +8,6 @@ url: /net/3d-modeling/linear-extrusion/performing-linear-extrusion/
 date: 2026-03-23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Performing Linear Extrusion
 
 ## Introduction:
@@ -132,10 +128,3 @@ A5: Certainly! Download the free trial version [here](https://releases.aspose.co
 **Last Updated:** 2026-03-23  
 **Tested With:** Aspose.3D for .NET (latest release)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

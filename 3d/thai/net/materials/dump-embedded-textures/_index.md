@@ -7,10 +7,6 @@ weight: 11
 url: /th/net/materials/dump-embedded-textures/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การทิ้งพื้นผิวแบบฝัง
 
 ## การแนะนำ
@@ -77,9 +73,3 @@ if(tex.Content != null)
  ตอบ: ได้ มีใบอนุญาตชั่วคราวให้ใช้งาน[ที่นี่](https://purchase.aspose.com/temporary-license/).
 ### ถาม: ฉันจะหาเอกสารที่ครอบคลุมสำหรับ Aspose.3D ได้ที่ไหน
  ตอบ: สามารถเข้าถึงเอกสารได้[ที่นี่](https://reference.aspose.com/3d/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 22
 url: /ko/net/meshes/split-mesh-by-material/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 재료별로 메쉬 분할하기
 
 ## 소개
@@ -77,9 +73,3 @@ CloneData 정책은 각 하위 메시가 동일한 제어 지점 정보를 공�
 예, Aspose.3D 렌더링 기능을 사용하여 결과 하위 메시를 렌더링하고 시각화할 수 있습니다.
 ### Q: Aspose.3D는 게임 개발에 적합한가요?
 Aspose.3D는 주로 모델링 및 렌더링에 사용되지만 특정 작업을 위한 게임 개발 파이프라인에 통합될 수 있습니다.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

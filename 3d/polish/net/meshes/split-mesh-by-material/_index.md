@@ -7,10 +7,6 @@ weight: 22
 url: /pl/net/meshes/split-mesh-by-material/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dzielenie siatki według materiału
 
 ## Wstęp
@@ -77,9 +73,3 @@ Ogólnie rzecz biorąc, polityka CloneData może mieć nieco lepszą wydajność
 Tak, możesz renderować i wizualizować powstałe podsiatki przy użyciu możliwości renderowania Aspose.3D.
 ### P: Czy Aspose.3D nadaje się do tworzenia gier?
 Chociaż Aspose.3D jest używany głównie do modelowania i renderowania, można go zintegrować z procesami tworzenia gier w celu wykonania określonych zadań.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

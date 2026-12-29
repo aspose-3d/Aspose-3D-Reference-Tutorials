@@ -7,10 +7,6 @@ weight: 21
 url: /nl/net/geometry-and-hierarchy/transformation-node-matrix/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Transformatieknooppunt door transformatiematrix
 
 ## Invoering
@@ -118,9 +114,3 @@ A2: Ja, u kunt meerdere transformaties combineren door hun respectievelijke matr
 ### Vraag 5: Waar kan ik hulp zoeken of verbinding maken met de Aspose.3D-gemeenschap?
 
  A5: Bezoek de[Aspose.3D-forum](https://forum.aspose.com/c/3d/18) om vragen te stellen, ervaringen te delen en contact te maken met andere ontwikkelaars die Aspose.3D gebruiken.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

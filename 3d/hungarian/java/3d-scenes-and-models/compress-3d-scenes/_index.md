@@ -73,10 +73,6 @@ url: /hu/java/3d-scenes-and-models/compress-3d-scenes/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan zsugorítsuk a 3D modelleket aspose az Aspose.3D for Java segítségével
 
 Ha 3D eszközöket szállítasz a weben, e‑mailben, vagy felhőbuckets‑ben tárolod, a nagy fájlméretek gyorsan szűk keresztmetszetté válhatnak. Ebben az oktatóanyagban megtanulod, **hogyan zsugorítsuk a 3D modelleket aspose**, azaz 3D jelenetek tömörítését az Aspose.3D for Java használatával. Lépésről lépésre végigvezetünk egy jelenet létrehozásán, objektumok hozzáadásán, transzformációk finomhangolásán, majd a jelenet mentésén olyan tömörítési beállításokkal, amelyek megőrzik a vizuális minőséget, miközben drámaian csökkentik a fájl méretét. Ez a **Aspose 3D oktatóanyag** pontosan megmutatja, **hogyan tömörítsük a 3d** eszközöket a gyorsabb szállítás és az alacsonyabb tárolási költségek érdekében.
@@ -208,10 +204,3 @@ A: Mentés után hasonlítsd össze a `new File(originalPath).length()` és a `n
 - [3D jelenetek olvasása Java-ban az Aspose.3D](/3d/java/load-and-save/read-existing-3d-scenes/)
 - [3D jelenetek mentése Java-ban az Aspose.3D – 3D fájlok hatékony konvertálása](/3d/java/load-and-save/save-3d-scenes/)
 - [FBX fájl létrehozása az Aspose.3D for Java-val – 3D grafika oktatóanyag](/3d/java/load-and-save/create-empty-3d-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

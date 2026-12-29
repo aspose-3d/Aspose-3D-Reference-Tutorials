@@ -7,10 +7,6 @@ weight: 12
 url: /zh/net/loading-and-saving/detect-format/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 检测格式
 
 ## 介绍
@@ -99,9 +95,3 @@ A4：探索[Aspose.3D 论坛](https://forum.aspose.com/c/3d/18)以获得社区�
 ### Q5：购买前可以免费试用Aspose.3D吗？
 
 A5：当然！从以下位置下载免费试用版[Aspose.3D 发布](https://releases.aspose.com/)亲身体验其功能。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

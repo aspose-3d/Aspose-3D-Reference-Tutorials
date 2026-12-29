@@ -7,10 +7,6 @@ weight: 17
 url: /nl/net/loading-and-saving/pdf/open-scene-protected/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Openingsscène uit beveiligde PDF
 
 ## Invoering
@@ -103,9 +99,3 @@ A1: Ja, Aspose.3D ondersteunt een breed scala aan 3D-bestandsformaten, waardoor 
 ### Vraag 5: Heb ik een tijdelijke licentie nodig om te testen?
 
  A5: Ja, als u een tijdelijke licentie nodig heeft voor testdoeleinden, kunt u er een verkrijgen[hier](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

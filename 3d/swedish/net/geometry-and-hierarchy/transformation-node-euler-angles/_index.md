@@ -10,10 +10,6 @@ url: /sv/net/geometry-and-hierarchy/transformation-node-euler-angles/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Transformera nod med Euler-vinklar
 
 ## Introduction
@@ -124,13 +120,6 @@ A: Besök [Aspose.3D forum](https://forum.aspose.com/c/3d/18) för community‑s
 ## Conclusion
 
 Grattis! Du har nu framgångsrikt lärt dig hur man **create child node** och **add transformation node** med Euler‑vinklar, och sedan **save scene as FBX** med Aspose.3D för .NET. Detta kraftfulla bibliotek öppnar dörren till oändliga möjligheter inom 3D‑grafikutveckling.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

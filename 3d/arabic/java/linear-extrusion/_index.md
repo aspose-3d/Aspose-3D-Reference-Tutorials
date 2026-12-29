@@ -58,10 +58,6 @@ url: /ar/java/linear-extrusion/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية استخراج الشكل – إنشاء نماذج ثلاثية الأبعاد باستخدام البثق الخطي في جافا
 
 إذا كنت تتساءل **كيفية استخراج الشكل** في تطبيق جافا، فأنت في المكان الصحيح. في هذا الدرس سنستعرض ميزات البثق الخطي في Aspose.3D لجافا، موضحين لك كيفية تحويل ملفات تعريف 2‑D بسيطة إلى نماذج 3‑D متكاملة. سواء كنت تبني عارضًا بأسلوب CAD، أو خط أنابيب أصول ألعاب، أو مجرد تجربة مع الهندسة، سيمكنك إتقان البثق الخطي من إنشاء أشكال معقدة ببضع أسطر من الشيفرة فقط.
@@ -167,9 +163,3 @@ Aspose.3D يدعم **أكثر من 50 تنسيقًا** للإدخال والإخ
 **آخر تحديث:** 2026-05-24  
 **تم الاختبار مع:** Aspose.3D لجافا 24.11  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

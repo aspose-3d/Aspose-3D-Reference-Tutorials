@@ -10,10 +10,6 @@ url: /it/net/3d-scene/flip-coordinate-system/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come capovolgere le coordinate in scene 3D con Aspose.3D per .NET
 
 ## Introduzione
@@ -128,10 +124,3 @@ Ora sai **come capovolgere le coordinate** in una scena 3D usando Aspose.3D per 
 **Last Updated:** 2026-03-26  
 **Tested With:** Aspose.3D for .NET (latest release)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

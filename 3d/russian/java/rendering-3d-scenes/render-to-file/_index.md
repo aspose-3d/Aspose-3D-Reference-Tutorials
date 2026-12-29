@@ -7,10 +7,6 @@ weight: 13
 url: /ru/java/rendering-3d-scenes/render-to-file/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Сохраняйте визуализированные 3D-сцены в файлы изображений с помощью Aspose.3D для Java
 
 ## Введение
@@ -97,9 +93,3 @@ scene.render(camera, output, new Dimension(1024, 1024), "png");
 ### В5: Могу ли я попробовать Aspose.3D для Java перед покупкой?
 
  А5: Конечно! Скачать бесплатную пробную версию[здесь](https://releases.aspose.com/) чтобы испытать возможности на собственном опыте.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

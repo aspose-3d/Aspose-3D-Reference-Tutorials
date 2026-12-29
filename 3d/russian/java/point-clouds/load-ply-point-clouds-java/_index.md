@@ -72,10 +72,6 @@ url: /ru/java/point-clouds/load-ply-point-clouds-java/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # визуализировать облако точек ply – загрузка файлов PLY в Java
 
 ## Введение
@@ -193,14 +189,8 @@ A: Да — запросите временную лицензию **[здесь
 **Тестировано с:** Aspose.3D for Java 24.11  
 **Автор:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Связанные руководства
 
 - [Как конвертировать сетку в облако точек в Java с Aspose.3D](/3d/java/point-clouds/create-point-clouds-java/)
 - [Как экспортировать PLY — облака точек с Aspose.3D для Java](/3d/java/point-clouds/export-point-clouds-ply-java/)
 - [Генерация облака точек Aspose 3D из сфер в Java](/3d/java/point-clouds/generate-point-clouds-spheres-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

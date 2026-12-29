@@ -82,10 +82,6 @@ url: /id/java/3d-objects-and-scenes/modify-sphere-radius/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat bola 3d dan ekspor ke OBJ
 
 ## Pendahuluan
@@ -225,9 +221,3 @@ A: Tentu – cukup ubah enum `FileFormat` saat memanggil `scene.save`, misalnya,
 - [Cara Menetapkan Normal pada Objek 3D di Java Menggunakan Aspose.3D Java API](/3d/java/geometry/set-up-normals-on-3d-objects/)
 - [Cara Menyematkan Tekstur dalam FBX dengan Java – Menerapkan Material pada Objek 3D menggunakan Aspose.3D](/3d/java/geometry/apply-materials-to-3d-objects/)
 - [Cara Mengubah Orientasi Plane dan Mengekspor OBJ di Java](/3d/java/3d-scenes-and-models/change-plane-orientation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

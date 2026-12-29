@@ -7,10 +7,6 @@ weight: 10
 url: /tr/net/meshes/convert-polygons-to-triangles/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Çokgenleri Üçgenlere Dönüştürme
 
 ## giriiş
@@ -58,9 +54,3 @@ Sonuç olarak Aspose.3D for .NET, 3D modellemede çokgenleri üçgenlere dönü�
  Geçici lisans alabilirsiniz[Burada](https://purchase.aspose.com/temporary-license/).
 ### 5. Aspose.3D for .NET'i nereden satın alabilirim?
  Aspose.3D'yi satın alabilirsiniz[Burada](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

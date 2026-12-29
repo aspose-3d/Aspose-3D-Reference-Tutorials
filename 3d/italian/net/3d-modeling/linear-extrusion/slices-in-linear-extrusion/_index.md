@@ -9,10 +9,6 @@ url: /it/net/3d-modeling/linear-extrusion/slices-in-linear-extrusion/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come eseguire l'estrusione lineare con fette usando Aspose.3D per .NET
 
 ## Introduzione
@@ -162,10 +158,3 @@ Avete ora visto **come eseguire l'estrusione lineare** con fette usando Aspose.3
 **Ultimo aggiornamento:** 2026-03-23  
 **Testato con:** Aspose.3D 24.11 per .NET (ultima versione al momento della stesura)  
 **Autore:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

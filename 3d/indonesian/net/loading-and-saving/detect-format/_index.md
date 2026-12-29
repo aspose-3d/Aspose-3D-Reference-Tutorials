@@ -7,10 +7,6 @@ weight: 12
 url: /id/net/loading-and-saving/detect-format/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mendeteksi Format
 
 ## Perkenalan
@@ -99,9 +95,3 @@ A1: Ya, Aspose.3D mendukung berbagai format file 3D, memberikan fleksibilitas da
 ### Q5: Dapatkah saya mencoba Aspose.3D secara gratis sebelum membeli?
 
  A5: Tentu saja! Unduh versi uji coba gratis dari[Rilis Aspose.3D](https://releases.aspose.com/) untuk merasakan kemampuannya secara langsung.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

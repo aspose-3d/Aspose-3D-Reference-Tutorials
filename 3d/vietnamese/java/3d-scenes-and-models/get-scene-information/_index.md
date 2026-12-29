@@ -78,10 +78,6 @@ url: /vi/java/3d-scenes-and-models/get-scene-information/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách định nghĩa đơn vị và xuất cảnh sang FBX trong Java
 
 ## Giới thiệu
@@ -217,10 +213,3 @@ A: Hoàn toàn có thể. Tải tệp bằng `new Scene("input.fbx")`, chỉnh s
 
 - [Reduce 3D File Size – Compress Scenes with Aspose.3D for Java](/3d/java/3d-scenes-and-models/compress-3d-scenes/)
 - [How to set vector3 color java: Change Diffuse Color and Manage 3D Properties in Java Scenes using Aspose.3D](/3d/java/3d-scenes-and-models/managing-3d-properties-scenes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

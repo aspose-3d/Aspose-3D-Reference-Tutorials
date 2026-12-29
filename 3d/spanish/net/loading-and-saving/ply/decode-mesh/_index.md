@@ -7,10 +7,6 @@ weight: 11
 url: /es/net/loading-and-saving/ply/decode-mesh/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Decodificación de malla del formato PLY
 
 ## Introducción
@@ -63,9 +59,3 @@ R: ¡De hecho! Aspose.3D te permite modificar y mejorar tu malla, brindándote c
 R: ¡Ciertamente! Toma tu[prueba gratis](https://releases.aspose.com/) y experimente la magia de Aspose.3D de primera mano.
 ### P: ¿Cómo puedo obtener una licencia temporal para pruebas extendidas?
  Una visita[este enlace](https://purchase.aspose.com/temporary-license/) para obtener una licencia temporal para una experiencia de prueba inmersiva.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

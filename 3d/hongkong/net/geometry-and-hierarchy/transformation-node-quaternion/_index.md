@@ -8,10 +8,6 @@ url: /zh-hant/net/geometry-and-hierarchy/transformation-node-quaternion/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.3D for .NET 中對 Transform Node 應用四元數旋轉
 
 ## 簡介
@@ -173,10 +169,3 @@ A5：請至[此處](https://purchase.aspose.com/temporary-license/)取得臨時�
 **最後更新：** 2026-01-22  
 **測試環境：** Aspose.3D 24.11 for .NET  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

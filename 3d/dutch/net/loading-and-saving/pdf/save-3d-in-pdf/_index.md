@@ -7,10 +7,6 @@ weight: 19
 url: /nl/net/loading-and-saving/pdf/save-3d-in-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 3D opslaan in PDF
 
 ## Invoering
@@ -104,9 +100,3 @@ A2: Absoluut! Zoals u in de zelfstudie laat zien, kunt u de weergavemodi, verlic
 ### V5: Hoe kan ik een tijdelijke licentie verkrijgen voor Aspose.3D voor .NET?
 
  A5: Ga naar om een tijdelijke licentie te krijgen[deze link](https://purchase.aspose.com/temporary-license/) en volg de meegeleverde instructies.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -66,10 +66,6 @@ url: /hi/java/point-clouds/decode-meshes-java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पॉइंट क्लाउड से मेष – Aspose.3D Java के साथ मेष डिकोड करें
 
 ## परिचय
@@ -199,11 +195,3 @@ A: रेंडरिंग आपके अपने इंजन द्वा�
 - [जावा में Aspose.3D के साथ मेष को पॉइंट क्लाउड में कैसे बदलें](/3d/java/point-clouds/create-point-clouds-java/)
 - [जावा ट्यूटोरियल – Aspose.3D के साथ 3D मेष में पॉलीगॉन कैसे बनाएं](/3d/java/transforming-3d-meshes/create-polygons-in-meshes/)
 - [जावा में मेष नॉर्मल्स की गणना और 3D मेष में नॉर्मल्स जोड़ना (Aspose.3D का उपयोग करके)](/3d/java/3d-mesh-data/generate-mesh-data/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

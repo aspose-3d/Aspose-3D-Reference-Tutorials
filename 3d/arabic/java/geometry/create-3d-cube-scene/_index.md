@@ -54,10 +54,6 @@ url: /ar/java/geometry/create-3d-cube-scene/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # دروس رسومات Java ثلاثية الأبعاد: إنشاء مشهد مكعب ثلاثي الأبعاد باستخدام Aspose.3D
 
 ## المقدمة
@@ -187,11 +183,3 @@ System.out.println("\nCube Scene created successfully.\nFile saved at " + MyDir)
 - [إنشاء مشهد ثلاثي الأبعاد Java - تطبيق مواد PBR باستخدام Aspose.3D](/3d/java/geometry/apply-pbr-materials-to-objects/)
 - [java 3d graphics tutorial – دمج المصفوفات Aspose.3D](/3d/java/geometry/transform-3d-nodes-with-matrices/)
 - [إنشاء مشهد ثلاثي الأبعاد متحرك في Java – درس Aspose.3D](/3d/java/animations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

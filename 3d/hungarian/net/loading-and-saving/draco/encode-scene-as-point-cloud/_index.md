@@ -7,10 +7,6 @@ weight: 14
 url: /hu/net/loading-and-saving/draco/encode-scene-as-point-cloud/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # A jelenet pontfelhőként kódolva
 
 ## Bevezetés
@@ -66,9 +62,3 @@ Igen, felfedezheti az Aspose.3D-t egy ingyenes próbaverzióval. Töltsd le[itt]
  Látogassa meg az Aspose.3D fórumot[itt](https://forum.aspose.com/c/3d/18) közösségi támogatásra és beszélgetésekre.
 ### Szükségem van ideiglenes engedélyre a teszteléshez?
  Igen, ha teszteli a könyvtárat, szerezhet ideiglenes licencet[itt](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

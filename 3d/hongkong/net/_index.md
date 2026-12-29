@@ -7,10 +7,6 @@ url: /zh-hant/net/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何套用 PBR – 使用 Aspose.3D for .NET 轉換文字為網格
 
 ## 簡介
@@ -112,10 +108,3 @@ weight: 10
 **最後更新：** 2026-03-28  
 **測試環境：** Aspose.3D 24.12 for .NET  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

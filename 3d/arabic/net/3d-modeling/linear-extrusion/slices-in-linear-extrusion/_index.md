@@ -9,10 +9,6 @@ url: /ar/net/3d-modeling/linear-extrusion/slices-in-linear-extrusion/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إجراء البثق الخطي مع الشرائح باستخدام Aspose.3D لـ .NET
 
 ## المقدمة
@@ -162,10 +158,3 @@ scene.Save("Your Output Directory" + "SlicesInLinearExtrusion.obj", FileFormat.W
 **آخر تحديث:** 2026-03-23  
 **تم الاختبار مع:** Aspose.3D 24.11 لـ .NET (أحدث إصدار وقت الكتابة)  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

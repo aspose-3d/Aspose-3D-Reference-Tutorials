@@ -9,10 +9,6 @@ url: /th/net/geometry-and-hierarchy/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เรขาคณิตและลำดับชั้น
 
 ## บทนำ
@@ -157,10 +153,3 @@ A: ทำการแปลงเป็นชุดเมื่อเป็น�
 **ผู้เขียน:** Aspose
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -8,10 +8,6 @@ url: /ko/net/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PBR 적용 방법 – Aspose.3D for .NET을 사용한 텍스트를 메쉬로 변환
 
 ## 소개
@@ -113,10 +109,3 @@ PBR(Physically‑Based Rendering)을 적용한다는 것은 재질에 금속성,
 **최종 업데이트:** 2026-03-28  
 **테스트 환경:** Aspose.3D 24.12 for .NET  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

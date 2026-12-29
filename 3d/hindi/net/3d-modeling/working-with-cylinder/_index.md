@@ -9,10 +9,6 @@ url: /hi/net/3d-modeling/working-with-cylinder/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # कैसे बनाएं सिलेंडर विद शियर बॉटम – Aspose.3D for .NET
 
 ## परिचय
@@ -149,10 +145,3 @@ scene.Save("Your Document Directory" + "CustomizedShearBottomCylinder.obj", File
 **अंतिम अपडेट:** 2026-03-26  
 **परीक्षित संस्करण:** Aspose.3D for .NET (नवीनतम रिलीज)  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

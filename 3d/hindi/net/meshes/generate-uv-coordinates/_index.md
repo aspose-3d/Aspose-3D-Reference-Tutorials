@@ -7,10 +7,6 @@ weight: 11
 url: /hi/net/meshes/generate-uv-coordinates/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # यूवी निर्देशांक उत्पन्न करना
 
 ## परिचय
@@ -80,9 +76,3 @@ Aspose.3D मुख्य रूप से .NET भाषाओं का सम
  हाँ, आप प्राप्त कर सकते हैं[अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/) परीक्षण और मूल्यांकन के लिए.
 ### प्रश्न: मुझे अतिरिक्त ट्यूटोरियल और संसाधन कहां मिल सकते हैं?
  पता लगाएं[Aspose.3D दस्तावेज़ीकरण](https://reference.aspose.com/3d/net/) व्यापक मार्गदर्शिकाओं और उदाहरणों के लिए।
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

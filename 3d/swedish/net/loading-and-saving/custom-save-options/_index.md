@@ -7,10 +7,6 @@ weight: 21
 url: /sv/net/loading-and-saving/custom-save-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Anpassade sparalternativ
 
 ## Introduktion
@@ -137,9 +133,3 @@ S1: Ja, Aspose.3D är kompatibel med olika .NET-ramverk, vilket säkerställer f
 ### F5: Hur kan jag få en tillfällig licens för Aspose.3D?
 
  A5: Skaffa en tillfällig licens[här](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

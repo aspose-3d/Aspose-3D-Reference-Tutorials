@@ -7,10 +7,6 @@ weight: 27
 url: /th/net/loading-and-saving/amf
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # รองรับรูปแบบไฟล์การผลิตขั้นสูง
 
 ## การแนะนำ
@@ -21,18 +17,10 @@ url: /th/net/loading-and-saving/amf
 
 Aspose.3D อำนวยความสะดวกในการส่งออกฉาก 3D เป็นรูปแบบไฟล์ Additive Manufacturing (AMF) โดยเปิดใช้งานการบีบอัด คุณสมบัตินี้ช่วยให้มั่นใจได้ถึงการจัดเก็บและการส่งผ่านโมเดล 3D ที่มีประสิทธิภาพ โดยลดขนาดไฟล์ในขณะที่ยังคงรักษาความเที่ยงตรงทางเรขาคณิตและภาพของฉากดั้งเดิม
 
-
 [อ่านบทช่วยสอน: ส่งออกไฟล์ AMF ที่ถูกบีบอัด](export-scene-compressed-amf)
-
 
 ## พร้อมที่จะเริ่มต้นหรือยัง?
 
 เริ่มต้นการเดินทางแห่งความเป็นไปได้ไร้ขีดจำกัดด้วย Aspose.3D สำหรับ .NET ไม่ว่าคุณจะเป็นมือใหม่หรือนักพัฒนาที่มีประสบการณ์ บทช่วยสอนของเรารองรับทุกระดับทักษะ พลิกโฉมประสบการณ์การสร้างแบบจำลอง 3 มิติของคุณ - สำรวจ สร้างสรรค์ และสร้างนวัตกรรมด้วย Aspose.3D สำหรับ .NET
 
 พร้อมที่จะยกระดับทักษะการสร้างแบบจำลอง 3 มิติของคุณแล้วหรือยัง? เริ่มสำรวจบทช่วยสอน ปลดปล่อยศักยภาพสูงสุดของ Aspose.3D สำหรับ .NET และปั้นผลงานชิ้นเอก 3D ของคุณได้อย่างง่ายดาย
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

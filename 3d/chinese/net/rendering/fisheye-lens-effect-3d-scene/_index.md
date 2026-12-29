@@ -7,10 +7,6 @@ weight: 12
 url: /zh/net/rendering/fisheye-lens-effect-3d-scene/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.3D for .NET 应用鱼眼镜头效果
 
 ## 介绍
@@ -83,9 +79,3 @@ renderer.Execute(fisheye, final);
 3D 场景的大小主要受系统资源的限制。确保您的硬件可以处理场景的大小。
 ### 我可以使用不同的输出格式而不是 PNG 来获得鱼眼效果结果吗？
 是的，您可以根据您的要求修改代码以将输出保存为不同的图像格式。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

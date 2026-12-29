@@ -16,10 +16,6 @@ url: /el/net/geometry-and-hierarchy/create-cube-scenes/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε σκηνές κύβου με Aspose.3D για .NET
 
 ## Εισαγωγή
@@ -168,10 +164,3 @@ A: Αποκτήστε μια προσωρινή άδεια [εδώ](https://purc
 **Τελευταία ενημέρωση:** 2026-04-12  
 **Δοκιμή με:** Aspose.3D for .NET 24.11 (τελευταία έκδοση τη στιγμή της συγγραφής)  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

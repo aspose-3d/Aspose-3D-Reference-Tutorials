@@ -79,10 +79,6 @@ url: /zh-hant/java/3d-objects-and-scenes/modify-sphere-radius/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立 3D 球體並匯出為 OBJ
 
 ## 介紹
@@ -222,9 +218,3 @@ A: 當然可以——只要在呼叫 `scene.save` 時更改 `FileFormat` 列舉�
 - [如何在 Java 使用 Aspose.3D Java API 為 3D 物件設定法線](/3d/java/geometry/set-up-normals-on-3d-objects/)
 - [如何在 Java 中將紋理嵌入 FBX – 使用 Aspose.3D 為 3D 物件套用材質](/3d/java/geometry/apply-materials-to-3d-objects/)
 - [如何在 Java 中變更平面方向並匯出 OBJ](/3d/java/3d-scenes-and-models/change-plane-orientation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

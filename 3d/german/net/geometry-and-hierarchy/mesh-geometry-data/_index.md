@@ -10,10 +10,6 @@ url: /de/net/geometry-and-hierarchy/mesh-geometry-data/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man ein Mesh erstellt – Arbeiten mit Mesh‑Geometriedaten
 
 ## Einführung
@@ -149,13 +145,6 @@ A: Die offizielle Aspose.3D‑Dokumentation und das Beispiel‑Repository enthal
 ## Fazit
 
 Herzlichen Glückwunsch! Sie haben erfolgreich **gdie Szene als FBX speichert** mit Aspose.3D für .NET. Experimentieren Sie mit verschiedenen Geometrien, Materialien und Exportformaten, um Ihre 3D‑Grafikprogrammierungben.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

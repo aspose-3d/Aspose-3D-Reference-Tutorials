@@ -10,10 +10,6 @@ url: /th/net/animation/
 weight: 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีทำให้ฉาก 3D เคลื่อนไหวด้วย Aspose.3D สำหรับ .NET
 
 ## บทนำ
@@ -103,10 +99,3 @@ A: ควรจำกัดจำนวนคีย์เฟรม, ใช้เ
 **Author:** Aspose  
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

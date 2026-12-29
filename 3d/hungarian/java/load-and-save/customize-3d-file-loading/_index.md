@@ -11,10 +11,6 @@ url: /hu/java/load-and-save/customize-3d-file-loading/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Koordináta-rendszer megfordítása – 3D fájl betöltés testreszabása Java-ban az Aspose.3D segítségével
 
 A 3D tervezés és fejlesztés folyamatosan változó világában a modellek importálásakor a **koordináta-rendszer megfordítása** gyakori követelmény. Akár jobb‑kezes rendszerről bal‑kezesre konvertálja az eszközöket, akár a modelljeit a motorja tengelykonvencióihoz kell igazítania, az Aspose.3D for Java finomhangolt vezérlést biztosít. Ez a bemutató végigvezet a **3D import testreszabásán** az Aspose.3D `LoadOptions` használatával, lefedve a legnépszerűbb formátumokat, mint a 3DS, OBJ, STL, U3D, glTF, PLY, X, és az opcionális FBX.
@@ -187,10 +183,3 @@ Igen, szerezze be az ideiglenes licencet [here](https://purchase.aspose.com/temp
 **Utolsó frissítés:** 2026-02-25  
 **Tesztelve:** Aspose.3D for Java 24.11 (legújabb)  
 **Szerző:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

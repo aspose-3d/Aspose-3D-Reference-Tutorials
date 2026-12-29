@@ -9,10 +9,6 @@ url: /tr/net/3d-modeling/primitive-3d-models/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.3D ile 3D Kutu ve Silindir Modelleri Oluşturma
 
 ## Giriş
@@ -142,10 +138,3 @@ C5: Daha fazla öğretici ve örnek için [belgelendirme](https://reference.aspo
 **Yazar:** Aspose  
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

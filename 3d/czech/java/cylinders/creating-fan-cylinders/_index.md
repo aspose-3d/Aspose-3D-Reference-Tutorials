@@ -49,10 +49,6 @@ url: /cs/java/cylinders/creating-fan-cylinders/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit tvar větráku válce pomocí Aspose.3D pro Java
 
 ## Úvod
@@ -199,11 +195,3 @@ A: Získejte ji [zde](https://purchase.aspose.com/temporary-license/) pro odemkn
 - [Jak vytvořit modely válců s Aspose.3D pro Java](/3d/java/cylinders/)
 - [Aspose dočasná licence – Vytvořit válec s posunutým vrcholem (Java)](/3d/java/cylinders/creating-cylinders-with-offset-top/)
 - [Jak změnit orientaci roviny a exportovat OBJ v Javě](/3d/java/3d-scenes-and-models/change-plane-orientation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

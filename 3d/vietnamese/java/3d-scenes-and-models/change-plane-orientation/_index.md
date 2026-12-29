@@ -71,10 +71,6 @@ url: /vi/java/3d-scenes-and-models/change-plane-orientation/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách xuất OBJ và thay đổi hướng mặt phẳng trong Java
 
 ## Giới thiệu
@@ -212,10 +208,3 @@ Thông qua việc đặt up‑vector tùy chỉnh, bạn có thể thay đổi h
 - [Xuất mô hình sang FBX với Quaternion trong Java bằng Aspose.3D](/3d/java/geometry/transform-3d-nodes-with-quaternions/)
 - [Học cách xuất tệp PLY trong Java với Aspose.3D – cách xuất ply](/3d/java/point-clouds/ply-export-point-clouds-java/)
 - [Lưu cảnh 3D trong Java với Aspose.3D – Chuyển đổi tệp 3D hiệu quả](/3d/java/load-and-save/save-3d-scenes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

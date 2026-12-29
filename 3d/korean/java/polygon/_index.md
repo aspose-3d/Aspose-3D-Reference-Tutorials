@@ -50,10 +50,6 @@ url: /ko/java/polygon/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java를 사용한 3D 모델의 폴리곤 조작
 
 ## 소개
@@ -136,11 +132,3 @@ A: OBJ, FBX, glTF, 그리고 확장 STL 포맷을 사용할 경우 STL 모두 As
 - [Java 3D 모델용 UV 좌표 생성 방법](/3d/java/polygon/generate-uv-coordinates/)
 - [UV 좌표 생성 – Aspose.3D와 함께 Java에서 3D 객체에 UV 적용](/3d/java/geometry/apply-uv-coordinates-to-3d-objects/)
 - [Aspose 사용법 – Java 3D에서 폴리곤을 삼각형으로 변환](/3d/java/polygon/convert-polygons-triangles/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

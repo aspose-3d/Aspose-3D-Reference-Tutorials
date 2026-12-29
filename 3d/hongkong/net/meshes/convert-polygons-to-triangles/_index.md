@@ -7,10 +7,6 @@ weight: 10
 url: /zh-hant/net/meshes/convert-polygons-to-triangles/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將多邊形轉換為三角形
 
 ## 介紹
@@ -58,9 +54,3 @@ scene.Save("Your Output Directory" + "triangulated_out.fbx", FileFormat.FBX7400A
 您可以獲得臨時許可證[這裡](https://purchase.aspose.com/temporary-license/).
 ### 5. 在哪裡可以購買 Aspose.3D for .NET？
 您可以購買Aspose.3D[這裡](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

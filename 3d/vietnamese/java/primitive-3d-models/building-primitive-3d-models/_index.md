@@ -59,10 +59,6 @@ url: /vi/java/primitive-3d-models/building-primitive-3d-models/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xuất cảnh dưới dạng FBX và tạo hình trụ với Aspose.3D Java
 
 ## Giới thiệu
@@ -188,9 +184,3 @@ Bạn đã học cách **xuất cảnh dưới dạng FBX**, và cách **tạo h
 - [Cách xuất cảnh sang FBX và lấy thông tin cảnh 3D trong Java](/3d/java/3d-scenes-and-models/get-scene-information/)
 - [Cách xuất FBX và xây dựng cấu trúc node trong Java](/3d/java/geometry/build-node-hierarchies/)
 - [Cách tạo mô hình hình trụ với Aspose.3D cho Java](/3d/java/cylinders/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

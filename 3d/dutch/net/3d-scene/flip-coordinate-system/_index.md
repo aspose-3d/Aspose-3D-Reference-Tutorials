@@ -9,10 +9,6 @@ url: /nl/net/3d-scene/flip-coordinate-system/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe Coördinaten omkeren in 3D‑scènes met Aspose.3D voor .NET
 
 ## Inleiding
@@ -127,10 +123,3 @@ Je weet nu **hoe je coördinaten omdraait** in een 3D‑scène met Aspose.3D voo
 **Laatst bijgewerkt:** 2026-03-26  
 **Getest met:** Aspose.3D for .NET (latest release)  
 **Auteur:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

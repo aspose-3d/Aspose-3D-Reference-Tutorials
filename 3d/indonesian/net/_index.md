@@ -10,10 +10,6 @@ url: /id/net/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menerapkan PBR – Mengonversi Teks menjadi Mesh dengan Aspose.3D untuk .NET
 
 ## Pendahuluan
@@ -115,10 +111,3 @@ Siapkan **camera animation**, animasikan properti mesh, dan atur adegan dinamis.
 **Terakhir Diperbarui:** 2026-03-28  
 **Diuji Dengan:** Aspose.3D 24.12 untuk .NET  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

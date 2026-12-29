@@ -68,10 +68,6 @@ url: /cs/java/primitive-3d-models/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod 3D na FBX – Primitivní modelování s Aspose.3D pro Java  
 
 ## Úvod  
@@ -166,10 +162,3 @@ A: Podrobné dokumenty jsou k dispozici na oficiální webové stránce Aspose v
 - [Vytvořit podřízené uzly a exportovat FBX v Javě s Aspose.3D](/3d/java/geometry/build-node-hierarchies/)
 - [Převést síť na FBX a nastavit barvu materiálu v Java 3D](/3d/java/geometry/share-mesh-geometry-data/)
 - [Převést 3D na FBX a optimalizovat ukládání v Javě s Aspose.3D](/3d/java/load-and-save/optimize-3d-file-saving/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

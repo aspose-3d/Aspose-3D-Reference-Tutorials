@@ -7,10 +7,6 @@ weight: 10
 url: /zh/net/meshes/build-tangent-binormal-data/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 构建切线和副法线数据
 
 ## 介绍
@@ -91,9 +87,3 @@ Aspose.3D 支持多种格式，如 OBJ、STL 和 glTF。只需将您的模型转
  Aspose.3D 有一个全面的文档门户，位于[这里](https://docs.aspose.com/3d/net/)。此外，Aspose 社区论坛位于[这里](https://forum.aspose.com/)总是充满乐于助人的开发人员。
 ### 我可以将 Aspose.3D 用于商业项目吗？ 
 是的！ Aspose.3D 提供各种许可选项来满足您的需求。查看他们的定价页面[这里](https://purchase.aspose.com/buy)
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 12
 url: /ja/net/meshes/convert-primitive-to-mesh/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # パラメトリック プリミティブをメッシュに変換する
 
 ## 導入
@@ -26,7 +22,6 @@ Aspose.3D のプリミティブ シェイプはプロシージャル モデリ�
 3D ビジュアライゼーション、シミュレーション、ゲーム アセットのいずれを作成している場合でも、Aspose.3D のプリミティブはプロシージャル モデリングの強固な基盤を提供します。プリミティブをプログラムで定義および操作できるため、3D コンテンツ作成パイプラインを合理化し、印象的な 3D モデルを効率的に構築できます。
 
 このチュートリアルでは、Aspose.3D を使用してボックス、球、円柱、ピラミッドなどのプリミティブな形状を 3D メッシュに変換する方法を学習し、プログラムで複雑な 3D モデルを作成できるようにします。
-
 
 ## 前提条件
 チュートリアルに入る前に、次の前提条件が満たされていることを確認してください。
@@ -79,9 +74,3 @@ Aspose.3D for .NET を使用すると、開発者はアプリケーション内�
 はい、Aspose.3D を探索してください。[無料トライアル](https://releases.aspose.com/)コミットする前にその機能を体験してください。
 ### テスト目的で一時ライセンスを取得できますか?
 はい、確保してください[仮免許](https://purchase.aspose.com/temporary-license/)Aspose.3D を総合的に評価します。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

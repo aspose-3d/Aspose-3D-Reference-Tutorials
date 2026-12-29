@@ -54,10 +54,6 @@ url: /tr/java/animations/add-animation-properties-to-scenes/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java ile Aspose.3D'de 3D sahneleri nasıl canlandırılır
 
 ## Giriş
@@ -236,10 +232,3 @@ Artık Java'da Aspose.3D ile **3D nesneleri nasıl canlandırılır** biliyorsun
 - [Aspose.3D for Java ile FBX Dosyası Oluştur – 3D Grafik Öğreticisi](/3d/java/load-and-save/create-empty-3d-document/)
 - [Aspose.3D ile Java'da 3D Sahneleri Kaydet – 3D Dosyalarını Verimli Dönüştür](/3d/java/load-and-save/save-3d-scenes/)
 - [Aspose.3D kullanarak Java'da Kuaterniyonlarla Modeli FBX'e Dışa Aktar](/3d/java/geometry/transform-3d-nodes-with-quaternions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

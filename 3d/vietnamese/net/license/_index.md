@@ -7,10 +7,6 @@ weight: 36
 url: /vi/net/license/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Giấy phép
 
 ## Giới thiệu
@@ -28,9 +24,3 @@ Việc mở khóa toàn bộ tiềm năng của Aspose.3D cho .NET thông qua c�
 ## Hướng dẫn cấp phép
 ### [Xin giấy phép cho Aspose.3D cho .NET](./apply-license/)
 Khai phá sức mạnh của Aspose.3D cho .NET bằng cách áp dụng giấy phép một cách liền mạch. Hãy làm theo hướng dẫn từng bước của chúng tôi để có trải nghiệm tích hợp suôn sẻ.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

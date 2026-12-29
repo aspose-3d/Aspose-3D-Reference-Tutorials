@@ -42,10 +42,6 @@ url: /cs/java/point-clouds/generate-point-clouds-spheres-java/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Generování Aspose 3D Point Cloud z koulí v Javě
 
 ## Úvod
@@ -226,15 +222,8 @@ FileFormat.DRACO.encode(sphere, "Your Document Directory" + "sphere.drc", opt);
 // ExEnd:5
 ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Související tutoriály
 
 - [Jak převést mesh na point cloud v Javě s Aspose.3D](/3d/java/point-clouds/create-point-clouds-java/)
 - [Jak exportovat PLY – Point Cloudy s Aspose.3D pro Java](/3d/java/point-clouds/export-point-clouds-ply-java/)
 - [Jak vytvořit sphere mesh v Javě – Komprimovat 3D meshe pomocí Google Draco](/3d/java/3d-mesh-data/compress-meshes-google-draco/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

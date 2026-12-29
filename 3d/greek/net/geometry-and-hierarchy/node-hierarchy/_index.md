@@ -7,10 +7,6 @@ weight: 16
 url: /el/net/geometry-and-hierarchy/node-hierarchy/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Κατανόηση της Ιεραρχίας Κόμβων
 
 ## Εισαγωγή
@@ -135,9 +131,3 @@ A3: Εγγραφείτε στο φόρουμ υποστήριξης, μοιρα�
 ### Ε5: Ποια είναι η διαφορά μεταξύ μιας προσωρινής άδειας και μιας πλήρους άδειας;
 
 A5: Μια προσωρινή άδεια παρέχει βραχυπρόθεσμη πρόσβαση για σκοπούς αξιολόγησης, ενώ μια πλήρης άδεια προσφέρει απεριόριστη χρήση.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

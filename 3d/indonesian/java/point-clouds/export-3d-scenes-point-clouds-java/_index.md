@@ -44,10 +44,6 @@ url: /id/java/point-clouds/export-3d-scenes-point-clouds-java/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekspor Adegan 3D sebagai Awan Titik dengan Aspose.3D untuk Java
 
 ## Pendahuluan
@@ -176,15 +172,8 @@ A: Saat ini hanya OBJ yang didukung untuk ekspor awan titik; Anda dapat mengonve
 **Diuji Dengan:** Aspose.3D untuk Java 24.12  
 **Penulis:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial Terkait
 
 - [How to Convert Mesh to Point Cloud in Java with Aspose.3D](/3d/java/point-clouds/create-point-clouds-java/)
 - [How to Export PLY - Point Clouds with Aspose.3D for Java](/3d/java/point-clouds/export-point-clouds-ply-java/)
 - [Import PLY File Java – Load PLY Point Clouds Seamlessly](/3d/java/point-clouds/load-ply-point-clouds-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

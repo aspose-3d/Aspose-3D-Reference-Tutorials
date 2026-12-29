@@ -7,10 +7,6 @@ weight: 10
 url: /fr/net/loading-and-saving/draco/decode-mesh/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maillage de décodage
 
 ## Introduction
@@ -61,9 +57,3 @@ Absolument! Aspose.3D prend en charge une large gamme de formats de maillage, ga
  Certainement! Prenez votre[essai gratuit](https://releases.aspose.com/) expérimenter les prouesses d’Aspose.3D avant de prendre des engagements.
 ### Besoin d'une licence temporaire pour un projet à court terme ?
  Se diriger vers[Permis temporaire](https://purchase.aspose.com/temporary-license/) et acquérez une licence temporaire adaptée aux besoins de votre projet.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

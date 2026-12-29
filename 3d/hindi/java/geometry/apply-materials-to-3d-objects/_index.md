@@ -54,10 +54,6 @@ url: /hi/java/geometry/apply-materials-to-3d-objects/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java में Aspose.3D का उपयोग करके टेक्सचर के साथ FBX निर्यात कैसे करें
 
 ## परिचय
@@ -277,10 +273,3 @@ A: Yes, you can create multiple `Material` instances and assign them to specific
 - [Aspose.3D for Java के साथ FBX फ़ाइल बनाएं – 3D ग्राफ़िक्स ट्यूटोरियल](/3d/java/load-and-save/create-empty-3d-document/)
 - [Aspose.3D के साथ Java में चाइल्ड नोड्स बनाएं और FBX निर्यात करें](/3d/java/geometry/build-node-hierarchies/)
 - [Aspose.3D के साथ Java में 3D सीन सहेजें – 3D फ़ाइलें कुशलता से कनवर्ट करें](/3d/java/load-and-save/save-3d-scenes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

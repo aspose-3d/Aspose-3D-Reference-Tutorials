@@ -7,10 +7,6 @@ weight: 13
 url: /id/net/geometry-and-hierarchy/expose-geometric-transformation/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengekspos Transformasi Geometris
 
 ## Perkenalan
@@ -104,9 +100,3 @@ A1: Aspose.3D kompatibel dengan berbagai kerangka .NET, memastikan fleksibilitas
 ### Q5: Bagaimana cara membeli Aspose.3D untuk .NET?
 
  A5: Untuk membeli Aspose.3D untuk .NET, kunjungi[halaman pembelian](https://purchase.aspose.com/buy) di situs web Aspose.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

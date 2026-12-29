@@ -66,10 +66,6 @@ url: /pl/java/point-clouds/export-point-clouds-ply-java/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak przekonwertować chmurę punktów do PLY przy użyciu Aspose.3D dla Javy
 
 ## Wprowadzenie
@@ -203,9 +199,3 @@ A5: Kup Aspose.3D dla Javy [tutaj](https://purchase.aspose.com/buy).
 - [Jak przekonwertować siatkę na chmurę punktów w Javie przy użyciu Aspose.3D](/3d/java/point-clouds/create-point-clouds-java/)
 - [Generowanie chmury punktów Aspose 3D z kul w Javie](/3d/java/point-clouds/generate-point-clouds-spheres-java/)
 - [Import pliku PLY w Javie – Ładowanie chmur punktów PLY bezproblemowo](/3d/java/point-clouds/load-ply-point-clouds-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

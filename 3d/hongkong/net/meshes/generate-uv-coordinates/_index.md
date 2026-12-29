@@ -7,10 +7,6 @@ weight: 11
 url: /zh-hant/net/meshes/generate-uv-coordinates/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 產生 UV 座標
 
 ## 介紹
@@ -80,9 +76,3 @@ Aspose.3D 主要支援 .NET 語言，但您可以探索互通性選項。
 是的，您可以獲得[臨時執照](https://purchase.aspose.com/temporary-license/)用於測試和評估。
 ### Q：在哪裡可以找到其他教學和資源？
 探索[Aspose.3D 文檔](https://reference.aspose.com/3d/net/)取得全面的指南和範例。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

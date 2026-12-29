@@ -7,10 +7,6 @@ weight: 28
 url: /ko/net/materials/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 재료
 
 ## 소개
@@ -37,9 +33,3 @@ url: /ko/net/materials/
 .NET용 Aspose.3D를 사용하여 내장된 텍스처로 매혹적인 3D 장면을 만드세요. 놀라운 결과를 얻으려면 단계별 가이드를 따르십시오.
 ### [임베디드 텍스처 덤핑](./dump-embedded-textures/)
 .NET용 Aspose.3D를 사용하여 3D 모델에 포함된 텍스처의 비밀을 풀어보세요. 원활한 통합을 위한 단계별 가이드를 살펴보세요. 지금 무료 평가판을 다운로드하세요!
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

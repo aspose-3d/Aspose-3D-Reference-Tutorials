@@ -67,10 +67,6 @@ url: /hu/java/linear-extrusion/applying-twist/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose 3D Java: 3D jelenet létrehozása csavart extrúzióval
 
 Ebben a **java 3d scene** oktatóanyagainkban megtanulod, hogyan **hozz létre egy 3D jelenetet**, alkalmazz egy *linear extrusion twist*-t, és végül **exportáld OBJ Java** fájlokat az **Aspose 3D Java** segítségével. Akár játékeszközt, CAD prototípust vagy vizuális effektust építesz, a csavart hozzáadva az extrúzióhoz dinamikus, spirál‑szerű megjelenést kölcsönöz a modelljeidnek, ami egyszerű extrúzióval lehetetlen.
@@ -254,11 +250,3 @@ scene.save(MyDir + "TwistInLinearExtrusion.obj", FileFormat.WAVEFRONTOBJ);
 - [Hogyan hozzunk létre 3D jelenetet csavart eltolással lineáris extrúzióban az Aspose.3D for Java használatával](/3d/java/linear-extrusion/using-twist-offset/)
 - [Hogyan állítsuk be az irányt lineáris extrúzióban az Aspose.3D for Java-val](/3d/java/linear-extrusion/setting-direction/)
 - [3D extrúzió létrehozása Java-val az Aspose.3D segítségével](/3d/java/linear-extrusion/performing-linear-extrusion/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

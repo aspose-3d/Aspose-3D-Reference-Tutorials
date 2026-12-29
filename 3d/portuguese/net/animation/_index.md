@@ -9,10 +9,6 @@ url: /pt/net/animation/
 weight: 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Animar Cenas 3D com Aspose.3D para .NET
 
 ## Introdução
@@ -102,10 +98,3 @@ Desbloqueie a magia da animação 3D com Aspose.3D para .NET. Configure alvos e 
 **Autor:** Aspose  
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

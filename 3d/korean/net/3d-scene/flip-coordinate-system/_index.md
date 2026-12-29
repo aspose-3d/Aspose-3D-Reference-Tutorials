@@ -9,10 +9,6 @@ url: /ko/net/3d-scene/flip-coordinate-system/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.3D for .NET을 사용하여 3D 도박에서 찾는 방법
 
 ## 소개
@@ -127,10 +123,3 @@ A: 지원 및 토론을 위해 Aspose 커뮤니티 토론을 [여기](https://fo
 **마지막 업데이트:** 2026-03-26  
 **테스트 환경:** Aspose.3D for .NET (latest release)  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

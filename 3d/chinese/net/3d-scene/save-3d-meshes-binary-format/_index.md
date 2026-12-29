@@ -9,10 +9,6 @@ url: /zh/net/3d-scene/save-3d-meshes-binary-format/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.3D for .NET 将 3D 网格保存为自定义二进制格式
 
 ## 介绍
@@ -200,10 +196,3 @@ A5：是的，您可以在 [purchase page](https://purchase.aspose.com/buy) 购�
 **Last Updated:** 2026-03-28  
 **Tested With:** Aspose.3D 24.11 for .NET (latest at time of writing)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

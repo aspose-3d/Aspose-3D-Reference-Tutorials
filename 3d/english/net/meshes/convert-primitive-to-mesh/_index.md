@@ -7,10 +7,6 @@ weight: 12
 url: /net/meshes/convert-primitive-to-mesh/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converting Parametric Primitive to Mesh
 
 ## Introduction
@@ -26,7 +22,6 @@ Aspose.3D's primitive shapes serve as building blocks for procedural modeling, e
 Whether you're creating 3D visualizations, simulations, or game assets, Aspose.3D's primitives provide a solid foundation for procedural modeling. With the ability to define and manipulate primitives programmatically, you can streamline your 3D content creation pipeline and build impressive 3D models efficiently.
 
 In this tutorial, you'll learn how to convert primitive shapes like boxes, spheres, cylinders, and pyramids into 3D meshes using Aspose.3D, enabling you to create complex 3D models programmatically.
-
 
 ## Prerequisites
 Before diving into the tutorial, ensure you have the following prerequisites in place:
@@ -79,10 +74,3 @@ Visit the [Aspose.3D forum](https://forum.aspose.com/c/3d/18) for dedicated tech
 Yes, explore Aspose.3D with the [free trial](https://releases.aspose.com/) to experience its capabilities before making a commitment.
 ### Can I obtain a temporary license for testing purposes?
 Yes, secure a [temporary license](https://purchase.aspose.com/temporary-license/) to evaluate Aspose.3D comprehensively.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

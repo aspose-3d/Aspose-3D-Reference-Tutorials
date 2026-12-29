@@ -10,10 +10,6 @@ url: /el/net/3d-modeling/linear-extrusion/slices-in-linear-extrusion/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να κάνετε Γραμμική Εξώθηση με Φέτες χρησιμοποιώντας το Aspose.3D για .NET
 
 ## Εισαγωγή
@@ -163,10 +159,3 @@ scene.Save("Your Output Directory" + "SlicesInLinearExtrusion.obj", FileFormat.W
 **Τελευταία Ενημέρωση:** 2026-03-23  
 **Δοκιμή Με:** Aspose.3D 24.11 for .NET (latest at time of writing)  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

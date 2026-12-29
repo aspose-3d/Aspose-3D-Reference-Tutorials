@@ -56,10 +56,6 @@ url: /zh/java/linear-extrusion/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何挤压形状 – 使用 Java 进行线性挤压创建 3D 模型
 
 如果您曾经想了解在 Java 应用程序中 **how to extrude shape**，那么您来对地方了。在本教程中，我们将逐步演示 Aspose.3D for Java 的线性挤压功能，向您展示如何将简单的 2‑D 轮廓转换为完整的 3‑D 模型。无论您是构建 CAD 风格的查看器、游戏资产管线，还是仅仅在尝试几何体，掌握线性挤压都能让您只需几行代码就能创建复杂形状。
@@ -163,9 +159,3 @@ A: 有，“Applying Twist” 与 “Using Twist Offset” 教程演示了如何
 **最后更新：** 2026-05-24  
 **测试环境：** Aspose.3D for Java 24.11  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -8,10 +8,6 @@ url: /ja/net/geometry-and-hierarchy/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ジオメトリと階層
 
 ## はじめに
@@ -156,10 +152,3 @@ A: 可能な限りバッチ変換を行い、行列オブジェクトを再利�
 **Author:** Aspose
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

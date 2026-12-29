@@ -7,10 +7,6 @@ weight: 18
 url: /sv/net/geometry-and-hierarchy/setup-uv-cube/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Installation av UV på Cube
 
 ## Introduktion
@@ -125,9 +121,3 @@ S1: Aspose.3D för .NET är ett kraftfullt bibliotek för 3D-modellering och man
 ### F5: Finns tillfälliga licenser tillgängliga?
 
  A5: Ja, du kan få en tillfällig licens[här](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

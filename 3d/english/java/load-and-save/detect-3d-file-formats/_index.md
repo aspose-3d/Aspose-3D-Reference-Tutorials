@@ -12,10 +12,6 @@ keywords:
 - 3d file format detection
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Read 3D Files in Java with Aspose.3D
 
 ## Introduction
@@ -127,9 +123,3 @@ In this tutorial we covered **how to read 3d** files in Java by first detecting 
 - [Read 3D Scene Java - Load Existing 3D Scenes Effortlessly with Aspose.3D](/3d/java/load-and-save/read-existing-3d-scenes/)
 - [Flip Coordinate System – Customize 3D File Loading in Java with Aspose.3D](/3d/java/load-and-save/customize-3d-file-loading/)
 - [convert 3d file java – Save 3D Scenes with Aspose.3D](/3d/java/load-and-save/save-3d-scenes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

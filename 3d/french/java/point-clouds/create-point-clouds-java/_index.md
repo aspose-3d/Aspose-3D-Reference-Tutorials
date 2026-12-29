@@ -34,10 +34,6 @@ url: /fr/java/point-clouds/create-point-clouds-java/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir un maillage en nuage de points en Java avec l'API Aspose 3D
 
 Dans de nombreux projets de graphisme, de simulation et de visualisation de données, vous devez transformer un maillage 3D en **nuage de points**. Ce tutoriel vous montre **comment convertir un maillage en nuage de points** en utilisant l'**API Aspose 3D** pour Java, puis enregistrer le résultat sous forme de fichier DRACO compact. À la fin, vous disposerez d'un fichier nuage de points prêt à l'emploi que vous pourrez injecter dans des moteurs de rendu, des pipelines d'IA ou des applications AR/VR en quelques lignes de code seulement.
@@ -134,15 +130,8 @@ R : La référence détaillée de l'API est disponible à [documentation](ht
 **Testé avec :** Aspose.3D Java 24.12  
 **Auteur :** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriels associés
 
 - [aspose 3d point cloud - Exporter des scènes 3D en nuages de points avec Aspose.3D pour Java](/3d/java/point-clouds/export-3d-scenes-point-clouds-java/)
 - [Générer un nuage de points Aspose 3D à partir de sphères en Java](/3d/java/point-clouds/generate-point-clouds-spheres-java/)
 - [Importer un fichier PLY Java – Charger des nuages de points PLY sans effort](/3d/java/point-clouds/load-ply-point-clouds-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

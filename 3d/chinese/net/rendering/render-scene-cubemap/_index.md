@@ -7,10 +7,6 @@ weight: 14
 url: /zh/net/rendering/render-scene-cubemap/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将场景渲染为具有六个面的立方体贴图
 
 ## 介绍
@@ -92,9 +88,3 @@ cubemap.Save(fileNames, ImageFormat.Png);
 绝对地！ Aspose.3D支持渲染动画3D场景。
 ### 问：在哪里可以找到详细的文档？
 请参阅[Aspose.3D 文档](https://reference.aspose.com/3d/net/)以获得深入的信息。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

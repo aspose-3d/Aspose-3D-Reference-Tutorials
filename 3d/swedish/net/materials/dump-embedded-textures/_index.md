@@ -7,10 +7,6 @@ weight: 11
 url: /sv/net/materials/dump-embedded-textures/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dumpning av inbäddade texturer
 
 ## Introduktion
@@ -77,9 +73,3 @@ S: Aspose.3D stöder främst .NET-språk, men du kan utforska omslag eller alter
  S: Ja, en tillfällig licens är tillgänglig[här](https://purchase.aspose.com/temporary-license/).
 ### F: Var kan jag hitta omfattande dokumentation för Aspose.3D?
  S: Dokumentationen är tillgänglig[här](https://reference.aspose.com/3d/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

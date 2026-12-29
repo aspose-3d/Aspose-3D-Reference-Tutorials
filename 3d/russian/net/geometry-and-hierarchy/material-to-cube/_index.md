@@ -7,10 +7,6 @@ weight: 14
 url: /ru/net/geometry-and-hierarchy/material-to-cube/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Применение материала к кубу
 
 ## Введение
@@ -142,9 +138,3 @@ Console.WriteLine("\nMaterial added successfully to cube.\nFile saved at " + out
 ### В5: Как я могу получить поддержку по любым вопросам или вопросам?
 
  A5: Посетите[Форум Aspose.3D](https://forum.aspose.com/c/3d/18) связаться с сообществом и обратиться за помощью.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

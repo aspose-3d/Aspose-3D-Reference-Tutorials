@@ -10,10 +10,6 @@ url: /fr/net/3d-modeling/linear-extrusion/twist-offset-in-linear-extrusion/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment ajouter une torsion à une extrusion linéaire avec Aspose.3D pour .NET
 
 ## Introduction
@@ -157,10 +153,3 @@ scene.Save("Your Output Directory" + "TwistOffsetInLinearExtrusion.obj", FileFor
 **Last Updated:** 2026-03-23  
 **Tested With:** Aspose.3D for .NET (latest release)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

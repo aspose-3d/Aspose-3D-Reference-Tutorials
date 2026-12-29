@@ -10,10 +10,6 @@ url: /th/net/animation/property-to-document/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีทำให้ลูกบาศก์เคลื่อนไหวในฉาก 3D ด้วย Aspose.3D สำหรับ .NET
 
 ## บทนำ
@@ -194,10 +190,3 @@ A: สร้างโหนดแยกสำหรับแต่ละลู�
 **อัปเดตล่าสุด:** 2026-03-28  
 **ทดสอบด้วย:** Aspose.3D 24.11 for .NET  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

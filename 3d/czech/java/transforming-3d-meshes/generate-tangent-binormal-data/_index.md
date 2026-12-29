@@ -10,10 +10,6 @@ url: /cs/java/transforming-3d-meshes/generate-tangent-binormal-data/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak triangulovat síť a generovat data pro tangenty a binormály 3D sítí v Javě
 
 Vytváření realistické 3‑D grafiky často závisí na **tom, jak triangulovat síť** a následně vypočítat tangenty sítě pro správné osvětlení. V tomto tutoriálu se krok za krokem naučíte, jak triangulovat síť, generovat data pro tangenty a binormály a uložit aktualizovanou scénu — vše pomocí **Aspose.3D Java**. Na konci budete mít stabilní, produkčně připravený workflow, který můžete vložit do jakéhokoli 3‑D pipeline založeného na Javě.
@@ -61,7 +57,6 @@ MyDir = MyDir + "document.fbx";
 Scene scene = new Scene();
 scene.open(MyDir);
 ````
-
 
 > **Tip:** Nahraďte `"Your Document Directory"` absolutní cestou na vašem počítači a ujistěte se, že název souboru odpovídá skutečnému FBX souboru, který chcete upravit.
 
@@ -114,10 +109,3 @@ A: Otevřete exportovaný soubor v 3‑D prohlížeči, který zobrazuje atribut
 **Poslední aktualizace:** 2026-03-18  
 **Testováno s:** Aspose.3D pro Javu 24.11  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

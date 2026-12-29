@@ -7,10 +7,6 @@ weight: 11
 url: /id/net/loading-and-saving/ply/decode-mesh/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Decoding Mesh dari Format PLY
 
 ## Perkenalan
@@ -63,9 +59,3 @@ J: Memang! Aspose.3D memberdayakan Anda untuk mengubah dan menyempurnakan mesh A
 J: Tentu saja! Ambil milikmu[uji coba gratis](https://releases.aspose.com/) dan rasakan keajaiban Aspose.3D secara langsung.
 ### T: Bagaimana saya bisa mendapatkan lisensi sementara untuk pengujian yang diperpanjang?
  Sebuah kunjungan[Link ini](https://purchase.aspose.com/temporary-license/) untuk mendapatkan lisensi sementara untuk pengalaman uji coba yang mendalam.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

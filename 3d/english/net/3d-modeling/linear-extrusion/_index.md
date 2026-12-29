@@ -8,10 +8,6 @@ url: /net/3d-modeling/linear-extrusion/
 date: 2026-03-21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Linear Extrusion
 
 ## Introduction
@@ -89,10 +85,3 @@ A: Reuse geometry objects, limit the number of vertices per slice, and enable mu
 **Last Updated:** 2026-03-21  
 **Tested With:** Aspose.3D for .NET (latest release)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

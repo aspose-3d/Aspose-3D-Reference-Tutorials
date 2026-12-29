@@ -64,10 +64,6 @@ url: /ko/java/polygon/generate-uv-coordinates/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 UV 좌표 만들기 – 3D 모델용 UV 생성
 
 ## 소개
@@ -219,10 +215,3 @@ A5: 네, 임시 라이선스를 [here](https://purchase.aspose.com/temporary-lic
 - [UV 만들기 – Java에서 Aspose.3D로 3D 객체에 UV 좌표 적용](/3d/java/geometry/apply-uv-coordinates-to-3d-objects/)
 - [Java UV 매핑 만들기 – Java로 3D 모델의 폴리곤 조작](/3d/java/polygon/)
 - [OBJ 내보내기 – Java에서 정확한 3D 씬 위치를 위한 평면 방향 수정](/3d/java/3d-scenes-and-models/change-plane-orientation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

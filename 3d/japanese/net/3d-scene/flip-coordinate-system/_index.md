@@ -8,10 +8,6 @@ url: /ja/net/3d-scene/flip-coordinate-system/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.3D for .NET を使用した 3D シーンでの座標反転方法
 
 ## はじめに
@@ -126,10 +122,3 @@ A: Aspose コミュニティフォーラム [here](https://forum.aspose.com/c/3d
 **最終更新日:** 2026-03-26  
 **テスト環境:** Aspose.3D for .NET（最新リリース）  
 **作者:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

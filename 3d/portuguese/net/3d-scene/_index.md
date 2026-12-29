@@ -10,10 +10,6 @@ url: /pt/net/3d-scene/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Salvar Malha em Cenas 3D com Aspose.3D
 
 ## Introdução
@@ -91,10 +87,3 @@ A: Aspose oferece licenças perpétuas e por assinatura; um teste gratuito para 
 **Última atualização:** 2026-03-26  
 **Testado com:** Aspose.3D for .NET 24.11  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

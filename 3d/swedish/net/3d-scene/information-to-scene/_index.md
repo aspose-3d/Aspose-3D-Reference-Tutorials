@@ -10,10 +10,6 @@ url: /sv/net/3d-scene/information-to-scene/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man lägger till leverantörsinformation och sparar FBX-scen med Aspose.3D
 
 ## Introduktion
@@ -128,10 +124,3 @@ A: Se [dokumentationen](https://reference.aspose.com/3d/net/) för djupgående i
 **Senast uppdaterad:** 2026-03-26  
 **Testad med:** Aspose.3D 24.11 för .NET  
 **Författare:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

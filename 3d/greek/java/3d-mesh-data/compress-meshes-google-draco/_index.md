@@ -78,10 +78,6 @@ url: /el/java/3d-mesh-data/compress-meshes-google-draco/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να μειώσετε το μέγεθος 3d μοντέλου με μια σφαίρα πλέγμα Java και Draco
 
 ## Εισαγωγή
@@ -229,10 +225,3 @@ A: Ναι, συμμετέχετε στη συζήτηση στο **[Aspose.3D Fo
 - [Μείωση μεγέθους αρχείου 3D – Συμπίεση σκηνών με Aspose.3D for Java](/3d/java/3d-scenes-and-models/compress-3d-scenes/)
 - [Δημιουργία νέφους σημείων Draco από σφαίρες χρησιμοποιώντας Aspose.3D for Java](/3d/java/point-clouds/generate-point-clouds-spheres-java/)
 - [Μάθετε πώς να τριγωνοποιήσετε πλέγματα για βέλτιστη απόδοση σε Java χρησιμοποιώντας Aspose.3D](/3d/java/geometry/triangulate-meshes-for-optimized-rendering/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

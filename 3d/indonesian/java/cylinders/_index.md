@@ -39,10 +39,6 @@ url: /id/java/cylinders/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bekerja dengan Silinder di Aspose.3D untuk Java
 
 ## Pendahuluan
@@ -131,10 +127,3 @@ A: Panggil `scene.save("myModel.obj", FileFormat.OBJ)` untuk OBJ atau `scene.sav
 - [Cara Memodelkan 3D - Model Primitive dengan Aspose.3D untuk Java](/3d/java/primitive-3d-models/)
 - [Menyematkan Tekstur FBX di Java – Terapkan Material ke Objek 3D dengan Aspose.3D](/3d/java/geometry/apply-materials-to-3d-objects/)
 - [Cara Mengekspor Scene ke FBX dan Mengambil Info Scene 3D di Java](/3d/java/3d-scenes-and-models/get-scene-information/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -10,10 +10,6 @@ url: /vi/net/animation/
 weight: 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Tạo Hoạt Ảnh cho Các Cảnh 3D với Aspose.3D cho .NET
 
 ## Giới thiệu
@@ -102,10 +98,3 @@ Mở khóa phép màu của hoạt ảnh 3D với Aspose.3D cho .NET. Thiết l�
 **Tác giả:** Aspose  
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

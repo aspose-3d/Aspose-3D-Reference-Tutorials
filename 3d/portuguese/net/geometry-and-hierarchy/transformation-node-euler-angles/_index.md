@@ -7,10 +7,6 @@ weight: 19
 url: /pt/net/geometry-and-hierarchy/transformation-node-euler-angles/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Transformando o nó por ângulos de Euler
 
 ## Introdução
@@ -49,7 +45,6 @@ Scene scene = new Scene();
 ```
 
  Comece criando uma nova cena 3D usando o`Scene` aula.
-
 
 ## Etapa 2: Criar malha usando caixa primitiva
 
@@ -119,9 +114,3 @@ A2: Sim, você pode combinar e aplicar múltiplas transformações para obter ef
 ### P5: Precisa de ajuda ou tem dúvidas específicas?
 
  A5: Visite o[Fórum Aspose.3D](https://forum.aspose.com/c/3d/18) para apoio comunitário.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

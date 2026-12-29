@@ -7,10 +7,6 @@ weight: 10
 url: /vi/net/meshes/build-tangent-binormal-data/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xây dựng dữ liệu tiếp tuyến và nhị phân
 
 ## Giới thiệu
@@ -91,9 +87,3 @@ Aspose.3D hỗ trợ nhiều định dạng như OBJ, STL và glTF. Chỉ cần 
  Aspose.3D có một cổng tài liệu toàn diện tại[đây](https://docs.aspose.com/3d/net/) Ngoài ra, diễn đàn cộng đồng Aspose tại[đây](https://forum.aspose.com/) luôn gây xôn xao với các nhà phát triển hữu ích.
 ### Tôi có thể sử dụng Aspose.3D cho các dự án thương mại không? 
  Đúng! Aspose.3D cung cấp nhiều tùy chọn cấp phép khác nhau để phù hợp với nhu cầu của bạn. Kiểm tra trang giá của họ tại[đây](https://purchase.aspose.com/buy)
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

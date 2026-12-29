@@ -59,10 +59,6 @@ url: /de/java/linear-extrusion/specifying-slices/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 3D-Extrusion mit Scheiben erstellen – Aspose.3D für Java
 
 ## Einleitung
@@ -182,10 +178,3 @@ A: Ja, eine temporäre Lizenz kann [hier](https://purchase.aspose.com/temporary-
 **Zuletzt aktualisiert:** 2026-05-24  
 **Getestet mit:** Aspose.3D for Java 24.11 (latest at time of writing)  
 **Autor:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

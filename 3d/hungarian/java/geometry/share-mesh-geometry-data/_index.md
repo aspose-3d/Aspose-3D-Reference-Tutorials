@@ -40,10 +40,6 @@ url: /hu/java/geometry/share-mesh-geometry-data/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Háló konvertálása FBX-re és anyagszín beállítása Java 3D-ben
 
 ## Bevezetés
@@ -199,16 +195,8 @@ Gratulálunk! Sikeresen **konvertáltad a hálót FBX-re**, megosztottad a hál�
 **Tesztelve ezzel:** Aspose.3D 24.11 for Java  
 **Szerző:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó oktatóanyagok
 
 - [Hogyan válasszuk szét a hálót anyag szerint Java-ban az Aspose.3D használatával](/3d/java/3d-mesh-data/split-meshes-by-material/)
 - [Textúra beágyazása FBX-be Java-ban – Anyagok alkalmazása 3D objektumokra az Aspose.3D segítségével](/3d/java/geometry/apply-materials-to-3d-objects/)
 - [Hogyan exportáljunk jelenetet FBX-be és szerezzünk 3D jelenet információt Java-ban](/3d/java/3d-scenes-and-models/get-scene-information/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

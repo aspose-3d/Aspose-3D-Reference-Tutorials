@@ -7,10 +7,6 @@ weight: 10
 url: /nl/net/loading-and-saving/cancellation-token/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # CancellationToken gebruiken
 
 ## Invoering
@@ -126,9 +122,3 @@ Gefeliciteerd! U hebt met succes door het gebruik van Aspose.3D voor .NET met Ca
 ### V5: Wat is de nieuwste versie van Aspose.3D voor .NET?
 
  A5: Blijf op de hoogte door de[downloadpagina](https://releases.aspose.com/3d/net/) voor de nieuwste uitgave.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

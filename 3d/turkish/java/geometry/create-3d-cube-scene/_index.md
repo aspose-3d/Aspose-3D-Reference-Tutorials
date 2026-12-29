@@ -54,10 +54,6 @@ url: /tr/java/geometry/create-3d-cube-scene/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 3D Grafik Öğreticisi: Aspose.3D ile 3D Küp Sahnesi Oluşturma
 
 ## Giriş
@@ -195,11 +191,3 @@ C: Geçici lisansı [buradan](https://purchase.aspose.com/temporary-license/) al
 - [Java ile 3D Sahne Oluştur - Aspose.3D ile PBR Malzemeleri Uygula](/3d/java/geometry/apply-pbr-materials-to-objects/)
 - [java 3d graphics tutorial – Matrisleri Birleştir Aspose.3D](/3d/java/geometry/transform-3d-nodes-with-matrices/)
 - [Java'da Animasyonlu 3D Sahne Oluştur – Aspose.3D Öğreticisi](/3d/java/animations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

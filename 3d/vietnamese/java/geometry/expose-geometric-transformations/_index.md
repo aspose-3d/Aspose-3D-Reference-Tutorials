@@ -54,10 +54,6 @@ url: /vi/java/geometry/expose-geometric-transformations/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo Node trong Java 3D với Aspose.3D – Biến đổi
 
 ## Giới thiệu
@@ -166,9 +162,3 @@ A: Lấy [temporary license](https://purchase.aspose.com/temporary-license/) cho
 - [Tạo Mesh Aspose Java – Biến đổi Node 3D với Góc Euler](/3d/java/geometry/transform-3d-nodes-with-euler-angles/)
 - [Tạo Cảnh 3D Java với Aspose 3D Java](/3d/java/3d-scenes-and-models/)
 - [Nhúng Texture FBX trong Java – Áp dụng Vật liệu cho Đối tượng 3D với Aspose.3D](/3d/java/geometry/apply-pbr-materials-to-objects/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

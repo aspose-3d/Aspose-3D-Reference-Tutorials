@@ -9,10 +9,6 @@ url: /tr/java/linear-extrusion/performing-linear-extrusion/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.3D ile Java’da 3D Ekstrüzyon Oluşturma
 
 ## Giriş
@@ -137,10 +133,3 @@ Artık Aspose.3D ile **create 3d extrusion java**'yi nasıl yapacağınızı, ge
 **Son Güncelleme:** 2026-02-25  
 **Test Edilen Versiyon:** Aspose.3D 24.12 for Java  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

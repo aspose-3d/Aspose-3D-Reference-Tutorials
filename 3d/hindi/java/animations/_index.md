@@ -54,10 +54,6 @@ url: /hi/java/animations/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # कैमरा पाथ के साथ Java में 3D ऑब्जेक्ट्स को एनीमेट कैसे करें
 
 ## परिचय
@@ -164,10 +160,3 @@ Aspose.3D **60+ इनपुट और आउटपुट फ़ॉर्मै�
 - [Java में कैमरा पोज़िशन और 3D सीन इनिशियलाइज़ कैसे करें | Aspose.3D ट्यूटोरियल](/3d/java/animations/set-up-target-camera/)
 - [लीनियर इंटरपोलेशन 3D - Java में 3D सीन को एनीमेट कैसे करें – Aspose.3D के साथ एनीमेशन प्रॉपर्टीज़ जोड़ें](/3d/java/animations/add-animation-properties-to-scenes/)
 - [सीन को FBX में एक्सपोर्ट कैसे करें और Java में 3D सीन जानकारी प्राप्त करें](/3d/java/3d-scenes-and-models/get-scene-information/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

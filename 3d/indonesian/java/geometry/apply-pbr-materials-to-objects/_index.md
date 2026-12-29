@@ -53,10 +53,6 @@ url: /id/java/geometry/apply-pbr-materials-to-objects/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengekspor STL di Java – Membuat Adegan 3D dengan Aspose.3D
 
 ## Pendahuluan
@@ -197,10 +193,3 @@ Parameter material yang konsisten memastikan setiap model yang dihasilkan terlih
 - [Buat Adegan 3D Java dengan Aspose 3D Java](/3d/java/3d-scenes-and-models/)
 - [Cara Mengekspor Adegan ke FBX dan Mengambil Info Adegan 3D di Java](/3d/java/3d-scenes-and-models/get-scene-information/)
 - [Cara Mengekspor OBJ - Mengubah Orientasi Plane untuk Penempatan Adegan 3D yang Tepat di Java](/3d/java/3d-scenes-and-models/change-plane-orientation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

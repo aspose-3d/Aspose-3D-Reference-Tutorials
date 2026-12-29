@@ -10,10 +10,6 @@ url: /el/net/3d-scene/set-3d-properties/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Λίστα Ιδιοτήτων Υλικού σε 3D Σκηνές με Aspose.3D
 
 ## Εισαγωγή
@@ -187,10 +183,3 @@ A: Ναι, η βιβλιοθήκη είναι πλήρως συμβατή με .
 **Τελευταία ενημέρωση:** 2026-03-28  
 **Δοκιμή με:** Aspose.3D 24.11 for .NET  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

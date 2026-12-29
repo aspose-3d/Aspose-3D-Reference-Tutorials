@@ -38,10 +38,6 @@ url: /zh-hant/java/cylinders/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.3D for Java 中使用圓柱體
 
 ## 介紹
@@ -130,9 +126,3 @@ A: 呼叫 `scene.save("myModel.obj", FileFormat.OBJ)` 以匯出 OBJ，或 `scene
 - [如何使用 Aspose.3D for Java 建模 3D - 基本模型](/3d/java/primitive-3d-models/)
 - [在 Java 中嵌入 FBX 紋理 – 為 3D 物件套用材質](/3d/java/geometry/apply-materials-to-3d-objects/)
 - [如何在 Java 中匯出場景為 FBX 並取得 3D 場景資訊](/3d/java/3d-scenes-and-models/get-scene-information/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -60,10 +60,6 @@ url: /hi/java/3d-objects-and-scenes/xpath-like-object-queries/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 3D दृश्य में नाम द्वारा वस्तुओं का चयन – Aspose.3D के साथ XPath‑जैसे क्वेरी
 
 ## परिचय  
@@ -229,13 +225,6 @@ A: बिल्कुल—क्वेरी स्थिर पदानुक
 **परीक्षण किया गया:** Aspose.3D for Java 24.11  
 **लेखक:** Aspose  
 
-
-
-
-
-
-
-
 ```java
 import com.aspose.threed.*;
 
@@ -248,11 +237,3 @@ import java.util.List;
 - [Java में Aspose.3D के साथ XPath का उपयोग करके स्फीयर त्रिज्या कैसे संशोधित करें](/3d/java/3d-objects-and-scenes/)
 - [Java में Aspose.3D के साथ 3D दृश्य पढ़ें](/3d/java/load-and-save/read-existing-3d-scenes/)
 - [Aspose.3D Java API का उपयोग करके नोड पर ज्यामितीय रूपांतरण लागू करें](/3d/java/geometry/expose-geometric-transformations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

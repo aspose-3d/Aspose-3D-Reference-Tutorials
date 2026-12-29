@@ -58,10 +58,6 @@ url: /hi/java/geometry/apply-uv-coordinates-to-3d-objects/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # uv mapping 3d मॉडल – Java में Aspose.3D के साथ UV निर्देशांक कैसे उत्पन्न करें और 3D ऑब्जेक्ट्स पर UV लागू करें
 
 ## परिचय
@@ -215,10 +211,3 @@ A: विभिन्न `TextureMapping` मानों (जैसे `NORMAL`
 - [Java में FBX में टेक्सचर एम्बेड कैसे करें – Aspose.3D का उपयोग करके 3D ऑब्जेक्ट्स पर मैटेरियल लागू करें](/3d/java/geometry/apply-materials-to-3d-objects/)
 - [Java में Aspose.3D के साथ ऑब्जेक्ट्स पर 3D ग्राफ़िक्स नॉर्मल सेट अप करें](/3d/java/geometry/set-up-normals-on-3d-objects/)
 - [Java में UV मैपिंग बनाएं – Java के साथ 3D मॉडल में पॉलीगॉन मैनिपुलेशन](/3d/java/polygon/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

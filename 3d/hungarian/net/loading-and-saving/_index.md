@@ -7,10 +7,6 @@ weight: 27
 url: /hu/net/loading-and-saving/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Betöltés és mentés
 
 ## Bevezetés
@@ -53,7 +49,6 @@ Fedezze fel a 3D-s fejlesztés korlátlan lehetőségeit az Aspose.3D for .NET s
 ### 3D mentése PDF-be
  Fedezze fel az Aspose.3D-t .NET-hez. Az Ön kedvenc könyvtára a zökkenőmentes 3D modellezéshez és megjelenítéshez. Könnyedén mentheti a 3D modelleket PDF formátumban.[Olvass tovább](./pdf/save-3d-in-pdf/)
 
-
 ## [Stanford háromszög formátum - PLY](ply)
 ### Egy mesh kódolása közvetlenül PLY formátumba
  A mesh adatok közvetlen kódolása PLY-fájlokba, egyszerűsítve a 3D modellek mentési folyamatát.[Olvass tovább](ply/encode-mesh)
@@ -63,12 +58,10 @@ Fedezze fel a 3D-s fejlesztés korlátlan lehetőségeit az Aspose.3D for .NET s
 ### Kódolja a jelenetet Dracóba pontfelhőként
 Kódolja a hálókat pontfelhőkként PLY formátumban, lehetővé téve a 3D adatok hatékony megjelenítését.[Olvass tovább](ply/export-to-ply-point-cloud)
 
-
 ## [Aveva PDMS RVM támogatás](rvm)
 
 ### RVM attribútumok olvasása 3D jelenethez
  Attribútumok beolvasása külső fájlból és zökkenőmentes integrálása az RVM színtérbe.[Olvass tovább](./rvm/read-existing-attributes/)
-
 
 ## [Google Draco támogatás](draco)
 ### Kódolja a hálót közvetlenül Draco formátumba
@@ -91,7 +84,6 @@ Exportáljon egyéni felhasználói adatokat glTF-fájlokba, és további inform
 ### Nem PBR anyag átalakítás PBR-re
  Nem PBR (fizikai alapú renderelés) anyagok átalakítása PBR anyagokká a glTF exportálás során.[Olvass tovább](./gltf/non-pbr-to-pbr-material-conversion)
 
-
 ## [Autodesk FBX támogatás](fbx)
 ### Textúrák beágyazása FBX fájlba
 Textúrák beágyazása közvetlenül FBX-fájlokba. Ez a funkció leegyszerűsíti a 3D-s eszközcsomagolási folyamatot azáltal, hogy magában foglalja a textúraadatokat az FBX-fájlban.
@@ -111,9 +103,3 @@ Exportálja a metaadatokat, például a jelenet tulajdonságait, az objektum att
 ### Beágyazott textúrák betöltése USDZ-ből a memóriába
 
 Hozzáférés a beágyazott textúraadatokhoz az USDZ-fájlokban.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

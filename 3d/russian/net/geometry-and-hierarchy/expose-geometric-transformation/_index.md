@@ -7,10 +7,6 @@ weight: 13
 url: /ru/net/geometry-and-hierarchy/expose-geometric-transformation/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Демонстрация геометрической трансформации
 
 ## Введение
@@ -104,9 +100,3 @@ Console.WriteLine(n.EvaluateGlobalTransform(false));
 ### Вопрос 5: Как мне приобрести Aspose.3D для .NET?
 
  A5: Чтобы приобрести Aspose.3D для .NET, посетите[страница покупки](https://purchase.aspose.com/buy) на сайте Aspose.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

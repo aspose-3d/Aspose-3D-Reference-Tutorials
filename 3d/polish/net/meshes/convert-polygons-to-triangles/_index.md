@@ -7,10 +7,6 @@ weight: 10
 url: /pl/net/meshes/convert-polygons-to-triangles/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konwersja wielokątów na trójkąty
 
 ## Wstęp
@@ -58,9 +54,3 @@ Podsumowując, Aspose.3D dla .NET zapewnia płynne rozwiązanie do konwersji wie
  Możesz uzyskać licencję tymczasową[Tutaj](https://purchase.aspose.com/temporary-license/).
 ### 5. Gdzie mogę kupić Aspose.3D dla .NET?
  Możesz kupić Aspose.3D[Tutaj](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

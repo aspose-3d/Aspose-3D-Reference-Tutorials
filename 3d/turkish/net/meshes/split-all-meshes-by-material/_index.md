@@ -7,10 +7,6 @@ weight: 21
 url: /tr/net/meshes/split-all-meshes-by-material/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sahnenin Tüm Ağlarını Malzemeye Göre Bölme
 
 ## giriiş
@@ -72,9 +68,3 @@ Aspose.3D öncelikle .NET için tasarlanmıştır ancak .NET dil bağlantıları
  Ziyaret edin[Aspose.3D forumu](https://forum.aspose.com/c/3d/18) topluluk desteği ve tartışmalar için.
 ### 5. Geçici lisans alabilir miyim?
  Evet, geçici lisans alabilirsiniz[Burada](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

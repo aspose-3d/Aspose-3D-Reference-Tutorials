@@ -7,10 +7,6 @@ weight: 10
 url: /th/net/rendering/apply-visual-effects/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การใช้เอฟเฟ็กต์ภาพในวิวพอร์ต 3 มิติ
 
 ## การแนะนำ
@@ -185,9 +181,3 @@ A4: Aspose.3D มีเอฟเฟกต์หลังการประมว
 ### คำถามที่ 5: ฉันสามารถใช้ Aspose.3D สำหรับโครงการเชิงพาณิชย์ได้หรือไม่
 
  A5: ได้ คุณสามารถใช้ Aspose.3D เพื่อวัตถุประสงค์ทางการค้าได้ อ้างถึง[หน้าซื้อ](https://purchase.aspose.com/buy) สำหรับรายละเอียดใบอนุญาต
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

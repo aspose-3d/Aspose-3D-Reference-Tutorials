@@ -9,10 +9,6 @@ url: /hi/net/geometry-and-hierarchy/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ज्यामिति और पदानुक्रम
 
 ## परिचय
@@ -155,10 +151,3 @@ A: जहाँ संभव हो बैच ट्रांसफ़ॉर्�
 **Author:** Aspose
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 22
 url: /ja/net/geometry-and-hierarchy/triangulate-mesh/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # メッシュの三角化
 
 ## 導入
@@ -108,10 +104,3 @@ A2: もちろんです。 Aspose.3D は、デスクトップ アプリケーシ�
 ### Q5: 購入する前に、Aspose.3D を無料で試すことはできますか?
 
  A5：確かに！無料の試用版をダウンロードできます[ここ](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

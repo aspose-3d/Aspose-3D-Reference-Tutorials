@@ -7,10 +7,6 @@ weight: 18
 url: /ja/net/meshes/create-polygon-in-mesh/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # メッシュ内にポリゴンを作成する
 
 ## 導入
@@ -65,9 +61,3 @@ A: Aspose.3D for .NET は主に Windows 環境向けに設計されています�
  A: 広範囲を探索してください[ドキュメンテーション](https://reference.aspose.com/3d/net/)深い洞察が得られます。
 ### Q: Aspose.3D for .NET を購入するにはどうすればよいですか?
  A: にアクセスしてください。[購入ページ](https://purchase.aspose.com/buy)ライセンスを取得して、Aspose.3D の可能性を最大限に引き出します。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

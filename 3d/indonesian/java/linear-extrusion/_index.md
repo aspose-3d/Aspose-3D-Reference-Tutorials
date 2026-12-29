@@ -57,10 +57,6 @@ url: /id/java/linear-extrusion/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengekstrusi Bentuk – Membuat Model 3D dengan Ekstrusi Linear di Java
 
 Jika Anda pernah bertanya-tanya **cara mengekstrusi bentuk** dalam aplikasi Java, Anda berada di tempat yang tepat. Dalam tutorial ini kami akan menjelajahi fitur ekstrusi linear Aspose.3D untuk Java, menunjukkan cara mengubah profil 2‑D sederhana menjadi model 3‑D yang lengkap. Baik Anda membangun penampil bergaya CAD, pipeline aset game, atau hanya bereksperimen dengan geometri, menguasai ekstrusi linear akan memberi Anda kepercayaan untuk membuat bentuk kompleks dengan hanya beberapa baris kode.
@@ -166,9 +162,3 @@ A: Ya, tutorial “Applying Twist” dan “Using Twist Offset” menunjukkan ca
 **Terakhir Diperbarui:** 2026-05-24  
 **Diuji Dengan:** Aspose.3D for Java 24.11  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

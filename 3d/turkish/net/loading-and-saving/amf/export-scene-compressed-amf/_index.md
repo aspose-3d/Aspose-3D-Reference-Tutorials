@@ -7,10 +7,6 @@ weight: 11
 url: /tr/net/loading-and-saving/amf/export-scene-compressed-amf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 3D Sahneyi Sıkıştırılmış AMF Formatına Aktarma
 
 ## giriiş
@@ -104,9 +100,3 @@ Cevap4: Aspose.3D, değişen karmaşıklıktaki sahneleri işlemek için tasarla
 ### S5: Ek desteği ve topluluk tartışmalarını nerede bulabilirim?
 
  A5: ziyaret edin[Aspose.3D forumu](https://forum.aspose.com/c/3d/18) Destek ve tartışmalar için.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

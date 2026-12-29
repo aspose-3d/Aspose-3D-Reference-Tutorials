@@ -34,10 +34,6 @@ url: /vi/java/point-clouds/create-point-clouds-java/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển Đổi Lưới Thành Đám Mây Điểm trong Java với Aspose 3D API
 
 Trong nhiều dự án đồ họa, mô phỏng và trực quan hoá dữ liệu, bạn cần chuyển một lưới 3D thành **đám mây điểm**. Hướng dẫn này cho bạn **cách chuyển đổi lưới thành đám mây điểm** bằng **Aspose 3D API** cho Java, sau đó lưu kết quả dưới dạng tệp DRACO nén gọn. Khi hoàn thành, bạn sẽ có một tệp đám mây điểm sẵn sàng sử dụng mà bạn có thể đưa vào các engine render, pipeline AI, hoặc ứng dụng AR/VR chỉ với vài dòng mã.
@@ -134,15 +130,8 @@ A: Tham khảo chi tiết API có sẵn tại [documentation](https://referenc
 **Kiểm tra với:** Aspose.3D Java 24.12  
 **Tác giả:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Hướng Dẫn Liên Quan
 
 - [aspose 3d point cloud - Xuất Cảnh 3D dưới dạng Đám Mây Điểm với Aspose.3D cho Java](/3d/java/point-clouds/export-3d-scenes-point-clouds-java/)
 - [Tạo Đám Mây Điểm Aspose 3D từ Các Hình Cầu trong Java](/3d/java/point-clouds/generate-point-clouds-spheres-java/)
 - [Nhập Tệp PLY Java – Tải Đám Mây Điểm PLY Một Cách Liền Mạch](/3d/java/point-clouds/load-ply-point-clouds-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

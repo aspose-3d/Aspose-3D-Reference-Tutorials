@@ -7,10 +7,6 @@ weight: 26
 url: /hu/net/meshes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hálók
 
 ## Bevezetés
@@ -29,20 +25,17 @@ Lehetővé teszi a felhasználók számára, hogy egy jeleneten belül az össze
 
 [Olvassa el az oktatóanyagot: Érintő és binormális adatok létrehozása](./convert-polygons-to-triangles/)
 
- 
 ## Textúra koordináta létrehozása a háló számára
 
 Az Aspose.3D megkönnyíti a hálók textúra-koordinátáinak generálását, javítva azok vizuális valósághűségét és kompatibilitását a textúra-leképezett rendereléssel. Ez a funkció automatizálja az UV-koordináták háló csúcsokhoz való hozzárendelésének folyamatát, biztosítva a pontos textúra-leképezést és a jobb vizuális hűséget a 3D-s jelenetekben és modellekben.
 
 [Olvassa el az oktatóanyagot: Textúra koordináta létrehozása](./generate-uv-coordinates/)
 
-
 ## Primitív átalakítása hálóvá
 
 Fedezze fel az Aspose.3D erejét .NET-hez! Tanulja meg, hogyan alakíthatja át könnyedén az olyan primitív elemeket, mint a Box/Sphere/Cylinder, sokoldalú hálóvá, ami feldobja 3D grafikus játékát. Lépésről lépésre haladó útmutatónk biztosítja a zökkenőmentes integrációs folyamatot.
 
 [Olvassa el az oktatóanyagot: Primitív konvertálása hálóvá](./convert-primitive-to-mesh/)
-
 
 ## Konvertálja a Sphere Mesh-t háromszöghálóvá egyéni memóriaelrendezéssel
 
@@ -75,9 +68,3 @@ Sajátítsa el a 3D hálók anyag szerinti felosztásának művészetét az Aspo
 [Olvassa el az oktatóanyagot: Háló felosztása anyag szerint](./split-mesh-by-material/)
 
 Összefoglalva, az Aspose.3D for .NET oktatóanyagaink átfogó útmutatót kínálnak a 3D modellezés különböző aspektusainak elsajátításához. Merüljön el, fejlessze készségeit, és emelje fel 3D-s fejlesztőjátékát!
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

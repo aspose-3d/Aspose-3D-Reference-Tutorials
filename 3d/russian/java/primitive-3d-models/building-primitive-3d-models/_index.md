@@ -59,10 +59,6 @@ url: /ru/java/primitive-3d-models/building-primitive-3d-models/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Экспорт сцены в FBX и построение цилиндра с Aspose.3D Java
 
 ## Введение
@@ -190,9 +186,3 @@ A: Вы можете получить [временную лицензию](http
 - [Как экспортировать сцену в FBX и получить информацию о 3D сцене в Java](/3d/java/3d-scenes-and-models/get-scene-information/)
 - [Как экспортировать FBX и построить иерархию узлов в Java](/3d/java/geometry/build-node-hierarchies/)
 - [Как создать модели цилиндров с Aspose.3D for Java](/3d/java/cylinders/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

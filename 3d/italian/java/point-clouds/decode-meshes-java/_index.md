@@ -67,10 +67,6 @@ url: /it/java/point-clouds/decode-meshes-java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Point Cloud to Mesh – Decodifica Mesh con Aspose.3D Java
 
 ## Introduzione
@@ -200,11 +196,3 @@ A: Il rendering è gestito dal tuo motore; Aspose.3D si concentra sulla manipola
 - [Come Convertire Mesh in Point Cloud in Java con Aspose.3D](/3d/java/point-clouds/create-point-clouds-java/)
 - [Come Creare Poligoni in Mesh 3D – Tutorial Java con Aspose.3D](/3d/java/transforming-3d-meshes/create-polygons-in-meshes/)
 - [Come Calcolare le Normali del Mesh e Aggiungere Normali ai Mesh 3D in Java (Usando Aspose.3D)](/3d/java/3d-mesh-data/generate-mesh-data/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

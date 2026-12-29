@@ -7,10 +7,6 @@ weight: 19
 url: /id/net/geometry-and-hierarchy/transformation-node-euler-angles/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Transformasi Node oleh Euler Angles
 
 ## Perkenalan
@@ -49,7 +45,6 @@ Scene scene = new Scene();
 ```
 
  Mulailah dengan membuat adegan 3D baru menggunakan`Scene` kelas.
-
 
 ## Langkah 2: Buat Mesh Menggunakan Kotak primitif
 
@@ -119,9 +114,3 @@ A2: Ya, Anda dapat menggabungkan dan menerapkan beberapa transformasi untuk menc
 ### Q5: Butuh bantuan atau punya pertanyaan spesifik?
 
  A5: Kunjungi[Forum Aspose.3D](https://forum.aspose.com/c/3d/18) untuk dukungan masyarakat.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

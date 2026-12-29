@@ -70,10 +70,6 @@ url: /th/java/3d-scenes-and-models/compress-3d-scenes/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีย่อโมเดล 3D ด้วย Aspose.3D สำหรับ Java
 
 หากคุณกำลังส่งมอบสินทรัพย์ 3D ผ่านเว็บ, อีเมล หรือจัดเก็บในคลาวด์, ขนาดไฟล์ที่ใหญ่สามารถเป็นอุปสรรคได้อย่างรวดเร็ว ในบทเรียนนี้คุณจะได้เรียนรู้ **วิธีย่อโมเดล 3D ด้วย Aspose** โดยการบีบอัดฉาก 3D ด้วย Aspose.3D สำหรับ Java เราจะอธิบายการสร้างฉาก, เพิ่มวัตถุ, ปรับการแปลง, และสุดท้ายบันทึกฉากด้วยตัวเลือกการบีบอัดที่รักษาคุณภาพภาพไว้ขณะย่อไฟล์อย่างมาก บทเรียน **Aspose 3D tutorial** นี้แสดงอย่างชัดเจน **วิธีบีบอัด 3d** สินทรัพย์เพื่อการส่งมอบที่เร็วขึ้นและลดค่าใช้จ่ายในการจัดเก็บ
@@ -206,10 +202,3 @@ A: หลังจากบันทึก, ให้เปรียบเที
 - [อ่านฉาก 3D ใน Java ด้วย Aspose.3D](/3d/java/load-and-save/read-existing-3d-scenes/)
 - [บันทึกฉาก 3D ใน Java ด้วย Aspose.3D – แปลงไฟล์ 3D อย่างมีประสิทธิภาพ](/3d/java/load-and-save/save-3d-scenes/)
 - [สร้างไฟล์ FBX ด้วย Aspose.3D for Java – บทเรียนกราฟิก 3D](/3d/java/load-and-save/create-empty-3d-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

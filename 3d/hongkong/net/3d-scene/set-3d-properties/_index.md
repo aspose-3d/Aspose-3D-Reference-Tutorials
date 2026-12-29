@@ -8,10 +8,6 @@ url: /zh-hant/net/3d-scene/set-3d-properties/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 3D 場景中列出 Aspose.3D 的材質屬性
 
 ## 簡介
@@ -196,10 +192,3 @@ A：支援，該函式庫完全相容於 .NET 6 及更高版本。
 **最後更新：** 2026-03-28  
 **測試環境：** Aspose.3D 24.11 for .NET  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

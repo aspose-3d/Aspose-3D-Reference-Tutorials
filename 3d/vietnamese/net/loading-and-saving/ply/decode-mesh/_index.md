@@ -7,10 +7,6 @@ weight: 11
 url: /vi/net/loading-and-saving/ply/decode-mesh/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Giải mã lưới từ định dạng PLY
 
 ## Giới thiệu
@@ -63,9 +59,3 @@ Trong hướng dẫn này, chúng tôi đã tiết lộ nghệ thuật giải m�
 Đ: Chắc chắn rồi! Lấy của bạn[dùng thử miễn phí](https://releases.aspose.com/) và tận mắt trải nghiệm sự kỳ diệu của Aspose.3D.
 ### Hỏi: Làm cách nào tôi có thể xin được giấy phép tạm thời để thử nghiệm mở rộng?
  Đáp: Ghé thăm[liên kết này](https://purchase.aspose.com/temporary-license/) để đảm bảo giấy phép tạm thời cho trải nghiệm dùng thử phong phú.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

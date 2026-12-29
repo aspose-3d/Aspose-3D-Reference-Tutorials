@@ -49,10 +49,6 @@ url: /cs/java/transforming-3d-meshes/
 weight: 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 3D grafický tutoriál – Vytváření a transformace 3D sítí
 
 ## Úvod
@@ -91,8 +87,6 @@ Načtěte existující síť, aplikujte škálování, rotaci nebo translaci pom
 ## Jak převést Box na síť?
 `Box` představuje primitivní pravoúhlý hranol a `toMesh()` jej převádí na objekt sítě.  
 Vytvořte instanci primitivu `Box`, zavolejte jeho metodu `toMesh()` a poté exportujte síť pomocí `Scene.save()`. Tento převod změní jednoduchý geometrický tvar na plnohodnotnou síť, kterou můžete dále upravovat, texturovat nebo animovat. Proces vyžaduje jen několik volání API a funguje pro všechny standardní typy primitiv.
-
-
 
 ## Ponořte se do polygonů 
 [Create Polygons in 3D Meshes with Aspose.3D](./create-polygons-in-meshes/)
@@ -139,17 +133,8 @@ A: Dokumentace poskytuje platformově specifické příklady pro JavaFX, Swing a
 **Tested With:** Aspose.3D 24.9 for Java  
 **Author:** Aspose  
 
-
-
 ## Související tutoriály
 
 - [Vytvořit síť Aspose Java – Transformace 3D uzlů pomocí Eulerových úhlů](/3d/java/geometry/transform-3d-nodes-with-euler-angles/)
 - [java 3d graphics tutorial – Spojování matic Aspose.3D](/3d/java/geometry/transform-3d-nodes-with-matrices/)
 - [Jak vytvořit polygony v 3D sítích – Java tutoriál s Aspose.3D](/3d/java/transforming-3d-meshes/create-polygons-in-meshes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

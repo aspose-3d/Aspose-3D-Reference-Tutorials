@@ -10,10 +10,6 @@ url: /ru/net/animation/
 weight: 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как анимировать 3D-сцены с помощью Aspose.3D для .NET
 
 ## Введение
@@ -103,10 +99,3 @@ A: Сохраняйте разумное количество ключевых �
 **Автор:** Aspose  
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

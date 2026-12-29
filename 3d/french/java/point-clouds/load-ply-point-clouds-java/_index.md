@@ -73,10 +73,6 @@ url: /fr/java/point-clouds/load-ply-point-clouds-java/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # visualiser le nuage de points ply – Charger des fichiers PLY en Java
 
 ## Introduction
@@ -187,15 +183,8 @@ R : Oui – demandez une licence temporaire **[here](https://purchase.aspose.c
 **Testé avec :** Aspose.3D for Java 24.11  
 **Auteur :** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriels associés
 
 - [Comment convertir un maillage en nuage de points en Java avec Aspose.3D](/3d/java/point-clouds/create-point-clouds-java/)
 - [Comment exporter PLY - Nuages de points avec Aspose.3D pour Java](/3d/java/point-clouds/export-point-clouds-ply-java/)
 - [Générer un nuage de points Aspose 3D à partir de sphères en Java](/3d/java/point-clouds/generate-point-clouds-spheres-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

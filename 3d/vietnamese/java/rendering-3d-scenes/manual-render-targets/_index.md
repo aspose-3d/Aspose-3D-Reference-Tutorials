@@ -51,10 +51,6 @@ url: /vi/java/rendering-3d-scenes/manual-render-targets/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # aspose 3d render texture – Tạo Render Texture Java với Kiểm Soát Đích Render Thủ Công
 
 ## Giới thiệu
@@ -262,11 +258,3 @@ ImageIO.write(image, "png", new File(output));
 - [Cách Render Cảnh 3D trong Java – Kỹ Thuật Render Cơ Bản](/3d/java/rendering-3d-scenes/basic-rendering/)
 - [Hướng dẫn Đồ họa 3D Java - Tạo Cảnh Hình Lập Phương 3D với Aspose.3D](/3d/java/geometry/create-3d-cube-scene/)
 - [Cách Nhúng Texture vào FBX với Java – Áp dụng Vật liệu cho Đối tượng 3D bằng Aspose.3D](/3d/java/geometry/apply-materials-to-3d-objects/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

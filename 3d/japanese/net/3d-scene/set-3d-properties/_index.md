@@ -8,10 +8,6 @@ url: /ja/net/3d-scene/set-3d-properties/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.3Dで3Dシーンのマテリアルプロパティを一覧表示
 
 ## はじめに
@@ -192,10 +188,3 @@ A: はい、.NET 6 以降のバージョンと完全に互換性がありま�
 **最終更新日:** 2026-03-28  
 **テスト環境:** Aspose.3D 24.11 for .NET  
 **作者:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

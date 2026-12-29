@@ -71,10 +71,6 @@ url: /cs/java/3d-scenes-and-models/change-plane-orientation/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak exportovat OBJ a změnit orientaci roviny v Javě
 
 ## Úvod
@@ -212,11 +208,3 @@ Nastavením vlastního up‑vektoru můžete změnit orientaci roviny a vytvoři
 - [Exportovat model do FBX s kvaterniony v Javě pomocí Aspose.3D](/3d/java/geometry/transform-3d-nodes-with-quaternions/)
 - [Naučte se exportovat soubory PLY v Javě s Aspose.3D – jak exportovat ply](/3d/java/point-clouds/ply-export-point-clouds-java/)
 - [Uložit 3D scény v Javě s Aspose.3D – Efektivně převádět 3D soubory](/3d/java/load-and-save/save-3d-scenes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

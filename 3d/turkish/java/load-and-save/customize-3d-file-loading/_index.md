@@ -10,10 +10,6 @@ url: /tr/java/load-and-save/customize-3d-file-loading/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Koordinat Sistemini Ters Çevir – Aspose.3D ile Java’da 3D Dosya Yüklemeyi Özelleştirin
 
 3D tasarım ve geliştirme alanı sürekli evrim geçirirken, modelleri içe aktarırken **koordinat sistemini ters çevirmek** yaygın bir gereksinimdir. Sağ‑el (right‑handed) bir sistemden sol‑el (left‑handed) bir sisteme varlıkları dönüştürmek ya da modelleri motorunuzun eksen kurallarıyla hizalamak istediğinizde Aspose.3D for Java size ince ayarlı kontrol sunar. Bu öğreticide, Aspose.3D’nin `LoadOptions` sınıfını kullanarak **3D içe aktarmayı özelleştirme** sürecini, 3DS, OBJ, STL, U3D, glTF, PLY, X ve isteğe bağlı FBX gibi en popüler formatları kapsayacak şekilde adım adım anlatıyoruz.
@@ -187,10 +183,3 @@ Cevap: Evet, geçici lisansı [buradan](https://purchase.aspose.com/temporary-li
 **Son Güncelleme:** 2026-02-25  
 **Test Edilen Versiyon:** Aspose.3D for Java 24.11 (en yeni)  
 **Yazar:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

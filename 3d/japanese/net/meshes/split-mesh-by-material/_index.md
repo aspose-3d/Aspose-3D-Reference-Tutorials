@@ -7,10 +7,6 @@ weight: 22
 url: /ja/net/meshes/split-mesh-by-material/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # マテリアルごとにメッシュを分割する
 
 ## 導入
@@ -77,9 +73,3 @@ CloneData ポリシーは各サブメッシュが同じコントロール ポイ
 はい、Aspose.3D レンダリング機能を使用して、結果のサブメッシュをレンダリングして視覚化できます。
 ### Q: Aspose.3D はゲーム開発に適していますか?
 Aspose.3D は主にモデリングとレンダリングに使用されますが、特定のタスクのためにゲーム開発パイプラインに統合できます。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

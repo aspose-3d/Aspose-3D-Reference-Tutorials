@@ -7,10 +7,6 @@ weight: 20
 url: /th/net/loading-and-saving/fbx/save-3d-scene/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # กำลังบันทึกฉาก 3 มิติเป็นไฟล์ FBX
 
 ## การแนะนำ
@@ -55,7 +51,6 @@ scene.Save(dstStream, FileFormat.FBX7500ASCII);
 ```
 
  บันทึกฉาก 3D ที่โหลดไปยังสตรีมหน่วยความจำโดยใช้`Save` โดยระบุรูปแบบไฟล์ที่ต้องการ (ในกรณีนี้คือ FBX7500ASCII)
-
 
 ### ขั้นตอนที่ 3: บันทึกฉากลงในเส้นทางท้องถิ่น
 
@@ -110,9 +105,3 @@ A2: แน่นอน! Aspose.3D ทำงานร่วมกับไลบ�
 ### คำถามที่ 5: Aspose.3D มีรุ่นทดลองใช้ฟรีหรือไม่
 
  A5: ใช่ สำรวจคุณสมบัติของ Aspose.3D โดยคว้าของคุณ[ทดลองฟรี](https://releases.aspose.com/) วันนี้!
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

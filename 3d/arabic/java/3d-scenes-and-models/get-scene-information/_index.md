@@ -78,10 +78,6 @@ url: /ar/java/3d-scenes-and-models/get-scene-information/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تعريف الوحدات وتصدير المشهد إلى FBX في Java
 
 ## مقدمة
@@ -217,10 +213,3 @@ Aspose.3D يدعم **أكثر من 50 تنسيق إدخال وإخراج** وي�
 
 - [تقليل حجم ملف 3D – ضغط المشاهد باستخدام Aspose.3D for Java](/3d/java/3d-scenes-and-models/compress-3d-scenes/)
 - [كيفية تعيين لون vector3 في Java: تغيير اللون المنتشر وإدارة خصائص 3D في مشاهد Java باستخدام Aspose.3D](/3d/java/3d-scenes-and-models/managing-3d-properties-scenes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

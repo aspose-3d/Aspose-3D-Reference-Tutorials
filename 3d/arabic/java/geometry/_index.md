@@ -51,10 +51,6 @@ url: /ar/java/geometry/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء مكعب 3D في Java باستخدام Aspose.3D وتطبيق مواد PBR
 
 ## مقدمة لإنشاء مكعب 3D في Java وتطبيق مواد PBR
@@ -195,10 +191,3 @@ weight: 21
 - [كيفية ترقية مواد 3D إلى PBR في Java باستخدام Aspose.3D](/3d/java/load-and-save/upgrade-materials-to-pbr/)
 - [كيفية تضمين نسيج في FBX باستخدام Java – تطبيق مواد على كائنات 3D باستخدام Aspose.3D](/3d/java/geometry/apply-materials-to-3d-objects/)
 - [دروس رسومات Java 3D - إنشاء مشهد مكعب 3D باستخدام Aspose.3D](/3d/java/geometry/create-3d-cube-scene/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -10,10 +10,6 @@ url: /ar/net/geometry-and-hierarchy/triangulate-mesh/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تحويل الشبكة إلى مثلثات في Aspose.3D لـ .NET
 
 ## المقدمة
@@ -152,10 +148,3 @@ Console.WriteLine("\nMesh has been Triangulated.\nFile saved at " + output);
 **آخر تحديث:** 2026-01-25  
 **تم الاختبار باستخدام:** Aspose.3D 24.11 for .NET  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

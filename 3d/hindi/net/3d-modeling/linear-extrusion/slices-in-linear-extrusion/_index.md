@@ -9,10 +9,6 @@ url: /hi/net/3d-modeling/linear-extrusion/slices-in-linear-extrusion/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.3D for .NET का इस्तेमाल करके खोले के साथ लाइन एक्सट्रूज़न कैसे करें
 
 ## परिचय
@@ -162,10 +158,3 @@ A5: हाँ, मूल्यांकन के लिए एक अस्थ�
 **Last Updated:** 2026-03-23  
 **Tested With:** Aspose.3D 24.11 for .NET (latest at time of writing)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

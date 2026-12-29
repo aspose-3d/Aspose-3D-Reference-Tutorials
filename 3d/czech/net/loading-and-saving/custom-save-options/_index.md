@@ -7,10 +7,6 @@ weight: 21
 url: /cs/net/loading-and-saving/custom-save-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vlastní možnosti uložení
 
 ## Úvod
@@ -137,9 +133,3 @@ A1: Ano, Aspose.3D je kompatibilní s různými .NET frameworky, což zajišťuj
 ### Q5: Jak mohu získat dočasnou licenci pro Aspose.3D?
 
  A5: Získejte dočasnou licenci[tady](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

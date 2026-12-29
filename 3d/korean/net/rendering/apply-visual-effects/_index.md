@@ -7,10 +7,6 @@ weight: 10
 url: /ko/net/rendering/apply-visual-effects/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 3D 뷰포트에 시각 효과 적용
 
 ## 소개
@@ -185,9 +181,3 @@ A4: Aspose.3D는 다양한 내장 후처리 효과를 제공하며, 라이브러
 ### Q5: Aspose.3D를 상업용 프로젝트에 사용할 수 있나요?
 
  A5: 예, Aspose.3D를 상업적 목적으로 사용할 수 있습니다. 다음을 참조하세요.[구매 페이지](https://purchase.aspose.com/buy) 라이선스 세부정보를 확인하세요.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

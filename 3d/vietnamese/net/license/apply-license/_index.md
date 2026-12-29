@@ -7,10 +7,6 @@ weight: 10
 url: /vi/net/license/apply-license/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xin giấy phép cho Aspose.3D cho .NET
 
 ## Giới thiệu
@@ -124,9 +120,3 @@ Chúc mừng! Bạn đã học thành công cách đăng ký giấy phép cho As
 ### Câu 5: Làm cách nào tôi có thể mua giấy phép?
 
  A5: Mua giấy phép của bạn[đây](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

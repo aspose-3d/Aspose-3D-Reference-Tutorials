@@ -7,10 +7,6 @@ weight: 10
 url: /nl/net/meshes/build-tangent-binormal-data/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tangente en binormale gegevens opbouwen
 
 ## Invoering
@@ -91,9 +87,3 @@ Aspose.3D ondersteunt talrijke formaten zoals OBJ, STL en glTF. Converteer uw mo
  Aspose.3D heeft een uitgebreid documentatieportaal op[hier](https://docs.aspose.com/3d/net/) Bovendien is het Aspose-communityforum op[hier](https://forum.aspose.com/) bruist altijd van behulpzame ontwikkelaars.
 ### Kan ik Aspose.3D gebruiken voor commerciële projecten? 
  Ja! Aspose.3D biedt verschillende licentieopties om aan uw behoeften te voldoen. Bekijk hun prijspagina op[hier](https://purchase.aspose.com/buy)
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ url: /vi/java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo keyframe animation, nén dữ liệu mesh với Aspose.3D
 
 Nếu bạn đang tìm **cách tạo keyframe animation** trong Java đồng thời giữ cho các cảnh của mình nhẹ nhàng, bạn đã đến đúng nơi. Trung tâm này tập hợp các hướng dẫn Aspose.3D cho Java đầy đủ nhất, từ các kiến thức cơ bản về giấy phép đến nén mesh nâng cao và key‑frame animation. Dù bạn đang xây dựng một hoạt ảnh 3D thời gian thực, một buổi trình diễn sản phẩm, hay một mô phỏng khoa học, những hướng dẫn từng bước này sẽ giúp bạn đạt được chuyển động mượt mà và thời gian tải nhanh.
@@ -150,10 +146,3 @@ A: Áp dụng giảm độ phức tạp mesh, loại bỏ các đỉnh không d�
 **Last Updated:** 2026-12-13  
 **Tested With:** Aspose.3D for Java 24.12 (latest release)  
 **Author:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -10,10 +10,6 @@ url: /fr/net/license/
 weight: 36
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # License
 
 ## Introduction
@@ -76,13 +72,6 @@ R : Oui, chaque domaine d'application doit charger la licence à l'exécution.
 R : Absolument – intégrez le fichier `.lic` en tant que ressource incorporée et chargez‑le via un flux.
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ## Tutoriels de licence
 ### [Appliquer la licence à Aspose.3D pour .NET](./apply-license/)

@@ -50,10 +50,6 @@ url: /it/java/cylinders/creating-fan-cylinders/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come creare una forma di ventaglio cilindrico usando Aspose.3D per Java
 
 ## Introduzione
@@ -200,10 +196,3 @@ R: Ottienila [qui](https://purchase.aspose.com/temporary-license/) per sbloccare
 - [Come creare modelli di cilindro con Aspose.3D per Java](/3d/java/cylinders/)
 - [Licenza temporanea Aspose – Creare cilindro con parte superiore offset (Java)](/3d/java/cylinders/creating-cylinders-with-offset-top/)
 - [Come cambiare l'orientamento del piano ed esportare OBJ in Java](/3d/java/3d-scenes-and-models/change-plane-orientation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

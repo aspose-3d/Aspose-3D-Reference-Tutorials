@@ -11,10 +11,6 @@ url: /pl/net/3d-scene/save-3d-meshes-binary-format/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zapisz siatkę 3D w niestandardowym formacie binarnym przy użyciu Aspose.3D dla .NET
 
 ## Wprowadzenie
@@ -202,10 +198,3 @@ A: Zaimplementuj odpowiedni czytnik binarny, który odczyta macierz przekształc
 **Ostatnia aktualizacja:** 2026-03-28  
 **Testowano z:** Aspose.3D 24.11 for .NET (latest at time of writing)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

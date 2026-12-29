@@ -78,10 +78,6 @@ url: /vi/java/3d-mesh-data/compress-meshes-google-draco/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách giảm kích thước mô hình 3d bằng lưới cầu Java và Draco
 
 ## Giới thiệu
@@ -229,10 +225,3 @@ Trong hướng dẫn này, chúng tôi đã trình bày cách **giảm kích th�
 - [Giảm kích thước tệp 3D – Nén cảnh với Aspose.3D cho Java](/3d/java/3d-scenes-and-models/compress-3d-scenes/)
 - [Tạo đám mây điểm Draco từ các cầu bằng Aspose.3D cho Java](/3d/java/point-clouds/generate-point-clouds-spheres-java/)
 - [Học cách tam giác hoá lưới để tối ưu hoá việc render trong Java bằng Aspose.3D](/3d/java/geometry/triangulate-meshes-for-optimized-rendering/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

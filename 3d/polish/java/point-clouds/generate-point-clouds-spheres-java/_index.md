@@ -42,10 +42,6 @@ url: /pl/java/point-clouds/generate-point-clouds-spheres-java/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Generowanie chmury punktów Aspose 3D z kul w Javie
 
 ## Wprowadzenie
@@ -227,15 +223,8 @@ FileFormat.DRACO.encode(sphere, "Your Document Directory" + "sphere.drc", opt);
 // ExEnd:5
 ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Powiązane samouczki
 
 - [Jak przekonwertować siatkę na chmurę punktów w Javie z Aspose.3D](/3d/java/point-clouds/create-point-clouds-java/)
 - [Jak wyeksportować PLY - chmury punktów z Aspose.3D dla Javy](/3d/java/point-clouds/export-point-clouds-ply-java/)
 - [Jak stworzyć siatkę kuli w Javie – kompresja siatek 3D przy użyciu Google Draco](/3d/java/3d-mesh-data/compress-meshes-google-draco/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

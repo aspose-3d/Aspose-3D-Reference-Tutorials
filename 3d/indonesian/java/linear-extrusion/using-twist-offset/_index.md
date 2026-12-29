@@ -70,10 +70,6 @@ url: /id/java/linear-extrusion/using-twist-offset/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menggunakan Lisensi Aspose 3D untuk Twist Offset Extrusion di Java
 
 ## Pendahuluan
@@ -203,15 +199,8 @@ A: Ya, lihat [documentation](https://reference.aspose.com/3d/java/) untuk contoh
 **Diuji Dengan:** Aspose.3D for Java 24.11 (latest)  
 **Penulis:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial Terkait
 
 - [Buat Ekstrusi 3D Java dengan Aspose.3D](/3d/java/linear-extrusion/performing-linear-extrusion/)
 - [Buat Adegan 3D dengan Twist dalam Linear Extrusion – Aspose.3D for Java](/3d/java/linear-extrusion/applying-twist/)
 - [Cara Mengatur Arah dalam Linear Extrusion dengan Aspose.3D for Java](/3d/java/linear-extrusion/setting-direction/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

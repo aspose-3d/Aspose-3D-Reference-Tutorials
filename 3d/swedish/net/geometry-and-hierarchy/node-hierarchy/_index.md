@@ -7,10 +7,6 @@ weight: 16
 url: /sv/net/geometry-and-hierarchy/node-hierarchy/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Förstå nodhierarkin
 
 ## Introduktion
@@ -135,9 +131,3 @@ A4: Absolut! Aspose.3D är mångsidig och kan integreras i spelutvecklingsprojek
 ### F5: Vad är skillnaden mellan en tillfällig licens och en fullständig licens?
 
 S5: En tillfällig licens ger kortsiktig åtkomst för utvärderingsändamål, medan en fullständig licens erbjuder obegränsad användning.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

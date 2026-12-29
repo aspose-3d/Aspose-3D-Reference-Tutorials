@@ -7,10 +7,6 @@ weight: 12
 url: /java/rendering-3d-scenes/render-to-buffered-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Render 3D Scenes to Buffered Images for Further Processing in Java
 
 ## Introduction
@@ -131,9 +127,3 @@ A4: You can get a temporary license [here](https://purchase.aspose.com/temporary
 ### Q5: Are there additional rendering options available?
 
 A5: Yes, explore the Aspose.3D documentation [here](https://reference.aspose.com/3d/java/) for comprehensive information on rendering options.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

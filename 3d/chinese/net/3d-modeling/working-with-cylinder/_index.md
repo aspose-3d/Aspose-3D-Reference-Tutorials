@@ -8,10 +8,6 @@ url: /zh/net/3d-modeling/working-with-cylinder/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用剪切底部创建圆柱体 – Aspose.3D for .NET
 
 ## 介绍
@@ -148,10 +144,3 @@ scene.Save("Your Document Directory" + "CustomizedShearBottomCylinder.obj", File
 **最后更新：** 2026-03-26  
 **测试环境：** Aspose.3D for .NET（最新发布）  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

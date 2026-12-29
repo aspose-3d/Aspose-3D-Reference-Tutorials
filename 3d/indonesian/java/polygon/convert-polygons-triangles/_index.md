@@ -40,10 +40,6 @@ url: /id/java/polygon/convert-polygons-triangles/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menyusun Mesh – Mengonversi Poligon menjadi Segitiga di Java 3D menggunakan Aspose
 
 ## Pendahuluan
@@ -162,11 +158,3 @@ Anda kini mengetahui **cara menyusun mesh** dengan Aspose.3D untuk Java, menguba
 - [Cara Menghitung Normal Mesh dan Menambahkan Normal ke Mesh 3D di Java (Menggunakan Aspose.3D)](/3d/java/3d-mesh-data/generate-mesh-data/)
 - [Cara Memisahkan Mesh berdasarkan Material di Java Menggunakan Aspose.3D](/3d/java/3d-mesh-data/split-meshes-by-material/)
 - [Cara Menyusun Mesh dan Menghasilkan Data Tangen serta Binormal untuk Mesh 3D di Java](/3d/java/transforming-3d-meshes/generate-tangent-binormal-data/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

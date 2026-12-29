@@ -43,10 +43,6 @@ url: /sv/java/point-clouds/export-3d-scenes-point-clouds-java/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exportera 3D‑scener som punktmoln med Aspose.3D för Java
 
 ## Introduktion
@@ -173,15 +169,8 @@ A: För närvarande stöds endast OBJ för punktmolnsexport; du kan konvertera O
 **Testad med:** Aspose.3D för Java 24.12  
 **Författare:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Relaterade handledningar
 
 - [How to Convert Mesh to Point Cloud in Java with Aspose.3D](/3d/java/point-clouds/create-point-clouds-java/)
 - [How to Export PLY - Point Clouds with Aspose.3D for Java](/3d/java/point-clouds/export-point-clouds-ply-java/)
 - [Import PLY File Java – Load PLY Point Clouds Seamlessly](/3d/java/point-clouds/load-ply-point-clouds-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

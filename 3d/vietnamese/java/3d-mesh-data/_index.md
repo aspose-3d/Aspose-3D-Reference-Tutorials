@@ -72,10 +72,6 @@ url: /vi/java/3d-mesh-data/
 weight: 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Giảm kích thước tệp 3D và tách lưới theo vật liệu trong Java
 
 ## Giới thiệu
@@ -169,10 +165,3 @@ Một cách diễn đạt thay thế cho hướng dẫn tách lưới dựa trê
 - [Giảm kích thước mô hình 3D: Tạo lưới hình cầu trong Java với Draco](/3d/java/3d-mesh-data/compress-meshes-google-draco/)
 - [Cách tính normals cho lưới và thêm normals vào lưới 3D trong Java (Sử dụng Aspose.3D)](/3d/java/3d-mesh-data/generate-mesh-data/)
 - [Giảm kích thước tệp 3D – Nén cảnh với Aspose.3D cho Java](/3d/java/3d-scenes-and-models/compress-3d-scenes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

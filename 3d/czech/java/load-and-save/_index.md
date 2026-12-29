@@ -36,10 +36,6 @@ url: /cs/java/load-and-save/
 weight: 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Práce se 3D soubory v Javě – vytváření, načítání, ukládání a konverze
 
 ## Úvod
@@ -147,15 +143,8 @@ SaveOptions konfiguruje výstupní nastavení, jako je formát, komprese a zahrn
 **Testováno s:** Aspose.3D for Java (latest stable release)  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Související tutoriály
 
 - [Java 3D Graphics Tutorial – Vytvořit prázdný 3D dokument](/3d/java/load-and-save/create-empty-3d-document/)
 - [Java 3D Graphics Tutorial – Vytvořit 3D kostkovou scénu s Aspose.3D](/3d/java/geometry/create-3d-cube-scene/)
 - [convert 3d file java – Uložit 3D scény s Aspose.3D](/3d/java/load-and-save/save-3d-scenes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

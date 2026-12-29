@@ -69,10 +69,6 @@ url: /hi/java/primitive-3d-models/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 3D को FBX में बदलें – Aspose.3D for Java के साथ प्रिमिटिव मॉडलिंग  
 
 ## परिचय  
@@ -167,10 +163,3 @@ FBX के अलावा, आप `FileFormat` एनीम को `save` क�
 - [Create Child Nodes and Export FBX in Java with Aspose.3D](/3d/java/geometry/build-node-hierarchies/)  
 - [Convert Mesh to FBX and Set Material Color in Java 3D](/3d/java/geometry/share-mesh-geometry-data/)  
 - [Convert 3D to FBX and Optimize Saving in Java with Aspose.3D](/3d/java/load-and-save/optimize-3d-file-saving/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

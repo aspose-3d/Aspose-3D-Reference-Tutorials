@@ -59,10 +59,6 @@ url: /sv/java/linear-extrusion/specifying-slices/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa 3D-extrudering med skivor – Aspose.3D för Java
 
 ## Introduktion
@@ -182,10 +178,3 @@ A: Ja, en tillfällig licens kan erhållas [här](https://purchase.aspose.com/te
 **Senast uppdaterad:** 2026-05-24  
 **Testad med:** Aspose.3D för Java 24.11 (senaste vid skrivtillfället)  
 **Författare:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

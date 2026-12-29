@@ -66,14 +66,6 @@ url: /ja/java/geometry/build-node-hierarchies/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
-  
-  
-  
-
 # Java と Aspose.3D で階層を構築し FBX をエクスポートする方法  
 
 ## はじめに  
@@ -226,11 +218,3 @@ A: 詳細情報は [documentation](https://reference.aspose.com/3d/java/) を参
 - [Java 3D グラフィックスチュートリアル - Aspose.3D で 3D キューブシーンを作成する](/3d/java/geometry/create-3d-cube-scene/)
 - [Aspose.3D Java API を使用してノードに幾何変換を適用する](/3d/java/geometry/expose-geometric-transformations/)
 - [Aspose.3D で Java の 3D シーンを保存 – 3D ファイルを効率的に変換する](/3d/java/load-and-save/save-3d-scenes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

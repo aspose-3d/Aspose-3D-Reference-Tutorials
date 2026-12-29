@@ -61,10 +61,6 @@ url: /th/java/cylinders/creating-cylinders-with-sheared-bottom/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างทรงกระบอกตัดเฉือนใน Java ด้วย Aspose.3D
 
 ## บทนำ
@@ -221,9 +217,3 @@ scene.save("Your Document Directory" + "CustomizedShearBottomCylinder.obj", File
 - [สร้าง 3D Scene ด้วย Java และ Aspose 3D Java](/3d/java/3d-scenes-and-models/)
 - [บทแนะนำกราฟิก 3d java – การต่อเมทริกซ์ Aspose.3D](/3d/java/geometry/transform-3d-nodes-with-matrices/)
 - [บทแนะนำกราฟิก 3D Java - สร้างฉาก 3D Cube ด้วย Aspose.3D](/3d/java/geometry/create-3d-cube-scene/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -9,10 +9,6 @@ url: /vi/net/3d-modeling/working-with-cylinder/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Tạo Hình Trụ với Đáy Cắt Xén – Aspose.3D cho .NET
 
 ## Giới thiệu
@@ -149,10 +145,3 @@ Nhận giấy phép tạm thời **[tại đây](https://purchase.aspose.com/tem
 **Cập nhật lần cuối:** 2026-03-26  
 **Đã kiểm tra với:** Aspose.3D cho .NET (phiên bản mới nhất)  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

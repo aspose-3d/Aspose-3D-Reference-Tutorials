@@ -76,10 +76,6 @@ url: /zh-hant/java/3d-scenes-and-models/get-scene-information/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中定義單位並匯出場景為 FBX
 
 ## 簡介
@@ -215,10 +211,3 @@ A: 完全可以。使用 `new Scene("input.fbx")` 載入檔案，修改 `scene.g
 
 - [減少 3D 檔案大小 – 使用 Aspose.3D for Java 壓縮場景](/3d/java/3d-scenes-and-models/compress-3d-scenes/)
 - [如何在 Java 中設定 vector3 顏色：變更 Diffuse Color 並使用 Aspose.3D 管理 3D 屬性](/3d/java/3d-scenes-and-models/managing-3d-properties-scenes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -10,10 +10,6 @@ url: /pl/net/3d-scene/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zapisać siatkę w scenach 3D przy użyciu Aspose.3D
 
 ## Wprowadzenie
@@ -91,10 +87,3 @@ A: Aspose oferuje licencje wieczyste i subskrypcyjne; dostępna jest darmowa wer
 **Ostatnia aktualizacja:** 2026-03-26  
 **Testowano z:** Aspose.3D for .NET 24.11  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

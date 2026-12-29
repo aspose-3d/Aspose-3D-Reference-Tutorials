@@ -44,10 +44,6 @@ url: /el/java/point-clouds/generate-point-clouds-spheres-java/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Σύννεφου Σημείων Aspose 3D από Σφαίρες σε Java
 
 ## Εισαγωγή
@@ -228,15 +224,8 @@ FileFormat.DRACO.encode(sphere, "Your Document Directory" + "sphere.drc", opt);
 // ExEnd:5
 ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Σχετικά Μαθήματα
 
 - [Πώς να Μετατρέψετε Πλέγμα σε Σύννεφο Σημείων σε Java με Aspose.3D](/3d/java/point-clouds/create-point-clouds-java/)
 - [Πώς να Εξάγετε PLY - Σύννεφα Σημείων με Aspose.3D για Java](/3d/java/point-clouds/export-point-clouds-ply-java/)
 - [Πώς να Δημιουργήσετε Πλέγμα Σφαίρας σε Java – Συμπίεση 3D Πλεγμάτων με Google Draco](/3d/java/3d-mesh-data/compress-meshes-google-draco/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

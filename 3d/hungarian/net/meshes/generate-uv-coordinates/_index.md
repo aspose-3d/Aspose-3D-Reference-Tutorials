@@ -7,10 +7,6 @@ weight: 11
 url: /hu/net/meshes/generate-uv-coordinates/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # UV koordináták generálása
 
 ## Bevezetés
@@ -80,9 +76,3 @@ Az ingyenes próbaverziónak van néhány funkciókorlátozása, de megtapasztal
  Igen, megszerezheti a[ideiglenes engedély](https://purchase.aspose.com/temporary-license/) teszteléshez és értékeléshez.
 ### K: Hol találok további oktatóanyagokat és forrásokat?
  Fedezze fel a[Aspose.3D dokumentáció](https://reference.aspose.com/3d/net/) átfogó útmutatókért és példákért.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

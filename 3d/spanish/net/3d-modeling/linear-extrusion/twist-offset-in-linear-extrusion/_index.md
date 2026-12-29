@@ -9,10 +9,6 @@ url: /es/net/3d-modeling/linear-extrusion/twist-offset-in-linear-extrusion/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo agregar torsión en una extrusión lineal usando Aspose.3D para .NET
 
 ## Introducción
@@ -156,10 +152,3 @@ R7: Una torsión rota gradualmente el perfil a lo largo de la longitud de la ext
 **Última actualización:** 2026-03-23  
 **Probado con:** Aspose.3D para .NET (última versión)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

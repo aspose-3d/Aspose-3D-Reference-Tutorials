@@ -71,10 +71,6 @@ url: /el/java/3d-scenes-and-models/change-plane-orientation/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να εξάγετε OBJ και να αλλάξετε τον προσανατολισμό του επιπέδου σε Java
 
 ## Εισαγωγή
@@ -210,10 +206,3 @@ A: Απόλυτα. Η μέθοδος `Scene.save` υποστηρίζει FBX, ST
 - [Εξαγωγή μοντέλου σε FBX με Quaternion σε Java χρησιμοποιώντας Aspose.3D](/3d/java/geometry/transform-3d-nodes-with-quaternions/)
 - [Μάθετε να εξάγετε αρχεία PLY σε Java με Aspose.3D – πώς να εξάγετε ply](/3d/java/point-clouds/ply-export-point-clouds-java/)
 - [Αποθήκευση 3D σκηνών σε Java με Aspose.3D – Αποτελεσματική μετατροπή 3D αρχείων](/3d/java/load-and-save/save-3d-scenes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

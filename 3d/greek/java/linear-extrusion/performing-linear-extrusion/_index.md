@@ -10,10 +10,6 @@ url: /el/java/linear-extrusion/performing-linear-extrusion/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία 3D Εξώθησης Java με Aspose.3D
 
 ## Εισαγωγή
@@ -138,10 +134,3 @@ scene.save(MyDir +  "LinearExtrusion.obj", FileFormat.WAVEFRONTOBJ);
 **Τελευταία ενημέρωση:** 2026-02-25  
 **Δοκιμή με:** Aspose.3D 24.12 for Java  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

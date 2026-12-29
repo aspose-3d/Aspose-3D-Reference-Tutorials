@@ -7,10 +7,6 @@ weight: 17
 url: /net/loading-and-saving/pdf/open-scene-protected/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Opening Scene from Protected PDF
 
 ## Introduction
@@ -103,10 +99,3 @@ A4: Visit the [Aspose.3D forum](https://forum.aspose.com/c/3d/18) to seek assist
 ### Q5: Do I need a temporary license for testing?
 
 A5: Yes, if you require a temporary license for testing purposes, you can obtain one [here](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

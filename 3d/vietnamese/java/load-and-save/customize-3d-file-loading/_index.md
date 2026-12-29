@@ -10,10 +10,6 @@ url: /vi/java/load-and-save/customize-3d-file-loading/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đảo Hệ Tọa Độ – Tùy Chỉnh Tải Tệp 3D trong Java với Aspose.3D
 
 Trong bối cảnh thiết kế và phát triển 3D không ngừng thay đổi, **đảo hệ tọa độ** khi nhập mô hình là một yêu cầu phổ biến. Dù bạn đang chuyển đổi tài sản từ hệ phải sang hệ trái hoặc cần căn chỉnh mô hình với quy ước trục của engine, Aspose.3D cho Java cung cấp khả năng kiểm soát chi tiết. Hướng dẫn này sẽ chỉ cho bạn cách **tùy chỉnh nhập 3D** bằng `LoadOptions` của Aspose.3D, bao gồm các định dạng phổ biến nhất như 3DS, OBJ, STL, U3D, glTF, PLY, X và tùy chọn FBX.
@@ -187,10 +183,3 @@ A5: Có, hãy lấy giấy phép tạm thời [here](https://purchase.aspose.com
 **Cập nhật lần cuối:** 2026-02-25  
 **Kiểm tra với:** Aspose.3D cho Java 24.11 (mới nhất)  
 **Tác giả:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

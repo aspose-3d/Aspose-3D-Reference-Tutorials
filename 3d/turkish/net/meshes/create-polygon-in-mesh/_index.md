@@ -7,10 +7,6 @@ weight: 18
 url: /tr/net/meshes/create-polygon-in-mesh/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mesh'te Çokgen Oluşturma
 
 ## giriiş
@@ -65,9 +61,3 @@ C: Aspose.3D for .NET öncelikle Windows ortamları için tasarlanmıştır. Anc
  C: Kapsamlı olanı keşfedin[dokümantasyon](https://reference.aspose.com/3d/net/) derinlemesine bilgiler için kullanılabilir.
 ### S: Aspose.3D for .NET'i nasıl satın alabilirim?
  C: Ziyaret edin[satın alma sayfası](https://purchase.aspose.com/buy) Lisansınızı almak ve Aspose.3D'nin tüm potansiyelini ortaya çıkarmak için.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

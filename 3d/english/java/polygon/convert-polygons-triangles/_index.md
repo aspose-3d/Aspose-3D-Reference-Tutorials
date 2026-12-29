@@ -8,10 +8,6 @@ url: /java/polygon/convert-polygons-triangles/
 date: 2026-03-07
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Use Aspose – Convert Polygons to Triangles in Java 3D
 
 ## Introduction
@@ -132,10 +128,3 @@ You’ve now seen **how to use Aspose** to **convert polygons to triangles** and
 **Last Updated:** 2026-03-07  
 **Tested With:** Aspose.3D for Java 24.11 (latest)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

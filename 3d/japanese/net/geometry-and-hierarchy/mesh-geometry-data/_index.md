@@ -9,10 +9,6 @@ url: /ja/net/geometry-and-hierarchy/mesh-geometry-data/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # メッシュの作成方法 – メッシュジオメトリデータの操作
 
 ## Introduction
@@ -144,13 +140,6 @@ A: 公式の Aspose.3D ドキュメントとサンプルリポジトリに豊富
 ## Conclusion
 
 おめでとうございます！Aspose.3D for .NET を使用して **メッシュの作成方法**、カラー設定、メッシュへのマテリアル追加、そして **シーンを FBX として保存** する方法を習得しました。さまざまなジオメトリ、マテリアル、エクスポート形式を試して、3D グラフィックス プログラミングのスキルをさらに高めてください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

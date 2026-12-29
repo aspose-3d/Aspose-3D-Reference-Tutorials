@@ -67,10 +67,6 @@ url: /tr/java/point-clouds/decode-meshes-java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nokta Bulutundan Ağa – Aspose.3D Java ile Ağları Çözümleme
 
 ## Giriş
@@ -200,10 +196,3 @@ C: Renderlama kendi motorunuz tarafından yönetilir; Aspose.3D dosya manipülas
 - [Java'da Aspose.3D ile Ağdan Nokta Bulutuna Dönüştürme](/3d/java/point-clouds/create-point-clouds-java/)
 - [3D Ağlarda Çokgen Oluşturma – Java Öğreticisi Aspose.3D ile](/3d/java/transforming-3d-meshes/create-polygons-in-meshes/)
 - [Java'da Ağ Normalarını Hesaplama ve 3D Ağlara Normal Ekleme (Aspose.3D Kullanarak)](/3d/java/3d-mesh-data/generate-mesh-data/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

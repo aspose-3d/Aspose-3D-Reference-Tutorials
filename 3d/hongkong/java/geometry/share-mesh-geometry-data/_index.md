@@ -38,10 +38,6 @@ url: /zh-hant/java/geometry/share-mesh-geometry-data/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 3D 中將 Mesh 轉換為 FBX 並設定材質顏色
 
 ## 介紹
@@ -195,16 +191,8 @@ A: 可以，您可以建立新的 `Scene`，將需要的節點加入後再匯出
 **測試環境：** Aspose.3D 24.11 for Java  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相關教學
 
 - [How to Split Mesh by Material in Java Using Aspose.3D](/3d/java/3d-mesh-data/split-meshes-by-material/)
 - [Embed Texture FBX in Java – Apply Materials to 3D Objects with Aspose.3D](/3d/java/geometry/apply-materials-to-3d-objects/)
 - [How to Export Scene to FBX and Retrieve 3D Scene Info in Java](/3d/java/3d-scenes-and-models/get-scene-information/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

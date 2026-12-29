@@ -7,10 +7,6 @@ weight: 11
 url: /id/net/rendering/render-3d-model-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Merender Gambar Model 3D dari Kamera
 
 ## Perkenalan
@@ -95,9 +91,3 @@ A: Ya, Anda dapat menjelajahi fitur Aspose.3D dengan memperoleh a[uji coba grati
  J: Lihat[dokumentasi](https://reference.aspose.com/3d/net/) untuk panduan mendalam tentang Aspose.3D untuk .NET.
 ### T: Bagaimana cara membeli Aspose.3D untuk .NET?
  J: Kunjungi[halaman pembelian](https://purchase.aspose.com/buy) untuk mendapatkan lisensi yang paling sesuai dengan kebutuhan Anda.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

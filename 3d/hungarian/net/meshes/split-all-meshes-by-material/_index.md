@@ -7,10 +7,6 @@ weight: 21
 url: /hu/net/meshes/split-all-meshes-by-material/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # A jelenet összes hálójának felosztása anyag szerint
 
 ## Bevezetés
@@ -72,9 +68,3 @@ Az Aspose.3D elsősorban .NET-hez készült, de .NET nyelvi kötéseken kereszt�
  Meglátogatni a[Aspose.3D fórum](https://forum.aspose.com/c/3d/18) közösségi támogatásra és beszélgetésekre.
 ### 5. Kaphatok ideiglenes engedélyt?
  Igen, kaphat ideiglenes engedélyt[itt](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

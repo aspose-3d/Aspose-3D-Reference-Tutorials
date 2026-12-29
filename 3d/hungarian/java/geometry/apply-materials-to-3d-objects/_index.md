@@ -54,10 +54,6 @@ url: /hu/java/geometry/apply-materials-to-3d-objects/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan exportáljunk FBX-et textúrákkal Java-ban az Aspose.3D használatával
 
 ## Bevezetés
@@ -279,10 +275,3 @@ Most már tudja, hogyan **exportáljon FBX-et textúrákkal** egy Java alkalmaz�
 - [FBX fájl létrehozása Aspose.3D for Java-val – 3D grafika oktatóanyag](/3d/java/load-and-save/create-empty-3d-document/)
 - [Gyermek csomópontok létrehozása és FBX exportálása Java-ban az Aspose.3D-val](/3d/java/geometry/build-node-hierarchies/)
 - [3D jelenetek mentése Java-ban az Aspose.3D-val – 3D fájlok hatékony konvertálása](/3d/java/load-and-save/save-3d-scenes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

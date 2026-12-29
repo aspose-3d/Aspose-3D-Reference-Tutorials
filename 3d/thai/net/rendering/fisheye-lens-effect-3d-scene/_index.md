@@ -7,10 +7,6 @@ weight: 12
 url: /th/net/rendering/fisheye-lens-effect-3d-scene/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การใช้เอฟเฟกต์เลนส์ Fisheye กับ Aspose.3D สำหรับ .NET
 
 ## การแนะนำ
@@ -83,9 +79,3 @@ renderer.Execute(fisheye, final);
 ขนาดของฉาก 3D ถูกจำกัดโดยทรัพยากรระบบเป็นหลัก ตรวจสอบให้แน่ใจว่าฮาร์ดแวร์ของคุณสามารถรองรับขนาดของฉากของคุณได้
 ### ฉันสามารถใช้รูปแบบเอาต์พุตอื่นแทน PNG สำหรับผลลัพธ์เอฟเฟกต์ฟิชอายได้หรือไม่
 ได้ คุณสามารถแก้ไขโค้ดเพื่อบันทึกเอาต์พุตในรูปแบบรูปภาพต่างๆ ได้ตามความต้องการของคุณ
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

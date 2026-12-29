@@ -7,10 +7,6 @@ weight: 20
 url: /ko/net/meshes/generate-data-for-meshes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 메시에 대한 일반 데이터 생성
 
 ## 소개
@@ -72,9 +68,3 @@ Console.WriteLine("\nNormal data generated successfully for all meshes.");
  포괄적인 문서를 사용할 수 있습니다.[여기](https://reference.aspose.com/3d/net/).
 ### Aspose.3D 라이선스를 구매해야 하면 어떻게 되나요?
  에서 라이센스를 구입할 수 있습니다.[구매 페이지](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

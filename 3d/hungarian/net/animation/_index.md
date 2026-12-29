@@ -10,10 +10,6 @@ url: /hu/net/animation/
 weight: 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan animáljunk 3D jeleneteket az Aspose.3D for .NET segítségével
 
 ## Bevezetés
@@ -103,10 +99,3 @@ Fedezd fel a 3D animáció varázsát az Aspose.3D for .NET‑el. Könnyedén á
 **Author:** Aspose  
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

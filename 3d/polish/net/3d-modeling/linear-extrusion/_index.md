@@ -9,10 +9,6 @@ url: /pl/net/3d-modeling/linear-extrusion/
 weight: 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekstruzja Liniowa
 
 ## Introduction
@@ -90,10 +86,3 @@ A: Ponownie używaj obiektów geometrii, ogranicz liczbę wierzchołków na wars
 **Ostatnia aktualizacja:** 2026-03-21  
 **Testowano z:** Aspose.3D for .NET (latest release)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

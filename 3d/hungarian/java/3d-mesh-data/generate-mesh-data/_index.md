@@ -77,10 +77,6 @@ url: /hu/java/3d-mesh-data/generate-mesh-data/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan számítsuk ki a háló normálvektorait és adjuk hozzá őket a 3D hálókhoz Java-ban az Aspose.3D használatával
 
 ## Bevezetés  
@@ -225,11 +221,3 @@ A: Igen, az Aspose.3D biztosítja a `PolygonModifier.generateTangentBinormal(mes
 - [Hogyan állítsunk be normálokat 3D objektumokon Java-ban az Aspose.3D Java API használatával](/3d/java/geometry/set-up-normals-on-3d-objects/)
 - [Hogyan trianguláljunk hálót és generáljunk tangent és binormál adatokat 3D hálókhoz Java-ban](/3d/java/transforming-3d-meshes/generate-tangent-binormal-data/)
 - [Tanulja meg, hogyan hozzunk létre UV koordinátákat Java-ban – UV generálása 3D modellekhez az Aspose.3D segítségével](/3d/java/polygon/generate-uv-coordinates/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -9,10 +9,6 @@ url: /el/net/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Εφαρμόσετε PBR – Μετατροπή Κειμένου σε Δίκτυο με Aspose.3D για .NET
 
 ## Εισαγωγή
@@ -114,10 +110,3 @@ weight: 10
 **Τελευταία Ενημέρωση:** 2026-03-28  
 **Δοκιμή Με:** Aspose.3D 24.12 for .NET  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

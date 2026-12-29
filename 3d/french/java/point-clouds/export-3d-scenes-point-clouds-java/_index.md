@@ -44,10 +44,6 @@ url: /fr/java/point-clouds/export-3d-scenes-point-clouds-java/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exporter des scènes 3D en nuages de points avec Aspose.3D pour Java
 
 ## Introduction
@@ -174,15 +170,8 @@ R : Actuellement seul le format OBJ est supporté pour l’exportation de nuag
 **Testé avec** : Aspose.3D pour Java 24.12  
 **Auteur** : Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriels associés
 
 - [Comment convertir un maillage en nuage de points en Java avec Aspose.3D](/3d/java/point-clouds/create-point-clouds-java/)
 - [Comment exporter des nuages de points PLY avec Aspose.3D pour Java](/3d/java/point-clouds/export-point-clouds-ply-java/)
 - [Importer un fichier PLY Java – Charger des nuages de points PLY sans problème](/3d/java/point-clouds/load-ply-point-clouds-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -9,10 +9,6 @@ url: /th/java/load-and-save/customize-3d-file-loading/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # พลิกระบบพิกัด – ปรับแต่งการโหลดไฟล์ 3D ใน Java ด้วย Aspose.3D
 
 ในภูมิทัศน์ที่เปลี่ยนแปลงอย่างต่อเนื่องของการออกแบบและพัฒนา 3D, **การพลิกระบบพิกัด** ขณะนำเข้าโมเดลเป็นความต้องการทั่วไป ไม่ว่าคุณจะกำลังแปลงสินทรัพย์จากระบบขวาเป็นซ้ายหรือจำเป็นต้องจัดแนวโมเดลให้สอดคล้องกับแนวแกนของเอนจิ้นของคุณ, Aspose.3D for Java ให้การควบคุมที่ละเอียดอ่อน บทแนะนำนี้จะพาคุณผ่านขั้นตอนการ **ปรับแต่งการนำเข้า 3D** ด้วย `LoadOptions` ของ Aspose.3D, ครอบคลุมรูปแบบที่นิยมที่สุดเช่น 3DS, OBJ, STL, U3D, glTF, PLY, X, และ FBX ที่เป็นตัวเลือกเสริม.
@@ -186,10 +182,3 @@ A5: ต้องการ, รับลิขสิทธิ์ชั่วค�
 **อัปเดตล่าสุด:** 2026-02-25  
 **ทดสอบด้วย:** Aspose.3D for Java 24.11 (latest)  
 **ผู้เขียน:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

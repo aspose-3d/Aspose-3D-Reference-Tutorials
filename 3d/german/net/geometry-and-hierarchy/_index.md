@@ -9,10 +9,6 @@ url: /de/net/geometry-and-hierarchy/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Geometrie und Hierarchie
 
 ## Einführung
@@ -138,10 +134,3 @@ A: Stapeln Sie Transformationen, wo möglich, und wiederverwenden Sie Matrix‑O
 **Zuletzt aktualisiert:** 2026-03-31  
 **Getestet mit:** Aspose.3D für .NET (latest)  
 **Autor:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

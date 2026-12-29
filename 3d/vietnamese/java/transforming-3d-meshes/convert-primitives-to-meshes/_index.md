@@ -69,10 +69,6 @@ url: /vi/java/transforming-3d-meshes/convert-primitives-to-meshes/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hướng dẫn Đồ họa 3D Java: Chuyển Đối tượng Nguyên thuỷ thành Lưới
 
 ## Giới thiệu
@@ -200,8 +196,3 @@ A: Tham gia thảo luận trên **[Aspose.3D forum](https://forum.aspose.com/c/3
 - [Hướng dẫn Đồ họa 3D Java - Tạo cảnh khối lập phương 3D với Aspose.3D](/3d/java/geometry/create-3d-cube-scene/)
 - [Cách tạo đa giác trong lưới 3D – Hướng dẫn Java với Aspose.3D](/3d/java/transforming-3d-meshes/create-polygons-in-meshes/)
 - [Cách tính pháp tuyến lưới và thêm pháp tuyến vào lưới 3D trong Java (Sử dụng Aspose.3D)](/3d/java/3d-mesh-data/generate-mesh-data/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

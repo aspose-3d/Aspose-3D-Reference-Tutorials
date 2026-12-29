@@ -7,10 +7,6 @@ weight: 21
 url: /sv/net/meshes/split-all-meshes-by-material/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dela upp alla nät av scen efter material
 
 ## Introduktion
@@ -72,9 +68,3 @@ Aspose.3D är i första hand utformad för .NET, men det ger interoperabilitet m
  Besök[Aspose.3D-forum](https://forum.aspose.com/c/3d/18) för samhällsstöd och diskussioner.
 ### 5. Kan jag få en tillfällig licens?
  Ja, du kan få en tillfällig licens[här](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

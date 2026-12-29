@@ -47,10 +47,6 @@ url: /id/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat animasi 3D dengan Aspose.3D
 
 Selamat datang di dunia imersif tutorial Aspose.3D, tempat kreativitas bertemu inovasi. Dalam panduan ini Anda akan **membuat animasi 3D dengan Aspose.3D** dan menguasai teknik penting untuk memuat, merender, dan mengonversi aset 3D pada platform .NET dan Java. Pada akhir panduan Anda akan dapat menulis skrip objek 3D animasi, mengekspornya ke format standar industri, dan mengintegrasikan hasilnya ke visualizer produk, pengalaman AR/VR, atau alur pelaporan otomatis. Mari kita selami dan lepaskan potensi penuh Aspose.3D bersama!
@@ -91,9 +87,8 @@ Aspose.3D mendukung **lebih dari 50 format input dan output** — termasuk OBJ, 
 - **Pratinjau AR/VR:** Pra‑render frame yang disalurkan ke pengalaman AR tanpa beban mesin real‑time.  
 - **Pelaporan otomatis:** Buat laporan visual animasi yang menggambarkan simulasi mekanik atau walkthrough arsitektural.
 
-{{% alert color="primary" %}}
-Jelajahi kemungkinan desain dan pengembangan 3D dengan tutorial Aspose.3D untuk .NET kami. Panduan ini dirancang untuk memberdayakan pengembang, memberikan wawasan dan keahlian praktis dalam memanfaatkan kemampuan Aspose.3D di dalam kerangka kerja .NET. Baik Anda pemula maupun pengembang berpengalaman, tutorial kami bertujuan menyederhanakan kurva belajar Anda, memungkinkan integrasi efisien dan pemanfaatan penuh potensi Aspose.3D untuk .NET dalam proyek Anda. Selami dunia kreativitas, inovasi, dan solusi 3D yang mulus melalui tutorial ramah pengguna kami yang dirancang untuk meningkatkan keahlian Anda dalam Aspose.3D untuk .NET.
-{{% /alert %}}
+> [!NOTE]
+> Jelajahi kemungkinan desain dan pengembangan 3D dengan tutorial Aspose.3D untuk .NET kami. Panduan ini dirancang untuk memberdayakan pengembang, memberikan wawasan dan keahlian praktis dalam memanfaatkan kemampuan Aspose.3D di dalam kerangka kerja .NET. Baik Anda pemula maupun pengembang berpengalaman, tutorial kami bertujuan menyederhanakan kurva belajar Anda, memungkinkan integrasi efisien dan pemanfaatan penuh potensi Aspose.3D untuk .NET dalam proyek Anda. Selami dunia kreativitas, inovasi, dan solusi 3D yang mulus melalui tutorial ramah pengguna kami yang dirancang untuk meningkatkan keahlian Anda dalam Aspose.3D untuk .NET.
 
 Berikut adalah tautan ke beberapa sumber berguna:
  
@@ -166,10 +161,3 @@ J: Simpan semua file tekstur bersama model sumber dan gunakan path absolut saat 
 **Terakhir diperbarui:** 2026-11-04  
 **Diuji dengan:** Aspose.3D 24.11 (stable terbaru)  
 **Penulis:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

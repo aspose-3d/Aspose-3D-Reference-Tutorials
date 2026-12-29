@@ -17,10 +17,6 @@ url: /el/net/animation/setup-target-camera/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη κάμερας στη σκηνή και ρύθμιση στόχων για 3D Animation
 
 ## Εισαγωγή
@@ -149,10 +145,3 @@ A: Αποκτήστε μια προσωρινή άδεια [εδώ](https://purc
 **Τελευταία ενημέρωση:** 2026-04-08  
 **Δοκιμή με:** Aspose.3D 24.11 for .NET (latest at time of writing)  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

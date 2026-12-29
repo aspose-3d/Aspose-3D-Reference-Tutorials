@@ -7,10 +7,6 @@ weight: 18
 url: /th/net/geometry-and-hierarchy/setup-uv-cube/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การตั้งค่า UV บน Cube
 
 ## การแนะนำ
@@ -125,9 +121,3 @@ elementUV.Indices.AddRange(uvsId);
 ### คำถามที่ 5: มีใบอนุญาตชั่วคราวหรือไม่
 
  A5: ได้ คุณสามารถขอรับใบอนุญาตชั่วคราวได้[ที่นี่](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

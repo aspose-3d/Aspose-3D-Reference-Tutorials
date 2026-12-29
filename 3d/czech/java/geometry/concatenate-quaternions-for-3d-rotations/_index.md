@@ -9,10 +9,6 @@ url: /cs/java/geometry/concatenate-quaternions-for-3d-rotations/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavení rotačního kvaternionu v Javě pomocí Aspose.3D
 
 ## Úvod
@@ -159,10 +155,3 @@ System.out.println("\nQuaternions concatenated successfully.\nFile saved at " + 
 **Poslední aktualizace:** 2026-02-12  
 **Testováno s:** Aspose.3D for Java 24.11 (latest at time of writing)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

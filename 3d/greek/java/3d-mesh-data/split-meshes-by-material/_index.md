@@ -82,10 +82,6 @@ url: /el/java/3d-mesh-data/split-meshes-by-material/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να διαχωρίσετε το πλέγμα ανά υλικό σε Java χρησιμοποιώντας το Aspose.3D
 
 ## Εισαγωγή
@@ -246,10 +242,3 @@ A: Το φόρουμ της κοινότητας Aspose ([Φόρουμ Aspose.3D
 - [Πώς να υπολογίσετε τις κανονικές του πλέγματος και να προσθέσετε κανονικές σε 3D πλέγματα σε Java (Χρησιμοποιώντας Aspose.3D)](/3d/java/3d-mesh-data/generate-mesh-data/)
 - [Μάθετε πώς να τριγωνοποιήσετε πλέγματα για βελτιστοποιημένη απόδοση σε Java χρησιμοποιώντας Aspose.3D](/3d/java/geometry/triangulate-meshes-for-optimized-rendering/)
 - [Μείωση μεγέθους 3D μοντέλου: Δημιουργία σφαίρας πλέγματος σε Java με Draco](/3d/java/3d-mesh-data/compress-meshes-google-draco/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

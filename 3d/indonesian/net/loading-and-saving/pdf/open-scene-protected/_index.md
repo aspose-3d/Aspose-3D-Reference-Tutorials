@@ -7,10 +7,6 @@ weight: 17
 url: /id/net/loading-and-saving/pdf/open-scene-protected/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adegan Pembukaan dari PDF yang Dilindungi
 
 ## Perkenalan
@@ -103,9 +99,3 @@ A1: Ya, Aspose.3D mendukung berbagai format file 3D, memastikan fleksibilitas da
 ### Q5: Apakah saya memerlukan lisensi sementara untuk pengujian?
 
  A5: Ya, jika Anda memerlukan lisensi sementara untuk tujuan pengujian, Anda bisa mendapatkannya[Di Sini](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

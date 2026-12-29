@@ -9,10 +9,6 @@ url: /nl/net/3d-modeling/linear-extrusion/slices-in-linear-extrusion/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe lineaire extrusie met slices uit te voeren met Aspose.3D voor .NET
 
 ## Introductie
@@ -162,10 +158,3 @@ Je hebt nu gezien **hoe lineaire extrusie** met slices werkt met Aspose.3D voor 
 **Last Updated:** 2026-03-23  
 **Tested With:** Aspose.3D 24.11 for .NET (latest at time of writing)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

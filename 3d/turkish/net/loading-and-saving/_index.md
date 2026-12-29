@@ -9,10 +9,6 @@ url: /tr/net/loading-and-saving/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Yükleme ve Kaydetme
 
 ## Giriş
@@ -65,7 +61,6 @@ Aspose.3D for .NET ile 3D modelleme olanaklarını keşfedin. Korunan PDF'lerden
 ### PDF'de 3D Kaydetme
 Aspose.3D for .NET'i keşfedin. Sorunsuz 3D modelleme ve render için tercih ettiğiniz kütüphane. 3D modelleri PDF içinde zahmetsizce kaydedin.  [Daha fazla oku](./pdf/save-3d-in-pdf/)
 
-
 ## [Stanford Üçgen Formatı - PLY](ply)
 ### Mesh'ilayın
 Mesh verilerini PLY dosyalarına doğrudan kodlayarak 3D model kaydetme sürecini basitleştirin.  [Daha fazla oku](ply/encode-mesh)
@@ -75,12 +70,10 @@ PLY dosyalarından mesh verilerini çözüp çeşitli uygulamalarda 3D içeriğe
 ### Sahneyi Draco olarak nokta bulutu şeklinde kodlayın
 PLY formatında mesh'leri nokta bulutu olarak kodlayarak 3D verinin verimli temsiliyetini sağlayın.  [Daha fazla oku](ply/export-to-ply-point-cloud)
 
-
 ## [Aveva PDMS RVM Desteği](rvm)
 
 ### RVM Özelliklerini 3D Sahneye Okuma
 Harici bir dosyadan özellikleri okuyup RVM sahnesine sorunsuz bir şekilde entegre edin.  [Daha fazla oku](./rvm/read-existing-attributes/)
-
 
 ## [Google Draco Desteği](draco)
 ### Mesh'i doğrudan Draco formatına kodlayın
@@ -102,7 +95,6 @@ glTF dışa aktarırken sıkıştırma desteği, dosya boyutlarını görsel kal
 
 ### Non-PBR'dan PBR materyal dönüşümü
 glTF dışa aktarırken non-PBR (Fiziksel Tabanlı Render) materyallerini PBR materyallerine dönüştürme.  [Daha fazla oku](./gltf/non-pbr-to-pbr-material-conversion)
-
 
 ## [Autodesk FBX Desteği](fbx)
 ### FBX dosyasına doku gömme
@@ -145,10 +137,3 @@ C: Evet, kütüphane etkileşimli görüntüleme için 3D sahneyi gömen bir PDF
 
 **Son Güncelleme:** 2026-01-25  
 **Test Edilen Versiyon:** Aspose.3Dazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

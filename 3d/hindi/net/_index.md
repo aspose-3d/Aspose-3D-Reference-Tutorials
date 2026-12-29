@@ -9,10 +9,6 @@ url: /hi/net/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PBR कैसे लागू करें – Aspose.3D for .NET के साथ टेक्स्ट को मेष में बदलें
 
 ## परिचय
@@ -112,10 +108,3 @@ PBR (Physically‑Based Rendering) लागू करने का अर्थ
 **अंतिम अपडेट:** 2026-03-28  
 **परीक्षित संस्करण:** Aspose.3D 24.12 for .NET  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

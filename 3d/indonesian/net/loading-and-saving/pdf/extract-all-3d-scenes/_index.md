@@ -7,10 +7,6 @@ weight: 13
 url: /id/net/loading-and-saving/pdf/extract-all-3d-scenes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengekstrak Semua Adegan 3D
 
 ## Perkenalan
@@ -99,9 +95,3 @@ A2: Tentu saja! Aspose.3D melayani pengembang yang mengerjakan proyek dengan kom
 ### Q5: Butuh bantuan atau ingin terhubung dengan komunitas Aspose.3D?
 
  A5: Kunjungi forum dukungan kami[Di Sini](https://forum.aspose.com/c/3d/18).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

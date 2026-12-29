@@ -10,10 +10,6 @@ url: /el/net/3d-scene/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Αποθηκεύσετε Mesh σε 3D Σκηνές με το Aspose.3D
 
 ## Εισαγωγή
@@ -91,10 +87,3 @@ weight: 21
 **Last Updated:** 2026-03-26  
 **Tested With:** Aspose.3D for .NET 24.11  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -64,10 +64,6 @@ url: /cs/java/point-clouds/export-point-clouds-ply-java/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak převést bodový mrak na PLY pomocí Aspose.3D pro Java
 
 ## Úvod
@@ -201,9 +197,3 @@ A5: Licenci na Aspose.3D pro Java můžete zakoupit [zde](https://purchase.aspos
 - [Jak převést síť na bodový mrak v Javě pomocí Aspose.3D](/3d/java/point-clouds/create-point-clouds-java/)
 - [Generovat bodový mrak Aspose 3D ze sfér v Javě](/3d/java/point-clouds/generate-point-clouds-spheres-java/)
 - [Importovat soubor PLY v Javě – Načíst bodové mraky PLY bez problémů](/3d/java/point-clouds/load-ply-point-clouds-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

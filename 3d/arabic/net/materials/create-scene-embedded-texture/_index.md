@@ -7,10 +7,6 @@ weight: 10
 url: /ar/net/materials/create-scene-embedded-texture/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مشهد باستخدام مادة مضمنة
 
 ## مقدمة
@@ -115,9 +111,3 @@ scene.Save(RunExamples.GetOutputFilePath(@"test.fbx"), FileFormat.FBX7500ASCII);
  ج: قم بزيارة[منتدى Aspose.3D](https://forum.aspose.com/c/3d/18) لدعم المجتمع والمناقشات.
 ### س: هل يمكنني استخدام Aspose.3D للمشاريع التجارية؟
  ج: نعم، يمكنك شراء ترخيص[هنا](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

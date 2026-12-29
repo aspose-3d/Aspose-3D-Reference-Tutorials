@@ -7,10 +7,6 @@ weight: 14
 url: /th/net/rendering/render-scene-cubemap/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การเรนเดอร์ฉากลงใน Cubemap ด้วย Six Faces
 
 ## การแนะนำ
@@ -92,9 +88,3 @@ cubemap.Save(fileNames, ImageFormat.Png);
 อย่างแน่นอน! Aspose.3D รองรับการเรนเดอร์ฉาก 3D แบบเคลื่อนไหว
 ### ถาม: ฉันจะหาเอกสารโดยละเอียดได้จากที่ไหน?
  อ้างถึง[เอกสาร Aspose.3D](https://reference.aspose.com/3d/net/) เพื่อข้อมูลเชิงลึก
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

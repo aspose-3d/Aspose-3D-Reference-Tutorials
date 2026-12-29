@@ -7,10 +7,6 @@ weight: 10
 url: /pl/net/materials/create-scene-embedded-texture/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tworzenie sceny z osadzoną teksturą
 
 ## Wstęp
@@ -115,9 +111,3 @@ Odp.: Aspose.3D zapewnia możliwości animacji; szczegółowe instrukcje można 
  O: Odwiedź[Forum Aspose.3D](https://forum.aspose.com/c/3d/18) za wsparcie społeczności i dyskusje.
 ### P: Czy mogę używać Aspose.3D w projektach komercyjnych?
  Odpowiedź: Tak, możesz kupić licencję[Tutaj](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

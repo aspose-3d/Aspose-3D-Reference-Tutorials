@@ -54,10 +54,6 @@ url: /hu/java/geometry/create-3d-cube-scene/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 3D grafikai útmutató: 3D kocka jelenet létrehozása az Aspose.3D segítségével
 
 ## Bevezetés
@@ -193,11 +189,3 @@ A: Ideiglenes licencet kaphat [itt](https://purchase.aspose.com/temporary-licens
 - [3D jelenet létrehozása Java - PBR anyagok alkalmazása az Aspose.3D-vel](/3d/java/geometry/apply-pbr-materials-to-objects/)
 - [java 3d graphics tutorial – Mátrixok összefűzése Aspose.3D](/3d/java/geometry/transform-3d-nodes-with-matrices/)
 - [Animált 3D jelenet létrehozása Java-ban – Aspose.3D útmutató](/3d/java/animations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

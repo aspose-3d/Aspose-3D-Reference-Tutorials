@@ -7,10 +7,6 @@ weight: 21
 url: /id/net/meshes/split-all-meshes-by-material/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Memisahkan Semua Jalinan Adegan berdasarkan Materi
 
 ## Perkenalan
@@ -72,9 +68,3 @@ Aspose.3D terutama dirancang untuk .NET, tetapi menyediakan interoperabilitas de
  Mengunjungi[Forum Aspose.3D](https://forum.aspose.com/c/3d/18) untuk dukungan dan diskusi komunitas.
 ### 5. Bisakah saya memperoleh izin sementara?
  Ya, Anda bisa mendapatkan lisensi sementara[Di Sini](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

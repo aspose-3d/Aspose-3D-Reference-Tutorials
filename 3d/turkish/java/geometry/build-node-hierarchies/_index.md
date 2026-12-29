@@ -68,14 +68,6 @@ url: /tr/java/geometry/build-node-hierarchies/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
-  
-  
-  
-
 # Java ile Aspose.3D'de hiyerarşi oluşturma ve FBX dışa aktarma  
 
 ## Giriş  
@@ -228,11 +220,3 @@ C: Aspose.3D for Java hakkında detaylı bilgi için [documentation](https://ref
 - [Java 3D Grafik Eğitimi - Aspose.3D ile 3D Küp Sahnesi Oluşturma](/3d/java/geometry/create-3d-cube-scene/)
 - [Aspose.3D Java API Kullanarak Bir Düğüm'e Geometrik Dönüşümler Uygulama](/3d/java/geometry/expose-geometric-transformations/)
 - [Aspose.3D ile Java'da 3D Sahne Kaydetme – 3D Dosyalarını Verimli Dönüştürme](/3d/java/load-and-save/save-3d-scenes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

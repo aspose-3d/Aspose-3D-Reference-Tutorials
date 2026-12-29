@@ -63,10 +63,6 @@ url: /ar/java/vrml-files/open-vrml-files-java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # فتح ملف VRML في Java باستخدام Aspose.3D – إنشاء مشهد ثلاثي الأبعاد
 
 ## المقدمة
@@ -192,11 +188,3 @@ scene.open(MyDir + "test.wrl");
 - [إنشاء مشهد ثلاثي الأبعاد Java باستخدام Aspose 3D Java](/3d/java/3d-scenes-and-models/)
 - [كيفية تصدير المشهد إلى FBX واسترجاع معلومات المشهد ثلاثي الأبعاد في Java](/3d/java/3d-scenes-and-models/get-scene-information/)
 - [تقليل حجم ملف 3D – ضغط المشاهد باستخدام Aspose.3D for Java](/3d/java/3d-scenes-and-models/compress-3d-scenes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 15
 url: /cs/net/geometry-and-hierarchy/mesh-geometry-data/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Práce s daty geometrie sítě
 
 ## Úvod
@@ -132,9 +128,3 @@ Odpověď 1: Aspose.3D je primárně navržen pro .NET, ale můžete prozkoumat 
 ### Q5: Jaké formáty souborů jsou podporovány pro ukládání 3D scén?
 
  A5: Aspose.3D podporuje různé formáty souborů, včetně FBX, STL a dalších. Odkazovat na[dokumentace](https://reference.aspose.com/3d/net/) pro úplný seznam.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

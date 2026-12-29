@@ -7,10 +7,6 @@ weight: 10
 url: /pt/net/3d-modeling/linear-extrusion/center-in-linear-extrusion/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Centro em Extrusão Linear
 
 ## Introdução
@@ -115,10 +111,3 @@ A1: Aspose.3D oferece suporte principalmente a linguagens .NET, como C# e VB.NET
 ### P5: Onde posso adquirir a licença Aspose.3D for .NET?
 
  A5: Compre sua licença[aqui](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

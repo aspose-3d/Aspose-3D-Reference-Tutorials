@@ -7,10 +7,6 @@ weight: 11
 url: /el/net/loading-and-saving/ply/decode-mesh/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποκωδικοποίηση Mesh από PLY Format
 
 ## Εισαγωγή
@@ -63,9 +59,3 @@ Console.WriteLine($"Mesh Triangles: {mesh.Triangles.Count}");
 Α: Σίγουρα! Πιάσε το δικό σου[δωρεάν δοκιμή](https://releases.aspose.com/) και ζήστε τη μαγεία του Aspose.3D από πρώτο χέρι.
 ### Ε: Πώς μπορώ να αποκτήσω προσωρινή άδεια για εκτεταμένες δοκιμές;
  Μία επίσκεψη[αυτός ο σύνδεσμος](https://purchase.aspose.com/temporary-license/) για να εξασφαλίσετε μια προσωρινή άδεια για μια καθηλωτική δοκιμαστική εμπειρία.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

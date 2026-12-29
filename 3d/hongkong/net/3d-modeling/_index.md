@@ -49,10 +49,6 @@ url: /zh-hant/net/3d-modeling/
 weight: 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立 3d 圓柱模型
 
 ## 介紹
@@ -161,15 +157,8 @@ A: 不需要。Aspose.3D 為純 .NET 函式庫，只要符合 .NET 執行環境�
 **測試環境：** Aspose.3D 24.11 for .NET  
 **作者：** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相關教學
 
 - [變更 3D 場景中的平面方向 – Aspose.3D for .NET](/3d/net/3d-modeling/change-plane-orientation/)
 - [如何儲存網格 – Aspose.3D for .NET 3D 場景指南](/3d/net/3d-scene/)
 - [如何建立網格 – Mesh Geometry Data 操作](/3d/net/geometry-and-hierarchy/mesh-geometry-data/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

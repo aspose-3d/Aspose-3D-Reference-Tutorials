@@ -53,10 +53,6 @@ url: /th/java/geometry/apply-pbr-materials-to-objects/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีส่งออก STL ใน Java – สร้างฉาก 3D ด้วย Aspose.3D
 
 ## บทนำ
@@ -197,10 +193,3 @@ scene.save(MyDir + "PBR_Material_Box_Out.stl", FileFormat.STLASCII);
 - [สร้าง 3D Scene Java ด้วย Aspose 3D Java](/3d/java/3d-scenes-and-models/)
 - [วิธีส่งออก Scene เป็น FBX และดึงข้อมูล 3D Scene ใน Java](/3d/java/3d-scenes-and-models/get-scene-information/)
 - [วิธีส่งออก OBJ - ปรับทิศทางของ Plane เพื่อกำหนดตำแหน่ง 3D Scene อย่างแม่นยำใน Java](/3d/java/3d-scenes-and-models/change-plane-orientation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

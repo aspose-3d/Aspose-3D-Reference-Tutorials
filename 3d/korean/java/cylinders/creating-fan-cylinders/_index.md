@@ -48,10 +48,6 @@ url: /ko/java/cylinders/creating-fan-cylinders/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.3D for Java를 사용하여 원통형 팬 모양 만들기
 
 ## 소개
@@ -198,11 +194,3 @@ A: 개발 중 전체 기능을 사용하려면 [여기](https://purchase.aspose.
 - [Aspose.3D for Java로 원통 모델 만들기](/3d/java/cylinders/)
 - [Aspose 임시 라이선스 – 오프셋 상단이 있는 원통 만들기 (Java)](/3d/java/cylinders/creating-cylinders-with-offset-top/)
 - [Java에서 평면 방향 변경 및 OBJ 내보내기](/3d/java/3d-scenes-and-models/change-plane-orientation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

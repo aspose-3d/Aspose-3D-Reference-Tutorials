@@ -7,10 +7,6 @@ weight: 11
 url: /hu/net/3d-modeling/linear-extrusion/direction-in-linear-extrusion/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Irány a lineáris extrudálásban
 
 ## Bevezetés
@@ -116,9 +112,3 @@ Ebben az oktatóanyagban a 3D modellezés lenyűgöző birodalmában navigáltun
 ### 5. kérdés: Hol találom az Aspose.3D for .NET részletes dokumentációját?
 
  V5: Lásd az átfogót[Aspose.3D .NET dokumentáció](https://reference.aspose.com/3d/net/) mélyreható tájékoztatásért.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

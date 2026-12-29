@@ -7,10 +7,6 @@ weight: 16
 url: /de/net/geometry-and-hierarchy/node-hierarchy/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Knotenhierarchie verstehen
 
 ## Einführung
@@ -135,9 +131,3 @@ A4: Auf jeden Fall! Aspose.3D ist vielseitig und kann in Spieleentwicklungsproje
 ### F5: Was ist der Unterschied zwischen einer temporären Lizenz und einer Volllizenz?
 
 A5: Eine temporäre Lizenz bietet kurzfristigen Zugriff zu Testzwecken, während eine Volllizenz eine uneingeschränkte Nutzung ermöglicht.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 16
 url: /it/net/geometry-and-hierarchy/node-hierarchy/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comprendere la gerarchia dei nodi
 
 ## introduzione
@@ -135,9 +131,3 @@ A4: Assolutamente! Aspose.3D è versatile e può essere integrato in progetti di
 ### Q5: Qual è la differenza tra una licenza temporanea e una licenza completa?
 
 R5: Una licenza temporanea fornisce un accesso a breve termine a scopo di valutazione, mentre una licenza completa offre un utilizzo senza restrizioni.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

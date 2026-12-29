@@ -10,10 +10,6 @@ url: /es/net/3d-scene/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo guardar mesh en escenas 3D con Aspose.3D
 
 ## Introducción
@@ -91,10 +87,3 @@ R: Aspose ofrece licencias perpetuas y por suscripción; una prueba gratuita par
 **Última actualización:** 2026-03-26  
 **Probado con:** Aspose.3D for .NET 24.11  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

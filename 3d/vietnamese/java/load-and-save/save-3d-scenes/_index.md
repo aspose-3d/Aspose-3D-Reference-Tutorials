@@ -57,10 +57,6 @@ url: /vi/java/load-and-save/save-3d-scenes/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # chuyển đổi tệp 3d java – Lưu các cảnh 3D với Aspose.3D cho Java
 
 ## Giới thiệu
@@ -208,15 +204,8 @@ Trong hướng dẫn này, chúng tôi đã trình bày cách **convert 3d file 
 **Kiểm tra với:** Aspose.3D for Java 24.12 (latest at time of writing)  
 **Tác giả:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Hướng dẫn liên quan
 
 - [Tạo tài liệu 3D Java – Làm việc với tệp 3D (Tạo, Tải, Lưu & Chuyển đổi)](/3d/java/load-and-save/)
 - [Đọc cảnh 3D Java - Tải các cảnh 3D hiện có một cách dễ dàng với Aspose.3D](/3d/java/load-and-save/read-existing-3d-scenes/)
 - [Giảm kích thước tệp 3D – Nén các cảnh với Aspose.3D cho Java](/3d/java/3d-scenes-and-models/compress-3d-scenes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

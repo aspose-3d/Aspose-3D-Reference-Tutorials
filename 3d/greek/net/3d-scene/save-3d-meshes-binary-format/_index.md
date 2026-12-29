@@ -11,10 +11,6 @@ url: /el/net/3d-scene/save-3d-meshes-binary-format/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποθήκευση 3D πλέγματος σε προσαρμοσμένη δυαδική μορφή χρησιμοποιώντας το Aspose.3D για .NET
 
 ## Εισαγωγή
@@ -200,10 +196,3 @@ A: Υλοποιήστε έναν αντίστοιχο δυαδικό αναγν�
 **Τελευταία Ενημέρωση:** 2026-03-28  
 **Δοκιμάστηκε Με:** Aspose.3D 24.11 for .NET (latest at time of writing)  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

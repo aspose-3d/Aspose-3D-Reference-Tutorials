@@ -7,10 +7,6 @@ weight: 14
 url: /cs/net/rendering/render-scene-cubemap/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vykreslování scény do mapy krychle se šesti tvářemi
 
 ## Úvod
@@ -92,9 +88,3 @@ Ano, Aspose.3D podporuje různé formáty 3D souborů a poskytuje flexibilitu ve
 Absolutně! Aspose.3D podporuje vykreslování animovaných 3D scén.
 ### Otázka: Kde najdu podrobnou dokumentaci?
  Odkazovat na[Aspose.3D dokumentace](https://reference.aspose.com/3d/net/) pro podrobné informace.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

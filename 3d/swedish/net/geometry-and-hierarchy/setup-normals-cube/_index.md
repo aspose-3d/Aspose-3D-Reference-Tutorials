@@ -7,10 +7,6 @@ weight: 17
 url: /sv/net/geometry-and-hierarchy/setup-normals-cube/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ställa in normala på Cube
 
 ## Introduktion
@@ -106,9 +102,3 @@ A2: Absolut! Du kan ladda ner en gratis testversion från[här](https://releases
 ### F5: Finns det några ytterligare resurser för att lära sig Aspose.3D?
 
  A5: Utforska det omfattande[dokumentation](https://reference.aspose.com/3d/net/) för att upptäcka fler funktioner och tips.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

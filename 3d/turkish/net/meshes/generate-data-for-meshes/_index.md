@@ -7,10 +7,6 @@ weight: 20
 url: /tr/net/meshes/generate-data-for-meshes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Meshler İçin Normal Veri Oluşturma
 
 ## giriiş
@@ -72,9 +68,3 @@ Evet, Aspose.3D, FBX, STL ve daha fazlası dahil olmak üzere çeşitli 3D forma
  Kapsamlı belgeler mevcuttur[Burada](https://reference.aspose.com/3d/net/).
 ### Aspose.3D için lisans satın almam gerekirse ne olur?
  Lisansı şuradan satın alabilirsiniz:[satın alma sayfası](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

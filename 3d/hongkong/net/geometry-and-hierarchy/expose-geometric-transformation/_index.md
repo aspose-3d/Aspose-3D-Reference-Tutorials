@@ -7,10 +7,6 @@ weight: 13
 url: /zh-hant/net/geometry-and-hierarchy/expose-geometric-transformation/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 揭示幾何變換
 
 ## 介紹
@@ -104,9 +100,3 @@ A1：Aspose.3D 與各種 .NET 框架相容，確保靈活性以及與各種專�
 ### Q5：如何購買 Aspose.3D for .NET？
 
  A5：要購買 Aspose.3D for .NET，請訪問[購買頁面](https://purchase.aspose.com/buy)在 Aspose 網站上。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

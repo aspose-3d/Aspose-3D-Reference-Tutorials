@@ -72,10 +72,6 @@ url: /hi/java/3d-scenes-and-models/compress-3d-scenes/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.3D for Java के साथ 3D मॉडल को कैसे संकुचित करें
 
 यदि आप वेब पर, ईमेल के माध्यम से, या क्लाउड बकेट में 3D एसेट्स वितरित कर रहे हैं, तो बड़ी फ़ाइल आकार जल्दी ही बाधा बन सकते हैं। इस ट्यूटोरियल में आप **how to shrink 3D models aspose** को Aspose.3D for Java का उपयोग करके 3D दृश्यों को संकुचित करके सीखेंगे। हम एक सीन बनाने, ऑब्जेक्ट जोड़ने, ट्रांसफ़ॉर्मेशन को समायोजित करने, और अंत में सीन को ऐसे कॉम्प्रेशन विकल्पों के साथ सेव करने की प्रक्रिया दिखाएंगे जो दृश्य गुणवत्ता को बरकरार रखते हुए फ़ाइल को काफी छोटा कर देते हैं। यह चरण‑दर‑चरण **Aspose 3D tutorial** ठीक‑ठीक दिखाता है कि **how to compress 3d** एसेट्स को तेज़ डिलीवरी और कम स्टोरेज लागत के लिए कैसे संकुचित किया जाए।
@@ -209,10 +205,3 @@ A: सेव करने के बाद, `new File(originalPath).length()` �
 - [Java में Aspose.3D के साथ 3D सीन पढ़ें](/3d/java/load-and-save/read-existing-3d-scenes/)
 - [Java में Aspose.3D के साथ 3D सीन सेव करें – 3D फ़ाइलों को कुशलता से कन्वर्ट करें](/3d/java/load-and-save/save-3d-scenes/)
 - [Aspose.3D for Java के साथ FBX फ़ाइल बनाएं – 3D ग्राफ़िक्स ट्यूटोरियल](/3d/java/load-and-save/create-empty-3d-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

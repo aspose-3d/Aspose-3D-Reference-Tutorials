@@ -67,10 +67,6 @@ url: /it/java/cylinders/creating-cylinders-with-offset-top/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea cilindri offset in Java con una licenza temporanea Aspose
 
 ## Introduzione
@@ -227,10 +223,3 @@ A: Sì, una **aspose temporary license** può essere ottenuta per la valutazione
 - [Come creare modelli di cilindri con Aspose.3D per Java](/3d/java/cylinders/)
 - [Come creare una forma a ventaglio di cilindri usando Aspose.3D per Java](/3d/java/cylinders/creating-fan-cylinders/)
 - [Crea nodi figlio ed esporta FBX in Java con Aspose.3D](/3d/java/geometry/build-node-hierarchies/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

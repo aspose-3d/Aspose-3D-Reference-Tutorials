@@ -41,10 +41,6 @@ url: /fr/java/geometry/share-mesh-geometry-data/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir le maillage en FBX et définir la couleur du matériau en Java 3D
 
 ## Introduction
@@ -200,15 +196,8 @@ Félicitations ! Vous avez réussi à **convertir le maillage en FBX**, partag
 **Testé avec :** Aspose.3D 24.11 for Java  
 **Auteur :** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriels associés
 
 - [Comment diviser un maillage par matériau en Java avec Aspose.3D](/3d/java/3d-mesh-data/split-meshes-by-material/)
 - [Intégrer une texture FBX en Java – Appliquer des matériaux aux objets 3D avec Aspose.3D](/3d/java/geometry/apply-materials-to-3d-objects/)
 - [Comment exporter une scène en FBX et récupérer les informations de scène 3D en Java](/3d/java/3d-scenes-and-models/get-scene-information/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

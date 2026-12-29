@@ -7,10 +7,6 @@ weight: 13
 url: /vi/net/loading-and-saving/pdf/extract-all-3d-scenes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trích xuất tất cả cảnh 3D
 
 ## Giới thiệu
@@ -99,9 +95,3 @@ A2: Chắc chắn rồi! Aspose.3D phục vụ cho các nhà phát triển làm 
 ### Câu 5: Cần hỗ trợ hoặc muốn kết nối với cộng đồng Aspose.3D?
 
  A5: Truy cập diễn đàn hỗ trợ của chúng tôi[đây](https://forum.aspose.com/c/3d/18).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

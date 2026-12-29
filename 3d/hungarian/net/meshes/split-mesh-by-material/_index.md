@@ -7,10 +7,6 @@ weight: 22
 url: /hu/net/meshes/split-mesh-by-material/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Háló felosztása anyag szerint
 
 ## Bevezetés
@@ -77,9 +73,3 @@ A CloneData házirend biztosítja, hogy minden részháló ugyanazt a vezérlőp
 Igen, az Aspose.3D renderelési képességekkel renderelheti és megjelenítheti az eredményül kapott részhálókat.
 ### K: Az Aspose.3D alkalmas játékfejlesztésre?
 Bár elsősorban modellezésre és renderelésre használják, az Aspose.3D integrálható a játékfejlesztési folyamatokba bizonyos feladatokhoz.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

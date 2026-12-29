@@ -72,10 +72,6 @@ url: /id/java/point-clouds/load-ply-point-clouds-java/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # visualisasikan point cloud ply – Muat File PLY di Java
 
 ## Pendahuluan
@@ -192,15 +188,8 @@ A: Ya – minta lisensi sementara **[di sini](https://purchase.aspose.com/tempor
 **Diuji Dengan:** Aspose.3D for Java 24.11  
 **Penulis:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial Terkait
 
 - [Cara Mengonversi Mesh ke Point Cloud di Java dengan Aspose.3D](/3d/java/point-clouds/create-point-clouds-java/)
 - [Cara Mengekspor PLY - Point Clouds dengan Aspose.3D untuk Java](/3d/java/point-clouds/export-point-clouds-ply-java/)
 - [Hasilkan Aspose 3D Point Cloud dari Spheres di Java](/3d/java/point-clouds/generate-point-clouds-spheres-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -70,10 +70,6 @@ url: /tr/java/3d-scenes-and-models/save-custom-mesh-formats/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # FBX'i Mesh'e Dönüştürme ve Java'da İkili Dosyalar Yazma
 
 ## Giriş
@@ -237,10 +233,3 @@ Artık Java'da 3‑D mesh geometrisini saklayan **how to write binary** dosyalar
 - [Java'da Aspose.3D ile 3D Sahneleri Kaydet – 3D Dosyaları Verimli Dönüştür](/3d/java/load-and-save/save-3d-scenes/)
 - [Aspose.3D Kullanarak Java'da Optimize Edilmiş Render İçin Mesh'leri Nasıl Üçgenleştireceğinizi Öğrenin](/3d/java/geometry/triangulate-meshes-for-optimized-rendering/)
 - [Mesh'i FBX'e Dönüştür ve Java 3D'de Malzeme Rengini Aspose.3D ile Ayarla](/3d/java/geometry/share-mesh-geometry-data/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

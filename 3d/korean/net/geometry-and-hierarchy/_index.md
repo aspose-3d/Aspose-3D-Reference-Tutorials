@@ -9,10 +9,6 @@ url: /ko/net/geometry-and-hierarchy/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 기하학 및 계층 구조
 
 ## 소개
@@ -157,10 +153,3 @@ A: 가능한 경우 배치 변환을 수행하고 행렬 객체를 재사용하�
 **작성자:** Aspose
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

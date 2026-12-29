@@ -59,10 +59,6 @@ url: /hi/java/primitive-3d-models/building-primitive-3d-models/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # FBX के रूप में सीन निर्यात करें और Aspose.3D Java के साथ सिलेंडर बनाएं
 
 ## परिचय
@@ -190,9 +186,3 @@ scene.save(myDir, FileFormat.FBX7500ASCII);
 - [Java में सीन को FBX में निर्यात करने और 3D सीन जानकारी प्राप्त करने का तरीका](/3d/java/3d-scenes-and-models/get-scene-information/)
 - [Java में FBX निर्यात करने और नोड हायरार्की बनाने का तरीका](/3d/java/geometry/build-node-hierarchies/)
 - [Aspose.3D for Java के साथ सिलेंडर मॉडल बनाने का तरीका](/3d/java/cylinders/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

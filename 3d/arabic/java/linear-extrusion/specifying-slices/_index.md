@@ -59,10 +59,6 @@ url: /ar/java/linear-extrusion/specifying-slices/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء استخراج ثلاثي الأبعاد مع الشرائح – Aspose.3D for Java
 
 ## المقدمة
@@ -182,10 +178,3 @@ scene.save(MyDir + "SlicesInLinearExtrusion.obj", FileFormat.WAVEFRONTOBJ);
 **آخر تحديث:** 2026-05-24  
 **تم الاختبار مع:** Aspose.3D for Java 24.11 (latest at time of writing)  
 **المؤلف:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -59,10 +59,6 @@ url: /ko/java/primitive-3d-models/building-primitive-3d-models/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # FBX로 씬을 내보내고 Aspose.3D Java로 실린더 만들기
 
 ## 소개
@@ -190,9 +186,3 @@ A: 웹사이트를 통해 [temporary license](https://purchase.aspose.com/tempor
 - [Java에서 씬을 FBX로 내보내고 3D 씬 정보를 가져오는 방법](/3d/java/3d-scenes-and-models/get-scene-information/)
 - [Java에서 FBX를 내보내고 노드 계층 구조를 구축하는 방법](/3d/java/geometry/build-node-hierarchies/)
 - [Aspose.3D for Java로 실린더 모델 만들기](/3d/java/cylinders/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -75,10 +75,6 @@ url: /ru/java/3d-mesh-data/generate-mesh-data/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как вычислить нормали меша и добавить их к 3D‑мешам в Java с помощью Aspose.3D
 
 ## Введение  
@@ -223,11 +219,3 @@ System.out.println("\nNormal data generated successfully for all meshes.");
 - [How to Set Normals on 3D Objects in Java Using Aspose.3D Java API](/3d/java/geometry/set-up-normals-on-3d-objects/)
 - [How to Triangulate Mesh and Generate Tangent and Binormal Data for 3D Meshes in Java](/3d/java/transforming-3d-meshes/generate-tangent-binormal-data/)
 - [Learn How to Create UV Coordinates in Java – Generate UV for 3D Models with Aspose.3D](/3d/java/polygon/generate-uv-coordinates/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

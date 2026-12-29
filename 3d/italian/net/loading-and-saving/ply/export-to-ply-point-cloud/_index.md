@@ -7,10 +7,6 @@ weight: 16
 url: /it/net/loading-and-saving/ply/export-to-ply-point-cloud/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Esportazione nel formato PLY come nuvola di punti
 
 ## introduzione
@@ -65,9 +61,3 @@ Aspose.3D supporta vari framework .NET, garantendo la compatibilità con un'ampi
  Sì, esplora le funzionalità con a[prova gratuita](https://releases.aspose.com/) prima di prendere un impegno.
 ### 5. Come posso ottenere una licenza temporanea?
  Per le opzioni di licenza temporanea, visitare[questo link](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

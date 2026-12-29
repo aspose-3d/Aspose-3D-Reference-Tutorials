@@ -75,10 +75,6 @@ url: /fr/java/3d-mesh-data/generate-mesh-data/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment calculer les normales de maillage et les ajouter aux maillages 3D en Java avec Aspose.3D
 
 ## Introduction  
@@ -223,11 +219,3 @@ R : Oui, Aspose.3D fournit `PolygonModifier.generateTangentBinormal(mesh)` que
 - [Comment définir les normales sur des objets 3D en Java avec l’API Aspose.3D Java](/3d/java/geometry/set-up-normals-on-3d-objects/)
 - [Comment trianguler un maillage et générer les données de tangente et binormale pour les maillages 3D en Java](/3d/java/transforming-3d-meshes/generate-tangent-binormal-data/)
 - [Apprenez à créer des coordonnées UV en Java – Générer les UV pour les modèles 3D avec Aspose.3D](/3d/java/polygon/generate-uv-coordinates/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

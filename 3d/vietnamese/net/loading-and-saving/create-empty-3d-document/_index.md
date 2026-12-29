@@ -7,10 +7,6 @@ weight: 11
 url: /vi/net/loading-and-saving/create-empty-3d-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo một tài liệu 3D trống
 
 ## Giới thiệu
@@ -90,9 +86,3 @@ Câu trả lời 1: Có, Aspose.3D cho .NET cung cấp giao diện thân thiện
 ### Câu hỏi 5: Tôi có thể mua Aspose.3D cho .NET ở đâu?
 
  A5: Bạn có thể mua thư viện[đây](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

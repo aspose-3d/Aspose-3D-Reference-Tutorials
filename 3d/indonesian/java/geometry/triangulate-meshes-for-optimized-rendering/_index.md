@@ -41,10 +41,6 @@ url: /id/java/geometry/triangulate-meshes-for-optimized-rendering/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Men-triangulasi Mesh untuk Rendering Dioptimalkan di Java dengan Aspose.3D
 
 Triangulasi mesh adalah teknik dasar untuk mengubah geometri poligonal yang kompleks menjadi segitiga sederhana, yang ditangani paling efisien oleh browser dan mesin rendering. Dalam tutorial ini Anda akan belajar **cara men-triangulasi mesh** menggunakan Aspose.3D untuk Java, langkah yang secara langsung **meningkatkan kinerja rendering** dan memungkinkan Anda **menyimpan scene sebagai FBX** untuk pipeline hilir.
@@ -158,10 +154,3 @@ Dengan mengikuti langkah‑langkah di atas Anda kini tahu **cara men-triangulasi
 **Last Updated:** 2026-05-24  
 **Tested With:** Aspose.3D for Java 24.11  
 **Author:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

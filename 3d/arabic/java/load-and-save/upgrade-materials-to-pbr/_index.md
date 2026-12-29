@@ -52,10 +52,6 @@ url: /ar/java/load-and-save/upgrade-materials-to-pbr/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ترقية مواد 3D PBR في Java باستخدام Aspose.3D
 
 ## مقدمة
@@ -172,18 +168,11 @@ s.getRootNode().createChildNode("box1", box).setMaterial(mat);
 
 ---
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 
 - [إنشاء مكعب 3D Java وتطبيق مواد PBR باستخدام Aspose.3D](/3d/java/geometry/)
 - [إنشاء مستند 3D Java – العمل مع ملفات 3D (إنشاء، تحميل، حفظ وتحويل)](/3d/java/load-and-save/)
 - [حفظ المشاهد 3D المرسومة إلى ملفات صور باستخدام Aspose.3D for Java](/3d/java/rendering-3d-scenes/render-to-file/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```java
 // ExStart:SaveInGLTF

@@ -7,10 +7,6 @@ weight: 22
 url: /id/net/meshes/split-mesh-by-material/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Memisahkan Mesh berdasarkan Bahan
 
 ## Perkenalan
@@ -77,9 +73,3 @@ Secara umum, kebijakan CloneData mungkin memiliki kinerja yang sedikit lebih bai
 Ya, Anda dapat merender dan memvisualisasikan sub-mesh yang dihasilkan menggunakan kemampuan rendering Aspose.3D.
 ### T: Apakah Aspose.3D cocok untuk pengembangan game?
 Meskipun terutama digunakan untuk pemodelan dan rendering, Aspose.3D dapat diintegrasikan ke dalam jalur pengembangan game untuk tugas tertentu.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -66,10 +66,6 @@ url: /zh-hant/java/3d-scenes-and-models/
 weight: 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中使用 Aspose 3D 匯出 OBJ 並建立 3D 場景
 
 ## 介紹
@@ -208,10 +204,3 @@ Aspose 3D Java 支援 **50+ 輸入與輸出格式**——包括 OBJ、FBX、
 - [如何變更平面方向並在 Java 中匯出 OBJ](/3d/java/3d-scenes-and-models/change-plane-orientation/)
 - [縮小 3D 檔案大小 – 使用 Aspose.3D for Java 壓縮場景](/3d/java/3d-scenes-and-models/compress-3d-scenes/)
 - [讀取 3D 場景 Java - 使用 Aspose.3D 輕鬆載入既有 3D 場景](/3d/java/load-and-save/read-existing-3d-scenes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

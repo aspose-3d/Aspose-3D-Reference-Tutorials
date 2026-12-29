@@ -8,10 +8,6 @@ url: /zh-hant/net/geometry-and-hierarchy/transformation-node-matrix/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將變換矩陣套用至節點
 
 ## 簡介
@@ -133,10 +129,3 @@ Console.WriteLine("\nTransformation added successfully to node.\nFile saved at "
 **最後更新：** 2026-01-22  
 **測試環境：** Aspose.3D 24.11 for .NET  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 20
 url: /net/loading-and-saving/fbx/save-3d-scene/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Saving 3D Scene to FBX file
 
 ## Introduction
@@ -55,7 +51,6 @@ scene.Save(dstStream, FileFormat.FBX7500ASCII);
 ```
 
 Save the loaded 3D scene to a memory stream using the `Save` method, specifying the desired file format (in this case, FBX7500ASCII).
-
 
 ### Step 3: Save Scene to a Local Path
 
@@ -110,10 +105,3 @@ A4: Join the vibrant Aspose.3D community on the [forum](https://forum.aspose.com
 ### Q5: Is there a free trial available for Aspose.3D?
 
 A5: Yes, explore the features of Aspose.3D by grabbing your [free trial](https://releases.aspose.com/) today!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

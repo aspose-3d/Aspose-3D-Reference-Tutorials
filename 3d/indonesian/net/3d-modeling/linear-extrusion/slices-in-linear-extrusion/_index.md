@@ -9,10 +9,6 @@ url: /id/net/3d-modeling/linear-extrusion/slices-in-linear-extrusion/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Linear Extrusion dengan Slices Menggunakan Aspose.3D untuk .NET
 
 ## Perkenalan
@@ -162,10 +158,3 @@ Anda kini telah melihat **cara ekstrusi linier** dengan irisan menggunakan Aspos
 **Terakhir Diperbarui:** 23-03-2026
 **Diuji Dengan:** Aspose.3D 24.11 untuk .NET (terbaru pada saat penulisan)
 **Penulis:** Beranggapan  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

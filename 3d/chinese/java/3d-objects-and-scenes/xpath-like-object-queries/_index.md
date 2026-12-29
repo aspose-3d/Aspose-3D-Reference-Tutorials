@@ -56,10 +56,6 @@ url: /zh/java/3d-objects-and-scenes/xpath-like-object-queries/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 3D 场景中按名称选择对象 – 使用 Aspose.3D 的 XPath‑like 查询
 
 ## 介绍  
@@ -223,13 +219,6 @@ A: 完全可以——查询作用于静态层次结构，动画附加在相同�
 **测试环境：** Aspose.3D for Java 24.11  
 **作者：** Aspose  
 
-
-
-
-
-
-
-
 ```java
 import com.aspose.threed.*;
 
@@ -242,11 +231,3 @@ import java.util.List;
 - [如何在 Java 中使用 XPath 修改球体半径（Aspose.3D）](/3d/java/3d-objects-and-scenes/)
 - [使用 Aspose.3D 读取 Java 中的 3D 场景](/3d/java/load-and-save/read-existing-3d-scenes/)
 - [使用 Aspose.3D Java API 对节点应用几何变换](/3d/java/geometry/expose-geometric-transformations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

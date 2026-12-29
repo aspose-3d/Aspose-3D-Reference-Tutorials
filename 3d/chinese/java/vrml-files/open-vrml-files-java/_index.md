@@ -61,10 +61,6 @@ url: /zh/java/vrml-files/open-vrml-files-java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中使用 Aspose.3D 打开 VRML 文件 – 创建 3D 场景
 
 ## 介绍
@@ -189,10 +185,3 @@ A: Purchase a full license here: [here](https://purchase.aspose.com/buy).
 - [使用 Aspose 3D Java 创建 3D 场景](/3d/java/3d-scenes-and-models/)
 - [如何在 Java 中导出场景为 FBX 并获取 3D 场景信息](/3d/java/3d-scenes-and-models/get-scene-information/)
 - [压缩 3D 文件大小 – 使用 Aspose.3D for Java 压缩场景](/3d/java/3d-scenes-and-models/compress-3d-scenes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

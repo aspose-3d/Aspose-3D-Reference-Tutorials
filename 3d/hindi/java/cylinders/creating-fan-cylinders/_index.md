@@ -49,10 +49,6 @@ url: /hi/java/cylinders/creating-fan-cylinders/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.3D for Java का उपयोग करके सिलेंडर फैन आकार कैसे बनाएं
 
 ## परिचय
@@ -197,11 +193,3 @@ A: विकास के दौरान पूरी कार्यक्ष�
 - [Aspose.3D for Java के साथ सिलेंडर मॉडल कैसे बनाएं](/3d/java/cylinders/)
 - [Aspose टेम्पररी लाइसेंस – ऑफसेट टॉप के साथ सिलेंडर बनाएं (Java)](/3d/java/cylinders/creating-cylinders-with-offset-top/)
 - [जावा में प्लेन ओरिएंटेशन बदलें और OBJ निर्यात करें](/3d/java/3d-scenes-and-models/change-plane-orientation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 16
 url: /ru/net/geometry-and-hierarchy/node-hierarchy/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Понимание иерархии узлов
 
 ## Введение
@@ -135,9 +131,3 @@ A3: Присоединяйтесь к форуму поддержки, дели�
 ### Вопрос 5: В чем разница между временной лицензией и полной лицензией?
 
 О5: Временная лицензия обеспечивает краткосрочный доступ для ознакомительных целей, а полная лицензия предлагает неограниченное использование.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

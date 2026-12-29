@@ -68,10 +68,6 @@ url: /ja/java/3d-scenes-and-models/
 weight: 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaでobjをエクスポートし、Aspose 3Dで3Dシーンを作成する方法
 
 ## はじめに
@@ -210,11 +206,3 @@ Aspose 3D Java でシームレスな 3D プロパティ操作を実現し、
 - [Java で平面向き変更と OBJ エクスポート](/3d/java/3d-scenes-and-models/change-plane-orientation/)
 - [3D ファイルサイズ削減 – Aspose.3D for Java でシーンを圧縮](/3d/java/3d-scenes-and-models/compress-3d-scenes/)
 - [Java で 3D シーンを読み込む - Aspose.3D で既存シーンを簡単にロード](/3d/java/load-and-save/read-existing-3d-scenes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

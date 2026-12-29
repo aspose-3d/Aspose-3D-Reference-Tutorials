@@ -7,10 +7,6 @@ weight: 11
 url: /id/net/rendering/capture-viewport/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menangkap Area Pandang dalam Pemandangan 3D
 
 ## Perkenalan
@@ -130,9 +126,3 @@ A2: Meskipun Aspose.3D terutama dirancang untuk grafis dan visualisasi, fungsiny
 ### Q5: Bagaimana saya bisa mencari bantuan atau berpartisipasi dalam komunitas?
 
  A5: Bergabunglah dengan komunitas Aspose.3D di[forum dukungan](https://forum.aspose.com/c/3d/18) untuk bantuan dan kerjasama.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

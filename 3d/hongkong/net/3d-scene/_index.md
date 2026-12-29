@@ -8,10 +8,6 @@ url: /zh-hant/net/3d-scene/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 3D 場景中使用 Aspose.3D 保存網格
 
 ## 介紹
@@ -87,10 +83,3 @@ A: Aspose 提供永久授權與訂閱授權；同時提供免費開發者試用�
 **最後更新：** 2026-03-26  
 **測試環境：** Aspose.3D for .NET 24.11  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

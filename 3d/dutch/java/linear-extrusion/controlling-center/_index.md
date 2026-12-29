@@ -71,10 +71,6 @@ url: /nl/java/linear-extrusion/controlling-center/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak 3D Mesh Java – Middelpunt in Lineaire Extrusie
 
 ## Introductie
@@ -237,11 +233,3 @@ Door deze **java 3d graphics tutorial** te voltooien, weet je nu hoe je **create
 - [Maak 3D Extrusie Java met Aspose.3D](/3d/java/linear-extrusion/performing-linear-extrusion/)
 - [Hoe Richting Instellen in Lineaire Extrusie met Aspose.3D voor Java](/3d/java/linear-extrusion/setting-direction/)
 - [Maak 3D Scene met Twist in Lineaire Extrusie – Aspose.3D voor Java](/3d/java/linear-extrusion/applying-twist/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

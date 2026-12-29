@@ -70,10 +70,6 @@ url: /tr/java/transforming-3d-meshes/create-polygons-in-meshes/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java'da çokgen oluşturma – Aspose.3D ile 3D ağlar için öğretici
 
 ## Giriş
@@ -185,15 +181,8 @@ A: Topluluk yardımı için **[Aspose.3D forum](https://forum.aspose.com/c/3d/18
 **Test Edilen:** Aspose.3D for Java (latest release)  
 **Yazar:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## İlgili Öğreticiler
 
 - [Aspose.3D Kullanarak Java'da Optimize Edilmiş Render İçin Ağları Üçgenleştirmeyi Öğrenin](/3d/java/geometry/triangulate-meshes-for-optimized-rendering/)
 - [Java'da (Aspose.3D Kullanarak) Ağ Normalarını Hesaplama ve 3D Ağlara Normal Ekleme](/3d/java/3d-mesh-data/generate-mesh-data/)
 - [Java'da Ağları Üçgenleştirme ve 3D Ağlar İçin Teğet ve Binormal Veri Oluşturma](/3d/java/transforming-3d-meshes/generate-tangent-binormal-data/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

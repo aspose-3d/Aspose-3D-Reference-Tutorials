@@ -10,10 +10,6 @@ url: /cs/net/3d-scene/flip-coordinate-system/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak převrátit souřadnice ve 3D scénách pomocí Aspose.3D pro .NET
 
 ## Úvod
@@ -128,10 +124,3 @@ Nyní víte **jak převrátit souřadnice** ve 3D scéně pomocí Aspose.3D pro 
 **Last Updated:** 2026-03-26  
 **Testováno s:** Aspose.3D for .NET (latest release)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

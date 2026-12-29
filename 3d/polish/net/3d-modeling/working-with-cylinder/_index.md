@@ -10,10 +10,6 @@ url: /pl/net/3d-modeling/working-with-cylinder/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak utworzyć cylinder z pochyleniem dolnej części – Aspose.3D dla .NET
 
 ## Wprowadzenie
@@ -150,10 +146,3 @@ O: Biblioteka jest w pełni kompatybilna z .NET Core, .NET 5+ oraz .NET 6+.
 **Ostatnia aktualizacja:** 2026-03-26  
 **Testowano z:** Aspose.3D dla .NET (najnowsze wydanie)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

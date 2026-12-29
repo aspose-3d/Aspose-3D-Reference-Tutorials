@@ -7,10 +7,6 @@ weight: 27
 url: /pl/net/loading-and-saving/gltf
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obsługa Khronos glTF
 
 ## Wstęp
@@ -29,7 +25,6 @@ Aspose.3D umożliwia użytkownikom bezproblemowe eksportowanie niestandardowych 
 
 Aspose.3D ułatwia konwersję materiałów innych niż PBR (renderowanie oparte na fizyce) do materiałów PBR podczas eksportu glTF. Ta funkcja zwiększa wierność wizualną i realizm modeli 3D poprzez płynne przenoszenie materiałów do przepływu pracy PBR, zapewniając zgodność z nowoczesnymi silnikami i aplikacjami renderującymi.
 
-
 [Przeczytaj samouczek: Konwersja materiału innego niż PBR na PBR](non-pbr-to-pbr-material-conversion)
 
 ## Gotowy do rozpoczęcia?
@@ -37,9 +32,3 @@ Aspose.3D ułatwia konwersję materiałów innych niż PBR (renderowanie oparte 
 Wyrusz w podróż pełną nieograniczonych możliwości dzięki Aspose.3D dla .NET. Niezależnie od tego, czy jesteś nowicjuszem, czy doświadczonym programistą, nasze samouczki są dostosowane do wszystkich poziomów umiejętności. Zmień swoje doświadczenie w modelowaniu 3D - odkrywaj, twórz i wprowadzaj innowacje dzięki Aspose.3D dla .NET.
 
 Gotowy do podniesienia swoich umiejętności modelowania 3D? Zacznij przeglądać samouczki. Uwolnij pełny potencjał Aspose.3D dla .NET i twórz swoje arcydzieła 3D bez wysiłku.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

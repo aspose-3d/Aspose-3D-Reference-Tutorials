@@ -7,10 +7,6 @@ weight: 20
 url: /vi/net/loading-and-saving/fbx/save-3d-scene/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu Cảnh 3D vào tệp FBX
 
 ## Giới thiệu
@@ -55,7 +51,6 @@ scene.Save(dstStream, FileFormat.FBX7500ASCII);
 ```
 
  Lưu cảnh 3D đã tải vào luồng bộ nhớ bằng cách sử dụng`Save` phương thức, chỉ định định dạng tệp mong muốn (trong trường hợp này là FBX7500ASCII).
-
 
 ### Bước 3: Lưu cảnh vào đường dẫn cục bộ
 
@@ -110,9 +105,3 @@ A2: Chắc chắn rồi! Aspose.3D tích hợp liền mạch với các thư vi�
 ### Câu hỏi 5: Aspose.3D có bản dùng thử miễn phí không?
 
  Câu trả lời 5: Có, hãy khám phá các tính năng của Aspose.3D bằng cách lấy[dùng thử miễn phí](https://releases.aspose.com/) Hôm nay!
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

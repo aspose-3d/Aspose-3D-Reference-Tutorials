@@ -52,10 +52,6 @@ url: /id/java/polygon/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipulasi Poligon pada Model 3D dengan Java
 
 ## Pendahuluan
@@ -143,11 +139,3 @@ J: OBJ, FBX, glTF, dan STL (ketika menggunakan format STL yang diperluas) semuan
 - [Cara Membuat Koordinat UV untuk Model 3D Java](/3d/java/polygon/generate-uv-coordinates/)
 - [Cara Menghasilkan Koordinat UV – Terapkan UV ke Objek 3D dalam Java dengan Aspose.3D](/3d/java/geometry/apply-uv-coordinates-to-3d-objects/)
 - [Cara Menggunakan Aspose – Konversi Poligon menjadi Segitiga di Java 3D](/3d/java/polygon/convert-polygons-triangles/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

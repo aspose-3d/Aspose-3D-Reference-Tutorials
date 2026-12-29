@@ -7,10 +7,6 @@ weight: 10
 url: /net/meshes/convert-polygons-to-triangles/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converting Polygons to Triangles
 
 ## Introduction
@@ -58,10 +54,3 @@ For any queries or issues, visit the [Aspose.3D forum](https://forum.aspose.com/
 You can get a temporary license [here](https://purchase.aspose.com/temporary-license/).
 ### 5. Where can I purchase Aspose.3D for .NET?
 You can purchase Aspose.3D [here](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

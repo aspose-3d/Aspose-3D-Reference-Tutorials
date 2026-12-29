@@ -67,10 +67,6 @@ url: /vi/java/cylinders/creating-cylinders-with-offset-top/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo các hình trụ offset trong Java với giấy phép tạm thời của Aspose
 
 ## Giới thiệu
@@ -228,17 +224,8 @@ A: Có, một **giấy phép tạm thời của Aspose** có thể được lấ
 
 ---
 
-
-
 ## Các hướng dẫn liên quan
 
 - [Cách tạo mô hình hình trụ với Aspose.3D cho Java](/3d/java/cylinders/)
 - [Cách tạo hình dạng quạt hình trụ bằng Aspose.3D cho Java](/3d/java/cylinders/creating-fan-cylinders/)
 - [Tạo nút con và xuất FBX trong Java với Aspose.3D](/3d/java/geometry/build-node-hierarchies/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

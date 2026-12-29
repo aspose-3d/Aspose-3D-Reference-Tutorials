@@ -7,10 +7,6 @@ weight: 19
 url: /cs/net/loading-and-saving/pdf/save-3d-in-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ukládání 3D do PDF
 
 ## Úvod
@@ -104,9 +100,3 @@ A2: Rozhodně! Jak je znázorněno ve výukovém programu, můžete upravit rež
 ### Q5: Jak mohu získat dočasnou licenci pro Aspose.3D for .NET?
 
  A5: Chcete-li získat dočasnou licenci, navštivte[tento odkaz](https://purchase.aspose.com/temporary-license/) a postupujte podle poskytnutých pokynů.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

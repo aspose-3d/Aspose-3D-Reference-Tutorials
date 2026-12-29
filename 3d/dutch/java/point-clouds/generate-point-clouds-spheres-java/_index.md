@@ -42,10 +42,6 @@ url: /nl/java/point-clouds/generate-point-clouds-spheres-java/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Genereren van Aspose 3D-puntwolk vanuit bollen in Java
 
 ## Inleiding
@@ -204,15 +200,8 @@ FileFormat.DRACO.encode(sphere, "Your Document Directory" + "sphere.drc", opt);
 // ExEnd:5
 ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Gerelateerde tutorials
 
 - [Hoe Mesh omzetten naar Puntwolk in Java met Aspose.3D](/3d/java/point-clouds/create-point-clouds-java/)
 - [Hoe PLY exporteren - Puntwolken met Aspose.3D voor Java](/3d/java/point-clouds/export-point-clouds-ply-java/)
 - [Hoe een Bol Mesh maken in Java – 3D Meshes comprimeren met Google Draco](/3d/java/3d-mesh-data/compress-meshes-google-draco/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

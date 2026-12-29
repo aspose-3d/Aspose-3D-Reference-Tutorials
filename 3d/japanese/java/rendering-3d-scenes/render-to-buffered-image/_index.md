@@ -7,10 +7,6 @@ weight: 12
 url: /ja/java/rendering-3d-scenes/render-to-buffered-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java でさらに処理するために 3D シーンをバッファリングされたイメージにレンダリングする
 
 ## 導入
@@ -112,9 +108,3 @@ ImageIO.write(image, "png", new File(output));
 ### Q5: 追加のレンダリング オプションはありますか?
 
  A5: はい、Aspose.3D ドキュメントを参照してください。[ここ](https://reference.aspose.com/3d/java/)レンダリング オプションに関する包括的な情報については、こちらをご覧ください。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

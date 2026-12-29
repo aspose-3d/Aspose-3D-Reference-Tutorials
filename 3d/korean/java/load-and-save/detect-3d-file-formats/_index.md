@@ -9,10 +9,6 @@ url: /ko/java/load-and-save/detect-3d-file-formats/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 Aspose.3D를 사용해 3D 파일을 읽는 방법
 
 ## 소개
@@ -126,10 +122,3 @@ A: 예, `FileFormat.detect(byte[] data)` 오버로드를 사용해 원시 바이
 **마지막 업데이트:** 2026-03-02  
 **테스트 환경:** Aspose.3D 24.11 for Java  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

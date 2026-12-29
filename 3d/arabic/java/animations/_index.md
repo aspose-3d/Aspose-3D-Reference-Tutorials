@@ -53,10 +53,6 @@ url: /ar/java/animations/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تحريك الكائنات ثلاثية الأبعاد باستخدام مسار الكاميرا في Java
 
 ## مقدمة
@@ -163,10 +159,3 @@ weight: 20
 - [كيفية وضع الكاميرا وتهيئة المشهد ثلاثي الأبعاد في Java | Aspose.3D Tutorial](/3d/java/animations/set-up-target-camera/)
 - [الاستيفاء الخطي 3D - كيفية تحريك المشاهد ثلاثية الأبعاد في Java – إضافة خصائص التحريك باستخدام Aspose.3D](/3d/java/animations/add-animation-properties-to-scenes/)
 - [كيفية تصدير المشهد إلى FBX واسترجاع معلومات المشهد ثلاثي الأبعاد في Java](/3d/java/3d-scenes-and-models/get-scene-information/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

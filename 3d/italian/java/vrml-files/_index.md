@@ -49,10 +49,6 @@ url: /it/java/vrml-files/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertire VRML in OBJ in Java con Aspose.3D
 
 ## Introduzione
@@ -138,10 +134,3 @@ R: Il tutorial “Apri e manipola file VRML in Java” collegato sopra contiene 
 - [Come creare una scena 3d java con Aspose.3D – Esplorazione VRML](/3d/java/vrml-files/open-vrml-files-java/)
 - [Salva scene 3D in Java con Aspose.3D – Converti file 3D in modo efficiente](/3d/java/load-and-save/save-3d-scenes/)
 - [Crea documento 3D Java – Lavorare con file 3D (Creare, Caricare, Salvare & Convertire)](/3d/java/load-and-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

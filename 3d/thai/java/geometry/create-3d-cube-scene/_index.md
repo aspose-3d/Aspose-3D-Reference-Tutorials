@@ -53,10 +53,6 @@ url: /th/java/geometry/create-3d-cube-scene/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การสอนกราฟิก 3D ด้วย Java: สร้างฉากลูกบาศก์ 3D ด้วย Aspose.3D
 
 ## บทนำ
@@ -194,10 +190,3 @@ A: คุณสามารถรับไลเซนส์ชั่วคร�
 - [สร้างฉาก 3D ด้วย Java - ใช้วัสดุ PBR กับ Aspose.3D](/3d/java/geometry/apply-pbr-materials-to-objects/)
 - [java 3d graphics tutorial – รวมเมทริกซ์ Aspose.3D](/3d/java/geometry/transform-3d-nodes-with-matrices/)
 - [สร้างฉาก 3D แบบเคลื่อนไหวใน Java – บทแนะนำ Aspose.3D](/3d/java/animations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

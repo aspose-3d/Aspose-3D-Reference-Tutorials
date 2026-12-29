@@ -10,10 +10,6 @@ url: /el/net/3d-modeling/working-with-cylinder/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε Cylinder με Shear Bottom – Aspose.3D for .NET
 
 ## Εισαγωγή
@@ -148,10 +144,3 @@ scene.Save("Your Document Directory" + "CustomizedShearBottomCylinder.obj", File
 **Τελευταία ενημέρωση:** 2026-03-26  
 **Δοκιμάστηκε με:** Aspose.3D for .NET (τελευταία έκδοση)  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

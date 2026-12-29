@@ -7,10 +7,6 @@ weight: 26
 url: /vi/net/meshes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mắt lưới
 
 ## Giới thiệu
@@ -29,20 +25,17 @@ Trao quyền cho người dùng sắp xếp tất cả các đa giác trong mộ
 
 [Đọc hướng dẫn: Xây dựng dữ liệu tiếp tuyến và nhị phân](./convert-polygons-to-triangles/)
 
- 
 ## Tạo tọa độ kết cấu cho lưới
 
 Aspose.3D tạo điều kiện thuận lợi cho việc tạo tọa độ kết cấu cho các mắt lưới, nâng cao tính chân thực trực quan của chúng và khả năng tương thích với kết xuất bản đồ kết cấu. Tính năng này tự động hóa quá trình gán tọa độ UV cho các đỉnh lưới, đảm bảo ánh xạ kết cấu chính xác và cải thiện độ trung thực hình ảnh trong các cảnh và mô hình 3D.
 
 [Đọc hướng dẫn: Tạo tọa độ kết cấu](./generate-uv-coordinates/)
 
-
 ## Chuyển đổi nguyên thủy thành lưới
 
 Khám phá sức mạnh của Aspose.3D dành cho .NET! Tìm hiểu cách dễ dàng chuyển đổi các dạng nguyên thủy như Box/Sphere/Cylinder thành Mesh linh hoạt, nâng cao trò chơi đồ họa 3D của bạn. Hướng dẫn từng bước của chúng tôi đảm bảo quá trình tích hợp liền mạch.
 
 [Đọc hướng dẫn: Chuyển đổi nguyên thủy thành lưới](./convert-primitive-to-mesh/)
-
 
 ## Chuyển đổi Lưới hình cầu thành Lưới tam giác với bố cục bộ nhớ tùy chỉnh
 
@@ -75,9 +68,3 @@ Nắm vững nghệ thuật chia lưới 3D theo vật liệu với Aspose.3D ch
 [Đọc hướng dẫn: Chia lưới theo vật liệu](./split-mesh-by-material/)
 
 Tóm lại, hướng dẫn Aspose.3D cho .NET của chúng tôi cung cấp hướng dẫn toàn diện để nắm vững các khía cạnh khác nhau của mô hình 3D. Hãy tham gia, nâng cao kỹ năng và nâng tầm trò chơi phát triển 3D của bạn!
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

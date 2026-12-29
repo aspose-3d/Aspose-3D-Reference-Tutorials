@@ -42,10 +42,6 @@ url: /ru/java/point-clouds/generate-point-clouds-spheres-java/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Генерация облака точек Aspose 3D из сфер в Java
 
 ## Введение
@@ -226,15 +222,8 @@ FileFormat.DRACO.encode(sphere, "Your Document Directory" + "sphere.drc", opt);
 // ExEnd:5
 ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Связанные руководства
 
 - [Как конвертировать меш в облако точек в Java с Aspose.3D](/3d/java/point-clouds/create-point-clouds-java/)
 - [Как экспортировать PLY - облака точек с Aspose.3D для Java](/3d/java/point-clouds/export-point-clouds-ply-java/)
 - [Как создать сферический меш в Java – сжать 3D меши с помощью Google Draco](/3d/java/3d-mesh-data/compress-meshes-google-draco/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

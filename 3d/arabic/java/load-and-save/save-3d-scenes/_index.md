@@ -57,10 +57,6 @@ url: /ar/java/load-and-save/save-3d-scenes/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل ملف 3d java – حفظ مشاهد 3D باستخدام Aspose.3D for Java
 
 ## المقدمة
@@ -210,15 +206,8 @@ System.out.println("\nConverted 3D document to stream successfully.");
 **تم الاختبار مع:** Aspose.3D for Java 24.12 (latest at time of writing)  
 **المؤلف:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## الدروس ذات الصلة
 
 - [إنشاء مستند 3D Java – العمل مع ملفات 3D (إنشاء، تحميل، حفظ وتحويل)](/3d/java/load-and-save/)
 - [قراءة مشهد 3D Java - تحميل المشاهد 3D الموجودة بسهولة مع Aspose.3D](/3d/java/load-and-save/read-existing-3d-scenes/)
 - [تقليل حجم ملف 3D – ضغط المشاهد باستخدام Aspose.3D for Java](/3d/java/3d-scenes-and-models/compress-3d-scenes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

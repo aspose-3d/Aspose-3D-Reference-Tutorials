@@ -7,10 +7,6 @@ weight: 12
 url: /ar/net/rendering/fisheye-lens-effect-3d-scene/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تطبيق تأثير عدسة عين السمكة باستخدام Aspose.3D لـ .NET
 
 ## مقدمة
@@ -83,9 +79,3 @@ renderer.Execute(fisheye, final);
 يقتصر حجم المشهد ثلاثي الأبعاد بشكل أساسي على موارد النظام. تأكد من أن أجهزتك يمكنها التعامل مع حجم المشهد الخاص بك.
 ### هل يمكنني استخدام تنسيق إخراج مختلف بدلاً من PNG للحصول على نتيجة تأثير عين السمكة؟
 نعم، يمكنك تعديل الكود لحفظ المخرجات بتنسيقات صور مختلفة بناءً على متطلباتك.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

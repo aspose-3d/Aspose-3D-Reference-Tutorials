@@ -71,10 +71,6 @@ url: /tr/java/linear-extrusion/controlling-center/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 3D Mesh Java Oluştur – Doğrusal Ekstrüzyonda Merkez
 
 ## Giriş
@@ -239,11 +235,3 @@ Bu **java 3d graphics tutorial** sayesinde artık **create 3d mesh java** nesnel
 - [Aspose.3D ile Java'da 3D Ekstrüzyon Oluştur](/3d/java/linear-extrusion/performing-linear-extrusion/)
 - [Aspose.3D for Java ile Doğrusal Ekstrüzyonda Yön Ayarlama](/3d/java/linear-extrusion/setting-direction/)
 - [Aspose.3D for Java – Doğrusal Ekstrüzyonda Bükülme ile 3D Sahne Oluştur](/3d/java/linear-extrusion/applying-twist/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

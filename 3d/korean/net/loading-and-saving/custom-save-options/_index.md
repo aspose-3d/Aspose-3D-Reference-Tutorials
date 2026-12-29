@@ -7,10 +7,6 @@ weight: 21
 url: /ko/net/loading-and-saving/custom-save-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 사용자 정의 저장 옵션
 
 ## 소개
@@ -137,9 +133,3 @@ A1: 예, Aspose.3D는 다양한 .NET 프레임워크와 호환되므로 개발 �
 ### Q5: Aspose.3D의 임시 라이선스를 어떻게 얻을 수 있나요?
 
  A5: 임시 라이센스 취득[여기](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -10,10 +10,6 @@ url: /pt/net/animation/property-to-document/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Animar um Cubo em Cenários 3D com Aspose.3D para .NET
 
 ## Introdução
@@ -202,10 +198,3 @@ Parabéns! Você acabou de dominar **como animar cubo** em uma cena 3D usando As
 **Last Updated:** 2026-03-28  
 **Tested With:** Aspose.3D 24.11 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

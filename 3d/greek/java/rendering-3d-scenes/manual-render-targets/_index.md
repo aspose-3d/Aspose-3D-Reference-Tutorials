@@ -50,10 +50,6 @@ url: /el/java/rendering-3d-scenes/manual-render-targets/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # aspose 3d render texture – Δημιουργία Render Texture Java με χειροκίνητο έλεγχο στόχου απόδοσης
 
 ## Εισαγωγή
@@ -261,11 +257,3 @@ ImageIO.write(image, "png", new File(output));
 - [Πώς να αποδώσετε 3D σκηνές σε Java – Βασικές τεχνικές απόδοσης](/3d/java/rendering-3d-scenes/basic-rendering/)
 - [Java 3D Graphics Tutorial - Δημιουργία σκηνής 3D κύβου με Aspose.3D](/3d/java/geometry/create-3d-cube-scene/)
 - [Πώς να ενσωματώσετε υφή σε FBX με Java – Εφαρμογή υλικών σε 3D αντικείμενα χρησιμοποιώντας Aspose.3D](/3d/java/geometry/apply-materials-to-3d-objects/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

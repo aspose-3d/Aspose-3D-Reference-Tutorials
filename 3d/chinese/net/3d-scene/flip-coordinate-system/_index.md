@@ -8,10 +8,6 @@ url: /zh/net/3d-scene/flip-coordinate-system/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.3D for .NET 在 3D 场景中翻转坐标
 
 ## 介绍
@@ -126,10 +122,3 @@ Console.WriteLine("\nCoordinate system has been flipped successfully.\nFile save
 **Last Updated:** 2026-03-26  
 **Tested With:** Aspose.3D for .NET (latest release)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

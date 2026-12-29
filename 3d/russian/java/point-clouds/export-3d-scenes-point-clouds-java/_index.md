@@ -44,10 +44,6 @@ url: /ru/java/point-clouds/export-3d-scenes-point-clouds-java/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Экспорт 3D‑сцен в виде облаков точек с помощью Aspose.3D для Java
 
 ## Введение
@@ -176,14 +172,8 @@ A: В настоящее время для экспорта облака точ�
 **Тестировано с:** Aspose.3D for Java 24.12  
 **Автор:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Связанные руководства
 
 - [Как преобразовать сетку в облако точек в Java с помощью Aspose.3D](/3d/java/point-clouds/create-point-clouds-java/)
 - [Как экспортировать PLY — облака точек с Aspose.3D для Java](/3d/java/point-clouds/export-point-clouds-ply-java/)
 - [Импортировать файл PLY в Java — загружать облака точек PLY без проблем](/3d/java/point-clouds/load-ply-point-clouds-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

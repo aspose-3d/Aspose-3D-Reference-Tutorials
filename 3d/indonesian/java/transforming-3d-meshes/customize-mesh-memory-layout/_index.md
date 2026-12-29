@@ -48,10 +48,6 @@ url: /id/java/transforming-3d-meshes/customize-mesh-memory-layout/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara mengonversi mesh menjadi segitiga dan menyesuaikan tata letak di Java
 
 ## Pendahuluan
@@ -181,8 +177,3 @@ A: Ya, lisensi sementara dapat diperoleh [temporary license purchase](https://pu
 - [Pelajari Cara Triangulasi Mesh untuk Rendering Dioptimalkan di Java Menggunakan Aspose.3D](/3d/java/geometry/triangulate-meshes-for-optimized-rendering/)
 - [Cara Menghitung Normal Mesh dan Menambahkan Normal ke Mesh 3D di Java (Menggunakan Aspose.3D)](/3d/java/3d-mesh-data/generate-mesh-data/)
 - [Cara Membagi Mesh berdasarkan Material di Java Menggunakan Aspose.3D](/3d/java/3d-mesh-data/split-meshes-by-material/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

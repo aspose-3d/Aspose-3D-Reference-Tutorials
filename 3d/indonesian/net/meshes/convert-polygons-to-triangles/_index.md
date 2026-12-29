@@ -7,10 +7,6 @@ weight: 10
 url: /id/net/meshes/convert-polygons-to-triangles/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengubah Poligon menjadi Segitiga
 
 ## Perkenalan
@@ -58,9 +54,3 @@ Kesimpulannya, Aspose.3D untuk .NET memberikan solusi yang lancar untuk mengubah
  Anda bisa mendapatkan lisensi sementara[Di Sini](https://purchase.aspose.com/temporary-license/).
 ### 5. Dimana saya bisa membeli Aspose.3D untuk .NET?
  Anda dapat membeli Aspose.3D[Di Sini](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

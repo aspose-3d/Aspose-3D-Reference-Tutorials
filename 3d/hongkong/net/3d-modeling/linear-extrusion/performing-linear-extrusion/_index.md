@@ -8,10 +8,6 @@ url: /zh-hant/net/3d-modeling/linear-extrusion/performing-linear-extrusion/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 執行線性擠出
 
 ## 介紹：
@@ -131,10 +127,3 @@ A5：當然！前往 [此處](https://releases.aspose.com/) 下載免費試用�
 **最後更新：** 2026-03-23  
 **測試環境：** Aspose.3D for .NET (latest release)  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

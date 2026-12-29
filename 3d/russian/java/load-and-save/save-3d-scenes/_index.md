@@ -57,10 +57,6 @@ url: /ru/java/load-and-save/save-3d-scenes/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # конвертировать 3d файл java – Сохранение 3D сцен с Aspose.3D для Java
 
 ## Введение
@@ -208,15 +204,8 @@ A: Да, временную лицензию можно приобрести **[
 **Тестировано с:** Aspose.3D for Java 24.12 (latest at time of writing)  
 **Автор:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Связанные руководства
 
 - [Создать 3D документ Java – Работа с 3D файлами (Создание, загрузка, сохранение и конвертация)](/3d/java/load-and-save/)
 - [Читать 3D сцену Java — Легко загружать существующие 3D сцены с Aspose.3D](/3d/java/load-and-save/read-existing-3d-scenes/)
 - [Уменьшить размер 3D файла — Сжать сцены с Aspose.3D для Java](/3d/java/3d-scenes-and-models/compress-3d-scenes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

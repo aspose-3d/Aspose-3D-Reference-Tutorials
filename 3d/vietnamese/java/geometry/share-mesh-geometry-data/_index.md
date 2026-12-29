@@ -39,10 +39,6 @@ url: /vi/java/geometry/share-mesh-geometry-data/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển Đổi Lưới Sang FBX và Đặt Màu Vật Liệu trong Java 3D
 
 ## Giới thiệu
@@ -198,16 +194,8 @@ Chúc mừng! Bạn đã thành công **chuyển đổi mesh to FBX**, chia sẻ
 **Tested With:** Aspose.3D 24.11 for Java  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Hướng Dẫn Liên Quan
 
 - [Cách Tách Mesh Theo Vật Liệu trong Java Sử dụng Aspose.3D](/3d/java/3d-mesh-data/split-meshes-by-material/)
 - [Nhúng Texture FBX trong Java – Áp Dụng Vật Liệu cho Đối Tượng 3D với Aspose.3D](/3d/java/geometry/apply-materials-to-3d-objects/)
 - [Cách Xuất Cảnh sang FBX và Lấy Thông Tin Cảnh 3D trong Java](/3d/java/3d-scenes-and-models/get-scene-information/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

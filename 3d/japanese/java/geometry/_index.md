@@ -50,10 +50,6 @@ url: /ja/java/geometry/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaで3Dキューブを作成し、Aspose.3DでPBRマテリアルを適用する方法
 
 ## Javaで3Dキューブを作成し、PBRマテリアルを適用する概要
@@ -188,10 +184,3 @@ A: Aspose.3DのGitHubリポジトリと公式ドキュメントサイトで、�
 - [JavaでAspose.3Dを使用して3DマテリアルをPBRにアップグレードする方法](/3d/java/load-and-save/upgrade-materials-to-pbr/)
 - [JavaでFBXにテクスチャを埋め込む方法 – Aspose.3Dを使用して3Dオブジェクトにマテリアルを適用する](/3d/java/geometry/apply-materials-to-3d-objects/)
 - [Java 3Dグラフィックスチュートリアル - Aspose.3Dで3Dキューブシーンを作成する](/3d/java/geometry/create-3d-cube-scene/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

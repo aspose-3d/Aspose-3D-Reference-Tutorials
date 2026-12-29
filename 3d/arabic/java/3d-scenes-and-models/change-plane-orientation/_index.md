@@ -69,10 +69,6 @@ url: /ar/java/3d-scenes-and-models/change-plane-orientation/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تصدير OBJ وتغيير اتجاه المستوى في Java
 
 ## مقدمة
@@ -208,11 +204,3 @@ try {
 - [تصدير نموذج إلى FBX باستخدام الكواترنيونات في Java باستخدام Aspose.3D](/3d/java/geometry/transform-3d-nodes-with-quaternions/)
 - [تعلم تصدير ملفات PLY في Java باستخدام Aspose.3D – كيفية تصدير ply](/3d/java/point-clouds/ply-export-point-clouds-java/)
 - [حفظ المشاهد ثلاثية الأبعاد في Java باستخدام Aspose.3D – تحويل ملفات 3D بكفاءة](/3d/java/load-and-save/save-3d-scenes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 21
 url: /zh-hant/net/loading-and-saving/custom-save-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 自訂保存選項
 
 ## 介紹
@@ -137,9 +133,3 @@ A4：是的，您可以免費試用[這裡](https://releases.aspose.com/).
 ### Q5：如何取得Aspose.3D的臨時授權？
 
  A5：獲得臨時許可證[這裡](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 27
 url: /ar/net/loading-and-saving/draco
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # دعم جوجل دراكو
 
 ## مقدمة
@@ -29,15 +25,8 @@ url: /ar/net/loading-and-saving/draco
 
 يمكّنك Aspose.3D من تشفير الشبكات ثلاثية الأبعاد في تنسيق Draco كسحب نقطية، مما يوفر ضغطًا فعالاً لمجموعات البيانات الكبيرة مع الحفاظ على التفاصيل المعقدة والمعلومات المكانية.
 
-
 ## هل أنت مستعد للبدء؟
 
 انطلق في رحلة ذات إمكانيات لا حدود لها مع Aspose.3D لـ .NET. سواء كنت مطورًا مبتدئًا أو متمرسًا، فإن برامجنا التعليمية تلبي جميع مستويات المهارة. قم بتحويل تجربة النمذجة ثلاثية الأبعاد الخاصة بك - استكشف وابتكر وابتكر باستخدام Aspose.3D لـ .NET.
 
 هل أنت مستعد لرفع مستوى مهاراتك في النمذجة ثلاثية الأبعاد؟ البدء في استكشاف البرامج التعليمية. أطلق العنان للإمكانات الكاملة لـ Aspose.3D لـ .NET وقم بنحت روائعك ثلاثية الأبعاد دون عناء.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

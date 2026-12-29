@@ -7,10 +7,6 @@ weight: 27
 url: /el/net/loading-and-saving/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Φόρτωση και αποθήκευση
 
 ## Εισαγωγή
@@ -53,7 +49,6 @@ url: /el/net/loading-and-saving/
 ### Αποθήκευση 3D σε PDF
  Εξερευνήστε το Aspose.3D για .NET. Η βασική σας βιβλιοθήκη για απρόσκοπτη τρισδιάστατη μοντελοποίηση και απόδοση. Αποθηκεύστε αβίαστα μοντέλα 3D σε PDF.[Διαβάστε περισσότερα](./pdf/save-3d-in-pdf/)
 
-
 ## [Stanford Triangle Format - PLY](ply)
 ### Κωδικοποιήστε απευθείας ένα πλέγμα σε μορφή PLY
  Απευθείας κωδικοποίηση δεδομένων πλέγματος σε αρχεία PLY, απλοποιώντας τη διαδικασία αποθήκευσης τρισδιάστατων μοντέλων.[Διαβάστε περισσότερα](ply/encode-mesh)
@@ -63,12 +58,10 @@ url: /el/net/loading-and-saving/
 ### Κωδικοποιήστε τη σκηνή στο Draco ως σύννεφο σημείου
 Κωδικοποιήστε τα πλέγματα ως σύννεφα σημείων σε μορφή PLY, επιτρέποντας την αποτελεσματική αναπαράσταση τρισδιάστατων δεδομένων.[Διαβάστε περισσότερα](ply/export-to-ply-point-cloud)
 
-
 ## [Υποστήριξη Aveva PDMS RVM](rvm)
 
 ### Ανάγνωση χαρακτηριστικών RVM σε τρισδιάστατη σκηνή
  Ανάγνωση χαρακτηριστικών από ένα εξωτερικό αρχείο και ενσωμάτωσή τους απρόσκοπτα στη σκηνή RVM.[Διαβάστε περισσότερα](./rvm/read-existing-attributes/)
-
 
 ## [Υποστήριξη Google Draco](draco)
 ### Κωδικοποιήστε απευθείας ένα πλέγμα σε μορφή Draco
@@ -91,7 +84,6 @@ url: /el/net/loading-and-saving/
 ### Μετατροπή υλικού χωρίς PBR σε PBR
  Μετατροπή υλικών που δεν είναι PBR (Physically Based Rendering) σε υλικά PBR κατά την εξαγωγή glTF.[Διαβάστε περισσότερα](./gltf/non-pbr-to-pbr-material-conversion)
 
-
 ## [Υποστήριξη Autodesk FBX](fbx)
 ### Ενσωματώστε υφές σε αρχείο FBX
 Ενσωματώστε textures απευθείας σε αρχεία FBX. Αυτή η δυνατότητα απλοποιεί τη διαδικασία συσκευασίας 3D περιουσιακών στοιχείων συμπεριλαμβάνοντας δεδομένα υφής μέσα στο ίδιο το αρχείο FBX.
@@ -111,9 +103,3 @@ url: /el/net/loading-and-saving/
 ### Φόρτωση ενσωματωμένων υφών από USDZ στη μνήμη
 
 Πρόσβαση σε ενσωματωμένα δεδομένα υφής σε αρχεία USDZ.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

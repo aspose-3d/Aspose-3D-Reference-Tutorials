@@ -7,10 +7,6 @@ weight: 21
 url: /nl/net/loading-and-saving/custom-save-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aangepaste opslagopties
 
 ## Invoering
@@ -137,9 +133,3 @@ A1: Ja, Aspose.3D is compatibel met verschillende .NET-frameworks, waardoor flex
 ### V5: Hoe kan ik een tijdelijke licentie krijgen voor Aspose.3D?
 
  A5: Verkrijg een tijdelijke licentie[hier](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

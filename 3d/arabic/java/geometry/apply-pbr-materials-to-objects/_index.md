@@ -53,10 +53,6 @@ url: /ar/java/geometry/apply-pbr-materials-to-objects/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تصدير STL في Java – إنشاء مشهد 3D باستخدام Aspose.3D
 
 ## مقدمة
@@ -195,10 +191,3 @@ scene.save(MyDir + "PBR_Material_Box_Out.stl", FileFormat.STLASCII);
 - [إنشاء مشهد 3D Java باستخدام Aspose 3D Java](/3d/java/3d-scenes-and-models/)
 - [كيفية تصدير المشهد إلى FBX واسترجاع معلومات مشهد 3D في Java](/3d/java/3d-scenes-and-models/get-scene-information/)
 - [كيفية تصدير OBJ - تعديل اتجاه المستوى لتحديد موضع المشهد 3D بدقة في Java](/3d/java/3d-scenes-and-models/change-plane-orientation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

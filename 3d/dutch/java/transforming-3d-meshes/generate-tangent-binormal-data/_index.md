@@ -11,10 +11,6 @@ url: /nl/java/transforming-3d-meshes/generate-tangent-binormal-data/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een Mesh te Trianguleren en Tangent- en Binormale Gegevens te Genereren voor 3D Meshes in Java
 
 Het creëren van realistische 3‑D graphics hangt vaak af van **how to triangulate mesh** en vervolgens het berekenen van mesh‑tangenten voor correcte belichting. In deze tutorial leer je stap‑voor‑stap hoe je een mesh trianguleert, tangent‑ en binormale gegevens genereert, en de bijgewerkte scène opslaat — allemaal met **Aspose.3D Java**. Aan het einde heb je een solide, productie‑klare workflow die je in elke Java‑gebaseerde 3‑D‑pipeline kunt gebruiken.
@@ -62,7 +58,6 @@ MyDir = MyDir + "document.fbx";
 Scene scene = new Scene();
 scene.open(MyDir);
 ````
-
 
 > **Pro tip:** Vervang `"Your Document Directory"` door het absolute pad op je machine, en zorg ervoor dat de bestandsnaam overeenkomt met het daadwerkelijke FBX‑bestand dat je wilt bewerken.
 
@@ -115,10 +110,3 @@ A: Open het geëxporteerde bestand in een 3‑D‑viewer die vertex‑attributen
 **Laatst bijgewerkt:** 2026-03-18  
 **Getest met:** Aspose.3D for Java 24.11  
 **Auteur:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

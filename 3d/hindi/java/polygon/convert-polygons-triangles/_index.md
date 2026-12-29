@@ -39,10 +39,6 @@ url: /hi/java/polygon/convert-polygons-triangles/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # मैश को त्रिकोणीय बनाना – जावा 3D में पॉलीगॉन को त्रिकोण में बदलना Aspose का उपयोग करके
 
 ## परिचय
@@ -161,10 +157,3 @@ scene.save(MyDir + "triangulated_out.fbx", FileFormat.FBX7400ASCII);
 - [जावा में मेष नॉर्मल्स की गणना कैसे करें और Aspose.3D का उपयोग करके 3D मेष में नॉर्मल्स जोड़ें](/3d/java/3d-mesh-data/generate-mesh-data/)
 - [जावा में Aspose.3D का उपयोग करके मैटेरियल द्वारा मेष को विभाजित कैसे करें](/3d/java/3d-mesh-data/split-meshes-by-material/)
 - [जावा में मेष को त्रिकोणीय कैसे करें और 3D मेष के लिए टैंगेंट और बिनॉर्मल डेटा जेनरेट करें](/3d/java/transforming-3d-meshes/generate-tangent-binormal-data/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

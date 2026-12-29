@@ -71,10 +71,6 @@ url: /it/java/linear-extrusion/controlling-center/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea Mesh 3D Java – Centro in Estrusione Lineare
 
 ## Introduzione
@@ -237,11 +233,3 @@ Completando questo **java 3d graphics tutorial**, ora sai come **create 3d mesh 
 - [Crea Estrusione 3D Java con Aspose.3D](/3d/java/linear-extrusion/performing-linear-extrusion/)
 - [Come impostare la direzione nell'estrusione lineare con Aspose.3D per Java](/3d/java/linear-extrusion/setting-direction/)
 - [Crea Scena 3D con Twist nell'Estrusione Lineare – Aspose.3D per Java](/3d/java/linear-extrusion/applying-twist/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

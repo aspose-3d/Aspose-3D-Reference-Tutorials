@@ -53,10 +53,6 @@ url: /ar/java/geometry/apply-materials-to-3d-objects/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تصدير FBX مع القوام في Java باستخدام Aspose.3D
 
 ## مقدمة
@@ -276,10 +272,3 @@ Embedding the texture eliminates the need to ship separate image files alongside
 - [إنشاء ملف FBX باستخدام Aspose.3D for Java – درس رسومات ثلاثية الأبعاد](/3d/java/load-and-save/create-empty-3d-document/)
 - [إنشاء عقد فرعية وتصدير FBX في Java باستخدام Aspose.3D](/3d/java/geometry/build-node-hierarchies/)
 - [حفظ المشاهد ثلاثية الأبعاد في Java باستخدام Aspose.3D – تحويل ملفات 3D بكفاءة](/3d/java/load-and-save/save-3d-scenes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

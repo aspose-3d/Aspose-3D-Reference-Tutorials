@@ -122,10 +122,6 @@ url: /el/java/licensing/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ξεκινώντας με το Aspose.3D για Java
 
 ## Εισαγωγή
@@ -198,17 +194,8 @@ weight: 22
 **Δοκιμάστηκε με:** Aspose.3D for Java 24.11 (τελευταία έκδοση τη στιγμή της συγγραφής)  
 **Συγγραφέας:** Aspose
 
-
-
 ## Σχετικά tutorials
 
 - [Java 3D Graphics Tutorial - Δημιουργία σκηνής 3D κύβου με Aspose.3D](/3d/java/geometry/create-3d-cube-scene/)
 - [convert 3d file java – Αποθήκευση 3D σκηνών με Aspose.3D](/3d/java/load-and-save/save-3d-scenes/)
 - [Reduce 3D File Size – Συμπίεση σκηνών με Aspose.3D for Java](/3d/java/3d-scenes-and-models/compress-3d-scenes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

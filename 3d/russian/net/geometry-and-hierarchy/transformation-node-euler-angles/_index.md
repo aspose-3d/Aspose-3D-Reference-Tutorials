@@ -7,10 +7,6 @@ weight: 19
 url: /ru/net/geometry-and-hierarchy/transformation-node-euler-angles/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Преобразование узла углами Эйлера
 
 ## Введение
@@ -49,7 +45,6 @@ Scene scene = new Scene();
 ```
 
  Начните с создания новой 3D-сцены, используя`Scene` сорт.
-
 
 ## Шаг 2. Создайте сетку, используя примитив Box
 
@@ -119,9 +114,3 @@ A1: Aspose.3D поддерживает различные форматы 3D-фа
 ### В5: Нужна помощь или есть конкретные вопросы?
 
  A5: Посетите[Форум Aspose.3D](https://forum.aspose.com/c/3d/18) для поддержки сообщества.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

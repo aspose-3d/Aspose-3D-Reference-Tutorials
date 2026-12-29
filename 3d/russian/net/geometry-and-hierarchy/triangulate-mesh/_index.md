@@ -7,10 +7,6 @@ weight: 22
 url: /ru/net/geometry-and-hierarchy/triangulate-mesh/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Триангулирующая сетка
 
 ## Введение
@@ -108,10 +104,3 @@ Console.WriteLine("\nMesh has been Triangulated.\nFile saved at " + output);
 ### В5: Могу ли я бесплатно попробовать Aspose.3D перед покупкой?
 
  А5: Конечно! Вы можете скачать бесплатную пробную версию[здесь](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

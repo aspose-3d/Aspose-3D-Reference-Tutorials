@@ -10,10 +10,6 @@ url: /nl/net/3d-scene/set-3d-properties/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lijst materiaaleigenschappen in 3D‑scènes met Aspose.3D
 
 ## Introductie
@@ -194,10 +190,3 @@ A: Ja, de bibliotheek is volledig compatibel met .NET 6 en later.
 **Laatst bijgewerkt:** 2026-03-28  
 **Getest met:** Aspose.3D 24.11 for .NET  
 **Auteur:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

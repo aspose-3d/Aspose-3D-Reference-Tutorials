@@ -9,10 +9,6 @@ url: /pt/net/3d-modeling/linear-extrusion/twist-in-linear-extrusion/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Criar Extrusão com Torção em Extrusão Linear
 
 ## Introdução
@@ -146,10 +142,3 @@ A: Junte‑se à comunidade Aspose.3D no **[Aspose Forum](https://forum.aspose.c
 **Última atualização:** 2026-03-23  
 **Testado com:** Aspose.3D 24.11 for .NET  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -10,10 +10,6 @@ url: /pl/net/3d-scene/flip-coordinate-system/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak odwrócić współrzędne w scenach 3D przy użyciu Aspose.3D dla .NET
 
 ## Wprowadzenie
@@ -128,10 +124,3 @@ Teraz wiesz, **jak odwrócić współrzędne** w scenie 3D przy użyciu Aspose.3
 **Ostatnia aktualizacja:** 2026-03-26  
 **Testowano z:** Aspose.3D for .NET (latest release)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

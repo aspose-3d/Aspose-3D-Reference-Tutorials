@@ -7,10 +7,6 @@ weight: 12
 url: /zh-hant/net/rendering/fisheye-lens-effect-3d-scene/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.3D for .NET 應用魚眼鏡頭效果
 
 ## 介紹
@@ -83,9 +79,3 @@ renderer.Execute(fisheye, final);
 3D 場景的大小主要受系統資源的限制。確保您的硬體可以處理場景的大小。
 ### 我可以使用不同的輸出格式而不是 PNG 來獲得魚眼效果結果嗎？
 是的，您可以根據您的要求修改程式碼以將輸出儲存為不同的影像格式。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 12
 url: /zh-hant/net/loading-and-saving/detect-format/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 檢測格式
 
 ## 介紹
@@ -99,9 +95,3 @@ A4：探索[Aspose.3D 論壇](https://forum.aspose.com/c/3d/18)以獲得社區�
 ### Q5：購買前可以免費試用Aspose.3D嗎？
 
 A5：當然！從以下位置下載免費試用版[Aspose.3D 發布](https://releases.aspose.com/)親身體驗其功能。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

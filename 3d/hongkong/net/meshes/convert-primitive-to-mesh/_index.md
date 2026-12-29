@@ -7,10 +7,6 @@ weight: 12
 url: /zh-hant/net/meshes/convert-primitive-to-mesh/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將參數化基元轉換為網格
 
 ## 介紹
@@ -26,7 +22,6 @@ Aspose.3D 的原始形狀可作為程式建模的構建塊，使您能夠透過�
 無論您是創建 3D 視覺化、模擬還是遊戲資產，Aspose.3D 的基元都為程式建模提供了堅實的基礎。憑藉以程式設計方式定義和操作基元的能力，您可以簡化 3D 內容創建流程並高效建立令人印象深刻的 3D 模型。
 
 在本教程中，您將學習如何使用 Aspose.3D 將長方體、球體、圓柱體和金字塔等原始形狀轉換為 3D 網格，使您能夠以程式設計方式建立複雜的 3D 模型。
-
 
 ## 先決條件
 在深入學習本教程之前，請確保您具備以下先決條件：
@@ -79,9 +74,3 @@ Aspose.3D for .NET 使開發人員能夠在其應用程式中無縫操作 3D 物
 是的，探索 Aspose.3D[免費試用](https://releases.aspose.com/)在做出承諾之前體驗其能力。
 ### 我可以獲得用於測試目的的臨時許可證嗎？
 是的，請確保[臨時執照](https://purchase.aspose.com/temporary-license/)全面評估Aspose.3D。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

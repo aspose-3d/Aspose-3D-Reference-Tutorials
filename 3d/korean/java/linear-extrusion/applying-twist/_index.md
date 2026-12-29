@@ -65,10 +65,6 @@ url: /ko/java/linear-extrusion/applying-twist/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose 3D Java: 트위스트 압출로 3D 씬 만들기
 
 이 **java 3d scene** 튜토리얼에서는 **3D 씬을 만들고**, *선형 압출 트위스트*를 적용한 다음 **Aspose 3D Java**를 사용하여 **OBJ Java** 파일을 내보내는 방법을 배웁니다. 게임 에셋, CAD 프로토타입, 혹은 시각 효과를 만들든, 압출 중에 트위스트를 추가하면 평범한 압출로는 불가능한 동적인 나선형 외관을 모델에 부여할 수 있습니다.
@@ -245,11 +241,3 @@ scene.save(MyDir + "TwistInLinearExtrusion.obj", FileFormat.WAVEFRONTOBJ);
 - [Aspose.3D for Java를 사용한 선형 압출에서 트위스트 오프셋으로 3D 씬 만들기](/3d/java/linear-extrusion/using-twist-offset/)
 - [Aspose.3D for Java로 선형 압출 방향 설정하기](/3d/java/linear-extrusion/setting-direction/)
 - [Aspose.3D로 Java 3D 압출 만들기](/3d/java/linear-extrusion/performing-linear-extrusion/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

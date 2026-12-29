@@ -67,10 +67,6 @@ url: /pl/java/linear-extrusion/applying-twist/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose 3D Java: utwórz scenę 3D z wykręceniem podczas ekstruzji
 
 W tym samouczku **java 3d scene** nauczysz się jak **utworzyć scenę 3D**, zastosować *wykręcenie liniowej ekstruzji* i w końcu **wyeksportować pliki OBJ Java** przy użyciu **Aspose 3D Java**. Niezależnie od tego, czy tworzysz zasób do gry, prototyp CAD, czy efekt wizualny, dodanie wykręcenia podczas ekstruzji nadaje twoim modelom dynamiczny, spiralny wygląd, który jest niemożliwy przy zwykłej ekstruzji.
@@ -249,10 +245,3 @@ scene.save(MyDir + "TwistInLinearExtrusion.obj", FileFormat.WAVEFRONTOBJ);
 - [Jak utworzyć scenę 3d z przesunięciem twist w liniowej ekstruzji przy użyciu Aspose.3D for Java](/3d/java/linear-extrusion/using-twist-offset/)
 - [Jak ustawić kierunek w liniowej ekstruzji przy użyciu Aspose.3D for Java](/3d/java/linear-extrusion/setting-direction/)
 - [Utwórz ekstruzję 3D w Javie z Aspose.3D](/3d/java/linear-extrusion/performing-linear-extrusion/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

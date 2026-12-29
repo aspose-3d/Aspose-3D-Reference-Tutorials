@@ -16,10 +16,6 @@ url: /pl/net/geometry-and-hierarchy/create-cube-scenes/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak tworzyć sceny sześcianu przy użyciu Aspose.3D dla .NET
 
 ## Wstęp
@@ -168,10 +164,3 @@ W tym przewodniku pokazaliśmy **jak tworzyć sceny sześcianu** krok po kroku, 
 **Ostatnia aktualizacja:** 2026-04-12  
 **Testowano z:** Aspose.3D dla .NET 24.11 (najnowsza w momencie pisania)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

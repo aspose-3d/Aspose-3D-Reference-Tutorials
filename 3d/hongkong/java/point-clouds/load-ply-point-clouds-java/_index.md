@@ -69,10 +69,6 @@ url: /zh-hant/java/point-clouds/load-ply-point-clouds-java/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中視覺化 ply 點雲 – 載入 PLY 檔案
 
 ## 介紹
@@ -189,15 +185,8 @@ A: 可以——在 **[此處](https://purchase.aspose.com/temporary-license/)** 
 **測試環境：** Aspose.3D for Java 24.11  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相關教學
 
 - [如何在 Java 中使用 Aspose.3D 將 Mesh 轉換為點雲](/3d/java/point-clouds/create-point-clouds-java/)
 - [如何使用 Aspose.3D for Java 匯出 PLY – 點雲](/3d/java/point-clouds/export-point-clouds-ply-java/)
 - [如何在 Java 中從球體產生 Aspose 3D 點雲](/3d/java/point-clouds/generate-point-clouds-spheres-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

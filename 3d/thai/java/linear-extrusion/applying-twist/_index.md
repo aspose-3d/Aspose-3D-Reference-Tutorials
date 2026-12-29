@@ -66,10 +66,6 @@ url: /th/java/linear-extrusion/applying-twist/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose 3D Java: สร้างฉาก 3D ด้วยการดึงเส้นบิด
 
 ในบทแนะนำ **java 3d scene** นี้คุณจะได้เรียนรู้วิธี **สร้างฉาก 3D**, ใช้ *linear extrusion twist* และสุดท้าย **export OBJ Java** ด้วย **Aspose 3D Java** ไม่ว่าคุณจะสร้างสินทรัพย์เกม, ตัวอย่าง CAD, หรือเอฟเฟกต์ภาพ, การเพิ่มบิดระหว่างการดึงเส้นทำให้โมเดลของคุณมีลักษณะเป็นสไปรัลแบบไดนามิกที่ไม่สามารถทำได้ด้วยการดึงเส้นธรรมดา
@@ -236,11 +232,3 @@ scene.save(MyDir + "TwistInLinearExtrusion.obj", FileFormat.WAVEFRONTOBJ);
 - [วิธีสร้างฉาก 3d ด้วย Twist Offset ใน Linear Extrusion โดยใช้ Aspose.3D for Java](/3d/java/linear-extrusion/using-twist-offset/)
 - [วิธีตั้งทิศทางใน Linear Extrusion ด้วย Aspose.3D for Java](/3d/java/linear-extrusion/setting-direction/)
 - [สร้าง 3D Extrusion Java ด้วย Aspose.3D](/3d/java/linear-extrusion/performing-linear-extrusion/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

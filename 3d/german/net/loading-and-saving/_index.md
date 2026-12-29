@@ -7,10 +7,6 @@ weight: 27
 url: /de/net/loading-and-saving/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Laden und Speichern
 
 ## Einführung
@@ -53,7 +49,6 @@ Entdecken Sie die grenzenlosen Möglichkeiten der 3D-Entwicklung mit Aspose.3D f
 ### 3D als PDF speichern
  Entdecken Sie Aspose.3D für .NET. Ihre Go-to-Bibliothek für nahtlose 3D-Modellierung und -Rendering. Speichern Sie 3D-Modelle mühelos als PDF.[Mehr lesen](./pdf/save-3d-in-pdf/)
 
-
 ## [Stanford-Dreiecksformat – PLY](ply)
 ### Kodieren Sie ein Netz direkt in das PLY-Format
  Direkte Codierung von Mesh-Daten in PLY-Dateien, wodurch der Prozess zum Speichern von 3D-Modellen optimiert wird.[Mehr lesen](ply/encode-mesh)
@@ -63,12 +58,10 @@ Entdecken Sie die grenzenlosen Möglichkeiten der 3D-Entwicklung mit Aspose.3D f
 ### Szene als Punktwolke in Draco kodieren
 Kodieren Sie Netze als Punktwolken im PLY-Format und ermöglichen Sie so eine effiziente Darstellung von 3D-Daten.[Mehr lesen](ply/export-to-ply-point-cloud)
 
-
 ## [Aveva PDMS RVM-Unterstützung](rvm)
 
 ### Lesen von RVM-Attributen in eine 3D-Szene
  Attribute aus einer externen Datei lesen und nahtlos in die RVM-Szene integrieren.[Mehr lesen](./rvm/read-existing-attributes/)
-
 
 ## [Google Draco-Support](draco)
 ### Kodieren Sie ein Mesh direkt in das Draco-Format
@@ -91,7 +84,6 @@ Exportieren Sie benutzerdefinierte Benutzerdaten in glTF-Dateien und bereichern 
 ### Umwandlung von Nicht-PBR- in PBR-Material
  Konvertierung von Nicht-PBR-Materialien (Physically Based Rendering) in PBR-Materialien während des glTF-Exports.[Mehr lesen](./gltf/non-pbr-to-pbr-material-conversion)
 
-
 ## [Autodesk FBX-Unterstützung](fbx)
 ### Texturen in die FBX-Datei einbetten
 Betten Sie Texturen direkt in FBX-Dateien ein. Diese Funktion optimiert den Verpackungsprozess für 3D-Assets, indem Texturdaten in die FBX-Datei selbst eingebunden werden.
@@ -111,9 +103,3 @@ Exportieren Sie Metadaten wie Szeneneigenschaften, Objektattribute und andere re
 ### Laden Sie eingebettete Texturen von USDZ in den Speicher
 
 Zugriff auf eingebettete Texturdaten in USDZ-Dateien.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 10
 url: /pl/net/loading-and-saving/draco/decode-mesh/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dekodowanie siatki
 
 ## Wstęp
@@ -61,9 +57,3 @@ Absolutnie! Aspose.3D obsługuje szeroką gamę formatów siatek, zapewniając k
  Z pewnością! Chwyć swoje[bezpłatna wersja próbna](https://releases.aspose.com/) aby doświadczyć możliwości Aspose.3D przed podjęciem jakichkolwiek zobowiązań.
 ### Potrzebujesz tymczasowej licencji na projekt krótkoterminowy?
  Zmierzać do[Licencja tymczasowa](https://purchase.aspose.com/temporary-license/) i zdobądź tymczasową licencję dostosowaną do potrzeb Twojego projektu.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

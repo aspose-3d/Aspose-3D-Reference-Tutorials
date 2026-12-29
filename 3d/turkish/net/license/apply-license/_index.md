@@ -10,10 +10,6 @@ url: /tr/net/license/apply-license/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.3D for .NET'e Lisans Uygulama
 
 ## Giriş
@@ -163,10 +159,3 @@ Artık lisansı bir dosya, bir stream, gömülü kaynak ya da ölçülen public/
 **Son Güncelleme:** 2026-01-25  
 **Test Edilen Versiyon:** Aspose.3D 24.11 for .NET  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

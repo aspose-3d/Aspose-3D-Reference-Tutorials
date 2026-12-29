@@ -7,10 +7,6 @@ weight: 27
 url: /zh-hant/net/loading-and-saving/gltf
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Khronos glTF 支持
 
 ## 介紹
@@ -29,7 +25,6 @@ Aspose.3D 使用戶能夠將自訂使用者資料無縫匯出到 glTF 文件，�
 
 Aspose.3D 有助於在 glTF 導出過程中將非 PBR（基於物理的渲染）材質轉換為 PBR 材質。此功能透過將材質無縫過渡到 PBR 工作流程來增強 3D 模型的視覺保真度和真實感，確保與現代渲染引擎和應用程式的兼容性。
 
-
 [閱讀教學：非 PBR 到 PBR 材質轉換](non-pbr-to-pbr-material-conversion)
 
 ## 準備好開始了嗎？
@@ -37,9 +32,3 @@ Aspose.3D 有助於在 glTF 導出過程中將非 PBR（基於物理的渲染）
 使用 Aspose.3D for .NET 踏上無限可能的旅程。無論您是新手還是經驗豐富的開發人員，我們的教程都適合所有技能水平。改變您的 3D 建模體驗 - 使用 Aspose.3D for .NET 探索、建立和創新。
 
 準備好提升您的 3D 建模技能了嗎？開始探索教學。釋放 Aspose.3D for .NET 的全部潛力，輕鬆雕刻您的 3D 傑作。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

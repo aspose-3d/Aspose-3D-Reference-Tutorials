@@ -68,10 +68,6 @@ url: /zh/java/transforming-3d-meshes/create-polygons-in-meshes/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 创建多边形 Java – 使用 Aspose.3D 的 3D 网格教程
 
 ## 介绍
@@ -183,15 +179,8 @@ A: 访问 **[Aspose.3D 论坛](https://forum.aspose.com/c/3d/18)** 获取社区�
 **已测试：** Aspose.3D for Java（最新发布）  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相关教程
 
 - [了解如何使用 Aspose.3D 在 Java 中对网格进行三角化以实现优化渲染](/3d/java/geometry/triangulate-meshes-for-optimized-rendering/)
 - [如何在 Java 中计算网格法线并将法线添加到 3D 网格（使用 Aspose.3D）](/3d/java/3d-mesh-data/generate-mesh-data/)
 - [如何在 Java 中对网格进行三角化并生成切线和双法线数据](/3d/java/transforming-3d-meshes/generate-tangent-binormal-data/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

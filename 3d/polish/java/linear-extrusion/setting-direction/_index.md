@@ -45,10 +45,6 @@ url: /pl/java/linear-extrusion/setting-direction/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zmiana Kierunku Ekstruzji w Modelach 3D – Aspose.3D Java
 
 ## Wprowadzenie
@@ -175,15 +171,8 @@ Teraz wiesz **jak zmienić kierunek ekstruzji** w ekstruzji liniowej, jak dostos
 **Testowano z:** Aspose.3D for Java (latest release)  
 **Autor:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Powiązane Samouczki
 
 - [Jak Ekstruzować Kształt - Tworzenie Modeli 3D z Ekstruzją Liniową w Javie](/3d/java/linear-extrusion/)
 - [Tworzenie Ekstruzji 3D w Javie z Aspose.3D](/3d/java/linear-extrusion/performing-linear-extrusion/)
 - [Samouczek Grafiki 3D w Javie – Środek w Ekstruzji Liniowej](/3d/java/linear-extrusion/controlling-center/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

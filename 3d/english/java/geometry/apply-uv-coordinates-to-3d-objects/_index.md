@@ -55,10 +55,6 @@ schemas:
     answer: To purchase Aspose.3D, visit the [purchase page](https://purchase.aspose.com/buy).
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # uv mapping 3d models – How to Generate UV Coordinates and Apply UVs to 3D Objects in Java with Aspose.3D
 
 ## Introduction
@@ -212,11 +208,3 @@ In this tutorial we covered **how to generate UV coordinates** and attach them t
 - [How to Embed Texture in FBX with Java – Apply Materials to 3D Objects using Aspose.3D](/3d/java/geometry/apply-materials-to-3d-objects/)
 - [Set Up 3D Graphics Normals on Objects in Java with Aspose.3D](/3d/java/geometry/set-up-normals-on-3d-objects/)
 - [Create UV Mapping Java – Polygon Manipulation in 3D Models with Java](/3d/java/polygon/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

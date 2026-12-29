@@ -7,10 +7,6 @@ weight: 28
 url: /ru/net/materials/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Материалы
 
 ## Введение
@@ -37,9 +33,3 @@ url: /ru/net/materials/
 Создавайте завораживающие 3D-сцены со встроенными текстурами, используя Aspose.3D для .NET. Следуйте нашему пошаговому руководству, чтобы получить потрясающие результаты.
 ### [Сброс встроенных текстур](./dump-embedded-textures/)
 Раскройте секреты встроенных текстур в 3D-моделях с помощью Aspose.3D для .NET. Ознакомьтесь с нашим пошаговым руководством по плавной интеграции. Загрузите бесплатную пробную версию прямо сейчас!
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -57,10 +57,6 @@ url: /ja/java/3d-objects-and-scenes/xpath-like-object-queries/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 3Dシーンで名前でオブジェクトを選択 – Aspose.3DのXPath風クエリ
 
 ## はじめに  
@@ -225,13 +221,6 @@ Java 3D シーンで XPath ライクなクエリを使用して **select objects
 **テスト済み:** Aspose.3D for Java 24.11  
 **作者:** Aspose  
 
-
-
-
-
-
-
-
 ```java
 import com.aspose.threed.*;
 
@@ -244,11 +233,3 @@ import java.util.List;
 - [JavaでXPathを使用して球の半径を変更する方法 (Aspose.3D)](/3d/java/3d-objects-and-scenes/)
 - [JavaでAspose.3Dを使用して3Dシーンを読み込む](/3d/java/load-and-save/read-existing-3d-scenes/)
 - [Aspose.3D Java APIでノードに幾何変換を適用する](/3d/java/geometry/expose-geometric-transformations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

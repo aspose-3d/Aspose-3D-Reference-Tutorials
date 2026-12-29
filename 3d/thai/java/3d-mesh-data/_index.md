@@ -72,10 +72,6 @@ url: /th/java/3d-mesh-data/
 weight: 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ลดขนาดไฟล์ 3D และแยกเมชตามวัสดุใน Java
 
 ## บทนำ
@@ -171,11 +167,3 @@ A: ใช่. ไลเซนส์ทดลองฟรีช่วยให้
 - [ลดขนาดโมเดล 3D: สร้างเมชทรงทรงกลมใน Java ด้วย Draco](/3d/java/3d-mesh-data/compress-meshes-google-draco/)
 - [วิธีคำนวณนอร์มัลเมชและเพิ่มนอร์มัลให้กับเมช 3D ใน Java (ใช้ Aspose.3D)](/3d/java/3d-mesh-data/generate-mesh-data/)
 - [ลดขนาดไฟล์ 3D – บีบอัดฉากด้วย Aspose.3D for Java](/3d/java/3d-scenes-and-models/compress-3d-scenes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

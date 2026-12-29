@@ -69,10 +69,6 @@ url: /th/java/transforming-3d-meshes/create-polygons-in-meshes/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างโพลิกอนใน Java – บทเรียนสำหรับเมช 3 มิติด้วย Aspose.3D
 
 ## บทนำ
@@ -182,15 +178,8 @@ A: เยี่ยมชม **[Aspose.3D forum](https://forum.aspose.com/c/3d/18
 **ทดสอบด้วย:** Aspose.3D for Java (latest release)  
 **ผู้เขียน:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทเรียนที่เกี่ยวข้อง
 
 - [เรียนรู้วิธีทำสามเหลี่ยมเมชเพื่อการเรนเดอร์ที่เพิ่มประสิทธิภาพใน Java ด้วย Aspose.3D](/3d/java/geometry/triangulate-meshes-for-optimized-rendering/)
 - [วิธีคำนวณนอร์มอลเมชและเพิ่มนอร์มอลให้เมช 3D ใน Java (ใช้ Aspose.3D)](/3d/java/3d-mesh-data/generate-mesh-data/)
 - [วิธีทำสามเหลี่ยมเมชและสร้างข้อมูลแทนเจนท์และไบโนมอลสำหรับเมช 3D ใน Java](/3d/java/transforming-3d-meshes/generate-tangent-binormal-data/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

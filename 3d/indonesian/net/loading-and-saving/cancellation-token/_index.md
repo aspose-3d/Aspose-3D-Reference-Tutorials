@@ -7,10 +7,6 @@ weight: 10
 url: /id/net/loading-and-saving/cancellation-token/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menggunakan CancellationToken
 
 ## Perkenalan
@@ -126,9 +122,3 @@ Selamat! Anda telah berhasil menavigasi proses penggunaan Aspose.3D untuk .NET d
 ### Q5: Apa versi terbaru Aspose.3D untuk .NET?
 
  A5: Tetap up-to-date dengan memeriksa[Unduh Halaman](https://releases.aspose.com/3d/net/) untuk rilis terbaru.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

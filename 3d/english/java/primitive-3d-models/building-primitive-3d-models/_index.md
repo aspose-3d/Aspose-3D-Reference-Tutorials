@@ -58,10 +58,6 @@ schemas:
       for Aspose.3D through the website.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Export scene as FBX and build cylinder with Aspose.3D Java
 
 ## Introduction
@@ -189,9 +185,3 @@ You’ve now learned how to **export scene as FBX**, and how to **create 3D cyli
 - [How to Export Scene to FBX and Retrieve 3D Scene Info in Java](/3d/java/3d-scenes-and-models/get-scene-information/)
 - [How to Export FBX and Build Node Hierarchies in Java](/3d/java/geometry/build-node-hierarchies/)
 - [How to Create Cylinder Models with Aspose.3D for Java](/3d/java/cylinders/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

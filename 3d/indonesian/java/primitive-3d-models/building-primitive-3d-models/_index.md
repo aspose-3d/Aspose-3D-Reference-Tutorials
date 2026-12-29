@@ -59,10 +59,6 @@ url: /id/java/primitive-3d-models/building-primitive-3d-models/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekspor adegan sebagai FBX dan bangun silinder dengan Aspose.3D Java
 
 ## Pendahuluan
@@ -191,9 +187,3 @@ Anda kini telah mempelajari cara **mengekspor adegan sebagai FBX**, dan cara **m
 - [Cara Mengekspor Adegan ke FBX dan Mengambil Info Adegan 3D di Java](/3d/java/3d-scenes-and-models/get-scene-information/)
 - [Cara Mengekspor FBX dan Membangun Hierarki Node di Java](/3d/java/geometry/build-node-hierarchies/)
 - [Cara Membuat Model Silinder dengan Aspose.3D untuk Java](/3d/java/cylinders/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

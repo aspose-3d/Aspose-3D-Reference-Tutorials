@@ -8,10 +8,6 @@ url: /net/geometry-and-hierarchy/transformation-node-matrix/
 date: 2026-01-22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Apply Transformation Matrix to a Node
 
 ## Introduction
@@ -145,10 +141,3 @@ You’ve now learned how to **apply transformation matrix** to a node, create a 
 **Last Updated:** 2026-01-22  
 **Tested With:** Aspose.3D 24.11 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

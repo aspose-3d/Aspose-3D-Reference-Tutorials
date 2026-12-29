@@ -52,10 +52,6 @@ url: /es/java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear animación de fotogramas clave, comprimir datos de malla con Aspose.3D
 
 Si buscas **cómo crear animación de fotogramas clave** en Java mientras mantienes tus escenas ligeras, has llegado al lugar correcto. Este centro reúne los tutoriales más completos de Aspose.3D para Java, desde conceptos básicos de licencias hasta compresión avanzada de mallas y animación de fotogramas clave. Ya sea que estés creando una animación 3D en tiempo real, una presentación de producto o una simulación científica, estas guías paso a paso te ayudarán a ofrecer movimiento fluido y tiempos de carga rápidos.
@@ -156,10 +152,3 @@ R: Aplica simplificación de malla, elimina vértices no usados y habilita la co
 **Última actualización:** 2026-12-13  
 **Probado con:** Aspose.3D for Java 24.12 (última versión)  
 **Autor:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

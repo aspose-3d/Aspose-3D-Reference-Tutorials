@@ -8,10 +8,6 @@ url: /net/3d-scene/flip-coordinate-system/
 date: 2026-03-26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Flip Coordinates in 3D Scenes with Aspose.3D for .NET
 
 ## Introduction
@@ -126,10 +122,3 @@ You now know **how to flip coordinates** in a 3D scene using Aspose.3D for .NET,
 **Last Updated:** 2026-03-26  
 **Tested With:** Aspose.3D for .NET (latest release)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

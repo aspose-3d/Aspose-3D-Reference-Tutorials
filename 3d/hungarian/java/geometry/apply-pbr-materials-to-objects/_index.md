@@ -53,10 +53,6 @@ url: /hu/java/geometry/apply-pbr-materials-to-objects/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan exportáljunk STL-t Java-ban – 3D-színter létrehozása az Aspose.3D-val
 
 ## Bevezetés
@@ -197,11 +193,3 @@ A konzisztens anyagparaméterek biztosítják, hogy minden generált modell ugya
 - [3D-színter létrehozása Java-ban az Aspose 3D Java-val](/3d/java/3d-scenes-and-models/)
 - [Hogyan exportáljunk színtert FBX‑be és szerezzünk 3D színter információt Java-ban](/3d/java/3d-scenes-and-models/get-scene-information/)
 - [Hogyan exportáljunk OBJ‑t – sík orientáció módosítása a pontos 3D színter pozicionáláshoz Java-ban](/3d/java/3d-scenes-and-models/change-plane-orientation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
- 

@@ -7,10 +7,6 @@ weight: 28
 url: /th/net/materials/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วัสดุ
 
 ## การแนะนำ
@@ -37,9 +33,3 @@ url: /th/net/materials/
 สร้างฉาก 3 มิติที่น่าตื่นตาตื่นใจด้วยพื้นผิวแบบฝังโดยใช้ Aspose.3D สำหรับ .NET ปฏิบัติตามคำแนะนำทีละขั้นตอนของเราเพื่อผลลัพธ์ที่น่าทึ่ง
 ### [การทิ้งพื้นผิวแบบฝัง](./dump-embedded-textures/)
 ปลดล็อกความลับของพื้นผิวแบบฝังในโมเดล 3 มิติด้วย Aspose.3D สำหรับ .NET เจาะลึกคำแนะนำทีละขั้นตอนของเราเพื่อการบูรณาการที่ราบรื่น ดาวน์โหลดทดลองใช้ฟรีตอนนี้!
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

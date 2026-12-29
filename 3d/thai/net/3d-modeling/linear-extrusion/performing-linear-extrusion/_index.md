@@ -9,10 +9,6 @@ url: /th/net/3d-modeling/linear-extrusion/performing-linear-extrusion/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การทำ Linear Extrusion
 
 ## บทนำ:
@@ -132,10 +128,3 @@ A5: มีแน่นอน! ดาวน์โหลดรุ่นทดล�
 **อัปเดตล่าสุด:** 2026-03-23  
 **ทดสอบด้วย:** Aspose.3D for .NET (รุ่นล่าสุด)  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

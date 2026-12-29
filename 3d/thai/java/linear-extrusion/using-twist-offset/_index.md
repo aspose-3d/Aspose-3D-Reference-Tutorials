@@ -69,10 +69,6 @@ url: /th/java/linear-extrusion/using-twist-offset/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การใช้ใบอนุญาต Aspose 3D สำหรับ Twist Offset Extrusion ใน Java
 
 ## บทนำ
@@ -202,15 +198,8 @@ A: มี, ดูที่ [documentation](https://reference.aspose.com/3d/java/
 **Tested With:** Aspose.3D for Java 24.11 (latest)  
 **Author:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [สร้าง 3D Extrusion ด้วย Java ด้วย Aspose.3D](/3d/java/linear-extrusion/performing-linear-extrusion/)
 - [สร้าง 3D Scene ด้วย Twist ใน Linear Extrusion – Aspose.3D for Java](/3d/java/linear-extrusion/applying-twist/)
 - [วิธีตั้ง Direction ใน Linear Extrusion ด้วย Aspose.3D for Java](/3d/java/linear-extrusion/setting-direction/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -69,10 +69,6 @@ url: /id/java/primitive-3d-models/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konversi 3D ke FBX – Pemodelan Primitive dengan Aspose.3D untuk Java  
 
 ## Pendahuluan  
@@ -167,10 +163,3 @@ A: Dokumentasi detail tersedia di situs resmi Aspose pada bagian API 3D.
 - [Buat Node Anak dan Ekspor FBX di Java dengan Aspose.3D](/3d/java/geometry/build-node-hierarchies/)
 - [Konversi Mesh ke FBX dan Atur Warna Material dalam Java 3D](/3d/java/geometry/share-mesh-geometry-data/)
 - [Konversi 3D ke FBX dan Optimalkan Penyimpanan di Java dengan Aspose.3D](/3d/java/load-and-save/optimize-3d-file-saving/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

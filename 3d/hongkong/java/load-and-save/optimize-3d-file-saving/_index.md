@@ -8,10 +8,6 @@ url: /zh-hant/java/load-and-save/optimize-3d-file-saving/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 優化 Java 中使用 Aspose.3D SaveOptions 的 3D 檔案儲存
 
 ## 介紹
@@ -171,10 +167,3 @@ A：正式使用需購買 Aspose.3D 授權。開發與測試可使用免費評�
 **最後更新：** 2026-02-25  
 **測試環境：** Aspose.3D for Java 24.11 (latest)  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 20
 url: /hi/net/loading-and-saving/fbx/save-3d-scene/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 3D दृश्य को FBX फ़ाइल में सहेजा जा रहा है
 
 ## परिचय
@@ -55,7 +51,6 @@ scene.Save(dstStream, FileFormat.FBX7500ASCII);
 ```
 
  का उपयोग करके लोड किए गए 3D दृश्य को मेमोरी स्ट्रीम में सहेजें`Save` विधि, वांछित फ़ाइल स्वरूप निर्दिष्ट करना (इस मामले में, FBX7500ASCII)।
-
 
 ### चरण 3: दृश्य को स्थानीय पथ पर सहेजें
 
@@ -110,9 +105,3 @@ A1: हाँ, Aspose.3D आपकी परियोजनाओं में �
 ### Q5: क्या Aspose.3D के लिए कोई निःशुल्क परीक्षण उपलब्ध है?
 
  A5: हां, अपना हाथ पकड़कर Aspose.3D की विशेषताओं का पता लगाएं[मुफ्त परीक्षण](https://releases.aspose.com/) आज!
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

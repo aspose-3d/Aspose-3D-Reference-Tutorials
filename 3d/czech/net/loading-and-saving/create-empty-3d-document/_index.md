@@ -7,10 +7,6 @@ weight: 11
 url: /cs/net/loading-and-saving/create-empty-3d-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření prázdného 3D dokumentu
 
 ## Úvod
@@ -90,9 +86,3 @@ Odpověď 1: Ano, Aspose.3D for .NET poskytuje uživatelsky přívětivé rozhra
 ### Q5: Kde mohu zakoupit Aspose.3D pro .NET?
 
  A5: Můžete si koupit knihovnu[tady](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -9,10 +9,6 @@ url: /ja/java/transforming-3d-meshes/generate-tangent-binormal-data/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaでメッシュを三角形化し、接線とバイノーマルデータを生成する方法
 
 リアルな 3‑D グラフィックスを作成する際は、**メッシュの三角形化** とその後のメッシュ接線計算がシェーディングの正確さに直結します。このチュートリアルでは、メッシュを三角形化し、接線とバイノーマルデータを生成し、更新されたシーンを保存する手順を **Aspose.3D Java** を使ってステップバイステップで学びます。最後まで実践すれば、任意の Java ベース 3‑D パイプラインに組み込める、堅牢で本番環境向けのワークフローが手に入ります。
@@ -60,7 +56,6 @@ MyDir = MyDir + "document.fbx";
 Scene scene = new Scene();
 scene.open(MyDir);
 ````
-
 
 > **プロのコツ:** `"Your Document Directory"` をマシン上の絶対パスに置き換え、ファイル名が実際に編集したい FBX ファイルと一致していることを確認してください。
 
@@ -113,10 +108,3 @@ A: Blender など、頂点属性（接線/ビットアンジェント層）を�
 **最終更新日:** 2026-03-18  
 **テスト環境:** Aspose.3D for Java 24.11  
 **作者:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

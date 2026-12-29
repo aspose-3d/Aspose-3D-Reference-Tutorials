@@ -49,10 +49,6 @@ url: /id/java/cylinders/creating-fan-cylinders/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara membuat bentuk kipas silinder menggunakan Aspose.3D untuk Java
 
 ## Pendahuluan
@@ -199,11 +195,3 @@ A: Dapatkan satu [di sini](https://purchase.aspose.com/temporary-license/) untuk
 - [Cara Membuat Model Silinder dengan Aspose.3D untuk Java](/3d/java/cylinders/)
 - [Lisensi Sementara Aspose – Buat Silinder dengan Offset Atas (Java)](/3d/java/cylinders/creating-cylinders-with-offset-top/)
 - [Cara Mengubah Orientasi Plane dan Mengekspor OBJ di Java](/3d/java/3d-scenes-and-models/change-plane-orientation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 11
 url: /ja/net/loading-and-saving/ply/decode-mesh/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PLY フォーマットからメッシュをデコードする
 
 ## 導入
@@ -63,9 +59,3 @@ A：確かに！ Aspose.3D を使用すると、メッシュを調整および�
 A：確かに！あなたのものをつかんでください[無料トライアル](https://releases.aspose.com/)Aspose.3D の魔法を直接体験してください。
 ### Q: 延長テスト用の一時ライセンスを取得するにはどうすればよいですか?
 訪問[このリンク](https://purchase.aspose.com/temporary-license/)没入型トライアル体験のための一時ライセンスを確保します。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

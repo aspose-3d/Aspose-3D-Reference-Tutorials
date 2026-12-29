@@ -7,10 +7,6 @@ weight: 10
 url: /th/net/meshes/build-tangent-binormal-data/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การสร้างข้อมูลแทนเจนต์และไบนอร์มอล
 
 ## การแนะนำ
@@ -91,9 +87,3 @@ Aspose.3D รองรับรูปแบบต่างๆ มากมาย
  Aspose.3D มีพอร์ทัลเอกสารที่ครอบคลุมที่[ที่นี่](https://docs.aspose.com/3d/net/) นอกจากนี้ ฟอรั่มชุมชน Aspose ที่[ที่นี่](https://forum.aspose.com/) มักจะพูดคุยกับนักพัฒนาที่เป็นประโยชน์อยู่เสมอ
 ### ฉันสามารถใช้ Aspose.3D สำหรับโครงการเชิงพาณิชย์ได้หรือไม่ 
  ใช่! Aspose.3D เสนอตัวเลือกสิทธิ์การใช้งานที่หลากหลายเพื่อให้เหมาะกับความต้องการของคุณ ตรวจสอบหน้าราคาได้ที่[ที่นี่](https://purchase.aspose.com/buy)
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

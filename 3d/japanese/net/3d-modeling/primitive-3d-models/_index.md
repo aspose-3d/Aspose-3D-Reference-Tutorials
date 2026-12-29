@@ -8,10 +8,6 @@ url: /ja/net/3d-modeling/primitive-3d-models/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.3Dで3Dボックスとシリンダーモデルを作成する
 
 ## はじめに
@@ -141,10 +137,3 @@ A5: はい、[documentation](https://reference.aspose.com/3d/net/) でさらに�
 **作者:** Aspose  
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

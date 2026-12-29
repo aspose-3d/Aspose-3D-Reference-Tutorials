@@ -7,10 +7,6 @@ weight: 11
 url: /sv/net/rendering/render-3d-model-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Återge 3D-modellbild från kamera
 
 ## Introduktion
@@ -95,9 +91,3 @@ S: Ja, du kan utforska funktionerna i Aspose.3D genom att skaffa en[gratis provp
  S: Se[dokumentation](https://reference.aspose.com/3d/net/) för djupgående vägledning om Aspose.3D för .NET.
 ### F: Hur köper jag Aspose.3D för .NET?
  A: Besök[köpsidan](https://purchase.aspose.com/buy) för att skaffa den licens som bäst passar dina behov.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

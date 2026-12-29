@@ -10,10 +10,6 @@ url: /hu/net/3d-modeling/linear-extrusion/slices-in-linear-extrusion/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan végezzünk lineáris extrudálást szeletekkel az Aspose.3D for .NET használatával
 
 ## Bevezetés
@@ -163,10 +159,3 @@ Most már látta, **hogyan végezzen lineáris extrudálást** szeletekkel az As
 **Utolsó frissítés:** 2026-03-23  
 **Tesztelve:** Aspose.3D 24.11 for .NET (latest at time of writing)  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 13
 url: /id/java/rendering-3d-scenes/render-to-file/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Simpan Adegan 3D yang Dirender ke File Gambar dengan Aspose.3D untuk Java
 
 ## Perkenalan
@@ -97,9 +93,3 @@ Selamat! Anda telah berhasil menyimpan adegan 3D yang dirender ke file gambar me
 ### Q5: Dapatkah saya mencoba Aspose.3D untuk Java sebelum membeli?
 
  A5: Tentu saja! Unduh versi uji coba gratis[Di Sini](https://releases.aspose.com/) untuk merasakan kemampuannya secara langsung.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

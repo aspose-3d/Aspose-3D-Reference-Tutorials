@@ -10,10 +10,6 @@ url: /de/net/3d-modeling/linear-extrusion/twist-offset-in-linear-extrusion/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man eine Verdrehung bei Linearer Extrusion mit Aspose.3D für .NET hinzufügt
 
 ## Einleitung
@@ -157,10 +153,3 @@ A7: Eine Verdrehung rotiert das Profil allmählich entlang der Extrusionslänge,
 **Zuletzt aktualisiert:** 2026-03-23  
 **Getestet mit:** Aspose.3D for .NET (latest release)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

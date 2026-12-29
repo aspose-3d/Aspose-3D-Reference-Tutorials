@@ -10,10 +10,6 @@ url: /id/net/3d-modeling/linear-extrusion/performing-linear-extrusion/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Melakukan Ekstrusi Linear
 
 ## Pendahuluan:
@@ -133,10 +129,3 @@ A5: Tentu! Unduh versi percobaan gratis [here](https://releases.aspose.com/) unt
 **Terakhir Diperbarui:** 2026-03-23  
 **Diuji Dengan:** Aspose.3D for .NET (latest release)  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

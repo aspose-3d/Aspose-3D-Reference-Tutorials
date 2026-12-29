@@ -7,10 +7,6 @@ weight: 11
 url: /cs/net/rendering/render-3d-model-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vykreslování obrazu 3D modelu z fotoaparátu
 
 ## Úvod
@@ -95,9 +91,3 @@ Odpověď: Ano, funkce Aspose.3D můžete prozkoumat získáním a[zkušební ve
  A: Viz[dokumentace](https://reference.aspose.com/3d/net/) pro hloubkové vedení Aspose.3D pro .NET.
 ### Otázka: Jak koupím Aspose.3D pro .NET?
  A: Navštivte[nákupní stránku](https://purchase.aspose.com/buy) získat licenci, která nejlépe vyhovuje vašim potřebám.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

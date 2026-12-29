@@ -7,10 +7,6 @@ weight: 11
 url: /th/net/rendering/capture-viewport/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การบันทึกวิวพอร์ตในฉาก 3 มิติ
 
 ## การแนะนำ
@@ -130,9 +126,3 @@ renderer.Render(rt);
 ### คำถามที่ 5: ฉันจะขอความช่วยเหลือหรือมีส่วนร่วมในชุมชนได้อย่างไร?
 
  A5: เข้าร่วมชุมชน Aspose.3D บน[ฟอรั่มการสนับสนุน](https://forum.aspose.com/c/3d/18) เพื่อขอความช่วยเหลือและความร่วมมือ
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

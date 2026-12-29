@@ -63,10 +63,6 @@ url: /tr/java/cylinders/creating-cylinders-with-sheared-bottom/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java'da Aspose.3D ile eğimli silindir nasıl oluşturulur
 
 ## Giriş
@@ -228,9 +224,3 @@ C: Satın alma seçenekleri [Aspose.3D purchase page](https://purchase.aspose.co
 - [Java ile Aspose 3D Java kullanarak 3D Sahne Oluştur](/3d/java/3d-scenes-and-models/)
 - [java 3d grafik öğreticisi – Matrisleri Birleştirme Aspose.3D](/3d/java/geometry/transform-3d-nodes-with-matrices/)
 - [Java 3D Grafik Öğreticisi - Aspose.3D ile 3D Küp Sahnesi Oluştur](/3d/java/geometry/create-3d-cube-scene/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

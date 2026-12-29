@@ -7,10 +7,6 @@ weight: 16
 url: /ru/net/loading-and-saving/ply/export-to-ply-point-cloud/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Экспорт в формат PLY как облако точек
 
 ## Введение
@@ -65,9 +61,3 @@ Aspose.3D поддерживает различные платформы .NET, �
  Да, изучите возможности с помощью[бесплатная пробная версия](https://releases.aspose.com/) прежде чем взять на себя обязательство.
 ### 5. Как мне получить временную лицензию?
  Варианты временного лицензирования см.[эта ссылка](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

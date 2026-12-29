@@ -70,10 +70,6 @@ url: /el/java/3d-scenes-and-models/
 weight: 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να εξάγετε obj και να δημιουργήσετε 3D σκηνή σε Java με Aspose 3D
 
 ## Εισαγωγή
@@ -204,10 +200,3 @@ weight: 29
 - [Πώς να Αλλάξετε τον Προσανατολισμό του Επιπέδου και να Εξάγετε OBJ σε Java](/3d/java/3d-scenes-and-models/change-plane-orientation/)
 - [Μείωση Μεγέθους 3D Αρχείου – Συμπίεση Σκηνών με Aspose.3D για Java](/3d/java/3d-scenes-and-models/compress-3d-scenes/)
 - [Ανάγνωση 3D Σκηνής Java - Φόρτωση Υπάρχουσων 3D Σκηνών Απρόσκοπτα με Aspose.3D](/3d/java/load-and-save/read-existing-3d-scenes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -49,10 +49,6 @@ url: /nl/java/cylinders/creating-fan-cylinders/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een cilindervormige ventilator te maken met Aspose.3D voor Java
 
 ## Introductie
@@ -199,11 +195,3 @@ A: Verkrijg er een [hier](https://purchase.aspose.com/temporary-license/) om de 
 - [Hoe cilindermodellen te maken met Aspose.3D voor Java](/3d/java/cylinders/)
 - [Aspose tijdelijke licentie – Cilinder maken met offset bovenkant (Java)](/3d/java/cylinders/creating-cylinders-with-offset-top/)
 - [Hoe vlakoriëntatie te wijzigen en OBJ te exporteren in Java](/3d/java/3d-scenes-and-models/change-plane-orientation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

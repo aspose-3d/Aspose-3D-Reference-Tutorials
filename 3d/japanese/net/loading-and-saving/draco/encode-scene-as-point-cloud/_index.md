@@ -7,10 +7,6 @@ weight: 14
 url: /ja/net/loading-and-saving/draco/encode-scene-as-point-cloud/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # シーンを点群としてエンコードする
 
 ## 導入
@@ -66,9 +62,3 @@ Aspose.3D のこの側面をマスターしたので、創造性を発揮して�
 Aspose.3D フォーラムにアクセスしてください[ここ](https://forum.aspose.com/c/3d/18)コミュニティのサポートとディスカッションのために。
 ### テストには一時ライセンスが必要ですか?
 はい、ライブラリをテストしている場合は、一時ライセンスを取得できます。[ここ](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

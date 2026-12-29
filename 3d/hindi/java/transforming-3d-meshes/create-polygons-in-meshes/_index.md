@@ -70,10 +70,6 @@ url: /hi/java/transforming-3d-meshes/create-polygons-in-meshes/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में पॉलीगॉन बनाना – Aspose.3D के साथ 3D मेष के लिए ट्यूटोरियल
 
 ## परिचय
@@ -185,15 +181,8 @@ mesh.createPolygon(0, 1, 2, 3);
 **परीक्षण किया गया:** Aspose.3D for Java (latest release)  
 **लेखक:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## संबंधित ट्यूटोरियल
 
 - [Aspose.3D का उपयोग करके जावा में अनुकूलित रेंडरिंग के लिए मेष को ट्रायएंगुलेट करना सीखें](/3d/java/geometry/triangulate-meshes-for-optimized-rendering/)
 - [जावा में मेष नॉर्मल्स की गणना और 3D मेष में नॉर्मल्स जोड़ना कैसे करें (Aspose.3D का उपयोग करके)](/3d/java/3d-mesh-data/generate-mesh-data/)
 - [जावा में मेष को ट्रायएंगुलेट करना और 3D मेष के लिए टैंगेंट और बिनॉर्मल डेटा जेनरेट करना कैसे करें](/3d/java/transforming-3d-meshes/generate-tangent-binormal-data/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

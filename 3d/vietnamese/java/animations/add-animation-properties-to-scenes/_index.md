@@ -53,10 +53,6 @@ url: /vi/java/animations/add-animation-properties-to-scenes/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo hoạt ảnh cho các cảnh 3D trong Java với Aspose.3D
 
 ## Giới thiệu
@@ -234,10 +230,3 @@ Bây giờ bạn đã biết **cách tạo hoạt ảnh 3D** các đối tượn
 - [Tạo tệp FBX với Aspose.3D cho Java – Tutorial Đồ họa 3D](/3d/java/load-and-save/create-empty-3d-document/)
 - [Lưu các Scene 3D trong Java với Aspose.3D – Chuyển đổi tệp 3D hiệu quả](/3d/java/load-and-save/save-3d-scenes/)
 - [Xuất mô hình sang FBX với Quaternion trong Java sử dụng Aspose.3D](/3d/java/geometry/transform-3d-nodes-with-quaternions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

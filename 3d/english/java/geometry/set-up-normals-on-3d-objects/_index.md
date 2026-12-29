@@ -12,10 +12,6 @@ keywords:
 - Aspose 3D Java normals
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Set Up 3D Graphics Normals on Objects in Java with Aspose.3D
 
 ## Introduction
@@ -143,17 +139,8 @@ You've now mastered **how to set normals** on a Java mesh using Aspose.3D. With 
 **Tested With:** Aspose.3D 24.11 for Java  
 **Author:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Related Tutorials
 
 - [Embed Texture FBX in Java – Apply Materials to 3D Objects with Aspose.3D](/3d/java/geometry/apply-materials-to-3d-objects/)
 - [How to Create UVs – Apply UV Coordinates to 3D Objects in Java with Aspose.3D](/3d/java/geometry/apply-uv-coordinates-to-3d-objects/)
 - [How to Triangulate Mesh for Optimized Rendering in Java with Aspose.3D](/3d/java/geometry/triangulate-meshes-for-optimized-rendering/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

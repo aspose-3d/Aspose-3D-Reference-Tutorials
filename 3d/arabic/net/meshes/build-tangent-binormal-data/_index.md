@@ -7,10 +7,6 @@ weight: 10
 url: /ar/net/meshes/build-tangent-binormal-data/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # بناء البيانات الظلية والثنائية
 
 ## مقدمة
@@ -91,9 +87,3 @@ scene.Save("Your Output Directory"+"BuildTangentAndBinormalData_out.fbx", FileFo
  لدى Aspose.3D بوابة توثيق شاملة على[هنا](https://docs.aspose.com/3d/net/) بالإضافة إلى ذلك، منتدى المجتمع Aspose في[هنا](https://forum.aspose.com/) يعج دائمًا بالمطورين المفيدين.
 ### هل يمكنني استخدام Aspose.3D للمشاريع التجارية؟ 
  نعم! يقدم Aspose.3D خيارات ترخيص متنوعة لتناسب احتياجاتك. تحقق من صفحة التسعير الخاصة بهم في[هنا](https://purchase.aspose.com/buy)
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

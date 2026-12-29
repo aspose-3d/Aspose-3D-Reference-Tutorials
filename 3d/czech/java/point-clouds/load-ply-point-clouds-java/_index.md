@@ -72,10 +72,6 @@ url: /cs/java/point-clouds/load-ply-point-clouds-java/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # vizualizace ply bodového mraku – Načtení souborů PLY v Javě
 
 ## Úvod
@@ -192,15 +188,8 @@ A: Ano – požádejte o dočasnou licenci **[here](https://purchase.aspose.com/
 **Testováno s:** Aspose.3D for Java 24.11  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Související tutoriály
 
 - [Jak převést mesh na bodový mrak v Javě s Aspose.3D](/3d/java/point-clouds/create-point-clouds-java/)
 - [Jak exportovat PLY – Bodové mraky s Aspose.3D pro Java](/3d/java/point-clouds/export-point-clouds-ply-java/)
 - [Generovat Aspose 3D bodový mrak ze sfér v Javě](/3d/java/point-clouds/generate-point-clouds-spheres-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

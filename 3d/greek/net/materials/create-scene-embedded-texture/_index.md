@@ -7,10 +7,6 @@ weight: 10
 url: /el/net/materials/create-scene-embedded-texture/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία σκηνής με ενσωματωμένη υφή
 
 ## Εισαγωγή
@@ -115,9 +111,3 @@ scene.Save(RunExamples.GetOutputFilePath(@"test.fbx"), FileFormat.FBX7500ASCII);
  Α: Επισκεφθείτε το[Aspose.3D φόρουμ](https://forum.aspose.com/c/3d/18) για κοινοτική υποστήριξη και συζητήσεις.
 ### Ε: Μπορώ να χρησιμοποιήσω το Aspose.3D για εμπορικά έργα;
  Α: Ναι, μπορείτε να αγοράσετε μια άδεια[εδώ](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

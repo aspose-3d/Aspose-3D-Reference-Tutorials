@@ -37,10 +37,6 @@ url: /zh/java/cylinders/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.3D for Java 中使用圆柱体
 
 ## 介绍
@@ -129,10 +125,3 @@ Aspose.3D 提供对几何体、材质和变换的完整控制，无需编写底�
 - [如何使用 Aspose.3D for Java 建模 3D - 基元模型](/3d/java/primitive-3d-models/)
 - [在 Java 中嵌入纹理 FBX – 使用 Aspose.3D 为 3D 对象应用材质](/3d/java/geometry/apply-materials-to-3d-objects/)
 - [如何在 Java 中导出场景为 FBX 并获取 3D 场景信息](/3d/java/3d-scenes-and-models/get-scene-information/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

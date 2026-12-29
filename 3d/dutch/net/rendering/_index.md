@@ -7,10 +7,6 @@ weight: 30
 url: /nl/net/rendering/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Weergave
 
 ## Invoering
@@ -22,12 +18,10 @@ Ben je klaar om te beginnen aan een spannende reis naar het rijk van 3D-renderin
 
 [Lees de tutorial: Schaduwen casten en ontvangen Tutorial](./cast-receive-shadows/)
 
-
 ## Viewports vastleggen in 3D-scènes
 In deze zelfstudie hebben we het proces van het vastleggen van zichtvensters in 3D-scènes onderzocht met behulp van Aspose.3D voor .NET. Door gebruik te maken van de krachtige functies kunt u uw grafische 3D-projecten naar nieuwe hoogten tillen en boeiende visuele ervaringen bieden.
 
 [Lees de tutorial: Viewports vastleggen in 3D-scènes](./capture-viewport/)
-
 
 ## Rendering van 3D-modelafbeelding van camera
 ### [3D-modelafbeelding zelfstudie weergeven](./render-3d-model-image/)
@@ -61,9 +55,3 @@ Verbeter uw 3D-scènes met Aspose.3D voor .NET! Leer stap voor stap hoe u een bo
 Leer hoe u verbluffende 3D-panoramaweergaven kunt maken met Aspose.3D voor .NET. Volg onze stapsgewijze handleiding voor meeslepende scèneweergave.
 ### [Scène renderen in Cubemap met zes gezichten](./render-scene-cubemap/)
 Maak verbluffende cubemaps met Aspose.3D voor .NET. Volg onze stapsgewijze handleiding voor het renderen van 3D-scènes in boeiende kubuskaarten met zes gezichten.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

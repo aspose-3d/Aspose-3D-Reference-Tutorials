@@ -50,10 +50,6 @@ url: /fr/net/3d-modeling/
 weight: 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer des modèles de cylindre 3D
 
 ## Introduction
@@ -148,15 +144,8 @@ A: Non. Aspose.3D est une bibliothèque pure .NET et fonctionne sur n’importe 
 **Tested with:** Aspose.3D 24.11 for .NET  
 **Author:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriels associés
 
 - [Modifier l’orientation du plan dans les scènes 3D – Aspose.3D for .NET](/3d/net/3d-modeling/change-plane-orientation/)
 - [Comment enregistrer un maillage – Guide de scène 3D avec Aspose.3D for .NET](/3d/net/3d-scene/)
 - [Comment créer un maillage – Travailler avec les données de géométrie du maillage](/3d/net/geometry-and-hierarchy/mesh-geometry-data/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

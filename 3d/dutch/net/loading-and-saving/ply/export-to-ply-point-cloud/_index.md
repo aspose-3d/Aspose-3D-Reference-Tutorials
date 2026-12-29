@@ -7,10 +7,6 @@ weight: 16
 url: /nl/net/loading-and-saving/ply/export-to-ply-point-cloud/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exporteren naar PLY-formaat als puntenwolk
 
 ## Invoering
@@ -65,9 +61,3 @@ Aspose.3D ondersteunt verschillende .NET-frameworks, waardoor compatibiliteit bi
  Ja, verken de functies met een[gratis proefperiode](https://releases.aspose.com/) voordat u een toezegging doet.
 ### 5. Hoe verkrijg ik een tijdelijke licentie?
  Ga voor tijdelijke licentieopties naar[deze link](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

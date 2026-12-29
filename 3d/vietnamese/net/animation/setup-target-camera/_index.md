@@ -16,10 +16,6 @@ url: /vi/net/animation/setup-target-camera/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm Camera vào Cảnh và Thiết Lập Mục Tiêu cho Hoạt Ảnh 3D
 
 ## Giới thiệu
@@ -141,10 +137,3 @@ Bạn đã học cách **thêm camera vào cảnh**, đặt mục tiêu của n�
 **Cập nhật lần cuối:** 2026-04-08  
 **Kiểm tra với:** Aspose.3D 24.11 for .NET (latest at time of writing)  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

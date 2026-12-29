@@ -7,10 +7,6 @@ weight: 27
 url: /ko/net/loading-and-saving/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 로드 및 저장
 
 ## 소개
@@ -53,7 +49,6 @@ CancellationToken의 통합으로 .NET용 Aspose.3D는 파일 로드 및 저장 
 ### PDF로 3D 저장
  .NET용 Aspose.3D를 살펴보세요. 원활한 3D 모델링 및 렌더링을 위한 유용한 라이브러리입니다. 3D 모델을 PDF로 손쉽게 저장하세요.[더 읽어보세요](./pdf/save-3d-in-pdf/)
 
-
 ## [스탠포드 트라이앵글 형식 - PLY](ply)
 ### 메시를 PLY 형식으로 직접 인코딩
  메시 데이터를 PLY 파일로 직접 인코딩하여 3D 모델 저장 프로세스를 간소화합니다.[더 읽어보세요](ply/encode-mesh)
@@ -63,12 +58,10 @@ CancellationToken의 통합으로 .NET용 Aspose.3D는 파일 로드 및 저장 
 ### 장면을 포인트 클라우드로 Draco로 인코딩
 메쉬를 PLY 형식의 포인트 클라우드로 인코딩하여 3D 데이터를 효율적으로 표현할 수 있습니다.[더 읽어보세요](ply/export-to-ply-point-cloud)
 
-
 ## [Aveva PDMS RVM 지원](rvm)
 
 ### 3D 장면에 대한 RVM 속성 읽기
  외부 파일에서 속성을 읽고 이를 RVM 장면에 원활하게 통합합니다.[더 읽어보세요](./rvm/read-existing-attributes/)
-
 
 ## [구글 드라코 지원](draco)
 ### 메시를 Draco 형식으로 직접 인코딩
@@ -91,7 +84,6 @@ glTF 내보내기 중 압축을 지원하여 시각적 품질 저하 없이 파�
 ### 비PBR에서 PBR 재질로 변환
  glTF 내보내기 중 비PBR(물리 기반 렌더링) 재질을 PBR 재질로 변환합니다.[더 읽어보세요](./gltf/non-pbr-to-pbr-material-conversion)
 
-
 ## [Autodesk FBX 지원](fbx)
 ### FBX 파일에 텍스처 포함
 텍스처를 FBX 파일에 직접 포함합니다. 이 기능은 FBX 파일 자체에 텍스처 데이터를 포함시켜 3D 자산 패키징 프로세스를 간소화합니다.
@@ -111,9 +103,3 @@ glTF 내보내기 중 압축을 지원하여 시각적 품질 저하 없이 파�
 ### USDZ에서 메모리로 내장된 텍스처 로드
 
 USDZ 파일 내에 포함된 텍스처 데이터에 액세스합니다.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

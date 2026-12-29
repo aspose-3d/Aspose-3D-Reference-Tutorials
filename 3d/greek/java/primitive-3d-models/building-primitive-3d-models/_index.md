@@ -59,10 +59,6 @@ url: /el/java/primitive-3d-models/building-primitive-3d-models/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εξαγωγή σκηνής ως FBX και δημιουργία κυλίνδρου με Aspose.3D Java
 
 ## Εισαγωγή
@@ -190,9 +186,3 @@ A: Μπορείτε να αποκτήσετε μια [temporary license](https:/
 - [Πώς να εξάγετε σκηνή σε FBX και να ανακτήσετε πληροφορίες 3D σκηνής σε Java](/3d/java/3d-scenes-and-models/get-scene-information/)
 - [Πώς να εξάγετε FBX και να δημιουργήσετε ιεραρχίες κόμβων σε Java](/3d/java/geometry/build-node-hierarchies/)
 - [Πώς να δημιουργήσετε μοντέλα κυλίνδρων με Aspose.3D for Java](/3d/java/cylinders/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

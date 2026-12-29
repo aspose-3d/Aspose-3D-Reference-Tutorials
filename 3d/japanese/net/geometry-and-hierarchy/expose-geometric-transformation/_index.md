@@ -7,10 +7,6 @@ weight: 13
 url: /ja/net/geometry-and-hierarchy/expose-geometric-transformation/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 幾何学的変換の公開
 
 ## 導入
@@ -104,9 +100,3 @@ A1: Aspose.3D は、幅広い .NET フレームワークと互換性があり、
 ### Q5: Aspose.3D for .NET を購入するにはどうすればよいですか?
 
  A5: Aspose.3D for .NET を購入するには、次のサイトにアクセスしてください。[購入ページ](https://purchase.aspose.com/buy)Aspose Web サイトで。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

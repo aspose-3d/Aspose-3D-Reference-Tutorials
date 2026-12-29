@@ -69,10 +69,6 @@ url: /zh-hant/java/transforming-3d-meshes/convert-primitives-to-meshes/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 3D 圖形教學：將基元轉換為網格
 
 ## 簡介
@@ -198,9 +194,3 @@ A: 加入 **[Aspose.3D 論壇](https://forum.aspose.com/c/3d/18)** 的討論。
 - [Java 3D 圖形教學 - 使用 Aspose.3D 建立 3D 立方體場景](/3d/java/geometry/create-3d-cube-scene/)
 - [如何在 3D Mesh 中建立多邊形 – 使用 Aspose.3D 的 Java 教學](/3d/java/transforming-3d-meshes/create-polygons-in-meshes/)
 - [如何計算 Mesh 法線並將法線加入 3D Mesh（使用 Aspose.3D）](/3d/java/3d-mesh-data/generate-mesh-data/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

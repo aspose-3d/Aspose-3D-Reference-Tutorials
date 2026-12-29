@@ -56,10 +56,6 @@ url: /zh-hant/java/3d-objects-and-scenes/xpath-like-object-queries/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 3D 場景中按名稱選取物件 – 使用 Aspose.3D 的 XPath‑like 查詢
 
 ## 簡介
@@ -226,13 +222,6 @@ A: 當然可以——查詢作用於靜態層級；動畫附加於相同的節�
 **測試環境:** Aspose.3D for Java 24.11  
 **作者:** Aspose  
 
-
-
-
-
-
-
-
 ```java
 import com.aspose.threed.*;
 
@@ -245,11 +234,3 @@ import java.util.List;
 - [如何在 Java 中使用 XPath 修改球體半徑（Aspose.3D）](/3d/java/3d-objects-and-scenes/)
 - [在 Java 中使用 Aspose.3D 讀取 3D 場景](/3d/java/load-and-save/read-existing-3d-scenes/)
 - [使用 Aspose.3D Java API 為節點套用幾何變換](/3d/java/geometry/expose-geometric-transformations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

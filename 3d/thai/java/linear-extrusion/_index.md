@@ -57,10 +57,6 @@ url: /th/java/linear-extrusion/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีการดึงรูปทรง – การสร้างโมเดล 3 มิติด้วยการดึงเชิงเส้นใน Java
 
 หากคุณเคยสงสัย **how to extrude shape** ในแอปพลิเคชัน Java คุณมาถูกที่แล้ว ในบทแนะนำนี้เราจะพาคุณผ่านคุณลักษณะการดึงเชิงเส้นของ Aspose.3D for Java แสดงวิธีการเปลี่ยนโปรไฟล์ 2‑D ง่าย ๆ ให้กลายเป็นโมเดล 3‑D ที่สมบูรณ์ ไม่ว่าคุณกำลังสร้างตัวดูแบบ CAD, สายงานสินทรัพย์เกม, หรือเพียงทดลองกับรูปทรง การเชี่ยวชาญการดึงเชิงเส้นจะทำให้คุณมั่นใจในการสร้างรูปทรงซับซ้อนด้วยโค้ดเพียงไม่กี่บรรทัด
@@ -163,9 +159,3 @@ A: มี, บทแนะนำ “Applying Twist” และ “Using Twist O
 **Last Updated:** 2026-05-24  
 **Tested With:** Aspose.3D for Java 24.11  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -9,10 +9,6 @@ url: /ru/java/linear-extrusion/performing-linear-extrusion/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание 3D экструдирования в Java с Aspose.3D
 
 ## Введение
@@ -137,10 +133,3 @@ A5: Да, бесплатную пробную версию можно получ
 **Последнее обновление:** 2026-02-25  
 **Тестировано с:** Aspose.3D 24.12 for Java  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

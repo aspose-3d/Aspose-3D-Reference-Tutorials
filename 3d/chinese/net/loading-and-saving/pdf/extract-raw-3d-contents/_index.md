@@ -7,10 +7,6 @@ weight: 14
 url: /zh/net/loading-and-saving/pdf/extract-raw-3d-contents/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 从 PDF 中提取原始 3D 内容
 
 ## 介绍
@@ -96,9 +92,3 @@ A1：是的，Aspose.3D 支持多种 3D 文件格式，使其适用于各种应�
 ### Q5：Aspose.3D 有可用的文档吗？
 
  A5：是的，可以找到文档[这里](https://reference.aspose.com/3d/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

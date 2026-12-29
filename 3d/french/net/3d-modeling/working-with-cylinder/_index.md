@@ -10,10 +10,6 @@ url: /fr/net/3d-modeling/working-with-cylinder/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment créer un cylindre avec une base en cisaillement – ​​Aspose.3D pour .NET
 
 ## Introduction
@@ -150,10 +146,3 @@ R : La bibliothèque est entièrement compatible avec .NET Core, .NET5+ et .NET6
 **Dernière mise à jour :** 26/03/2026
 **Testé avec :** Aspose.3D pour .NET (dernière version)
 **Auteur :** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

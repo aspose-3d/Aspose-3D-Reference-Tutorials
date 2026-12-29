@@ -51,10 +51,6 @@ url: /ar/java/polygon/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # معالجة المضلع في نماذج ثلاثية الأبعاد باستخدام Java
 
 ## مقدمة
@@ -144,10 +140,3 @@ Aspose.3D يحول المضلعات إلى مثلثات ويولد UVs في خط
 - [كيفية إنشاء إحداثيات UV لنماذج Java 3D](/3d/java/polygon/generate-uv-coordinates/)
 - [كيفية توليد إحداثيات UV – تطبيق UVs على كائنات 3D في Java باستخدام Aspose.3D](/3d/java/geometry/apply-uv-coordinates-to-3d-objects/)
 - [كيفية استخدام Aspose – تحويل المضلعات إلى مثلثات في Java 3D](/3d/java/polygon/convert-polygons-triangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

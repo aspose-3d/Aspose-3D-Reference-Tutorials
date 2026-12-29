@@ -10,10 +10,6 @@ url: /vi/net/3d-scene/save-3d-meshes-binary-format/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu lưới 3D dưới dạng nhị phân tùy chỉnh bằng Aspose.3D cho .NET
 
 ## Giới thiệu
@@ -202,10 +198,3 @@ A: Triển khai một trình đọc nhị phân tương ứng để đọc ma tr
 **Cập nhật lần cuối:** 2026-03-28  
 **Đã kiểm tra với:** Aspose.3D 24.11 for .NET (latest at time of writing)  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

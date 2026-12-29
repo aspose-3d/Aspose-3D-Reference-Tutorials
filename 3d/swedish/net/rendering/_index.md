@@ -7,10 +7,6 @@ weight: 30
 url: /sv/net/rendering/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tolkning
 
 ## Introduktion
@@ -22,12 +18,10 @@ url: /sv/net/rendering/
 
 [Läs handledningen: Handledning för att kasta och ta emot skuggor](./cast-receive-shadows/)
 
-
 ## Fånga visningsportar i 3D-scener
 den här handledningen utforskade vi processen att fånga visningsportar i 3D-scener med Aspose.3D för .NET. Med hjälp av dess kraftfulla funktioner kan du lyfta dina 3D-grafikprojekt till nya höjder, vilket ger fängslande visuella upplevelser.
 
 [Läs handledningen: Fånga visningsportar i 3D-scener](./capture-viewport/)
-
 
 ## Återge 3D-modellbild från kamera
 ### [Handledning för rendering av 3D-modellbild](./render-3d-model-image/)
@@ -61,9 +55,3 @@ Förbättra dina 3D-scener med Aspose.3D för .NET! Lär dig hur du applicerar e
 Lär dig hur du skapar fantastiska 3D-panoramavyer med Aspose.3D för .NET. Följ vår steg-för-steg-guide för uppslukande scenrendering.
 ### [Återge scen till Cubemap med sex ansikten](./render-scene-cubemap/)
 Skapa fantastiska kubkartor med Aspose.3D för .NET. Följ vår steg-för-steg-guide för att återge 3D-scener till fängslande kubkartor med sex ansikten.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

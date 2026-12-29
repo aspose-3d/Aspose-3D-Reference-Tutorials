@@ -64,10 +64,6 @@ url: /zh-hant/java/polygon/generate-uv-coordinates/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中建立 UV 座標 – 為 3D 模型產生 UV
 
 ## 介紹
@@ -221,10 +217,3 @@ A5：可以，你可在此處取得臨時授權 [here](https://purchase.aspose.c
 - [如何建立 UV – 在 Java 中使用 Aspose.3D 為 3D 物件套用 UV 座標](/3d/java/geometry/apply-uv-coordinates-to-3d-objects/)
 - [建立 UV Mapping Java – 使用 Java 進行 3D 模型的多邊形操作](/3d/java/polygon/)
 - [如何匯出 OBJ – 調整平面方向以精確定位 3D 場景（Java）](/3d/java/3d-scenes-and-models/change-plane-orientation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

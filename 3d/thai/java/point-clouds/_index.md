@@ -39,10 +39,6 @@ url: /th/java/point-clouds/
 weight: 34
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้าง Point Cloud จาก Mesh และโหลด PLY ใน Java
 
 ## บทนำ
@@ -150,9 +146,3 @@ A: Enable `LoadOptions.setStreaming(true)` and use `PointCloudBuilder` to batch�
 - [วิธีส่งออก PLY - Point Clouds ด้วย Aspose.3D สำหรับ Java](/3d/java/point-clouds/export-point-clouds-ply-java/)
 - [aspose 3d point cloud - ส่งออก 3D Scenes เป็น Point Clouds ด้วย Aspose.3D สำหรับ Java](/3d/java/point-clouds/export-3d-scenes-point-clouds-java/)
 - [ถอดรหัส Mesh อย่างมีประสิทธิภาพด้วย Aspose.3D – ไลบรารีกราฟิก 3d java](/3d/java/point-clouds/decode-meshes-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

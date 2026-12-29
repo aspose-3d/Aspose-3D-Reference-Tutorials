@@ -7,10 +7,6 @@ weight: 10
 url: /tr/net/materials/create-scene-embedded-texture/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gömülü Dokuyla Sahne Oluşturma
 
 ## giriiş
@@ -115,9 +111,3 @@ C: Aspose.3D animasyon yetenekleri sağlar; ayrıntılı talimatlar için belgel
  C: Ziyaret edin[Aspose.3D forumu](https://forum.aspose.com/c/3d/18) topluluk desteği ve tartışmalar için.
 ### S: Aspose.3D'yi ticari projeler için kullanabilir miyim?
  C: Evet, lisans satın alabilirsiniz[Burada](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

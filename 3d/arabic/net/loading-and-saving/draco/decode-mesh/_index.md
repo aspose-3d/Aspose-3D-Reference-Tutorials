@@ -7,10 +7,6 @@ weight: 10
 url: /ar/net/loading-and-saving/draco/decode-mesh/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # شبكة فك التشفير
 
 ## مقدمة
@@ -61,9 +57,3 @@ var pointCloud = (PointCloud)FileFormat.Draco.Decode("Your Document Directory" +
  بالتأكيد! الاستيلاء على الخاص بك[تجربة مجانية](https://releases.aspose.com/) لتجربة براعة Aspose.3D قبل تقديم أي التزامات.
 ### هل تحتاج إلى ترخيص مؤقت لمشروع قصير الأجل؟
  رئيس ل[ترخيص مؤقت](https://purchase.aspose.com/temporary-license/) واحصل على ترخيص مؤقت مصمم خصيصًا لاحتياجات مشروعك.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

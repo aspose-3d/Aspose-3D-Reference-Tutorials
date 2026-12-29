@@ -7,10 +7,6 @@ weight: 15
 url: /zh-hant/net/meshes/convert-sphere-mesh-triangle-memory-layout/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用自訂記憶體佈局將球體網格轉換為三角形網格
 
 ## 介紹
@@ -80,9 +76,3 @@ using (MemoryStream ms = new MemoryStream())
 答：探索 Aspose.3D for .NET 文件並[GitHub 儲存庫](https://github.com/aspose-3d/Aspose.3D-for-.NET)對於範例項目。
 ### Q：是否有針對 .NET 支援的 Aspose.3D 的活躍社群？
 答：是的，加入[Aspose.3D for .NET 論壇](https://forum.aspose.com/c/3d/18)獲得社區的協助。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

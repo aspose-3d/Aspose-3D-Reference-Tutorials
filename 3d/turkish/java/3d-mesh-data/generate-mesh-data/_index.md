@@ -73,10 +73,6 @@ url: /tr/java/3d-mesh-data/generate-mesh-data/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java'da Aspose.3D kullanarak ağ normallerini hesaplama ve 3D ağlara ekleme
 
 ## Giriş  
@@ -221,11 +217,3 @@ C: Evet, Aspose.3D `PolygonModifier.generateTangentBinormal(mesh)` sağlar; bunu
 - [Java'da Aspose.3D Java API Kullanarak 3D Nesnelerde Normalleri Ayarlama](/3d/java/geometry/set-up-normals-on-3d-objects/)
 - [Java'da Ağları Üçgenleme ve 3D Ağlar için Teğet ve Binormal Verileri Oluşturma](/3d/java/transforming-3d-meshes/generate-tangent-binormal-data/)
 - [Java'da UV Koordinatları Oluşturmayı Öğrenin – Aspose.3D ile 3D Modeller için UV Oluşturma](/3d/java/polygon/generate-uv-coordinates/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

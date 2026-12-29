@@ -10,10 +10,6 @@ url: /th/java/transforming-3d-meshes/generate-tangent-binormal-data/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีทำให้เมชเป็นสามเหลี่ยมและสร้างข้อมูล Tangent และ Binormal สำหรับเมช 3 มิติใน Java
 
 การสร้างกราฟิก 3‑D ที่สมจริงมักพึ่งพา **วิธีทำให้เมชเป็นสามเหลี่ยม** แล้วคำนวณ tangent ของเมชเพื่อการแสงเงาที่ถูกต้อง ในบทเรียนนี้คุณจะได้เรียนรู้ขั้นตอนต่อขั้นตอนว่าต้องทำให้เมชเป็นสามเหลี่ยมอย่างไร, สร้างข้อมูล tangent และ binormal, และบันทึกฉากที่อัปเดต—ทั้งหมดโดยใช้ **Aspose.3D Java**. เมื่อจบคุณจะมีเวิร์กโฟลว์ที่พร้อมใช้งานในระดับผลิตที่สามารถนำไปใส่ในพายป์ไลน์ 3‑D ที่ใช้ Java ใดก็ได้
@@ -61,7 +57,6 @@ MyDir = MyDir + "document.fbx";
 Scene scene = new Scene();
 scene.open(MyDir);
 ````
-
 
 > **เคล็ดลับ:** แทนที่ `"Your Document Directory"` ด้วยพาธเต็มบนเครื่องของคุณ, และตรวจสอบให้แน่ใจว่าชื่อไฟล์ตรงกับไฟล์ FBX จริงที่คุณต้องการแก้ไข  
 
@@ -114,10 +109,3 @@ A: เปิดไฟล์ที่ส่งออกใน 3‑D viewer ที
 **อัปเดตล่าสุด:** 2026-03-18  
 **ทดสอบกับ:** Aspose.3D for Java 24.11  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

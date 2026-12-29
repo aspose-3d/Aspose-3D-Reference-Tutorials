@@ -9,10 +9,6 @@ url: /pl/java/geometry/concatenate-quaternions-for-3d-rotations/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ustaw quaternion obrotu w Javie przy użyciu Aspose.3D
 
 ## Wprowadzenie
@@ -159,10 +155,3 @@ A6: Absolutnie. Aktualizując quaternion w każdej klatce i ponownie stosując g
 **Ostatnia aktualizacja:** 2026-02-12  
 **Testowane z:** Aspose.3D dla Javy 24.11 (najnowsza w momencie pisania)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

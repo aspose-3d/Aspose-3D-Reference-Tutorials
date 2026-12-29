@@ -10,10 +10,6 @@ url: /hu/net/geometry-and-hierarchy/setup-uv-cube/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan állítsuk be az UV-t egy kockán
 
 ## Bevezetés
@@ -145,13 +141,6 @@ A4: Látogasd meg a támogatási fórumot [itt](https://forum.aspose.com/c/3d/18
 ### Q5: Elérhetők ideiglenes licence-ek?
 
 A5: Igen, ideiglenes licence-t szerezhetsz [itt](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

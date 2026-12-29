@@ -7,10 +7,6 @@ weight: 14
 url: /tr/net/geometry-and-hierarchy/material-to-cube/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Malzemeyi Küp'e Uygulamak
 
 ## giriiş
@@ -142,9 +138,3 @@ Cevap3: Evet, Aspose.3D, 3D sahnelerde animasyonlar oluşturmak ve değiştirmek
 ### S5: Herhangi bir sorun veya soru için nasıl destek alabilirim?
 
  A5: ziyaret edin[Aspose.3D forumu](https://forum.aspose.com/c/3d/18) toplulukla bağlantı kurmak ve yardım istemek.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

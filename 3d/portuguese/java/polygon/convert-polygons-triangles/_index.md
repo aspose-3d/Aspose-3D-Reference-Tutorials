@@ -38,10 +38,6 @@ url: /pt/java/polygon/convert-polygons-triangles/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Triangular Malha – Converter Polígonos em Triângulos em Java 3D usando Aspose
 
 ## Introdução
@@ -160,11 +156,3 @@ Agora você sabe **how to triangulate mesh** com Aspose.3D para Java, transforma
 - [Como Calcular Normais de Malha e Adicionar Normais a Malhas 3D em Java (Usando Aspose.3D)](/3d/java/3d-mesh-data/generate-mesh-data/)
 - [Como Dividir Malha por Material em Java Usando Aspose.3D](/3d/java/3d-mesh-data/split-meshes-by-material/)
 - [Como Triangular Malha e Gerar Dados de Tangente e Binormal para Malhas 3D em Java](/3d/java/transforming-3d-meshes/generate-tangent-binormal-data/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 10
 url: /it/net/rendering/apply-visual-effects/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Applicazione di effetti visivi nelle finestre 3D
 
 ## introduzione
@@ -185,9 +181,3 @@ A4: Aspose.3D fornisce una varietà di effetti di post-elaborazione integrati ed
 ### Q5: Posso utilizzare Aspose.3D per progetti commerciali?
 
  A5: Sì, puoi utilizzare Aspose.3D per scopi commerciali. Fare riferimento al[pagina di acquisto](https://purchase.aspose.com/buy) per i dettagli sulla licenza.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

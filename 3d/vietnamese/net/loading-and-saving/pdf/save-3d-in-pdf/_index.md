@@ -7,10 +7,6 @@ weight: 19
 url: /vi/net/loading-and-saving/pdf/save-3d-in-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu 3D dưới dạng PDF
 
 ## Giới thiệu
@@ -104,9 +100,3 @@ A2: Chắc chắn rồi! Như được hiển thị trong hướng dẫn, bạn 
 ### Câu hỏi 5: Làm cách nào tôi có thể nhận được giấy phép tạm thời cho Aspose.3D cho .NET?
 
  Câu trả lời 5: Để có được giấy phép tạm thời, hãy truy cập[liên kết này](https://purchase.aspose.com/temporary-license/) và làm theo hướng dẫn được cung cấp.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

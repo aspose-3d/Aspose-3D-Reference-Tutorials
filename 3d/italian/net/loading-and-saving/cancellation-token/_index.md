@@ -7,10 +7,6 @@ weight: 10
 url: /it/net/loading-and-saving/cancellation-token/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utilizzo del token di cancellazione
 
 ## introduzione
@@ -126,9 +122,3 @@ Congratulazioni! Hai completato con successo il processo di utilizzo di Aspose.3
 ### Q5: Qual è l'ultima versione di Aspose.3D per .NET?
 
  A5: Rimani aggiornato controllando il[pagina di download](https://releases.aspose.com/3d/net/) per l'ultima versione.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

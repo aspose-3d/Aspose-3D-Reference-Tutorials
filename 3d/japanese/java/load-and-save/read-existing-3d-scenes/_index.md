@@ -36,10 +36,6 @@ url: /ja/java/load-and-save/read-existing-3d-scenes/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 3DシーンJavaの読み取り: Aspose.3Dで既存の3Dシーンを簡単にロード
 
 ## はじめに
@@ -171,11 +167,3 @@ A: 包括的なドキュメントは **[こちら](https://reference.aspose.com/
 - [Javaで3Dファイルを変換 – Aspose.3Dで3Dシーンを保存](/3d/java/load-and-save/save-3d-scenes/)
 - [Aspose.3Dを使用したJavaでの3Dファイルの読み取り方法](/3d/java/load-and-save/detect-3d-file-formats/)
 - [Aspose.3D for Javaでレンダリングされた3Dシーンを画像ファイルに保存](/3d/java/rendering-3d-scenes/render-to-file/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

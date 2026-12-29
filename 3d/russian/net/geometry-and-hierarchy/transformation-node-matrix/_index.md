@@ -7,10 +7,6 @@ weight: 21
 url: /ru/net/geometry-and-hierarchy/transformation-node-matrix/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Преобразование узла с помощью матрицы преобразования
 
 ## Введение
@@ -118,9 +114,3 @@ A1: Матрица преобразования — это математиче�
 ### Вопрос 5: Где я могу обратиться за помощью или связаться с сообществом Aspose.3D?
 
  A5: Посетите[Форум Aspose.3D](https://forum.aspose.com/c/3d/18) чтобы задавать вопросы, делиться опытом и общаться с другими разработчиками, использующими Aspose.3D.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

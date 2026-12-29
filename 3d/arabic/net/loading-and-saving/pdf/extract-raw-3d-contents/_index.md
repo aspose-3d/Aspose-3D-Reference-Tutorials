@@ -7,10 +7,6 @@ weight: 14
 url: /ar/net/loading-and-saving/pdf/extract-raw-3d-contents/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخراج محتويات ثلاثية الأبعاد من ملف PDF
 
 ## مقدمة
@@ -96,9 +92,3 @@ File.WriteAllBytes(fileName, content);
 ### س5: هل هناك أي وثائق متاحة لـ Aspose.3D؟
 
  ج5: نعم، يمكن العثور على الوثائق[هنا](https://reference.aspose.com/3d/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

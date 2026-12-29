@@ -76,10 +76,6 @@ url: /ar/java/3d-mesh-data/compress-meshes-google-draco/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تقليل حجم نموذج ثلاثي الأبعاد باستخدام شبكة كرة Java و Draco
 
 ## مقدمة
@@ -227,10 +223,3 @@ Files.write(Paths.get(MyDir, "SphereMeshtoDRC_Out.drc"), b);
 - [تقليل حجم ملف 3D – ضغط المشاهد باستخدام Aspose.3D for Java](/3d/java/3d-scenes-and-models/compress-3d-scenes/)
 - [إنشاء سحابة نقاط Draco من كرات باستخدام Aspose.3D for Java](/3d/java/point-clouds/generate-point-clouds-spheres-java/)
 - [تعلم كيفية مثلثية الشبكات لتحسين العرض في Java باستخدام Aspose.3D](/3d/java/geometry/triangulate-meshes-for-optimized-rendering/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

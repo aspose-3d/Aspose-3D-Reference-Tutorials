@@ -9,10 +9,6 @@ url: /sv/net/3d-modeling/linear-extrusion/twist-offset-in-linear-extrusion/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man lägger till vridning i linjär extrudering med Aspose.3D för .NET
 
 ## Introduktion
@@ -156,10 +152,3 @@ A7: En vrid roterar gradvis profilen längs extruderingslängden, medan en vanli
 **Senast uppdaterad:** 2026-03-23
 **Testad med:** Aspose.3D för .NET (senaste versionen)
 **Författare:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

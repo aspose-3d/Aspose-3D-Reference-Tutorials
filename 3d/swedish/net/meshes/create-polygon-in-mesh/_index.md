@@ -7,10 +7,6 @@ weight: 18
 url: /sv/net/meshes/create-polygon-in-mesh/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa en polygon i mesh
 
 ## Introduktion
@@ -65,9 +61,3 @@ S: Aspose.3D för .NET är främst designad för Windows-miljöer. Du kan dock u
  S: Utforska det omfattande[dokumentation](https://reference.aspose.com/3d/net/) tillgänglig för djupgående insikter.
 ### F: Hur köper jag Aspose.3D för .NET?
  A: Besök[köpsidan](https://purchase.aspose.com/buy) för att förvärva din licens och låsa upp Aspose.3Ds fulla potential.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

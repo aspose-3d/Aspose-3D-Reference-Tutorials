@@ -9,10 +9,6 @@ url: /pl/net/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zastosować PBR – Konwertuj tekst na siatkę przy użyciu Aspose.3D dla .NET
 
 ## Wprowadzenie
@@ -114,10 +110,3 @@ Skonfiguruj **animację kamery**, animuj właściwości siatek i koordynuj dynam
 **Ostatnia aktualizacja:** 2026-03-28  
 **Testowano z:** Aspose.3D 24.12 dla .NET  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -40,10 +40,6 @@ url: /hi/java/point-clouds/
 weight: 34
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में मेष से पॉइंट क्लाउड बनाना और PLY लोड करना
 
 ## परिचय
@@ -170,8 +166,3 @@ A: `LoadOptions.setStreaming(true)` सक्षम करें और `PointCl
 - [Aspose.3D for Java के साथ PLY - पॉइंट क्लाउड को एक्सपोर्ट कैसे करें](/3d/java/point-clouds/export-point-clouds-ply-java/)
 - [aspose 3d पॉइंट क्लाउड - Aspose.3D for Java के साथ 3D सीन को पॉइंट क्लाउड के रूप में एक्सपोर्ट करें](/3d/java/point-clouds/export-3d-scenes-point-clouds-java/)
 - [Aspose.3D के साथ मेष को कुशलतापूर्वक डिकोड करें – java 3d ग्राफ़िक्स लाइब्रेरी](/3d/java/point-clouds/decode-meshes-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

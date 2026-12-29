@@ -7,10 +7,6 @@ weight: 19
 url: /id/net/loading-and-saving/pdf/save-3d-in-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menyimpan 3D dalam PDF
 
 ## Perkenalan
@@ -104,9 +100,3 @@ A2: Tentu saja! Seperti yang ditunjukkan dalam tutorial, Anda dapat menyesuaikan
 ### Q5: Bagaimana cara mendapatkan lisensi sementara Aspose.3D untuk .NET?
 
  A5: Untuk mendapatkan lisensi sementara, kunjungi[Link ini](https://purchase.aspose.com/temporary-license/) dan ikuti instruksi yang diberikan.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

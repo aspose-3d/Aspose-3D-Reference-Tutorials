@@ -7,10 +7,6 @@ weight: 19
 url: /ar/net/geometry-and-hierarchy/transformation-node-euler-angles/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل العقدة بواسطة زوايا أويلر
 
 ## مقدمة
@@ -49,7 +45,6 @@ Scene scene = new Scene();
 ```
 
  ابدأ بإنشاء مشهد ثلاثي الأبعاد جديد باستخدام`Scene` فصل.
-
 
 ## الخطوة 2: إنشاء شبكة باستخدام الصندوق البدائي
 
@@ -119,9 +114,3 @@ Console.WriteLine("\nTransformation added successfully to node.\nFile saved at "
 ### س5: هل تحتاج إلى مساعدة أو لديك أسئلة محددة؟
 
  ج5: قم بزيارة[منتدى Aspose.3D](https://forum.aspose.com/c/3d/18) لدعم المجتمع.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

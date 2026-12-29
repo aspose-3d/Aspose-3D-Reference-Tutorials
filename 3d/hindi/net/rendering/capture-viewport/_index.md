@@ -7,10 +7,6 @@ weight: 11
 url: /hi/net/rendering/capture-viewport/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # व्यूपोर्ट को 3डी दृश्यों में कैप्चर करना
 
 ## परिचय
@@ -130,9 +126,3 @@ A2: जबकि Aspose.3D मुख्य रूप से ग्राफि�
 ### Q5: मैं कैसे मदद मांग सकता हूं या समुदाय में भाग कैसे ले सकता हूं?
 
  A5: Aspose.3D समुदाय में शामिल हों[सहयता मंच](https://forum.aspose.com/c/3d/18) सहायता एवं सहयोग के लिए.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

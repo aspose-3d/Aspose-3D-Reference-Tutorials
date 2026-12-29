@@ -7,10 +7,6 @@ weight: 19
 url: /ja/net/loading-and-saving/pdf/save-3d-in-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 3D を PDF で保存する
 
 ## 導入
@@ -104,9 +100,3 @@ A2: もちろんです！チュートリアルで示されているように、�
 ### Q5: Aspose.3D for .NET の一時ライセンスを取得するにはどうすればよいですか?
 
  A5: 一時ライセンスを取得するには、次のサイトにアクセスしてください。[このリンク](https://purchase.aspose.com/temporary-license/)そして、提供された指示に従ってください。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

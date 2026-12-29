@@ -42,10 +42,6 @@ url: /hi/java/point-clouds/generate-point-clouds-spheres-java/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में गोले से Aspose 3D पॉइंट क्लाउड बनाना
 
 ## परिचय
@@ -223,15 +219,8 @@ FileFormat.DRACO.encode(sphere, "Your Document Directory" + "sphere.drc", opt);
 // ExEnd:5
 ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## संबंधित ट्यूटोरियल
 
 - [जावा में Aspose.3D के साथ मेष को पॉइंट क्लाउड में कैसे बदलें](/3d/java/point-clouds/create-point-clouds-java/)
 - [Aspose.3D for Java के साथ PLY - पॉइंट क्लाउड निर्यात कैसे करें](/3d/java/point-clouds/export-point-clouds-ply-java/)
 - [जावा में गोला मेष कैसे बनाएं – Google Draco के साथ 3D मेष संपीड़न](/3d/java/3d-mesh-data/compress-meshes-google-draco/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

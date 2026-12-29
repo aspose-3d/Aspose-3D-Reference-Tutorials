@@ -7,10 +7,6 @@ weight: 10
 url: /zh/net/rendering/cast-receive-shadows/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.3D for .NET 掌握 3D 渲染中的阴影
 
 ## 介绍
@@ -75,9 +71,3 @@ A：考虑调整场景复杂度、使用高效材质、优化光源来提升渲�
 答：是的，您可以在以下位置找到支持并与社区互动：[Aspose.3D 论坛](https://forum.aspose.com/c/3d/18).
 ### 问：我可以在购买前试用 Aspose.3D 吗？
 答：当然！通过免费试用探索图书馆[这里](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

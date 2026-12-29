@@ -57,10 +57,6 @@ url: /el/java/geometry/set-up-normals-on-3d-objects/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ρύθμιση Κανονικών Γραφικών 3Δ σε Αντικείμενα σε Java με Aspose.3D
 
 ## Εισαγωγή
@@ -180,15 +176,9 @@ A5: Επισκεφθείτε το [φόρουμ Aspose.3D](https://forum.aspose.
 ```java
 System.out.println("\nNormals have been set up successfully on the cube.");
 ```
-{{< blocks/products/products-backtop-button >}}
 
 ## Σχετικά Μαθήματα
 
 - [Ενσωμάτωση Υφής FBX σε Java – Εφαρμογή Υλικών σε 3D Αντικείμενα με Aspose.3D](/3d/java/geometry/apply-materials-to-3d-objects/)
 - [Πώς να Δημιουργήσετε UV – Εφαρμογή Συντεταγμένων UV σε 3D Αντικείμενα σε Java με Aspose.3D](/3d/java/geometry/apply-uv-coordinates-to-3d-objects/)
 - [Πώς να Τριγωνοποιήσετε Πλέγμα για Βελτιστοποιημένη Απόδοση σε Java με Aspose.3D](/3d/java/geometry/triangulate-meshes-for-optimized-rendering/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

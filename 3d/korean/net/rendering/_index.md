@@ -7,10 +7,6 @@ weight: 30
 url: /ko/net/rendering/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 표현
 
 ## 소개
@@ -22,12 +18,10 @@ url: /ko/net/rendering/
 
 [튜토리얼 읽기: 그림자 투사 및 수신 튜토리얼](./cast-receive-shadows/)
 
-
 ## 3D 장면에서 뷰포트 캡처
 이 튜토리얼에서는 .NET용 Aspose.3D를 사용하여 3D 장면에서 뷰포트를 캡처하는 프로세스를 살펴보았습니다. 강력한 기능을 활용하면 3D 그래픽 프로젝트를 새로운 차원으로 끌어올려 매력적인 시각적 경험을 제공할 수 있습니다.
 
 [튜토리얼 읽기: 3D 장면에서 뷰포트 캡처](./capture-viewport/)
-
 
 ## 카메라에서 3D 모델 이미지 렌더링
 ### [3D 모델 이미지 렌더링 튜토리얼](./render-3d-model-image/)
@@ -61,9 +55,3 @@ url: /ko/net/rendering/
 .NET용 Aspose.3D를 사용하여 멋진 3D 파노라마 보기를 만드는 방법을 알아보세요. 몰입형 장면 렌더링을 위한 단계별 가이드를 따르세요.
 ### [6개의 면이 있는 큐브맵으로 장면 렌더링](./render-scene-cubemap/)
 .NET용 Aspose.3D를 사용하여 멋진 큐브맵을 만드세요. 3D 장면을 매혹적인 6면 큐브맵으로 렌더링하기 위한 단계별 가이드를 따르십시오.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

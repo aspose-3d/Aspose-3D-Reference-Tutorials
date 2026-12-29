@@ -7,10 +7,6 @@ weight: 15
 url: /nl/net/geometry-and-hierarchy/mesh-geometry-data/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Werken met meshgeometriegegevens
 
 ## Invoering
@@ -132,9 +128,3 @@ A1: Aspose.3D is voornamelijk ontworpen voor .NET, maar u kunt andere Aspose-pro
 ### Vraag 5: Welke bestandsformaten worden ondersteund voor het opslaan van 3D-scènes?
 
  A5: Aspose.3D ondersteunt verschillende bestandsformaten, waaronder FBX, STL en meer. Verwijs naar de[documentatie](https://reference.aspose.com/3d/net/) voor een volledige lijst.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

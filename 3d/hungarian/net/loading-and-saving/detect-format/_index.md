@@ -7,10 +7,6 @@ weight: 12
 url: /hu/net/loading-and-saving/detect-format/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formátum észlelése
 
 ## Bevezetés
@@ -99,9 +95,3 @@ Gratulálunk! Sikeresen betöltött, észlelt és elmentett egy 3D fájlt az Asp
 ### 5. kérdés: Kipróbálhatom ingyenesen az Aspose.3D-t a vásárlás előtt?
 
  A5: Természetesen! Töltse le az ingyenes próbaverziót innen[Aspose.3D kiadások](https://releases.aspose.com/) hogy saját bőrén tapasztalja meg képességeit.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

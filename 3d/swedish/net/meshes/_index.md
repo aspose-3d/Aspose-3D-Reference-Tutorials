@@ -7,10 +7,6 @@ weight: 26
 url: /sv/net/meshes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maskor
 
 ## Introduktion
@@ -29,20 +25,17 @@ Ger användare möjlighet att triangulera alla polygoner inom en scen, vilket ef
 
 [Läs handledningen: Bygga Tangent och Binormal Data](./convert-polygons-to-triangles/)
 
- 
 ## Skapa texturkoordinater för mesh
 
 Aspose.3D underlättar genereringen av texturkoordinater för maskor, vilket förbättrar deras visuella realism och kompatibilitet med texturkartad rendering. Den här funktionen automatiserar processen att tilldela UV-koordinater till maskade hörn, vilket säkerställer exakt texturkartering och förbättrad visuell trohet i 3D-scener och -modeller.
 
 [Läs handledningen: Generera texturkoordinater](./generate-uv-coordinates/)
 
-
 ## Konvertera Primitiv till Mesh
 
 Upptäck kraften i Aspose.3D för .NET! Lär dig hur du enkelt konverterar primitiver som Box/Sphere/Cylinder till mångsidigt Mesh, vilket höjer ditt 3D-grafikspel. Vår steg-för-steg-guide säkerställer en sömlös integrationsprocess.
 
 [Läs handledningen: Konvertera primitiv till mesh](./convert-primitive-to-mesh/)
-
 
 ## Konvertera Sphere Mesh till Triangle Mesh med anpassad minneslayout
 
@@ -75,9 +68,3 @@ Bemästra konsten att dela 3D-maskor efter material med Aspose.3D för .NET. Fö
 [Läs handledningen: Dela mesh efter material](./split-mesh-by-material/)
 
 Sammanfattningsvis erbjuder våra Aspose.3D för .NET handledningar en omfattande guide för att bemästra olika aspekter av 3D-modellering. Dyk in, förbättra dina färdigheter och lyft ditt 3D-utvecklingsspel!
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

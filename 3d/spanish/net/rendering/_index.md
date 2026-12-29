@@ -7,10 +7,6 @@ weight: 30
 url: /es/net/rendering/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Representación
 
 ## Introducción
@@ -22,12 +18,10 @@ url: /es/net/rendering/
 
 [Lea el tutorial: Tutorial de proyección y recepción de sombras](./cast-receive-shadows/)
 
-
 ## Capturar ventanas gráficas en escenas 3D
 En este tutorial, exploramos el proceso de captura de ventanas gráficas en escenas 3D usando Aspose.3D para .NET. Aprovechando sus poderosas funciones, puede elevar sus proyectos de gráficos 3D a nuevas alturas, brindando experiencias visuales cautivadoras.
 
 [Lea el tutorial: Capturar ventanas gráficas en escenas 3D](./capture-viewport/)
-
 
 ## Representación de imagen de modelo 3D desde la cámara
 ### [Tutorial de renderizado de imágenes de modelos 3D](./render-3d-model-image/)
@@ -61,9 +55,3 @@ Explore el mundo del renderizado 3D con Aspose.3D para .NET. Aprenda a crear vis
 Aprenda a crear impresionantes vistas panorámicas en 3D utilizando Aspose.3D para .NET. Siga nuestra guía paso a paso para una representación de escenas inmersiva.
 ### [Representar una escena en un mapa cúbico con seis caras](./render-scene-cubemap/)
 Cree impresionantes mapas de cubos con Aspose.3D para .NET. Siga nuestra guía paso a paso para renderizar escenas 3D en cautivadores mapas de cubos de seis caras.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

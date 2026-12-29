@@ -7,10 +7,6 @@ weight: 20
 url: /fr/net/meshes/generate-data-for-meshes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Génération de données normales pour les maillages
 
 ## Introduction
@@ -72,9 +68,3 @@ Oui, Aspose.3D prend en charge divers formats 3D, notamment FBX, STL, etc. Se r�
  La documentation complète est disponible[ici](https://reference.aspose.com/3d/net/).
 ### Que faire si je dois acheter une licence pour Aspose.3D ?
  Vous pouvez acheter une licence auprès du[page d'achat](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 12
 url: /ar/java/rendering-3d-scenes/render-to-buffered-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # عرض مشاهد ثلاثية الأبعاد للصور المخزنة مؤقتًا لمزيد من المعالجة في Java
 
 ## مقدمة
@@ -112,9 +108,3 @@ ImageIO.write(image, "png", new File(output));
 ### س5: هل هناك خيارات عرض إضافية متاحة؟
 
  ج5: نعم، استكشف وثائق Aspose.3D[هنا](https://reference.aspose.com/3d/java/) للحصول على معلومات شاملة حول خيارات العرض.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

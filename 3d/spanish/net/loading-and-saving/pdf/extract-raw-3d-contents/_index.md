@@ -7,10 +7,6 @@ weight: 14
 url: /es/net/loading-and-saving/pdf/extract-raw-3d-contents/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extracción de contenidos 3D sin procesar de PDF
 
 ## Introducción
@@ -96,9 +92,3 @@ R1: Sí, Aspose.3D admite una amplia gama de formatos de archivos 3D, lo que lo 
 ### P5: ¿Hay alguna documentación disponible para Aspose.3D?
 
  A5: Sí, la documentación se puede encontrar[aquí](https://reference.aspose.com/3d/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

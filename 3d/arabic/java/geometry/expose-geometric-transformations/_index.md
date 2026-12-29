@@ -54,10 +54,6 @@ url: /ar/java/geometry/expose-geometric-transformations/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء عقدة في Java 3D باستخدام Aspose.3D – التحويلات
 
 ## مقدمة
@@ -166,8 +162,3 @@ A: احصل على [temporary license](https://purchase.aspose.com/temporary-lic
 - [إنشاء شبكة Aspose Java – تحويل عقد 3D بزاوية أويلر](/3d/java/geometry/transform-3d-nodes-with-euler-angles/)
 - [إنشاء مشهد 3D Java باستخدام Aspose 3D Java](/3d/java/3d-scenes-and-models/)
 - [دمج نسيج FBX في Java – تطبيق المواد على كائنات 3D باستخدام Aspose.3D](/3d/java/geometry/apply-pbr-materials-to-objects/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

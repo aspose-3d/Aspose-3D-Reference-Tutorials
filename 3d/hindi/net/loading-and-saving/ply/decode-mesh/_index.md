@@ -7,10 +7,6 @@ weight: 11
 url: /hi/net/loading-and-saving/ply/decode-mesh/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PLY प्रारूप से जाल को डिकोड करना
 
 ## परिचय
@@ -63,9 +59,3 @@ Console.WriteLine($"Mesh Triangles: {mesh.Triangles.Count}");
 उत्तर: निश्चित रूप से! अपना पकड़ो[मुफ्त परीक्षण](https://releases.aspose.com/) और Aspose.3D के जादू का प्रत्यक्ष अनुभव करें।
 ### प्रश्न: मैं विस्तारित परीक्षण के लिए अस्थायी लाइसेंस कैसे प्राप्त कर सकता हूं?
  दौरा[इस लिंक](https://purchase.aspose.com/temporary-license/) एक व्यापक परीक्षण अनुभव के लिए एक अस्थायी लाइसेंस सुरक्षित करने के लिए।
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

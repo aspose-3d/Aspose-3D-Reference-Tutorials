@@ -7,10 +7,6 @@ weight: 16
 url: /id/net/geometry-and-hierarchy/node-hierarchy/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Memahami Hierarki Node
 
 ## Perkenalan
@@ -135,9 +131,3 @@ A4: Tentu saja! Aspose.3D serbaguna dan dapat diintegrasikan ke dalam proyek pen
 ### Q5: Apa perbedaan antara lisensi sementara dan lisensi penuh?
 
 A5: Lisensi sementara memberikan akses jangka pendek untuk tujuan evaluasi, sedangkan lisensi penuh menawarkan penggunaan tidak terbatas.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

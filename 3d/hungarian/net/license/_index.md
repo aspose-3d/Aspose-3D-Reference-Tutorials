@@ -7,10 +7,6 @@ weight: 36
 url: /hu/net/license/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Engedély
 
 ## Bevezetés
@@ -28,9 +24,3 @@ Az Aspose.3D for .NET teljes potenciáljának felszabadítása a megfelelő lice
 ## Licenc oktatóanyagok
 ### [Licenc alkalmazása az Aspose.3D .NET-hez](./apply-license/)
 Felszabadítja az Aspose.3D for .NET erejét a licenc zökkenőmentes alkalmazásával. Kövesse lépésenkénti útmutatónkat a zökkenőmentes integráció érdekében.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

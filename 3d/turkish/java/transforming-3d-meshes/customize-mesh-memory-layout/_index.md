@@ -47,10 +47,6 @@ url: /tr/java/transforming-3d-meshes/customize-mesh-memory-layout/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mesh'i üçgene dönüştürme ve Java'da düzeni özelleştirme
 
 ## Giriş
@@ -178,8 +174,3 @@ C: Evet, geçici lisansı [geçici lisans satın alma](https://purchase.aspose.c
 - [Aspose.3D Kullanarak Java'da Optimize Edilmiş Render İçin Mesh'leri Nasıl Üçgenleştirirsiniz](/3d/java/geometry/triangulate-meshes-for-optimized-rendering/)
 - [Java'da Mesh Normallerini Nasıl Hesaplar ve 3D Mesh'lere Normal Eklersiniz (Aspose.3D Kullanarak)](/3d/java/3d-mesh-data/generate-mesh-data/)
 - [Aspose.3D Kullanarak Java'da Mesh'i Malzemeye Göre Nasıl Bölümlersiniz](/3d/java/3d-mesh-data/split-meshes-by-material/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -7,10 +7,6 @@ weight: 26
 url: /cs/net/meshes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sítě
 
 ## Úvod
@@ -29,20 +25,17 @@ Umožňuje uživatelům triangulovat všechny polygony ve scéně, zefektivňuje
 
 [Přečtěte si tutoriál: Sestavení tečných a binormálních dat](./convert-polygons-to-triangles/)
 
- 
 ## Generování souřadnic textury pro síť
 
 Aspose.3D usnadňuje generování souřadnic textur pro sítě, čímž zlepšuje jejich vizuální realismus a kompatibilitu s vykreslováním mapovaným texturou. Tato funkce automatizuje proces přiřazování UV souřadnic vrcholům sítě, čímž zajišťuje přesné mapování textur a zlepšenou vizuální věrnost ve 3D scénách a modelech.
 
 [Přečtěte si tutoriál: Generování souřadnic textury](./generate-uv-coordinates/)
 
-
 ## Převod primitivního na síť
 
 Objevte sílu Aspose.3D pro .NET! Naučte se, jak bez námahy převést primitiva, jako je Box/Sphere/Cylinder, na všestrannou síťovinu, čímž pozdvihnete svou 3D grafickou hru. Náš podrobný průvodce zajišťuje bezproblémový proces integrace.
 
 [Přečtěte si tutoriál: Převod primitivního na síť](./convert-primitive-to-mesh/)
-
 
 ## Převeďte Sphere Mesh na Triangle Mesh s vlastním rozložením paměti
 
@@ -75,9 +68,3 @@ Ovládněte umění rozdělování 3D sítí podle materiálu s Aspose.3D pro .N
 [Přečtěte si tutoriál: Rozdělit síť podle materiálu](./split-mesh-by-material/)
 
 Na závěr naše výukové programy Aspose.3D for .NET nabízejí komplexního průvodce zvládnutím různých aspektů 3D modelování. Ponořte se do toho, vylepšete své dovednosti a pozvedněte svou 3D vývojovou hru!
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

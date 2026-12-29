@@ -7,10 +7,6 @@ weight: 26
 url: /fr/net/meshes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mailles
 
 ## Introduction
@@ -29,20 +25,17 @@ Permet aux utilisateurs de trianguler tous les polygones d'une scène, en ration
 
 [Lire le didacticiel : Création de données tangentes et binormales](./convert-polygons-to-triangles/)
 
- 
 ## Générer des coordonnées de texture pour le maillage
 
 Aspose.3D facilite la génération de coordonnées de texture pour les maillages, améliorant ainsi leur réalisme visuel et leur compatibilité avec le rendu mappé par texture. Cette fonctionnalité automatise le processus d'attribution de coordonnées UV aux sommets du maillage, garantissant un mappage de texture précis et une fidélité visuelle améliorée dans les scènes et les modèles 3D.
 
 [Lire le tutoriel : Générer des coordonnées de texture](./generate-uv-coordinates/)
 
-
 ## Conversion d'une primitive en maillage
 
 Découvrez la puissance d'Aspose.3D pour .NET ! Apprenez à convertir sans effort des primitives telles que Box/Sphere/Cylinder en Mesh polyvalent, élevant ainsi votre jeu graphique 3D. Notre guide étape par étape garantit un processus d’intégration transparent.
 
 [Lire le tutoriel : Conversion de primitives en maillage](./convert-primitive-to-mesh/)
-
 
 ## Convertir un maillage sphérique en maillage triangulaire avec une disposition de mémoire personnalisée
 
@@ -75,9 +68,3 @@ Maîtrisez l'art de diviser les maillages 3D par matériau avec Aspose.3D pour .
 [Lire le tutoriel : Diviser le maillage par matériau](./split-mesh-by-material/)
 
 En conclusion, nos tutoriels Aspose.3D pour .NET proposent un guide complet pour maîtriser différents aspects de la modélisation 3D. Plongez, améliorez vos compétences et élevez votre jeu de développement 3D !
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

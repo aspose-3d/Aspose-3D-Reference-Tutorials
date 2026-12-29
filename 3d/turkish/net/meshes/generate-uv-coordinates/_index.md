@@ -7,10 +7,6 @@ weight: 11
 url: /tr/net/meshes/generate-uv-coordinates/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # UV Koordinatlarının Oluşturulması
 
 ## giriiş
@@ -80,9 +76,3 @@ Aspose.3D öncelikle .NET dillerini destekler ancak birlikte çalışabilirlik s
  Evet, alabilirsiniz[geçici lisans](https://purchase.aspose.com/temporary-license/) Test ve değerlendirme için.
 ### S: Ek eğitimleri ve kaynakları nerede bulabilirim?
  Keşfedin[Aspose.3D Belgeleri](https://reference.aspose.com/3d/net/) Kapsamlı kılavuzlar ve örnekler için.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

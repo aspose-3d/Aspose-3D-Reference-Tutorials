@@ -7,10 +7,6 @@ weight: 10
 url: /pl/net/rendering/apply-visual-effects/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Stosowanie efektów wizualnych w rzutniach 3D
 
 ## Wstęp
@@ -185,9 +181,3 @@ O4: Aspose.3D zapewnia wiele wbudowanych efektów przetwarzania końcowego, a za
 ### P5: Czy mogę używać Aspose.3D w projektach komercyjnych?
 
  O5: Tak, możesz używać Aspose.3D do celów komercyjnych. Patrz[strona zakupu](https://purchase.aspose.com/buy) w celu uzyskania szczegółów licencji.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

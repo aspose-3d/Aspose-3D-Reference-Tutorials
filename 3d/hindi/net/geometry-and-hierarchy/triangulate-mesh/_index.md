@@ -10,10 +10,6 @@ url: /hi/net/geometry-and-hierarchy/triangulate-mesh/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.3D for .NET में मेष को त्रिकोणीय (Triangulate) कैसे बनाएं
 
 ## परिचय
@@ -149,10 +145,3 @@ A: Aspose.3D .NET Framework 4.5+, .NET Core 3.1+, और .NET 5/6/7 के स�
 **Last Updated:** 2026-01-25  
 **Tested With:** Aspose.3D 24.11 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 12
 url: /de/net/loading-and-saving/detect-format/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Format erkennen
 
 ## Einführung
@@ -99,9 +95,3 @@ A1: Ja, Aspose.3D unterstützt eine Vielzahl von 3D-Dateiformaten und bietet so 
 ### F5: Kann ich Aspose.3D vor dem Kauf kostenlos testen?
 
  A5: Auf jeden Fall! Laden Sie die kostenlose Testversion herunter von[Aspose.3D-Veröffentlichungen](https://releases.aspose.com/) um seine Fähigkeiten aus erster Hand zu erleben.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

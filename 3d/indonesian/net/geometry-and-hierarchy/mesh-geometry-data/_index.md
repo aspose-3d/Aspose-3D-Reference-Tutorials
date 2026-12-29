@@ -7,10 +7,6 @@ weight: 15
 url: /id/net/geometry-and-hierarchy/mesh-geometry-data/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bekerja dengan Data Geometri Mesh
 
 ## Perkenalan
@@ -132,9 +128,3 @@ A1: Aspose.3D terutama dirancang untuk .NET, namun Anda dapat menjelajahi produk
 ### Q5: Format file apa yang didukung untuk menyimpan adegan 3D?
 
  A5: Aspose.3D mendukung berbagai format file, termasuk FBX, STL, dan lainnya. Mengacu kepada[dokumentasi](https://reference.aspose.com/3d/net/) untuk daftar lengkap.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

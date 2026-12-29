@@ -7,10 +7,6 @@ weight: 13
 url: /zh-hant/java/rendering-3d-scenes/render-to-file/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.3D for Java 將渲染的 3D 場景儲存到圖像文件
 
 ## 介紹
@@ -97,9 +93,3 @@ scene.render(camera, output, new Dimension(1024, 1024), "png");
 ### Q5：我可以在購買前試用 Aspose.3D for Java 嗎？
 
  A5：當然！下載免費試用版[這裡](https://releases.aspose.com/)親身體驗這些功能。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -35,10 +35,6 @@ url: /vi/java/load-and-save/
 weight: 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Làm việc với các tệp 3D trong Java - Tạo, Tải, Lưu & Chuyển đổi
 
 ## Giới thiệu
@@ -147,15 +143,8 @@ SaveOptions cấu hình các thiết lập đầu ra như định dạng, nén v
 **Kiểm tra với:** Aspose.3D for Java (phiên bản ổn định mới nhất)  
 **Tác giả:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Hướng dẫn liên quan
 
 - [Hướng dẫn Đồ họa 3D Java - Tạo Tài liệu 3D Trống](/3d/java/load-and-save/create-empty-3d-document/)
 - [Hướng dẫn Đồ họa 3D Java - Tạo Cảnh Khối Lập phương 3D với Aspose.3D](/3d/java/geometry/create-3d-cube-scene/)
 - [convert 3d file java – Lưu các Cảnh 3D với Aspose.3D](/3d/java/load-and-save/save-3d-scenes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

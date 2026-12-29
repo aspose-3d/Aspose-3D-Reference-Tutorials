@@ -7,10 +7,6 @@ weight: 10
 url: /hi/net/loading-and-saving/cancellation-token/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # कैंसिलेशनटोकन का उपयोग करना
 
 ## परिचय
@@ -126,9 +122,3 @@ catch (ImportException e)
 ### Q5: .NET के लिए Aspose.3D का नवीनतम संस्करण क्या है?
 
  A5: जाँच करके अद्यतित रहें[डाउनलोड पेज](https://releases.aspose.com/3d/net/) नवीनतम रिलीज़ के लिए.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

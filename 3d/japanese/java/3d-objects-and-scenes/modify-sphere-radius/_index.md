@@ -79,10 +79,6 @@ url: /ja/java/3d-objects-and-scenes/modify-sphere-radius/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 3D 球体を作成し OBJ にエクスポートする
 
 ## はじめに
@@ -220,9 +216,3 @@ A: もちろんです。`scene.save` 呼び出し時に `FileFormat` 列挙型�
 - [Java で Aspose.3D Java API を使用して 3D オブジェクトに法線を設定する方法](/3d/java/geometry/set-up-normals-on-3d-objects/)
 - [Java で FBX にテクスチャを埋め込む方法 – Aspose.3D を使用して 3D オブジェクトにマテリアルを適用する](/3d/java/geometry/apply-materials-to-3d-objects/)
 - [Java で平面の向きを変更し OBJ にエクスポートする方法](/3d/java/3d-scenes-and-models/change-plane-orientation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 14
 url: /fr/net/rendering/render-scene-cubemap/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rendu de la scène dans Cubemap avec six faces
 
 ## Introduction
@@ -92,9 +88,3 @@ Oui, Aspose.3D prend en charge différents formats de fichiers 3D, offrant ainsi
 Absolument! Aspose.3D prend en charge le rendu de scènes 3D animées.
 ### Q : Où puis-je trouver une documentation détaillée ?
  Se référer au[Documentation Aspose.3D](https://reference.aspose.com/3d/net/) pour des informations détaillées.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

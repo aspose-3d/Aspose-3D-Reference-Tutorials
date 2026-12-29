@@ -65,10 +65,6 @@ url: /el/java/vrml-files/open-vrml-files-java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Άνοιγμα αρχείου VRML σε Java με Aspose.3D – δημιουργία 3D σκηνής
 
 ## Εισαγωγή
@@ -194,11 +190,3 @@ A: Αγοράστε πλήρη άδεια εδώ: [here](https://purchase.aspose
 - [Δημιουργία 3D Σκηνής Java με Aspose 3D Java](/3d/java/3d-scenes-and-models/)
 - [Πώς να Εξάγετε Σκηνή σε FBX και να Ανακτήσετε Πληροφορίες 3D Σκηνής σε Java](/3d/java/3d-scenes-and-models/get-scene-information/)
 - [Μείωση Μεγέθους 3D Αρχείου – Συμπίεση Σκηνών με Aspose.3D για Java](/3d/java/3d-scenes-and-models/compress-3d-scenes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

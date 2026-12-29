@@ -66,10 +66,6 @@ url: /es/java/linear-extrusion/applying-twist/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose 3D Java: crear escena 3D con extrusión de torsión
 
 En este tutorial de **java 3d scene** aprenderás cómo **crear una escena 3D**, aplicar un *giro de extrusión lineal*, y, finalmente, **exportar archivos OBJ Java** usando **Aspose 3D Java**. Ya sea que estés creando un activo para juegos, un prototipo CAD o un efecto visual, añadir un giro durante la extrusión le da a tus modelos una apariencia dinámica, similar a una espiral, que es imposible con una extrusión simple.
@@ -246,11 +242,3 @@ scene.save(MyDir + "TwistInLinearExtrusion.obj", FileFormat.WAVEFRONTOBJ);
 - [Cómo crear una escena 3d con desplazamiento de twist en extrusión lineal usando Aspose.3D for Java](/3d/java/linear-extrusion/using-twist-offset/)
 - [Cómo establecer la dirección en extrusión lineal con Aspose.3D for Java](/3d/java/linear-extrusion/setting-direction/)
 - [Crear extrusión 3D Java con Aspose.3D](/3d/java/linear-extrusion/performing-linear-extrusion/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

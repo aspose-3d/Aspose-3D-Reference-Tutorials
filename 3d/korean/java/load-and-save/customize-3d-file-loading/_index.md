@@ -9,10 +9,6 @@ url: /ko/java/load-and-save/customize-3d-file-loading/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 좌표계 뒤집기 – Aspose.3D를 사용한 Java에서 3D 파일 로드 맞춤 설정
 
 끊임없이 변화하는 3D 디자인 및 개발 환경에서 모델을 가져올 때 **좌표계 뒤집기**는 일반적인 요구 사항입니다. 오른손 좌표계에서 왼손 좌표계로 자산을 변환하거나 엔진의 축 규약에 맞게 모델을 정렬해야 할 경우, Aspose.3D for Java는 세밀한 제어를 제공합니다. 이 튜토리얼에서는 Aspose.3D의 `LoadOptions`를 사용하여 **3D 가져오기 맞춤 설정** 방법을 단계별로 안내하며, 3DS, OBJ, STL, U3D, glTF, PLY, X 및 선택적인 FBX와 같은 가장 많이 사용되는 포맷을 다룹니다.
@@ -185,10 +181,3 @@ A5: 예, 임시 라이선스는 [여기](https://purchase.aspose.com/temporary-l
 **마지막 업데이트:** 2026-02-25  
 **테스트 환경:** Aspose.3D for Java 24.11 (latest)  
 **작성자:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

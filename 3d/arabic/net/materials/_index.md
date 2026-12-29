@@ -7,10 +7,6 @@ weight: 28
 url: /ar/net/materials/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # مواد
 
 ## مقدمة
@@ -37,9 +33,3 @@ url: /ar/net/materials/
 قم بإنشاء مشاهد ثلاثية الأبعاد رائعة باستخدام مواد مضمنة باستخدام Aspose.3D لـ .NET. اتبع دليلنا خطوة بخطوة للحصول على نتائج مذهلة.
 ### [إلقاء القوام المضمنة](./dump-embedded-textures/)
 اكتشف أسرار الأنسجة المضمنة في النماذج ثلاثية الأبعاد باستخدام Aspose.3D لـ .NET. تعمق في دليلنا خطوة بخطوة لتحقيق التكامل السلس. تحميل النسخة التجريبية المجانية من الآن!
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

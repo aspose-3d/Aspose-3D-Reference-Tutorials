@@ -40,10 +40,6 @@ url: /hu/java/point-clouds/
 weight: 34
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozzunk létre pontfelhőt hálóból és töltsünk be PLY-t Java-ban
 
 ## Bevezetés
@@ -151,8 +147,3 @@ A: Engedélyezd a `LoadOptions.setStreaming(true)` beállítást, és használd 
 - [Hogyan exportáljunk PLY - Pontfelhők az Aspose.3D for Java-val](/3d/java/point-clouds/export-point-clouds-ply-java/)
 - [aspose 3d pontfelhő - 3D jelenetek exportálása pontfelhőként az Aspose.3D for Java-val](/3d/java/point-clouds/export-3d-scenes-point-clouds-java/)
 - [Hálókat hatékonyan dekódolni Aspose.3D – java 3d grafikai könyvtár](/3d/java/point-clouds/decode-meshes-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

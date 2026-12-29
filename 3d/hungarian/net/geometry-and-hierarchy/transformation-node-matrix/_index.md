@@ -10,10 +10,6 @@ url: /hu/net/geometry-and-hierarchy/transformation-node-matrix/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Alkalmazzon transzformációs mátrixot egy csomóponton
 
 ## Bevezetés
@@ -147,10 +143,3 @@ Most már megt kifinomultamatok és automatizált jelenetgenerálás fejlesztés
 **Utolsó frissítés:** 2026-01-22  
 **Teszt e Aspose.3D 24.11 for .NET  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

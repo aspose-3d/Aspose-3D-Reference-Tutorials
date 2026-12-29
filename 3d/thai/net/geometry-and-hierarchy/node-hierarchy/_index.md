@@ -9,10 +9,6 @@ url: /th/net/geometry-and-hierarchy/node-hierarchy/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีเพิ่มโหนดลูกและทำความเข้าใจโครงสร้างลำดับชั้นของโหนด
 
 ## Introduction
@@ -154,10 +150,3 @@ A: ไลเซนส์ชั่วคราวให้การเข้า�
 **Last Updated:** 2026-01-20  
 **Tested With:** Aspose.3D 24.11 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

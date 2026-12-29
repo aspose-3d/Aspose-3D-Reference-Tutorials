@@ -36,10 +36,6 @@ schemas:
     answer: 'Visit the Aspose.3D community forum [here](https://forum.aspose.com/c/3d/18) for support and discussions.'
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Triangulate Mesh for Optimized Rendering in Java with Aspose.3D
 
 Mesh triangulation is the cornerstone technique for converting complex polygonal geometry into simple triangles, which browsers and rendering engines handle most efficiently. In this tutorial you’ll learn **how to triangulate mesh** using Aspose.3D for Java, a step that directly **improve rendering performance** and lets you **save scene as FBX** for downstream pipelines.
@@ -161,10 +157,3 @@ By following the steps above you now know **how to triangulate mesh** in Java wi
 **Last Updated:** 2026-05-24  
 **Tested With:** Aspose.3D for Java 24.11  
 **Author:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

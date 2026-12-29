@@ -7,10 +7,6 @@ weight: 10
 url: /vi/net/meshes/convert-polygons-to-triangles/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi đa giác thành hình tam giác
 
 ## Giới thiệu
@@ -58,9 +54,3 @@ Tóm lại, Aspose.3D cho .NET cung cấp một giải pháp liền mạch để
  Bạn có thể nhận được giấy phép tạm thời[đây](https://purchase.aspose.com/temporary-license/).
 ### 5. Tôi có thể mua Aspose.3D cho .NET ở đâu?
  Bạn có thể mua Aspose.3D[đây](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

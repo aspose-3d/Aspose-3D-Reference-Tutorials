@@ -7,10 +7,6 @@ weight: 13
 url: /zh/net/loading-and-saving/ply/encode-mesh/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将网格编码为 PLY 格式
 
 ## 介绍
@@ -62,9 +58,3 @@ FileFormat.PLY.Encode(sphere, "sphere.ply");
 访问 Aspose.3D 论坛[这里](https://forum.aspose.com/c/3d/18)与社区联系并寻求帮助。
 ### 5. Aspose.3D 有免费试用版吗？
 当然！通过免费试用探索 Aspose.3D 的功能[这里](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

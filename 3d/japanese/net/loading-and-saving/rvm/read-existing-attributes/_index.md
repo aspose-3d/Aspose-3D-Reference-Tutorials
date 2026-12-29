@@ -7,10 +7,6 @@ weight: 18
 url: /ja/net/loading-and-saving/rvm/read-existing-attributes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 属性付きシーンの読み込み
 
 ## 導入
@@ -40,15 +36,12 @@ using Aspose.ThreeD;
 
 これらの名前空間は、3D 操作に不可欠な構成要素を提供します。
 
-
-
 ## ステップ 1: RVM ファイルをロードする
 ```csharp
 Scene scene = Scene.FromFile("att-test.rvm");
 ```
 
 Aspose.3D は外部属性ファイルをロードします`att-test.att` `att-test.attrib`または`att-test.txt`同じディレクトリに存在する場合は自動的に実行されます。
-
 
 ## ステップ 2: 属性ファイルを手動でロードする
 
@@ -85,9 +78,3 @@ A4: You can acquire a temporary license [here](https://Purchase.aspose.com/tempo
 ### Q5: Where can I purchase Aspose.3D for .NET?
 
 A5: Visit the [purchase page](https://Purchase.aspose.com/buy) にアクセスして、Aspose.3D のフルバージョンを入手してください。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

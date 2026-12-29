@@ -59,10 +59,6 @@ url: /th/java/primitive-3d-models/building-primitive-3d-models/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ส่งออกฉากเป็น FBX และสร้างทรงกระบอกด้วย Aspose.3D Java
 
 ## บทนำ
@@ -188,8 +184,3 @@ A: คุณสามารถขอ [temporary license](https://purchase.aspose
 - [วิธี Export ฉากเป็น FBX และดึงข้อมูลฉาก 3D ใน Java](/3d/java/3d-scenes-and-models/get-scene-information/)
 - [วิธี Export FBX และสร้างโครงสร้าง Node Hierarchies ใน Java](/3d/java/geometry/build-node-hierarchies/)
 - [วิธีสร้างโมเดลทรงกระบอกด้วย Aspose.3D for Java](/3d/java/cylinders/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

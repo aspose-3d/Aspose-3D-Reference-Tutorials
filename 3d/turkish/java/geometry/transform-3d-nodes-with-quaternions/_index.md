@@ -39,10 +39,6 @@ url: /tr/java/geometry/transform-3d-nodes-with-quaternions/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java'da Aspose.3D Kullanarak Quaternions ile Modeli FBX'e Dönüştürme
 
 ## Giriş
@@ -189,11 +185,3 @@ C: Evet. Bir `Animation` nesnesi oluşturun, düğümün dönüşümüne anahtar
 - [Java'da Sahneyi FBX'e Dışa Aktarma ve 3D Sahne Bilgilerini Alma](/3d/java/3d-scenes-and-models/get-scene-information/)
 - [Aspose.3D ile Java'da 3D'yi FBX'e Dönüştürme ve Kaydetmeyi Optimize Etme](/3d/java/load-and-save/optimize-3d-file-saving/)
 - [Aspose Java ile Mesh Oluşturma – Euler Açılarla 3D Düğümleri Dönüştürme](/3d/java/geometry/transform-3d-nodes-with-euler-angles/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

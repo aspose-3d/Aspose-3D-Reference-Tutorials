@@ -7,10 +7,6 @@ weight: 10
 url: /ar/net/license/apply-license/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تطبيق الترخيص على Aspose.3D لـ .NET
 
 ## مقدمة
@@ -124,9 +120,3 @@ metered.SetMeteredKey("your-public-key", "your-private-key");
 ### س5: كيف يمكنني شراء ترخيص؟
 
  ج5: قم بشراء الترخيص الخاص بك[هنا](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

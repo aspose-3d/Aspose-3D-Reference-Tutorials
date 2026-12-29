@@ -35,10 +35,6 @@ schemas:
     answer: The comprehensive documentation is available **[Aspose.3D Java documentation](https://reference.aspose.com/3d/java/)**.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Read 3D Scene Java: Load Existing 3D Scenes Effortlessly with Aspose.3D
 
 ## Introduction
@@ -168,13 +164,6 @@ Congratulations! You now know how to **read 3d scene java** files using Aspose.3
 
 ## Related Tutorials
 
-- convert 3d file java – Save 3D Scenes with Aspose.3D ({{< relref "/java/load-and-save/save-3d-scenes/" >}})
-- How to Read 3D Files in Java with Aspose.3D ({{< relref "/java/load-and-save/detect-3d-file-formats/" >}})
-- Save Rendered 3D Scenes to Image Files with Aspose.3D for Java ({{< relref "/java/rendering-3d-scenes/render-to-file/" >}})
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+- convert 3d file java – Save 3D Scenes with Aspose.3D (../save-3d-scenes/)
+- How to Read 3D Files in Java with Aspose.3D (../detect-3d-file-formats/)
+- Save Rendered 3D Scenes to Image Files with Aspose.3D for Java (../../rendering-3d-scenes/render-to-file/)

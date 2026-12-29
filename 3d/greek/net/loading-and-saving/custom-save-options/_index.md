@@ -7,10 +7,6 @@ weight: 21
 url: /el/net/loading-and-saving/custom-save-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσαρμοσμένες επιλογές αποθήκευσης
 
 ## Εισαγωγή
@@ -137,9 +133,3 @@ A1: Ναι, το Aspose.3D είναι συμβατό με διάφορα πλα�
 ### Ε5: Πώς μπορώ να πάρω μια προσωρινή άδεια για το Aspose.3D;
 
  A5: Λάβετε προσωρινή άδεια[εδώ](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

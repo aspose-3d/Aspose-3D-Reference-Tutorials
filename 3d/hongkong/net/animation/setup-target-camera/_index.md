@@ -15,10 +15,6 @@ url: /zh-hant/net/animation/setup-target-camera/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將相機加入場景並設定 3D 動畫的目標
 
 ## 簡介
@@ -148,10 +144,3 @@ A: 可於[此處](https://purchase.aspose.com/temporary-license/)取得臨時授
 **Last Updated:** 2026-04-08  
 **測試版本：** Aspose.3D 24.11 for .NET（撰寫時的最新版本）  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

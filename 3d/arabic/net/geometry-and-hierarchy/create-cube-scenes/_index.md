@@ -15,10 +15,6 @@ url: /ar/net/geometry-and-hierarchy/create-cube-scenes/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء مشاهد مكعب باستخدام Aspose.3D لـ .NET
 
 ## مقدمة
@@ -167,10 +163,3 @@ A: احصل على ترخيص مؤقت [هنا](https://purchase.aspose.com/temp
 **آخر تحديث:** 2026-04-12  
 **تم الاختبار مع:** Aspose.3D لـ .NET 24.11 (أحدث نسخة وقت الكتابة)  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

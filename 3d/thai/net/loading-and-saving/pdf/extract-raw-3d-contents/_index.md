@@ -7,10 +7,6 @@ weight: 14
 url: /th/net/loading-and-saving/pdf/extract-raw-3d-contents/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แยกเนื้อหา Raw 3D จาก PDF
 
 ## การแนะนำ
@@ -96,9 +92,3 @@ File.WriteAllBytes(fileName, content);
 ### คำถามที่ 5: มีเอกสารสำหรับ Aspose.3D หรือไม่
 
  A5: ใช่ สามารถดูเอกสารประกอบได้[ที่นี่](https://reference.aspose.com/3d/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

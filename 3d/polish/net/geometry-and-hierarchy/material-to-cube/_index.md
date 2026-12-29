@@ -7,10 +7,6 @@ weight: 14
 url: /pl/net/geometry-and-hierarchy/material-to-cube/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nakładanie materiału na kostkę
 
 ## Wstęp
@@ -142,9 +138,3 @@ O3: Tak, Aspose.3D zapewnia kompleksową obsługę tworzenia i manipulowania ani
 ### P5: Jak mogę uzyskać pomoc w przypadku jakichkolwiek problemów lub zapytań?
 
  A5: Odwiedź[Forum Aspose.3D](https://forum.aspose.com/c/3d/18) nawiązać kontakt ze społecznością i poprosić o pomoc.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

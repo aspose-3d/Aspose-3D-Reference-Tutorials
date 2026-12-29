@@ -52,10 +52,6 @@ url: /cs/java/geometry/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit 3D krychli v Javě s Aspose.3D a použít PBR materiály
 
 ## Úvod do vytváření 3D krychle v Javě a aplikace PBR materiálů
@@ -176,10 +172,3 @@ A: Úložiště Aspose.3D na GitHubu a oficiální dokumentační stránka posky
 - [Jak upgradovat 3D materiály na PBR v Javě s Aspose.3D](/3d/java/load-and-save/upgrade-materials-to-pbr/)
 - [Jak vložit texturu do FBX s Javou – Aplikovat materiály na 3D objekty pomocí Aspose.3D](/3d/java/geometry/apply-materials-to-3d-objects/)
 - [Java 3D grafický tutoriál – Vytvořit 3D scénu s krychlí pomocí Aspose.3D](/3d/java/geometry/create-3d-cube-scene/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

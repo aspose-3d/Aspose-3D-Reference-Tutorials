@@ -7,10 +7,6 @@ weight: 28
 url: /hi/net/materials/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # सामग्री
 
 ## परिचय
@@ -37,9 +33,3 @@ url: /hi/net/materials/
 .NET के लिए Aspose.3D का उपयोग करके एम्बेडेड बनावट के साथ मंत्रमुग्ध कर देने वाले 3D दृश्य बनाएं। आश्चर्यजनक परिणामों के लिए हमारी चरण-दर-चरण मार्गदर्शिका का पालन करें।
 ### [डंपिंग एंबेडेड बनावट](./dump-embedded-textures/)
 .NET के लिए Aspose.3D के साथ 3D मॉडल में एम्बेडेड बनावट के रहस्यों को अनलॉक करें। निर्बाध एकीकरण के लिए हमारी चरण-दर-चरण मार्गदर्शिका पढ़ें। अभी अपने मुफ़्त ट्रायल को डाउनलोड करें!
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

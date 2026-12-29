@@ -7,10 +7,6 @@ weight: 13
 url: /el/net/geometry-and-hierarchy/expose-geometric-transformation/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Έκθεση γεωμετρικού μετασχηματισμού
 
 ## Εισαγωγή
@@ -104,9 +100,3 @@ A1: Το Aspose.3D είναι συμβατό με ένα ευρύ φάσμα π�
 ### Ε5: Πώς μπορώ να αγοράσω το Aspose.3D για .NET;
 
  A5: Για να αγοράσετε το Aspose.3D για .NET, επισκεφτείτε το[σελίδα αγοράς](https://purchase.aspose.com/buy) στον ιστότοπο Aspose.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

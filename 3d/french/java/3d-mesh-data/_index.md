@@ -75,10 +75,6 @@ url: /fr/java/3d-mesh-data/
 weight: 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Réduire la taille des fichiers 3D et diviser le maillage par matériau en Java
 
 ## Introduction
@@ -174,11 +170,3 @@ R : Oui. Une licence d’essai vous permet d’explorer les fonctionnalités, 
 - [Réduire la taille du modèle 3D : créer un maillage sphère en Java avec Draco](/3d/java/3d-mesh-data/compress-meshes-google-draco/)
 - [Comment calculer les normales de maillage et ajouter des normales aux maillages 3D en Java (Utilisation d’Aspose.3D)](/3d/java/3d-mesh-data/generate-mesh-data/)
 - [Réduire la taille du fichier 3D – Compresser les scènes avec Aspose.3D pour Java](/3d/java/3d-scenes-and-models/compress-3d-scenes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

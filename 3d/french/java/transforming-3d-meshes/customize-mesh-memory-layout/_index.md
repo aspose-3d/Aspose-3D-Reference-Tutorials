@@ -50,10 +50,6 @@ url: /fr/java/transforming-3d-meshes/customize-mesh-memory-layout/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment convertir un maillage en triangles et personnaliser la disposition en Java
 
 ## Introduction
@@ -183,9 +179,3 @@ R : Oui, une licence temporaire peut être obtenue [temporary license purchase
 - [Apprenez à trianguler les maillages pour un rendu optimisé en Java avec Aspose.3D](/3d/java/geometry/triangulate-meshes-for-optimized-rendering/)
 - [Comment calculer les normales de maillage et ajouter des normales aux maillages 3D en Java (avec Aspose.3D)](/3d/java/3d-mesh-data/generate-mesh-data/)
 - [Comment diviser un maillage par matériau en Java avec Aspose.3D](/3d/java/3d-mesh-data/split-meshes-by-material/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

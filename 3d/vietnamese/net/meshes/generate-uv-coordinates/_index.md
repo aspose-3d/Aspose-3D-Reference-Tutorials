@@ -7,10 +7,6 @@ weight: 11
 url: /vi/net/meshes/generate-uv-coordinates/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo tọa độ UV
 
 ## Giới thiệu
@@ -80,9 +76,3 @@ Bản dùng thử miễn phí có một số hạn chế về tính năng nhưng
  Có, bạn có thể nhận được một[giấy phép tạm thời](https://purchase.aspose.com/temporary-license/) để kiểm tra và đánh giá.
 ### Câu hỏi: Tôi có thể tìm thêm hướng dẫn và tài nguyên ở đâu?
  Khám phá cái[Tài liệu Aspose.3D](https://reference.aspose.com/3d/net/) để có hướng dẫn và ví dụ toàn diện.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

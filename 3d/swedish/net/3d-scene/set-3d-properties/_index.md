@@ -9,10 +9,6 @@ url: /sv/net/3d-scene/set-3d-properties/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lista materialegenskaper i 3D-scener med Aspose.3D
 
 ## Introduktion
@@ -188,10 +184,3 @@ A: Ja, biblioteket är fullt kompatibelt med .NET 6 och senare.
 **Senast uppdaterad:** 2026-03-28  
 **Testat med:** Aspose.3D 24.11 for .NET  
 **Författare:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

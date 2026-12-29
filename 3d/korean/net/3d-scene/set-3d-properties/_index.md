@@ -9,10 +9,6 @@ url: /ko/net/3d-scene/set-3d-properties/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.3D를 사용한 3D 씬에서 재질 속성 나열
 
 ## 소개
@@ -186,10 +182,3 @@ A: 네, 이 라이브러리는 .NET 6 및 이후 버전과 완전히 호환됩
 **마지막 업데이트:** 2026-03-28  
 **테스트 환경:** Aspose.3D 24.11 for .NET  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

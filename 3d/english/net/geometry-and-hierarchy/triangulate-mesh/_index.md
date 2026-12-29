@@ -8,10 +8,6 @@ url: /net/geometry-and-hierarchy/triangulate-mesh/
 date: 2026-01-25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Triangulate Mesh in Aspose.3D for .NET
 
 ## Introduction
@@ -153,10 +149,3 @@ Congratulations! You've successfully learned **how to triangulate mesh** in a 3â
 **Last Updated:** 2026-01-25  
 **Tested With:** Aspose.3D 24.11 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

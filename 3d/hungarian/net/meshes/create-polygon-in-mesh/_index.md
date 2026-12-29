@@ -7,10 +7,6 @@ weight: 18
 url: /hu/net/meshes/create-polygon-in-mesh/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sokszög létrehozása hálóban
 
 ## Bevezetés
@@ -65,9 +61,3 @@ V: Az Aspose.3D for .NET elsősorban Windows-környezetekhez készült. Nem Wind
  V: Fedezze fel a kiterjedt[dokumentáció](https://reference.aspose.com/3d/net/) mélyreható betekintésre áll rendelkezésre.
 ### K: Hogyan vásárolhatom meg az Aspose.3D-t .NET-hez?
  V: Látogassa meg a[vásárlási oldal](https://purchase.aspose.com/buy) licencének megszerzéséhez és az Aspose.3D teljes potenciáljának kiaknázásához.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -54,10 +54,6 @@ url: /it/java/geometry/expose-geometric-transformations/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come creare un nodo in Java 3D con Aspose.3D – Trasformazioni
 
 ## Introduzione
@@ -167,9 +163,3 @@ A: Ottieni una [temporary license](https://purchase.aspose.com/temporary-license
 - [Crea Mesh Aspose Java – Trasforma nodi 3D con angoli di Eulero](/3d/java/geometry/transform-3d-nodes-with-euler-angles/)
 - [Crea scena 3D Java con Aspose 3D Java](/3d/java/3d-scenes-and-models/)
 - [Incorpora texture FBX in Java – Applica materiali a oggetti 3D con Aspose.3D](/3d/java/geometry/apply-pbr-materials-to-objects/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

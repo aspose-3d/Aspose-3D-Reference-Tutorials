@@ -9,10 +9,6 @@ url: /ar/net/3d-modeling/working-with-cylinder/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء أسطوانة مع قاعدة قص – Aspose.3D for .NET
 
 ## المقدمة
@@ -149,10 +145,3 @@ scene.Save("Your Document Directory" + "CustomizedShearBottomCylinder.obj", File
 **آخر تحديث:** 2026-03-26  
 **تم الاختبار مع:** Aspose.3D for .NET (latest release)  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

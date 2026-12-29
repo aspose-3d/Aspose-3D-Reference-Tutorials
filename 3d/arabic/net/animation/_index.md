@@ -9,10 +9,6 @@ url: /ar/net/animation/
 weight: 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تحريك المشاهد ثلاثية الأبعاد باستخدام Aspose.3D لـ .NET
 
 ## مقدمة
@@ -108,10 +104,3 @@ A: حافظ على عدد الإطارات المفتاحية معقولًا، �
 **آخر تحديث:** 2026-03-28  
 **تم الاختبار مع:** Aspose.3D 24.11 for .NET  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

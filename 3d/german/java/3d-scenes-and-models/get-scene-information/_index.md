@@ -80,10 +80,6 @@ url: /de/java/3d-scenes-and-models/get-scene-information/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Einheiten definiert und Szene nach FBX in Java exportiert
 
 ## Einführung
@@ -219,10 +215,3 @@ A: Absolut. Laden Sie die Datei mit `new Scene("input.fbx")`, ändern Sie `scene
 
 - [3D-Dateigröße reduzieren – Szenen mit Aspose.3D for Java komprimieren](/3d/java/3d-scenes-and-models/compress-3d-scenes/)
 - [Wie man Vector3-Farbe in Java setzt: Diffuse-Farbe ändern und 3D‑Eigenschaften in Java‑Szenen mit Aspose.3D verwalten](/3d/java/3d-scenes-and-models/managing-3d-properties-scenes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

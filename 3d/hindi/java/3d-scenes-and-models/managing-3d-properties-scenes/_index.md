@@ -54,10 +54,6 @@ url: /hi/java/3d-scenes-and-models/managing-3d-properties-scenes/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा सीन में aspose 3d java का उपयोग करके डिफ्यूज़ रंग कैसे सेट करें
 
 ## परिचय
@@ -188,10 +184,3 @@ System.out.println("Property value: " + pdiffuse.getValue());
 **अंतिम अपडेट:** 2026-12-13  
 **परीक्षित संस्करण:** Aspose.3D for Java 24.11  
 **लेखक:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

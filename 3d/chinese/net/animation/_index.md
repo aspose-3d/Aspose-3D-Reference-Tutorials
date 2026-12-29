@@ -8,10 +8,6 @@ url: /zh/net/animation/
 weight: 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.3D for .NET 动画 3D 场景
 
 ## 介绍
@@ -110,10 +106,3 @@ A: 保持关键帧数量适中，尽可能复用网格，并考虑对静态播�
 **最后更新：** 2026-03-28  
 **测试环境：** Aspose.3D 24.11 for .NET  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

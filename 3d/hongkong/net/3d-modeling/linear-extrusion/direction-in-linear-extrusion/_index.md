@@ -7,10 +7,6 @@ weight: 11
 url: /zh-hant/net/3d-modeling/linear-extrusion/direction-in-linear-extrusion/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 線性擠出方向
 
 ## 介紹
@@ -116,9 +112,3 @@ A3：是的，透過免費試用探索這些功能[Aspose.3D 發布](https://rel
 ### Q5：在哪裡可以找到 Aspose.3D for .NET 的詳細文件？
 
  A5：參考綜合[Aspose.3D .NET 文檔](https://reference.aspose.com/3d/net/)以獲得深入的資訊。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -57,10 +57,6 @@ url: /pt/java/load-and-save/save-3d-scenes/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # converter arquivo 3d java – Salvar cenas 3D com Aspose.3D para Java
 
 ## Introdução
@@ -211,15 +207,8 @@ Neste tutorial demonstramos como **convert 3d file java** projetos carregando um
 **Testado com:** Aspose.3D for Java 24.12 (mais recente no momento da escrita)  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriais Relacionados
 
 - [Criar Documento 3D Java – Trabalhando com Arquivos 3D (Criar, Carregar, Salvar & Converter)](/3d/java/load-and-save/)
 - [Ler Cena 3D Java - Carregar Cenas 3D Existentes Facilmente com Aspose.3D](/3d/java/load-and-save/read-existing-3d-scenes/)
 - [Reduzir Tamanho de Arquivo 3D – Comprimir Cenas com Aspose.3D para Java](/3d/java/3d-scenes-and-models/compress-3d-scenes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

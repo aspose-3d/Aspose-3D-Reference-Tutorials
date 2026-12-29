@@ -11,10 +11,6 @@ url: /hu/net/3d-scene/information-to-scene/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan adjunk hozzá gyártói gondot és mentsük el az FBX jelenetet az Aspose.3D használatához
 
 ## Bevezetés
@@ -130,10 +126,3 @@ V: Tekintse meg a [dokumentációt](https://reference.aspose.com/3d/net/) a mél
 **Utolsó frissítés:** 2026-03-26
 **Tesztelve:** Aspose.3D 24.11 .NET-hez
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

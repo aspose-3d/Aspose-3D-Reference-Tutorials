@@ -69,10 +69,6 @@ url: /ko/java/linear-extrusion/using-twist-offset/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 트위스트 오프셋 압출을 위한 Aspose 3D 라이선스 사용
 
 ## 소개
@@ -203,15 +199,8 @@ A: 예, 더 많은 예제와 심층 튜토리얼은 [documentation](https://refe
 **테스트 환경:** Aspose.3D for Java 24.11 (latest)  
 **작성자:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 
 - [Aspose.3D를 사용한 Java 3D 압출 만들기](/3d/java/linear-extrusion/performing-linear-extrusion/)
 - [선형 압출에서 트위스트를 사용한 3D 씬 만들기 – Aspose.3D for Java](/3d/java/linear-extrusion/applying-twist/)
 - [Aspose.3D for Java로 선형 압출 방향 설정 방법](/3d/java/linear-extrusion/setting-direction/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

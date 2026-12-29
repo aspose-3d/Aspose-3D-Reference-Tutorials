@@ -16,10 +16,6 @@ url: /id/net/animation/setup-target-camera/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tambahkan Kamera ke Adegan dan Atur Target untuk Animasi 3D
 
 ## Pendahuluan
@@ -149,10 +145,3 @@ Anda kini telah mempelajari cara **add camera to scene**, mengatur targetnya, da
 **Terakhir Diperbarui:** 2026-04-08  
 **Diuji Dengan:** Aspose.3D 24.11 untuk .NET (terbaru pada saat penulisan)  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

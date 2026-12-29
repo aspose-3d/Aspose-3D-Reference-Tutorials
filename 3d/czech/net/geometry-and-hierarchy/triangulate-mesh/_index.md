@@ -7,10 +7,6 @@ weight: 22
 url: /cs/net/geometry-and-hierarchy/triangulate-mesh/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Triangulační síť
 
 ## Úvod
@@ -108,10 +104,3 @@ A2: Rozhodně. Aspose.3D lze bez problémů integrovat do desktopových i webov�
 ### Q5: Mohu vyzkoušet Aspose.3D zdarma před nákupem?
 
  A5: Určitě! Můžete si stáhnout bezplatnou zkušební verzi[tady](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

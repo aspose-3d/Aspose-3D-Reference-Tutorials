@@ -59,10 +59,6 @@ url: /cs/java/linear-extrusion/specifying-slices/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořte 3D extruzi s řezy – Aspose.3D pro Javu
 
 ## Úvod
@@ -186,11 +182,3 @@ A: Ano, dočasnou licenci lze získat [zde](https://purchase.aspose.com/temporar
 - [Vytvořit 3D extruzi v Javě s Aspose.3D](/3d/java/linear-extrusion/performing-linear-extrusion/)
 - [Jak nastavit směr v lineární extruzi s Aspose.3D pro Javu](/3d/java/linear-extrusion/setting-direction/)
 - [Vytvořit 3D scénu s twistem v lineární extruzi – Aspose.3D pro Javu](/3d/java/linear-extrusion/applying-twist/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 10
 url: /id/net/meshes/build-tangent-binormal-data/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membangun Data Tangen dan Binormal
 
 ## Perkenalan
@@ -91,9 +87,3 @@ Aspose.3D mendukung berbagai format seperti OBJ, STL, dan glTF. Cukup konversika
  Aspose.3D memiliki portal dokumentasi yang komprehensif di[Di Sini](https://docs.aspose.com/3d/net/) Selain itu, forum komunitas Aspose di[Di Sini](https://forum.aspose.com/) selalu penuh dengan pengembang yang membantu.
 ### Bisakah saya menggunakan Aspose.3D untuk proyek komersial? 
  Ya! Aspose.3D menawarkan berbagai pilihan lisensi sesuai dengan kebutuhan Anda. Lihat halaman harga mereka di[Di Sini](https://purchase.aspose.com/buy)
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

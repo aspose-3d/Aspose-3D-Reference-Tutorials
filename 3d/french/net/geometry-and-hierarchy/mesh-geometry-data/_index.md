@@ -7,10 +7,6 @@ weight: 15
 url: /fr/net/geometry-and-hierarchy/mesh-geometry-data/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Travailler avec des données de géométrie de maillage
 
 ## Introduction
@@ -132,9 +128,3 @@ A1 : Aspose.3D est principalement conçu pour .NET, mais vous pouvez explorer d'
 ### Q5 : Quels formats de fichiers sont pris en charge pour enregistrer des scènes 3D ?
 
  A5 : Aspose.3D prend en charge divers formats de fichiers, notamment FBX, STL, etc. Se référer au[Documentation](https://reference.aspose.com/3d/net/) pour une liste complète.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

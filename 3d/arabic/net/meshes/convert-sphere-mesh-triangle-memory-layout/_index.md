@@ -7,10 +7,6 @@ weight: 15
 url: /ar/net/meshes/convert-sphere-mesh-triangle-memory-layout/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل الشبكة الكروية إلى شبكة مثلثة باستخدام تخطيط ذاكرة مخصص
 
 ## مقدمة
@@ -80,9 +76,3 @@ using (MemoryStream ms = new MemoryStream())
  ج: استكشف Aspose.3D لوثائق .NET و[مستودع جيثب](https://github.com/aspose-3d/Aspose.3D-for-.NET) لمشاريع العينة.
 ### س: هل يوجد مجتمع نشط لـ Aspose.3D لدعم .NET؟
  ج: نعم، انضم إلى[Aspose.3D لمنتدى .NET](https://forum.aspose.com/c/3d/18) للحصول على المساعدة من المجتمع.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

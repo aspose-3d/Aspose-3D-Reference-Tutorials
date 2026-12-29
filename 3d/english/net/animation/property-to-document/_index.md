@@ -8,10 +8,6 @@ url: /net/animation/property-to-document/
 date: 2026-03-28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Animate Cube in 3D Scenes with Aspose.3D for .NET
 
 ## Introduction
@@ -200,10 +196,3 @@ Congratulations! You've just mastered **how to animate cube** in a 3D scene usin
 **Last Updated:** 2026-03-28  
 **Tested With:** Aspose.3D 24.11 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

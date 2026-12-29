@@ -10,10 +10,6 @@ url: /id/net/3d-scene/set-3d-properties/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Daftar Properti Material dalam Adegan 3D dengan Aspose.3D
 
 ## Pendahuluan
@@ -189,10 +185,3 @@ A: Ya, pustaka ini sepenuhnya kompatibel dengan .NET 6 dan versi selanjutnya.
 **Terakhir Diperbarui:** 2026-03-28  
 **Diuji Dengan:** Aspose.3D 24.11 untuk .NET  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

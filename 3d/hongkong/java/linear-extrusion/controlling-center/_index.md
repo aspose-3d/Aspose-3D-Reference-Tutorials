@@ -69,10 +69,6 @@ url: /zh-hant/java/linear-extrusion/controlling-center/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立 3D Mesh Java – 線性擠出之中心
 
 ## 介紹
@@ -237,11 +233,3 @@ A5：Aspose.3D for Java 的文件說明位於 [此處](https://reference.aspose.
 - [建立 3D 擠出 Java 使用 Aspose.3D](/3d/java/linear-extrusion/performing-linear-extrusion/)
 - [如何在 Aspose.3D for Java 的線性擠出中設定方向](/3d/java/linear-extrusion/setting-direction/)
 - [在 Aspose.3D for Java 的線性擠出中加入扭轉以建立 3D 場景](/3d/java/linear-extrusion/applying-twist/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

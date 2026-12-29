@@ -10,10 +10,6 @@ url: /ar/java/load-and-save/customize-3d-file-loading/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # عكس نظام الإحداثيات – تخصيص تحميل ملفات 3D في Java باستخدام Aspose.3D
 
 في المشهد المتطور باستمرار لتصميم وتطوير ثلاثي الأبعاد، يُعد **عكس نظام الإحداثيات** عند استيراد النماذج مطلبًا شائعًا. سواءً كنت تقوم بتحويل الأصول من نظام يد يميني إلى يد يساري أو تحتاج إلى محاذاة النماذج مع اتفاقيات محاور محركك، توفر لك Aspose.3D for Java تحكمًا دقيقًا. يوضح هذا البرنامج التعليمي كيفية **تخصيص استيراد 3D** باستخدام `LoadOptions` من Aspose.3D، مع تغطية أكثر الصيغ شيوعًا مثل 3DS، OBJ، STL، U3D، glTF، PLY، X، و FBX الاختياري.
@@ -186,10 +182,3 @@ private static void FBXLoadOptions() throws IOException {
 **آخر تحديث:** 2026-02-25  
 **تم الاختبار مع:** Aspose.3D for Java 24.11 (latest)  
 **المؤلف:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

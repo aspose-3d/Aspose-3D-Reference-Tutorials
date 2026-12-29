@@ -64,10 +64,6 @@ url: /zh/java/point-clouds/export-point-clouds-ply-java/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.3D for Java 将点云转换为 PLY
 
 ## 介绍
@@ -201,9 +197,3 @@ A5: 在 [here](https://purchase.aspose.com/buy) 购买 Aspose.3D for Java。
 - [如何在 Java 中使用 Aspose.3D 将网格转换为点云](/3d/java/point-clouds/create-point-clouds-java/)
 - [在 Java 中从球体生成 Aspose 3D 点云](/3d/java/point-clouds/generate-point-clouds-spheres-java/)
 - [导入 PLY 文件 Java – 无缝加载 PLY 点云](/3d/java/point-clouds/load-ply-point-clouds-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

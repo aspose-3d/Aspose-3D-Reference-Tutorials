@@ -78,10 +78,6 @@ url: /id/java/3d-mesh-data/compress-meshes-google-draco/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara mengurangi ukuran model 3d dengan mesh bola Java dan Draco
 
 ## Pendahuluan
@@ -229,10 +225,3 @@ Dalam panduan ini kami menunjukkan cara **mengurangi ukuran model 3d** dengan me
 - [Kurangi Ukuran File 3D – Kompres Scene dengan Aspose.3D untuk Java](/3d/java/3d-scenes-and-models/compress-3d-scenes/)
 - [Hasilkan point cloud Draco dari bola menggunakan Aspose.3D untuk Java](/3d/java/point-clouds/generate-point-clouds-spheres-java/)
 - [Pelajari Cara Menyusun Mesh menjadi Segitiga untuk Rendering Optimal di Java Menggunakan Aspose.3D](/3d/java/geometry/triangulate-meshes-for-optimized-rendering/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -71,10 +71,6 @@ url: /pl/java/3d-scenes-and-models/change-plane-orientation/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wyeksportować OBJ i zmienić orientację płaszczyzny w Javie
 
 ## Wprowadzenie
@@ -210,11 +206,3 @@ Ustawiając własny wektor góry, możesz zmienić orientację płaszczyzny, aby
 - [Eksportuj model do FBX z kwaternionami w Javie przy użyciu Aspose.3D](/3d/java/geometry/transform-3d-nodes-with-quaternions/)
 - [Naucz się eksportować pliki PLY w Javie z Aspose.3D – jak eksportować ply](/3d/java/point-clouds/ply-export-point-clouds-java/)
 - [Zapisz sceny 3D w Javie z Aspose.3D – efektywna konwersja plików 3D](/3d/java/load-and-save/save-3d-scenes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

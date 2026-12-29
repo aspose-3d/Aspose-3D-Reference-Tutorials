@@ -54,10 +54,6 @@ url: /ko/java/geometry/expose-geometric-transformations/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 3D에서 Aspose.3D로 노드 생성 방법 – 변환
 
 ## 소개
@@ -166,8 +162,3 @@ A: 테스트 목적을 위해 [temporary license](https://purchase.aspose.com/te
 - [Aspose Java로 메쉬 생성 – Euler 각도로 3D 노드 변환](/3d/java/geometry/transform-3d-nodes-with-euler-angles/)
 - [Aspose 3D Java로 3D 씬 만들기 Java](/3d/java/3d-scenes-and-models/)
 - [Java에서 FBX 텍스처 삽입 – Aspose.3D로 3D 객체에 재질 적용](/3d/java/geometry/apply-pbr-materials-to-objects/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

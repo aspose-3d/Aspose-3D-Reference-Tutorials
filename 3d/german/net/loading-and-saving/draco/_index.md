@@ -7,10 +7,6 @@ weight: 27
 url: /de/net/loading-and-saving/draco
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Google Draco-Unterstützung
 
 ## Einführung
@@ -29,15 +25,8 @@ Mit Aspose.3D können Sie 3D-Netze direkt aus dem Draco-Format dekodieren, was e
 
 Mit Aspose.3D können Sie 3D-Netze als Punktwolken in das Draco-Format kodieren und so große Datensätze effizient komprimieren und gleichzeitig komplexe Details und räumliche Informationen bewahren.
 
-
 ## Bereit zum Start?
 
 Begeben Sie sich mit Aspose.3D für .NET auf eine Reise grenzenloser Möglichkeiten. Egal, ob Sie ein Anfänger oder ein erfahrener Entwickler sind, unsere Tutorials richten sich an alle Fähigkeitsstufen. Verwandeln Sie Ihr 3D-Modellierungserlebnis – erkunden, erstellen und innovieren Sie mit Aspose.3D für .NET.
 
 Sind Sie bereit, Ihre 3D-Modellierungsfähigkeiten zu verbessern? Beginnen Sie mit der Erkundung der Tutorials. Nutzen Sie das volle Potenzial von Aspose.3D für .NET und gestalten Sie mühelos Ihre 3D-Meisterwerke.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

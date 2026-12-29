@@ -9,10 +9,6 @@ url: /ko/net/3d-scene/save-3d-meshes-binary-format/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.3D for .NET을 사용하여 사용자 정의 바이너리 형식으로 3D 메시 저장
 
 ## 소개
@@ -193,10 +189,3 @@ A: 변환 행렬, 정점 개수, 인덱스 개수를 읽고 `TriMesh.FromBinary`
 **마지막 업데이트:** 2026-03-28  
 **테스트 환경:** Aspose.3D 24.11 for .NET (latest at time of writing)  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

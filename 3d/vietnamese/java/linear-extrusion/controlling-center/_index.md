@@ -71,10 +71,6 @@ url: /vi/java/linear-extrusion/controlling-center/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo 3D Mesh Java – Trung tâm trong Đùn Tuyến Tính
 
 ## Giới thiệu
@@ -238,11 +234,3 @@ Bằng cách hoàn thành **java 3d graphics tutorial** này, bạn giờ đã b
 - [Tạo Đùn 3D Java với Aspose.3D](/3d/java/linear-extrusion/performing-linear-extrusion/)
 - [Cách Đặt Hướng trong Linear Extrusion với Aspose.3D cho Java](/3d/java/linear-extrusion/setting-direction/)
 - [Tạo Cảnh 3D với Twist trong Linear Extrusion – Aspose.3D cho Java](/3d/java/linear-extrusion/applying-twist/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

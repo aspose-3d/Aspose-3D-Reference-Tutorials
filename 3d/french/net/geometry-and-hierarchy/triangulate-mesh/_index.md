@@ -7,10 +7,6 @@ weight: 22
 url: /fr/net/geometry-and-hierarchy/triangulate-mesh/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maillage triangulant
 
 ## Introduction
@@ -108,10 +104,3 @@ A2 : Absolument. Aspose.3D peut être intégré de manière transparente aux app
 ### Q5 : Puis-je essayer Aspose.3D gratuitement avant d’acheter ?
 
  A5 : Certainement ! Vous pouvez télécharger une version d'essai gratuite[ici](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

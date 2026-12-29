@@ -7,10 +7,6 @@ weight: 11
 url: /el/net/materials/dump-embedded-textures/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Απόρριψη ενσωματωμένων υφών
 
 ## Εισαγωγή
@@ -77,9 +73,3 @@ if(tex.Content != null)
  Α: Ναι, είναι διαθέσιμη μια προσωρινή άδεια[εδώ](https://purchase.aspose.com/temporary-license/).
 ### Ε: Πού μπορώ να βρω ολοκληρωμένη τεκμηρίωση για το Aspose.3D;
  Α: Η τεκμηρίωση είναι προσβάσιμη[εδώ](https://reference.aspose.com/3d/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

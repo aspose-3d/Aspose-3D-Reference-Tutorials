@@ -50,10 +50,6 @@ url: /th/java/geometry/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างลูกบาศก์ 3D ด้วย Java และ Aspose.3D พร้อมใช้วัสดุ PBR
 
 ## บทนำการสร้างลูกบาศก์ 3D ด้วย Java และการใช้วัสดุ PBR
@@ -175,11 +171,3 @@ A: ที่เก็บโค้ด Aspose.3D บน GitHub และเว็�
 - [วิธีอัปเกรดวัสดุ 3D เป็น PBR ใน Java ด้วย Aspose.3D](/3d/java/load-and-save/upgrade-materials-to-pbr/)
 - [วิธีฝังเทกซ์เจอร์ใน FBX ด้วย Java – ใช้วัสดุกับวัตถุ 3D ด้วย Aspose.3D](/3d/java/geometry/apply-materials-to-3d-objects/)
 - [บทแนะนำกราฟิก 3D Java - สร้างฉากลูกบาศก์ 3D ด้วย Aspose.3D](/3d/java/geometry/create-3d-cube-scene/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

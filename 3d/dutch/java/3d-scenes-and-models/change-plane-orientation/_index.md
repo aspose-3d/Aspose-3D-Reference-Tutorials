@@ -71,10 +71,6 @@ url: /nl/java/3d-scenes-and-models/change-plane-orientation/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe OBJ te exporteren en de vlakoriëntatie te wijzigen in Java
 
 ## Inleiding
@@ -209,11 +205,3 @@ Door een aangepaste up‑vector in te stellen, kun je de vlakoriëntatie wijzige
 - [Model exporteren naar FBX met Quaternions in Java met Aspose.3D](/3d/java/geometry/transform-3d-nodes-with-quaternions/)
 - [Leer PLY-bestanden exporteren in Java met Aspose.3D – hoe PLY exporteren](/3d/java/point-clouds/ply-export-point-clouds-java/)
 - [3D‑scenes opslaan in Java met Aspose.3D – 3D‑bestanden efficiënt converteren](/3d/java/load-and-save/save-3d-scenes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

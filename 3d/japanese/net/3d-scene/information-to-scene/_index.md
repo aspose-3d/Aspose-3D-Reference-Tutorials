@@ -8,10 +8,6 @@ url: /ja/net/3d-scene/information-to-scene/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.3D を使用してベンダー情報を追加し FBX シーンを保存する方法
 
 ## はじめに
@@ -126,10 +122,3 @@ A: 詳細情報は [ドキュメント](https://reference.aspose.com/3d/net/) �
 **最終更新日:** 2026-03-26  
 **テスト環境:** Aspose.3D 24.11 for .NET  
 **作者:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

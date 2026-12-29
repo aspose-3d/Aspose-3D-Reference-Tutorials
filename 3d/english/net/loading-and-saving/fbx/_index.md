@@ -7,10 +7,6 @@ weight: 27
 url: /net/loading-and-saving/fbx
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Autodesk FBX support
 
 ## Introduction
@@ -32,9 +28,3 @@ Aspose.3D enables users to effortlessly save 3D scenes into FBX files. With this
 Embark on a journey of limitless possibilities with Aspose.3D for .NET. Whether you're a novice or an experienced developer, our tutorials cater to all skill levels. Transform your 3D modeling experience - explore, create, and innovate with Aspose.3D for .NET.
 
 Ready to elevate your 3D modeling skills? Start exploring the tutorials. Unleash the full potential of Aspose.3D for .NET and sculpt your 3D masterpieces effortlessly.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

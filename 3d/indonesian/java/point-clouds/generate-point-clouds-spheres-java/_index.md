@@ -42,10 +42,6 @@ url: /id/java/point-clouds/generate-point-clouds-spheres-java/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat Point Cloud Aspose 3D dari Bola di Java
 
 ## Pendahuluan
@@ -226,15 +222,8 @@ FileFormat.DRACO.encode(sphere, "Your Document Directory" + "sphere.drc", opt);
 // ExEnd:5
 ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial Terkait
 
 - [Cara Mengonversi Mesh ke Point Cloud di Java dengan Aspose.3D](/3d/java/point-clouds/create-point-clouds-java/)
 - [Cara Mengekspor PLY - Point Cloud dengan Aspose.3D untuk Java](/3d/java/point-clouds/export-point-clouds-ply-java/)
 - [Cara Membuat Mesh Bola di Java – Mengompres Mesh 3D dengan Google Draco](/3d/java/3d-mesh-data/compress-meshes-google-draco/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

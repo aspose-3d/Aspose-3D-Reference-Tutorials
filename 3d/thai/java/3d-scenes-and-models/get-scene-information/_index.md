@@ -77,10 +77,6 @@ url: /th/java/3d-scenes-and-models/get-scene-information/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีกำหนดหน่วยและส่งออกฉากเป็น FBX ใน Java
 
 ## บทนำ
@@ -216,10 +212,3 @@ Aspose.3D รองรับ **รูปแบบไฟล์เข้าแล�
 
 - [ลดขนาดไฟล์ 3D – บีบอัดฉากด้วย Aspose.3D for Java](/3d/java/3d-scenes-and-models/compress-3d-scenes/)
 - [วิธีตั้งค่าสี vector3 ใน Java: เปลี่ยนสี Diffuse และจัดการคุณสมบัติ 3D ในฉาก Java ด้วย Aspose.3D](/3d/java/3d-scenes-and-models/managing-3d-properties-scenes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

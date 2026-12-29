@@ -54,10 +54,6 @@ url: /vi/java/geometry/apply-materials-to-3d-objects/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách xuất FBX với kết cấu trong Java bằng Aspose.3D
 
 ## Giới thiệu
@@ -277,11 +273,3 @@ Bạn đã biết cách **xuất FBX với texture** trong một ứng dụng Ja
 - [Tạo tệp FBX với Aspose.3D cho Java – Hướng dẫn đồ họa 3D](/3d/java/load-and-save/create-empty-3d-document/)
 - [Tạo node con và xuất FBX trong Java với Aspose.3D](/3d/java/geometry/build-node-hierarchies/)
 - [Lưu scene 3D trong Java với Aspose.3D – Chuyển đổi tệp 3D hiệu quả](/3d/java/load-and-save/save-3d-scenes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

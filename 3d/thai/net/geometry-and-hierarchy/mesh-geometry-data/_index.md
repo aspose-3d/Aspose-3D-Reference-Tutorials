@@ -7,10 +7,6 @@ weight: 15
 url: /th/net/geometry-and-hierarchy/mesh-geometry-data/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การทำงานกับข้อมูลเรขาคณิตแบบตาข่าย
 
 ## การแนะนำ
@@ -132,9 +128,3 @@ scene.Save(output, FileFormat.FBX7400ASCII);
 ### คำถามที่ 5: ไฟล์ฟอร์แมตใดบ้างที่รองรับสำหรับการบันทึกฉาก 3D?
 
  A5: Aspose.3D รองรับไฟล์ได้หลากหลายรูปแบบ รวมถึง FBX, STL และอื่นๆ อ้างถึง[เอกสารประกอบ](https://reference.aspose.com/3d/net/) สำหรับรายการทั้งหมด
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

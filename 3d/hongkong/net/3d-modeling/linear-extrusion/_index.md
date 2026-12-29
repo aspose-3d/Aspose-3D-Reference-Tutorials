@@ -8,10 +8,6 @@ url: /zh-hant/net/3d-modeling/linear-extrusion/
 weight: 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 線性擠出
 
 ## 簡介
@@ -94,10 +90,3 @@ A: 重複使用幾何物件、限制每個切片的頂點數量，並在可能�
 **最後更新：** 2026-03-21  
 **測試環境：** Aspose.3D for .NET (latest release)  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

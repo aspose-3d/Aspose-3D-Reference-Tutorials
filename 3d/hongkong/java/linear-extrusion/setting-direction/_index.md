@@ -41,10 +41,6 @@ url: /zh-hant/java/linear-extrusion/setting-direction/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 更改 3D 模型的擠出方向 – Aspose.3D Java
 
 ## 介紹
@@ -171,15 +167,8 @@ scene.save(MyDir + "DirectionInLinearExtrusion.obj", FileFormat.WAVEFRONTOBJ);
 **測試環境：** Aspose.3D for Java (latest release)  
 **作者：** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相關教學
 
 - [如何擠出形狀 - 使用 Java 進行線性擠出建立 3D 模型](/3d/java/linear-extrusion/)
 - [使用 Aspose.3D 在 Java 中建立 3D 擠出](/3d/java/linear-extrusion/performing-linear-extrusion/)
 - [Java 3D 圖形教學 – 線性擠出中的中心控制](/3d/java/linear-extrusion/controlling-center/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

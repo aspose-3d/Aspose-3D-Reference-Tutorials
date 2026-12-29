@@ -9,10 +9,6 @@ url: /hi/net/3d-scene/save-3d-meshes-binary-format/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.3D for .NET का उपयोग करके कस्टम बाइनरी फॉर्मेट में 3D मेष सहेजें
 
 ## परिचय
@@ -201,10 +197,3 @@ A5: हाँ, आप Aspose.3D को [purchase page](https://purchase.aspose.c
 **अंतिम अपडेट:** 2026-03-28  
 **परीक्षित संस्करण:** Aspose.3D 24.11 for .NET (लेखन समय पर नवीनतम)  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

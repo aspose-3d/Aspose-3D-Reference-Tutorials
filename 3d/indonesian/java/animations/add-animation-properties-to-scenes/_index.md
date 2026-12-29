@@ -54,10 +54,6 @@ url: /id/java/animations/add-animation-properties-to-scenes/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menganimasi adegan 3D di Java dengan Aspose.3D
 
 ## Pendahuluan
@@ -230,10 +226,3 @@ Anda kini tahu **cara menganimasi 3D** objek di Java dengan Aspose.3D: membuat s
 - [Buat File FBX dengan Aspose.3D untuk Java – Tutorial Grafik 3D](/3d/java/load-and-save/create-empty-3d-document/)
 - [Simpan Scene 3D di Java dengan Aspose.3D – Mengonversi File 3D Secara Efisien](/3d/java/load-and-save/save-3d-scenes/)
 - [Ekspor Model ke FBX dengan Quaternion di Java menggunakan Aspose.3D](/3d/java/geometry/transform-3d-nodes-with-quaternions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -48,10 +48,6 @@ url: /zh-hant/java/geometry/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.3D 在 Java 中建立 3D 立方體並套用 PBR 材質
 
 ## 介紹在 Java 中建立 3D 立方體並套用 PBR 材質
@@ -186,10 +182,3 @@ A: Aspose.3D 的 GitHub 倉庫與官方文件網站提供即時可執行的範�
 - [如何在 Java 中使用 Aspose.3D 升級 3D 材質至 PBR](/3d/java/load-and-save/upgrade-materials-to-pbr/)
 - [如何在 Java 中將紋理嵌入 FBX – 使用 Aspose.3D 為 3D 物件套用材質](/3d/java/geometry/apply-materials-to-3d-objects/)
 - [Java 3D 圖形教學 - 使用 Aspose.3D 建立 3D 立方體場景](/3d/java/geometry/create-3d-cube-scene/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

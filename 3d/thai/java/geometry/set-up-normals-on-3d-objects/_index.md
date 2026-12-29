@@ -56,10 +56,6 @@ url: /th/java/geometry/set-up-normals-on-3d-objects/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตั้งค่า Normal ของกราฟิก 3 มิติบนวัตถุใน Java ด้วย Aspose.3D
 
 ## บทนำ
@@ -179,15 +175,9 @@ You’ve now mastered **how to set normals** on a Java mesh using Aspose.3D. Wit
 ```java
 System.out.println("\nNormals have been set up successfully on the cube.");
 ```
-{{< blocks/products/products-backtop-button >}}
 
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [ฝังเทกเจอร์ FBX ใน Java – ใช้วัสดุกับวัตถุ 3D ด้วย Aspose.3D](/3d/java/geometry/apply-materials-to-3d-objects/)
 - [วิธีสร้าง UV – ใช้พิกัด UV กับวัตถุ 3D ใน Java ด้วย Aspose.3D](/3d/java/geometry/apply-uv-coordinates-to-3d-objects/)
 - [วิธีทำให้ Mesh เป็นสามเหลี่ยมสำหรับการเรนเดอร์ที่เพิ่มประสิทธิภาพใน Java ด้วย Aspose.3D](/3d/java/geometry/triangulate-meshes-for-optimized-rendering/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

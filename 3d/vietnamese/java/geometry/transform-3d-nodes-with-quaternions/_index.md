@@ -39,10 +39,6 @@ url: /vi/java/geometry/transform-3d-nodes-with-quaternions/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển Đổi Mô Hình Sang FBX Với Quaternion Trong Java Sử Dụng Aspose.3D
 
 ## Giới Thiệu
@@ -188,10 +184,3 @@ A: Có. Tạo một đối tượng `Animation`, thêm các keyframe vào biến
 - [Cách Xuất Cảnh Sang FBX và Lấy Thông Tin Cảnh 3D trong Java](/3d/java/3d-scenes-and-models/get-scene-information/)
 - [Chuyển Đổi 3D Sang FBX và Tối Ưu Lưu trong Java với Aspose.3D](/3d/java/load-and-save/optimize-3d-file-saving/)
 - [Tạo Mesh Aspose Java – Biến Đổi Các Node 3D Với Góc Euler](/3d/java/geometry/transform-3d-nodes-with-euler-angles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

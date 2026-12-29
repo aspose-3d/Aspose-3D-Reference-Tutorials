@@ -10,10 +10,6 @@ url: /pl/java/load-and-save/customize-3d-file-loading/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Odwrócenie systemu współrzędnych – Dostosowanie ładowania plików 3D w Javie przy użyciu Aspose.3D
 
 W ciągle rozwijającym się świecie projektowania i tworzenia 3D, **odwracanie systemu współrzędnych** podczas importu modeli jest powszechnym wymogiem. Niezależnie od tego, czy konwertujesz zasoby z systemu praworęcznego na leworęczny, czy musisz dopasować modele do konwencji osi w swoim silniku, Aspose.3D dla Javy zapewnia precyzyjną kontrolę. Ten samouczek pokaże Ci, jak **dostosować import 3D** przy użyciu `LoadOptions` z Aspose.3D, obejmując najpopularniejsze formaty, takie jak 3DS, OBJ, STL, U3D, glTF, PLY, X oraz opcjonalny FBX.
@@ -186,10 +182,3 @@ O5: Tak, uzyskaj tymczasową licencję [tutaj](https://purchase.aspose.com/tempo
 **Ostatnia aktualizacja:** 2026-02-25  
 **Testowano z:** Aspose.3D for Java 24.11 (latest)  
 **Autor:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

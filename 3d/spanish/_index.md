@@ -47,10 +47,6 @@ url: /es/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear animación 3D con Aspose.3D
 
 Bienvenido al mundo inmersivo de los tutoriales de Aspose.3D, donde la creatividad se encuentra con la innovación. En esta guía **creará animación 3D con Aspose.3D** y dominará las técnicas esenciales para cargar, renderizar y convertir activos 3D tanto en plataformas .NET como Java. Al final podrá crear scripts de objetos 3D animados, exportarlos a formatos estándar de la industria e integrar los resultados en visualizadores de productos, experiencias AR/VR o canalizaciones de informes automatizados. ¡Sumérjase y libere todo el potencial de Aspose.3D juntos!
@@ -91,9 +87,8 @@ Aspose.3D soporta **más de 50 formatos de entrada y salida** — incluidos OBJ,
 - **Previsualizaciones AR/VR:** Pre‑renderizar fotogramas que alimentan experiencias AR sin la sobrecarga de un motor en tiempo real.  
 - **Informes automatizados:** Crear informes visuales animados que ilustran simulaciones mecánicas o recorridos arquitectónicos.
 
-{{% alert color="primary" %}}
-Explore las posibilidades del diseño y desarrollo 3D con nuestros tutoriales de Aspose.3D para .NET. Estas guías están diseñadas para empoderar a los desarrolladores, proporcionando ideas y experiencia práctica para aprovechar las capacidades de Aspose.3D dentro del framework .NET. Ya sea que sea un principiante o un programador experimentado, nuestros tutoriales buscan simplificar su curva de aprendizaje, permitiéndole integrar y aprovechar eficientemente todo el potencial de Aspose.3D para .NET en sus proyectos. Sumérjase en un mundo de creatividad, innovación y soluciones 3D sin fisuras mientras navega por nuestros tutoriales fáciles de usar diseñados para mejorar su dominio de Aspose.3D para .NET.
-{{% /alert %}}
+> [!NOTE]
+> Explore las posibilidades del diseño y desarrollo 3D con nuestros tutoriales de Aspose.3D para .NET. Estas guías están diseñadas para empoderar a los desarrolladores, proporcionando ideas y experiencia práctica para aprovechar las capacidades de Aspose.3D dentro del framework .NET. Ya sea que sea un principiante o un programador experimentado, nuestros tutoriales buscan simplificar su curva de aprendizaje, permitiéndole integrar y aprovechar eficientemente todo el potencial de Aspose.3D para .NET en sus proyectos. Sumérjase en un mundo de creatividad, innovación y soluciones 3D sin fisuras mientras navega por nuestros tutoriales fáciles de usar diseñados para mejorar su dominio de Aspose.3D para .NET.
 
 Estos son enlaces a algunos recursos útiles:
  
@@ -166,10 +161,3 @@ R: Mantenga todos los archivos de textura junto al modelo fuente y use rutas abs
 **Última actualización:** 2026-11-04  
 **Probado con:** Aspose.3D 24.11 (última versión estable)  
 **Autor:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

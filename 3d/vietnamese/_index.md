@@ -48,10 +48,6 @@ url: /vi/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo hoạt ảnh 3D với Aspose.3D
 
 Chào mừng bạn đến với thế giới hấp dẫn của các hướng dẫn Aspose.3D, nơi sáng tạo gặp gỡ đổi mới. Trong hướng dẫn này, bạn sẽ **tạo hoạt ảnh 3D với Aspose.3D** và nắm vững các kỹ thuật thiết yếu để tải, render và chuyển đổi tài sản 3D trên cả nền tảng .NET và Java. Khi kết thúc, bạn sẽ có thể viết kịch bản cho các đối tượng 3D hoạt hình, xuất chúng ra các định dạng tiêu chuẩn công nghiệp, và tích hợp kết quả vào các trình hiển thị sản phẩm, trải nghiệm AR/VR, hoặc quy trình báo cáo tự động. Hãy cùng khám phá và khai thác toàn bộ tiềm năng của Aspose.3D!
@@ -92,9 +88,8 @@ Aspose.3D hỗ trợ **hơn 50 định dạng đầu vào và đầu ra** — ba
 - **Xem trước AR/VR:** Render trước các khung hình để đưa vào trải nghiệm AR mà không cần engine thời gian thực.  
 - **Báo cáo tự động:** Tạo báo cáo hình ảnh hoạt hình mô tả mô phỏng cơ học hoặc chuyến tham quan kiến trúc.  
 
-{{% alert color="primary" %}}
-Khám phá các khả năng của thiết kế và phát triển 3D với các hướng dẫn Aspose.3D cho .NET của chúng tôi. Những hướng dẫn này được thiết kế để trao quyền cho các nhà phát triển, cung cấp những hiểu biết và kinh nghiệm thực hành trong việc tận dụng khả năng của Aspose.3D trong khung .NET. Dù bạn là người mới bắt đầu hay lập trình viên có kinh nghiệm, các hướng dẫn của chúng tôi nhằm đơn giản hoá quá trình học, cho phép bạn tích hợp và khai thác tối đa tiềm năng của Aspose.3D cho .NET trong các dự án của mình. Hãy đắm mình vào thế giới sáng tạo, đổi mới và các giải pháp 3D liền mạch khi bạn khám phá các hướng dẫn thân thiện với người dùng được thiết kế để nâng cao năng lực của bạn trong Aspose.3D cho .NET.
-{{% /alert %}}
+> [!NOTE]
+> Khám phá các khả năng của thiết kế và phát triển 3D với các hướng dẫn Aspose.3D cho .NET của chúng tôi. Những hướng dẫn này được thiết kế để trao quyền cho các nhà phát triển, cung cấp những hiểu biết và kinh nghiệm thực hành trong việc tận dụng khả năng của Aspose.3D trong khung .NET. Dù bạn là người mới bắt đầu hay lập trình viên có kinh nghiệm, các hướng dẫn của chúng tôi nhằm đơn giản hoá quá trình học, cho phép bạn tích hợp và khai thác tối đa tiềm năng của Aspose.3D cho .NET trong các dự án của mình. Hãy đắm mình vào thế giới sáng tạo, đổi mới và các giải pháp 3D liền mạch khi bạn khám phá các hướng dẫn thân thiện với người dùng được thiết kế để nâng cao năng lực của bạn trong Aspose.3D cho .NET.
 
 Đây là một số liên kết tới tài nguyên hữu ích:
 
@@ -165,10 +160,3 @@ Tải một scene, áp dụng các biến đổi key‑frame cho các node, và 
 **Cập nhật lần cuối:** 2026-11-04  
 **Kiểm tra với:** Aspose.3D 24.11 (phiên bản ổn định mới nhất)  
 **Tác giả:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -59,10 +59,6 @@ url: /ru/java/geometry/apply-uv-coordinates-to-3d-objects/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # UV‑текстурирование 3D‑моделей – Как сгенерировать UV‑координаты и применить UV к 3D‑объектам в Java с Aspose.3D
 
 ## Введение
@@ -216,11 +212,3 @@ A: Создайте дополнительные экземпляры `VertexEle
 - [Как встроить текстуру в FBX с Java – Применить материалы к 3D‑объектам с помощью Aspose.3D](/3d/java/geometry/apply-materials-to-3d-objects/)
 - [Настройка нормалей 3D‑графики на объектах в Java с Aspose.3D](/3d/java/geometry/set-up-normals-on-3d-objects/)
 - [Создание UV‑текстурирования Java – Манипуляция полигонами в 3D‑моделях с Java](/3d/java/polygon/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

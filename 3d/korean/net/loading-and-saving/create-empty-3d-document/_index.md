@@ -7,10 +7,6 @@ weight: 11
 url: /ko/net/loading-and-saving/create-empty-3d-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 빈 3D 문서 만들기
 
 ## 소개
@@ -90,9 +86,3 @@ A1: 예, .NET용 Aspose.3D는 사용자 친화적인 인터페이스를 제공�
 ### Q5: .NET용 Aspose.3D를 어디서 구입할 수 있나요?
 
  A5: 라이브러리를 구매할 수 있습니다.[여기](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

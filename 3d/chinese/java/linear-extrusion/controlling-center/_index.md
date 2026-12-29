@@ -70,10 +70,6 @@ url: /zh/java/linear-extrusion/controlling-center/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 创建 3D 网格 Java – 线性拉伸中的中心
 
 ## 介绍
@@ -235,10 +231,3 @@ A5：Aspose.3D for Java 的文档可在 [here](https://reference.aspose.com/3d/j
 - [使用 Aspose.3D 创建 3D 拉伸 Java](/3d/java/linear-extrusion/performing-linear-extrusion/)
 - [如何在 Aspose.3D for Java 中设置线性拉伸方向](/3d/java/linear-extrusion/setting-direction/)
 - [使用扭转的线性拉伸创建 3D 场景 – Aspose.3D for Java](/3d/java/linear-extrusion/applying-twist/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

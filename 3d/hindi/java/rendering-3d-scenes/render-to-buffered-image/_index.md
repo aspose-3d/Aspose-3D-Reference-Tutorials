@@ -7,10 +7,6 @@ weight: 12
 url: /hi/java/rendering-3d-scenes/render-to-buffered-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में आगे की प्रक्रिया के लिए बफ़र्ड छवियों में 3डी दृश्य प्रस्तुत करें
 
 ## परिचय
@@ -112,9 +108,3 @@ ImageIO.write(image, "png", new File(output));
 ### Q5: क्या अतिरिक्त रेंडरिंग विकल्प उपलब्ध हैं?
 
  A5: हां, Aspose.3D दस्तावेज़ देखें[यहाँ](https://reference.aspose.com/3d/java/) रेंडरिंग विकल्पों पर व्यापक जानकारी के लिए।
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

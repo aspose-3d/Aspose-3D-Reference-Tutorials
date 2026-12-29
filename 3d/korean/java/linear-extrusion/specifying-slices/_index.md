@@ -58,10 +58,6 @@ url: /ko/java/linear-extrusion/specifying-slices/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 3D 슬라이스를 이용한 압출 만들기 – Aspose.3D for Java
 
 ## 소개
@@ -179,10 +175,3 @@ A: 예, 임시 라이선스는 [here](https://purchase.aspose.com/temporary-lice
 **마지막 업데이트:** 2026-05-24  
 **테스트 환경:** Aspose.3D for Java 24.11 (작성 시 최신 버전)  
 **작성자:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 20
 url: /vi/net/meshes/generate-data-for-meshes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo dữ liệu bình thường cho lưới
 
 ## Giới thiệu
@@ -72,9 +68,3 @@ Có, Aspose.3D hỗ trợ nhiều định dạng 3D khác nhau, bao gồm FBX, S
  Tài liệu đầy đủ có sẵn[đây](https://reference.aspose.com/3d/net/).
 ### Nếu tôi cần mua giấy phép cho Aspose.3D thì sao?
  Bạn có thể mua giấy phép từ[trang mua hàng](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

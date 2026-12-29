@@ -72,10 +72,6 @@ url: /el/java/3d-scenes-and-models/compress-3d-scenes/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να μειώσετε τα 3D μοντέλα aspose με το Aspose.3D για Java
 
 Εάν παρέχετε 3D περιουσιακά στοιχεία μέσω του ιστού, μέσω email ή τα αποθηκεύετε σε ένα cloud bucket, τα μεγάλα μεγέθη αρχείων μπορούν γρήγορα να γίνουν εμπόδιο. Σε αυτό το tutorial θα μάθετε **πώς να μειώσετε 3D μοντέλα aspose** με τη συμπίεση σκηνών 3D χρησιμοποιώντας το Aspose.3D για Java. Θα περάσουμε από τη δημιουργία μιας σκηνής, την προσθήκη αντικειμένων, την προσαρμογή μετασχηματισμών και τέλος την αποθήκευση της σκηνής με επιλογές συμπίεσης που διατηρούν την οπτική ποιότητα αμετάβλητη ενώ μειώνουν δραστικά το αρχείο. Αυτός ο βήμα‑βήμα **Aspose 3D tutorial** δείχνει ακριβώς **πώς να συμπιέσετε 3d** περιουσιακά στοιχεία για ταχύτερη παράδοση και χαμηλότερο κόστος αποθήκευσης.
@@ -207,10 +203,3 @@ A: Μετά την αποθήκευση, συγκρίνετε `new File(original
 - [Διαβάστε 3D Σκηνές σε Java με Aspose.3D](/3d/java/load-and-save/read-existing-3d-scenes/)
 - [Αποθηκεύστε 3D Σκηνές σε Java με Aspose.3D – Μετατροπή 3D Αρχείων Αποτελεσματικά](/3d/java/load-and-save/save-3d-scenes/)
 - [Δημιουργήστε αρχείο FBX με Aspose.3D for Java – Οδηγός 3D Γραφικών](/3d/java/load-and-save/create-empty-3d-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

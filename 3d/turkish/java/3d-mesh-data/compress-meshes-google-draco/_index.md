@@ -76,10 +76,6 @@ url: /tr/java/3d-mesh-data/compress-meshes-google-draco/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java küre ağı ve Draco ile 3d model boyutunu nasıl azaltılır
 
 ## Giriş
@@ -227,10 +223,3 @@ Bu rehberde, Java'da bir küre ağı oluşturarak ve ardından Google Draco'yu
 - [3D Dosya Boyutunu Azalt – Aspose.3D for Java ile Sahneleri Sıkıştır](/3d/java/3d-scenes-and-models/compress-3d-scenes/)
 - [Aspose.3D for Java kullanarak kürelerden Draco nokta bulutu oluştur](/3d/java/point-clouds/generate-point-clouds-spheres-java/)
 - [Aspose.3D kullanarak Java'da Optimize Edilmiş Render için Ağları Üçgenleştirmeyi Öğren](/3d/java/geometry/triangulate-meshes-for-optimized-rendering/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

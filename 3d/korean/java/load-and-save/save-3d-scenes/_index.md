@@ -57,10 +57,6 @@ url: /ko/java/load-and-save/save-3d-scenes/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # convert 3d file java – Aspose.3D for Java로 3D 씬 저장
 
 ## 소개
@@ -208,15 +204,8 @@ A: 예, 임시 라이선스는 **[here](https://purchase.aspose.com/temporary-li
 **테스트 환경:** Aspose.3D for Java 24.12 (작성 시 최신 버전)  
 **작성자:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 
 - [Create 3D Document Java – 3D 파일 작업 (생성, 로드, 저장 및 변환)](/3d/java/load-and-save/)
 - [Read 3D Scene Java - Aspose.3D로 기존 3D 씬을 손쉽게 로드](/3d/java/load-and-save/read-existing-3d-scenes/)
 - [Reduce 3D File Size – Aspose.3D for Java로 씬 압축](/3d/java/3d-scenes-and-models/compress-3d-scenes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

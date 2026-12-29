@@ -8,10 +8,6 @@ url: /java/transforming-3d-meshes/generate-tangent-binormal-data/
 date: 2026-03-18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Triangulate Mesh and Generate Tangent and Binormal Data for 3D Meshes in Java
 
 Creating realistic 3‑D graphics often hinges on **how to triangulate mesh** and then calculate mesh tangents for proper shading. In this tutorial you’ll learn step‑by‑step how to triangulate a mesh, generate tangent and binormal data, and save the updated scene—all using **Aspose.3D Java**. By the end, you’ll have a solid, production‑ready workflow that you can drop into any Java‑based 3‑D pipeline.
@@ -109,10 +105,3 @@ A: Open the exported file in a 3‑D viewer that displays vertex attributes (e.g
 **Last Updated:** 2026-03-18  
 **Tested With:** Aspose.3D for Java 24.11  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

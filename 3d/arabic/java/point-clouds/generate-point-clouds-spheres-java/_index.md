@@ -42,10 +42,6 @@ url: /ar/java/point-clouds/generate-point-clouds-spheres-java/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء سحابة نقاط Aspose 3D من كرات في Java
 
 ## مقدمة
@@ -225,15 +221,8 @@ FileFormat.DRACO.encode(sphere, "Your Document Directory" + "sphere.drc", opt);
 // ExEnd:5
 ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 
 - [كيفية تحويل الشبكة إلى سحابة نقاط في Java باستخدام Aspose.3D](/3d/java/point-clouds/create-point-clouds-java/)
 - [كيفية تصدير PLY - سحابات النقاط باستخدام Aspose.3D for Java](/3d/java/point-clouds/export-point-clouds-ply-java/)
 - [كيفية إنشاء شبكة كرة في Java – ضغط الشبكات ثلاثية الأبعاد باستخدام Google Draco](/3d/java/3d-mesh-data/compress-meshes-google-draco/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

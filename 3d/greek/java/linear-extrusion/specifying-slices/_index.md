@@ -59,10 +59,6 @@ url: /el/java/linear-extrusion/specifying-slices/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία 3D Εξώθησης με Φέτες – Aspose.3D for Java
 
 ## Εισαγωγή
@@ -182,10 +178,3 @@ A: Ναι, μια προσωρινή άδεια μπορεί να ληφθεί [
 **Τελευταία ενημέρωση:** 2026-05-24  
 **Δοκιμή με:** Aspose.3D for Java 24.11 (latest at time of writing)  
 **Συγγραφέας:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

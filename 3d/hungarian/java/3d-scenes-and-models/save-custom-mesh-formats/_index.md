@@ -70,10 +70,6 @@ url: /hu/java/3d-scenes-and-models/save-custom-mesh-formats/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan konvertáljunk FBX-et hálózattá és írjunk bináris fájlokat Java-ban
 
 ## Bevezetés
@@ -237,11 +233,3 @@ Most már rendelkezik egy stabil, termelés‑kész mintával a **how to write b
 - [3D jelenetek mentése Java-ban az Aspose.3D segítségével – 3D fájlok hatékony konvertálása](/3d/java/load-and-save/save-3d-scenes/)
 - [Ismerje meg, hogyan trianguláljon hálózatokat az optimalizált rendereléshez Java-ban az Aspose.3D használatával](/3d/java/geometry/triangulate-meshes-for-optimized-rendering/)
 - [Hálózat konvertálása FBX-be és anyag szín beállítása Java 3D-ban az Aspose.3D használatával](/3d/java/geometry/share-mesh-geometry-data/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

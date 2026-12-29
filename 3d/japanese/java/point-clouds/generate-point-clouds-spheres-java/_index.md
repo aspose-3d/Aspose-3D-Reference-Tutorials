@@ -41,10 +41,6 @@ url: /ja/java/point-clouds/generate-point-clouds-spheres-java/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaで球体からAspose 3Dポイントクラウドを生成する
 
 ## はじめに
@@ -225,15 +221,8 @@ FileFormat.DRACO.encode(sphere, "Your Document Directory" + "sphere.drc", opt);
 // ExEnd:5
 ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 関連チュートリアル
 
 - [JavaでAspose.3Dを使用してメッシュをポイントクラウドに変換する方法](/3d/java/point-clouds/create-point-clouds-java/)
 - [Aspose.3D for JavaでPLY - ポイントクラウドをエクスポートする方法](/3d/java/point-clouds/export-point-clouds-ply-java/)
 - [Javaで球体メッシュを作成する方法 – Google Dracoで3Dメッシュを圧縮](/3d/java/3d-mesh-data/compress-meshes-google-draco/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

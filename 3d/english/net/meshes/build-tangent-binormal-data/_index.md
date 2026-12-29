@@ -7,10 +7,6 @@ weight: 10
 url: /net/meshes/build-tangent-binormal-data/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Building Tangent and Binormal Data
 
 ## Introduction
@@ -91,10 +87,3 @@ Absolutely! Download a free trial from [here](https://releases.aspose.com/3d/net
 Aspose.3D has a comprehensive documentation portal at [here](https://docs.aspose.com/3d/net/). Additionally, the Aspose community forum at [here](https://forum.aspose.com/) is always buzzing with helpful developers.
 ### Can I use Aspose.3D for commercial projects? 
 Yes! Aspose.3D offers various licensing options to suit your needs. Check out their pricing page at [here](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

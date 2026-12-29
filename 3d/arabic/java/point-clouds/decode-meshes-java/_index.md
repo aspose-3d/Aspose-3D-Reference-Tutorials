@@ -66,10 +66,6 @@ url: /ar/java/point-clouds/decode-meshes-java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # سحابة نقاط إلى شبكة – فك تشفير الشبكات باستخدام Aspose.3D Java
 
 ## مقدمة
@@ -196,10 +192,3 @@ Mesh mesh = pointCloud.get_Mesh();
 - [كيفية تحويل الشبكة إلى سحابة نقاط في Java باستخدام Aspose.3D](/3d/java/point-clouds/create-point-clouds-java/)
 - [كيفية إنشاء مضلعات في شبكات ثلاثية الأبعاد – درس Java مع Aspose.3D](/3d/java/transforming-3d-meshes/create-polygons-in-meshes/)
 - [كيفية حساب اتجاهات الشبكة وإضافة الاتجاهات إلى شبكات ثلاثية الأبعاد في Java (باستخدام Aspose.3D)](/3d/java/3d-mesh-data/generate-mesh-data/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

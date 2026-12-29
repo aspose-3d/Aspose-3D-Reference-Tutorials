@@ -9,10 +9,6 @@ url: /ko/net/geometry-and-hierarchy/setup-uv-cube/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 큐브에 UV 설정하기
 
 ## 소개
@@ -140,13 +136,6 @@ A4: 지원 포럼은 [여기](https://forum.aspose.com/c/3d/18)에서 확인하�
 ### Q5: 임시 라이선스를 받을 수 있나요?
 
 A5: 예, 임시 라이선스는 [여기](https://purchase.aspose.com/temporary-license/)에서 얻을 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

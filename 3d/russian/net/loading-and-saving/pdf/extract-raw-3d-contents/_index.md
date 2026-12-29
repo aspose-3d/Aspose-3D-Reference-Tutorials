@@ -7,10 +7,6 @@ weight: 14
 url: /ru/net/loading-and-saving/pdf/extract-raw-3d-contents/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Извлечение необработанного 3D-содержимого из PDF
 
 ## Введение
@@ -96,9 +92,3 @@ File.WriteAllBytes(fileName, content);
 ### Вопрос 5: Есть ли какая-либо документация для Aspose.3D?
 
  A5: Да, документацию можно найти[здесь](https://reference.aspose.com/3d/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

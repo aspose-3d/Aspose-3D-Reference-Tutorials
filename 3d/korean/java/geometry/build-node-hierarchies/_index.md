@@ -67,14 +67,6 @@ url: /ko/java/geometry/build-node-hierarchies/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
-  
-  
-  
-
 # Java와 Aspose.3D를 사용하여 계층 구조를 구축하고 FBX 내보내기  
 
 ## 소개  
@@ -227,11 +219,3 @@ A: Aspose.3D for Java에 대한 자세한 정보는 [documentation](https://refe
 - [Java 3D 그래픽 튜토리얼 - Aspose.3D로 3D 큐브 장면 만들기](/3d/java/geometry/create-3d-cube-scene/)
 - [Aspose.3D Java API를 사용하여 노드에 기하 변환 적용](/3d/java/geometry/expose-geometric-transformations/)
 - [Aspose.3D로 Java에서 3D 장면 저장 – 3D 파일 효율적으로 변환](/3d/java/load-and-save/save-3d-scenes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

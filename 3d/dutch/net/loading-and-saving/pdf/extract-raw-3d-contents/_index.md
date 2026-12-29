@@ -7,10 +7,6 @@ weight: 14
 url: /nl/net/loading-and-saving/pdf/extract-raw-3d-contents/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ruwe 3D-inhoud uit PDF extraheren
 
 ## Invoering
@@ -96,9 +92,3 @@ A1: Ja, Aspose.3D ondersteunt een breed scala aan 3D-bestandsformaten, waardoor 
 ### Vraag 5: Is er documentatie beschikbaar voor Aspose.3D?
 
  A5: Ja, de documentatie is te vinden[hier](https://reference.aspose.com/3d/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

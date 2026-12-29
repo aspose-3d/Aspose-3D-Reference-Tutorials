@@ -47,10 +47,6 @@ url: /ja/net/3d-modeling/
 weight: 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 3Dシリンダーモデルの作成
 
 ## はじめに
@@ -159,15 +155,8 @@ A: 必要ありません。Aspose.3D は純粋な .NET ライブラリで、.NET
 **Tested with:** Aspose.3D 24.11 for .NET  
 **Author:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 関連チュートリアル
 
 - [3D シーンでの平面向きの変更 – Aspose.3D for .NET](/3d/net/3d-modeling/change-plane-orientation/)
 - [メッシュの保存方法 – Aspose.3D for .NET を使用した 3D シーンガイド](/3d/net/3d-scene/)
 - [メッシュの作成方法 – メッシュジオメトリデータの操作](/3d/net/geometry-and-hierarchy/mesh-geometry-data/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

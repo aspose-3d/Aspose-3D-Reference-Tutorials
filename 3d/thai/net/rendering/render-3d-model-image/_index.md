@@ -7,10 +7,6 @@ weight: 11
 url: /th/net/rendering/render-3d-model-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การแสดงภาพโมเดล 3 มิติจากกล้อง
 
 ## การแนะนำ
@@ -95,9 +91,3 @@ scene.Render(cam, "Your Output Directory" + "Render3DModelImageFromCamera.png", 
  ตอบ: โปรดดูที่[เอกสารประกอบ](https://reference.aspose.com/3d/net/) สำหรับคำแนะนำเชิงลึกเกี่ยวกับ Aspose.3D สำหรับ .NET
 ### ถาม: ฉันจะซื้อ Aspose.3D สำหรับ .NET ได้อย่างไร
  ตอบ: เยี่ยมชม[หน้าซื้อ](https://purchase.aspose.com/buy) เพื่อรับใบอนุญาตที่เหมาะสมกับความต้องการของคุณมากที่สุด
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

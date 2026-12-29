@@ -7,10 +7,6 @@ weight: 11
 url: /tr/net/loading-and-saving/create-empty-3d-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Boş Bir 3D Belge Oluşturma
 
 ## giriiş
@@ -90,9 +86,3 @@ C1: Evet, Aspose.3D for .NET, kullanıcı dostu bir arayüz sunarak hem yeni ba�
 ### S5: Aspose.3D for .NET'i nereden satın alabilirim?
 
  Cevap5: Kütüphaneyi satın alabilirsiniz[Burada](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

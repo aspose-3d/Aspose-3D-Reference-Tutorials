@@ -49,10 +49,6 @@ url: /tr/java/cylinders/creating-fan-cylinders/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.3D for Java kullanarak silindir fan şekli nasıl oluşturulur
 
 ## Giriş
@@ -197,11 +193,3 @@ C: Geliştirme sırasında tam işlevselliği açmak için [buradan](https://pur
 - [Aspose.3D for Java ile Silindir Modelleri Nasıl Oluşturulur](/3d/java/cylinders/)
 - [Aspose Geçici Lisans – Üstü Kaydırmalı Silindir Oluşturma (Java)](/3d/java/cylinders/creating-cylinders-with-offset-top/)
 - [Java'da Düzlem Yönelimini Değiştirme ve OBJ Dışa Aktarma](/3d/java/3d-scenes-and-models/change-plane-orientation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

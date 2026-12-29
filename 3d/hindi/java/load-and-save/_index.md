@@ -36,10 +36,6 @@ url: /hi/java/load-and-save/
 weight: 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में 3D फ़ाइलों के साथ काम करना - बनाएं, लोड करें, सहेजें और रूपांतरित करें
 
 ## परिचय
@@ -147,15 +143,8 @@ SaveOptions आउटपुट सेटिंग्स को कॉन्फ�
 **परीक्षण किया गया:** Aspose.3D for Java (latest stable release)  
 **लेखक:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## संबंधित ट्यूटोरियल्स
 
 - [जावा 3D ग्राफ़िक्स ट्यूटोरियल - खाली 3D दस्तावेज़ बनाएं](/3d/java/load-and-save/create-empty-3d-document/)
 - [जावा 3D ग्राफ़िक्स ट्यूटोरियल - Aspose.3D के साथ 3D क्यूब सीन बनाएं](/3d/java/geometry/create-3d-cube-scene/)
 - [convert 3d file java – Aspose.3D के साथ 3D सीन सहेजें](/3d/java/load-and-save/save-3d-scenes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

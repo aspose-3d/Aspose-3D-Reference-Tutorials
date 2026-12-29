@@ -7,10 +7,6 @@ weight: 10
 url: /pt/net/meshes/build-tangent-binormal-data/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Construindo dados tangentes e binormais
 
 ## Introdução
@@ -91,9 +87,3 @@ Aspose.3D suporta vários formatos como OBJ, STL e glTF. Basta converter seu mod
  Aspose.3D possui um portal de documentação abrangente em[aqui](https://docs.aspose.com/3d/net/) Além disso, o fórum da comunidade Aspose em[aqui](https://forum.aspose.com/) está sempre repleto de desenvolvedores úteis.
 ### Posso usar o Aspose.3D para projetos comerciais? 
  Sim! Aspose.3D oferece várias opções de licenciamento para atender às suas necessidades. Confira a página de preços em[aqui](https://purchase.aspose.com/buy)
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

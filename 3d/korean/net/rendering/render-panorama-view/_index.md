@@ -7,10 +7,6 @@ weight: 13
 url: /ko/net/rendering/render-panorama-view/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET용 Aspose.3D를 사용하여 3D 파노라마를 쉽게 렌더링
 
 ## 소개
@@ -94,9 +90,3 @@ renderer.Execute(equirectangular, final);
 예, .NET용 Aspose.3D를 .NET 웹 프로젝트에 통합하면 됩니다.
 ### Q: Aspose.3D 지원을 위한 커뮤니티 포럼이 있습니까?
  네, 방문해 보세요[Aspose.3D 포럼](https://forum.aspose.com/c/3d/18) 지역 사회 지원을 위해.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

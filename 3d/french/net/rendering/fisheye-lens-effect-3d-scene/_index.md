@@ -7,10 +7,6 @@ weight: 12
 url: /fr/net/rendering/fisheye-lens-effect-3d-scene/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Application de l'effet d'objectif Fisheye avec Aspose.3D pour .NET
 
 ## Introduction
@@ -83,9 +79,3 @@ Vous pouvez ajuster les propriétés des lumières, telles que la position, le t
 La taille de la scène 3D est principalement limitée par les ressources système. Assurez-vous que votre matériel peut gérer la taille de votre scène.
 ### Puis-je utiliser un format de sortie différent du format PNG pour le résultat de l'effet fisheye ?
 Oui, vous pouvez modifier le code pour enregistrer la sortie dans différents formats d'image en fonction de vos besoins.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

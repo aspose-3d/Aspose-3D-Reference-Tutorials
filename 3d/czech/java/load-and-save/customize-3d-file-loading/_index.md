@@ -11,10 +11,6 @@ url: /cs/java/load-and-save/customize-3d-file-loading/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převrácení souřadnicového systému – Přizpůsobení načítání 3D souborů v Javě s Aspose.3D
 
 V neustále se vyvíjejícím prostředí 3D designu a vývoje je **převrácení souřadnicového systému** při importu modelů běžnou požadavkem. Ať už převádíte assety z pravotočivého na levotočivý systém nebo potřebujete zarovnat modely s konvencemi os vašeho enginu, Aspose.3D pro Javu vám poskytuje detailní kontrolu. Tento tutoriál vás provede, jak **přizpůsobit 3D import** pomocí `LoadOptions` z Aspose.3D, pokrývající nejoblíbenější formáty jako 3DS, OBJ, STL, U3D, glTF, PLY, X a volitelný FBX.
@@ -187,10 +183,3 @@ Využitím `LoadOptions` z Aspose.3D můžete **převrátit souřadnicový syst�
 **Poslední aktualizace:** 2026-02-25  
 **Testováno s:** Aspose.3D for Java 24.11 (latest)  
 **Autor:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

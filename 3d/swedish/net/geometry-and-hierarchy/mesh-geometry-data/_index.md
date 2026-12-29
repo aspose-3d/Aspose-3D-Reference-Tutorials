@@ -7,10 +7,6 @@ weight: 15
 url: /sv/net/geometry-and-hierarchy/mesh-geometry-data/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Arbeta med Mesh Geometry Data
 
 ## Introduktion
@@ -132,9 +128,3 @@ S1: Aspose.3D är främst designad för .NET, men du kan utforska andra Aspose-p
 ### F5: Vilka filformat stöds för att spara 3D-scener?
 
  S5: Aspose.3D stöder olika filformat, inklusive FBX, STL och mer. Referera till[dokumentation](https://reference.aspose.com/3d/net/) för en komplett lista.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

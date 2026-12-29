@@ -69,10 +69,6 @@ url: /hi/java/3d-scenes-and-models/
 weight: 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java में Aspose 3D के साथ obj निर्यात कैसे करें और 3D सीन बनाएं
 
 ## परिचय
@@ -211,10 +207,3 @@ Aspose 3D Java के साथ अपने Java एप्लिकेश�
 - [Java में प्लेन अभिविन्यास बदलें और OBJ निर्यात करें](/3d/java/3d-scenes-and-models/change-plane-orientation/)
 - [3D फ़ाइल आकार घटाएँ – Aspose.3D for Java के साथ सीन संकुचित करें](/3d/java/3d-scenes-and-models/compress-3d-scenes/)
 - [Java में 3D सीन पढ़ें - Aspose.3D के साथ मौजूदा 3D सीन को आसानी से लोड करें](/3d/java/load-and-save/read-existing-3d-scenes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

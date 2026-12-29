@@ -10,10 +10,6 @@ url: /hi/net/3d-scene/information-to-scene/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.3D का उपयोग करके विक्रेता जानकारी जोड़ें और FBX सीन सहेजें
 
 ## परिचय
@@ -129,10 +125,3 @@ A: विस्तृत जानकारी के लिए [documentation](
 **अंतिम अद्यतन:** 2026-03-26  
 **परीक्षण किया गया:** Aspose.3D 24.11 for .NET  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

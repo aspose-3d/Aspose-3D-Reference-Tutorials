@@ -10,10 +10,6 @@ url: /vi/java/load-and-save/optimize-3d-file-saving/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tối ưu việc Lưu tệp 3D trong Java với Aspose.3D SaveOptions
 
 ## Giới thiệu
@@ -173,10 +169,3 @@ Bằng cách làm theo hướng dẫn toàn diện này, bạn đã học cách 
 **Cập nhật lần cuối:** 2026-02-25  
 **Kiểm tra với:** Aspose.3D for Java 24.11 (latest)  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

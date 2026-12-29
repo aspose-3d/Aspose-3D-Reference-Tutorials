@@ -7,10 +7,6 @@ weight: 11
 url: /net/loading-and-saving/ply/decode-mesh/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Decoding Mesh from PLY Format
 
 ## Introduction
@@ -63,10 +59,3 @@ A: Join the vibrant Aspose.3D community at [Aspose Forum](https://forum.aspose.c
 A: Certainly! Grab your [free trial](https://releases.aspose.com/) and experience the magic of Aspose.3D firsthand.
 ### Q: How can I obtain a temporary license for extended testing?
 A: Visit [this link](https://purchase.aspose.com/temporary-license/) to secure a temporary license for an immersive trial experience.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -50,10 +50,6 @@ url: /zh/java/polygon/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 进行 3D 模型的多边形操作
 
 ## 介绍
@@ -146,10 +142,3 @@ A: OBJ、FBX、glTF 以及 STL（使用扩展 STL 格式时）都能保留 Aspos
 - [如何为 Java 3D 模型创建 UV 坐标](/3d/java/polygon/generate-uv-coordinates/)
 - [如何生成 UV 坐标 – 在 Java 中使用 Aspose.3D 将 UV 应用于 3D 对象](/3d/java/geometry/apply-uv-coordinates-to-3d-objects/)
 - [如何使用 Aspose – 在 Java 3D 中将多边形转换为三角形](/3d/java/polygon/convert-polygons-triangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

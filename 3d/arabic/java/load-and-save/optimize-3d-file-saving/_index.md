@@ -9,10 +9,6 @@ url: /ar/java/load-and-save/optimize-3d-file-saving/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحسين حفظ ملفات 3D في Java باستخدام Aspose.3D SaveOptions
 
 ## المقدمة
@@ -170,10 +166,3 @@ public static void html5SaveOption() throws IOException {
 **آخر تحديث:** 2026-02-25  
 **تم الاختبار مع:** Aspose.3D for Java 24.11 (latest)  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -56,10 +56,6 @@ url: /zh-hant/java/geometry/apply-uv-coordinates-to-3d-objects/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # UV 映射 3D 模型 – 如何在 Java 中使用 Aspose.3D 產生 UV 座標並套用於 3D 物件
 
 ## 簡介
@@ -215,10 +211,3 @@ A: 建立額外的 `VertexElementUV` 實例，使用不同的 `TextureMapping` �
 - [如何在 Java 中將紋理嵌入 FBX – 使用 Aspose.3D 為 3D 物件套用材質](/3d/java/geometry/apply-materials-to-3d-objects/)
 - [在 Java 中使用 Aspose.3D 設定 3D 物件的法線](/3d/java/geometry/set-up-normals-on-3d-objects/)
 - [在 Java 中建立 UV 映射 – 使用 Java 操作 3D 模型的多邊形](/3d/java/polygon/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

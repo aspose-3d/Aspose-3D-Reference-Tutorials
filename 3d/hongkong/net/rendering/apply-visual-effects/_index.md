@@ -7,10 +7,6 @@ weight: 10
 url: /zh-hant/net/rendering/apply-visual-effects/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 3D 視窗中應用視覺效果
 
 ## 介紹
@@ -185,9 +181,3 @@ A4：Aspose.3D提供了多種內建的後處理效果，您可以使用該程式
 ### Q5：我可以將Aspose.3D用於商業項目嗎？
 
  A5：是的，您可以將Aspose.3D用於商業目的。請參閱[購買頁面](https://purchase.aspose.com/buy)了解許可詳細資訊。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

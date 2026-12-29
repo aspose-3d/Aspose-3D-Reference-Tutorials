@@ -7,10 +7,6 @@ weight: 15
 url: /el/net/meshes/convert-sphere-mesh-triangle-memory-layout/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή Sphere Mesh σε Triangle Mesh με προσαρμοσμένη διάταξη μνήμης
 
 ## Εισαγωγή
@@ -80,9 +76,3 @@ using (MemoryStream ms = new MemoryStream())
  Α: Εξερευνήστε την τεκμηρίωση Aspose.3D για .NET και[Αποθετήριο GitHub](https://github.com/aspose-3d/Aspose.3D-for-.NET) για δείγματα έργων.
 ### Ε: Υπάρχει ενεργή κοινότητα για το Aspose.3D για υποστήριξη .NET;
  Α: Ναι, εγγραφείτε[Aspose.3D για φόρουμ .NET](https://forum.aspose.com/c/3d/18) να λάβει βοήθεια από την κοινότητα.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

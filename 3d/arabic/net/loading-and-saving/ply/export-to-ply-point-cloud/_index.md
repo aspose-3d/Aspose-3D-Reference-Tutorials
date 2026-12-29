@@ -7,10 +7,6 @@ weight: 16
 url: /ar/net/loading-and-saving/ply/export-to-ply-point-cloud/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التصدير إلى تنسيق PLY كـ Point Cloud
 
 ## مقدمة
@@ -65,9 +61,3 @@ FileFormat.PLY.Encode(sphere, exportPath, saveOptions);
  نعم، استكشف الميزات باستخدام أ[تجربة مجانية](https://releases.aspose.com/) قبل الالتزام.
 ### 5. كيف يمكنني الحصول على ترخيص مؤقت؟
  للحصول على خيارات الترخيص المؤقت، قم بزيارة[هذا الرابط](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

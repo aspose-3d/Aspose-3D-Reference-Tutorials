@@ -10,10 +10,6 @@ url: /cs/net/3d-scene/information-to-scene/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak přidat informace o dodavateli a uložit scénu FBX pomocí Aspose.3D
 
 ## Úvod
@@ -128,10 +124,3 @@ A: Odkazujte se na [dokumentaci](https://reference.aspose.com/3d/net/) pro podro
 **Poslední aktualizace:** 2026-03-26  
 **Testováno s:** Aspose.3D 24.11 pro .NET  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

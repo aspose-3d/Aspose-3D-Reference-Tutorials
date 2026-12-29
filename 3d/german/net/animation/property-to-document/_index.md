@@ -10,10 +10,6 @@ url: /de/net/animation/property-to-document/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man einen Würfel in 3D‑Szenen mit Aspose.3D für .NET animiert
 
 ## Einführung
@@ -195,10 +191,3 @@ Herzlichen Glückwunsch! Sie haben gerade **wie man einen Würfel animiert** in 
 **Zuletzt aktualisiert:** 2026-03-28  
 **Getestet mit:** Aspose.3D 24.11 für .NET  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

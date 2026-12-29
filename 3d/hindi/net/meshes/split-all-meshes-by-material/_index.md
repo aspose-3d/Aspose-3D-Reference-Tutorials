@@ -7,10 +7,6 @@ weight: 21
 url: /hi/net/meshes/split-all-meshes-by-material/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # सामग्री के आधार पर दृश्य के सभी जालों को विभाजित करना
 
 ## परिचय
@@ -72,9 +68,3 @@ Aspose.3D मुख्य रूप से .NET के लिए डिज़ा
  दौरा करना[Aspose.3D फोरम](https://forum.aspose.com/c/3d/18) सामुदायिक समर्थन और चर्चा के लिए।
 ### 5. क्या मैं अस्थायी लाइसेंस प्राप्त कर सकता हूँ?
  हाँ, आप अस्थायी लाइसेंस प्राप्त कर सकते हैं[यहाँ](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

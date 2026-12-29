@@ -7,10 +7,6 @@ weight: 20
 url: /tr/net/geometry-and-hierarchy/transformation-node-quaternion/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Düğümün Kuaterniyonla Dönüştürülmesi
 
 ## giriiş
@@ -127,10 +123,3 @@ Cevap1: Kuaterniyonlar, 3B uzaydaki dönüşleri temsil etmek için kullanılan 
 ### S5: Aspose.3D için geçici lisansı nasıl edinebilirim?
 
  Cevap5: Geçici bir lisans alın[Burada](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

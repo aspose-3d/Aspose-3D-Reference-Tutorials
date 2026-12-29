@@ -7,10 +7,6 @@ weight: 27
 url: /cs/net/loading-and-saving/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Načítání a ukládání
 
 ## Úvod
@@ -53,7 +49,6 @@ Prozkoumejte neomezené možnosti 3D vývoje s Aspose.3D pro .NET. Načtěte, ul
 ### Ukládání 3D do PDF
  Prozkoumejte Aspose.3D pro .NET. Vaše hlavní knihovna pro bezproblémové 3D modelování a vykreslování. Bez námahy ukládejte 3D modely ve formátu PDF.[Přečtěte si více](./pdf/save-3d-in-pdf/)
 
-
 ## [Formát Stanford Triangle - PLY](ply)
 ### Zakódujte síť přímo do formátu PLY
  Přímé kódování dat sítě do souborů PLY, zefektivnění procesu ukládání 3D modelů.[Přečtěte si více](ply/encode-mesh)
@@ -63,12 +58,10 @@ Prozkoumejte neomezené možnosti 3D vývoje s Aspose.3D pro .NET. Načtěte, ul
 ### Zakódujte scénu do Draca jako mračna bodů
 Kódujte sítě jako mračna bodů ve formátu PLY, což umožňuje efektivní reprezentaci 3D dat.[Přečtěte si více](ply/export-to-ply-point-cloud)
 
-
 ## [Podpora Aveva PDMS RVM](rvm)
 
 ### Čtení RVM atributů 3D scény
  Čtení atributů z externího souboru a jejich bezproblémová integrace do scény RVM.[Přečtěte si více](./rvm/read-existing-attributes/)
-
 
 ## [Podpora Google Draco](draco)
 ### Kódujte síť přímo do formátu Draco
@@ -91,7 +84,6 @@ Exportujte vlastní uživatelská data do souborů glTF a obohacujte 3D modely o
 ### Konverze materiálu bez PBR na PBR
  Konverze materiálů bez PBR (Physically Based Rendering) na materiály PBR během exportu glTF.[Přečtěte si více](./gltf/non-pbr-to-pbr-material-conversion)
 
-
 ## [Podpora Autodesk FBX](fbx)
 ### Vložte textury do souboru FBX
 Vkládejte textury přímo do souborů FBX. Tato funkce zjednodušuje proces balení 3D aktiv tím, že zahrnuje texturová data do samotného souboru FBX.
@@ -111,9 +103,3 @@ Exportujte metadata, jako jsou vlastnosti scény, atributy objektů a další re
 ### Načtěte vložené textury z USDZ do paměti
 
 Přístup k vloženým texturovým datům v souborech USDZ.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

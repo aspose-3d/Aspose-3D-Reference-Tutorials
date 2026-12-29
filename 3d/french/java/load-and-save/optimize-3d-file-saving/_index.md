@@ -10,11 +10,6 @@ url: /fr/java/load-and-save/optimize-3d-file-saving/
 weight: 16
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Optimiser l'enregistrement de fichiers 3D en Java avec Aspose.3D SaveOptions
 
 ## Introduction
@@ -176,10 +171,3 @@ En suivant ce tutoriel complet, vous avez appris comment **convertir 3D en FBX**
 **Dernière mise à jour :** 2026-02-25  
 **Testé avec :** Aspose.3D for Java 24.11 (latest)  
 **Auteur :** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 17
 url: /ko/net/loading-and-saving/pdf/open-scene-protected/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 보호된 PDF에서 장면 열기
 
 ## 소개
@@ -103,9 +99,3 @@ A1: 예, Aspose.3D는 광범위한 3D 파일 형식을 지원하여 프로젝트
 ### Q5: 테스트하려면 임시 라이센스가 필요합니까?
 
  A5: 예. 테스트 목적으로 임시 라이센스가 필요한 경우 임시 라이센스를 얻을 수 있습니다.[여기](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

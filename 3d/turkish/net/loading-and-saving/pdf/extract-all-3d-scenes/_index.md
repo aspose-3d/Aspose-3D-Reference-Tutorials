@@ -7,10 +7,6 @@ weight: 13
 url: /tr/net/loading-and-saving/pdf/extract-all-3d-scenes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tüm 3D Sahnelerin Çıkarılması
 
 ## giriiş
@@ -99,9 +95,3 @@ A2: Kesinlikle! Aspose.3D, temel sahnelerden karmaşık 3D tasarımlara kadar he
 ### S5: Yardıma mı ihtiyacınız var veya Aspose.3D topluluğuyla bağlantı kurmak mı istiyorsunuz?
 
  A5: Destek forumumuzu ziyaret edin[Burada](https://forum.aspose.com/c/3d/18).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

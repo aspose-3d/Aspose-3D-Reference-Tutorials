@@ -51,10 +51,6 @@ url: /hu/net/3d-modeling/
 weight: 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 3D henger modellek létrehozása
 
 ## Bevezetés
@@ -161,15 +157,8 @@ A: Nem. Az Aspose.3D egy tiszta .NET könyvtár, amely bármely, a .NET futtató
 **Tested with:** Aspose.3D 24.11 for .NET  
 **Author:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Related Tutorials
 
 - [Change Plane Orientation in 3D Scenes – Aspose.3D for .NET](/3d/net/3d-modeling/change-plane-orientation/)
 - [How to Save Mesh – 3D Scene Guide with Aspose.3D for .NET](/3d/net/3d-scene/)
 - [How to Create Mesh – Working with Mesh Geometry Data](/3d/net/geometry-and-hierarchy/mesh-geometry-data/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

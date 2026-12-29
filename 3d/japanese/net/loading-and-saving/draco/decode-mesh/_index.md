@@ -7,10 +7,6 @@ weight: 10
 url: /ja/net/loading-and-saving/draco/decode-mesh/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # デコードメッシュ
 
 ## 導入
@@ -61,9 +57,3 @@ Aspose.3D for .NET を使用したメッシュ デコードのこの旅では、
 確かに！あなたのものをつかんでください[無料トライアル](https://releases.aspose.com/)コミットする前に、Aspose.3D の優れた機能を体験してください。
 ### 短期プロジェクト用の一時ライセンスが必要ですか?
 に行く[仮免許](https://purchase.aspose.com/temporary-license/)プロジェクトのニーズに合わせた一時ライセンスを取得します。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

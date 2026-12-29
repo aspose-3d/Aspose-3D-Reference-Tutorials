@@ -7,10 +7,6 @@ weight: 12
 url: /tr/net/loading-and-saving/detect-format/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formatı Algılama
 
 ## giriiş
@@ -99,9 +95,3 @@ Cevap1: Evet, Aspose.3D çok çeşitli 3D dosya formatlarını destekleyerek pro
 ### S5: Satın almadan önce Aspose.3D'yi ücretsiz deneyebilir miyim?
 
  A5: Kesinlikle! Ücretsiz deneme sürümünü şuradan indirin:[Aspose.3D sürümleri](https://releases.aspose.com/) yeteneklerini ilk elden deneyimlemek.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

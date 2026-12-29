@@ -7,10 +7,6 @@ weight: 18
 url: /nl/net/loading-and-saving/rvm/read-existing-attributes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Leestafereel met attributen
 
 ## Invoering
@@ -40,15 +36,12 @@ using Aspose.ThreeD;
 
 Deze naamruimten zullen de essentiële bouwstenen vormen voor onze 3D-manipulatie.
 
-
-
 ## Stap 1: Laad het RVM-bestand
 ```csharp
 Scene scene = Scene.FromFile("att-test.rvm");
 ```
 
 Aspose.3D laadt het externe attribuutbestand`att-test.att` `att-test.attrib` of`att-test.txt` automatisch als het in dezelfde map bestaat.
-
 
 ## Stap 2: Laad het attribuutbestand handmatig
 
@@ -85,9 +78,3 @@ A4: You can acquire a temporary license [here](https://Purchase.aspose.com/tempo
 ### Q5: Where can I purchase Aspose.3D for .NET?
 
 A5: Visit the [purchase page](https://Purchase.aspose.com/buy) om de volledige versie van Aspose.3D te verkrijgen.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

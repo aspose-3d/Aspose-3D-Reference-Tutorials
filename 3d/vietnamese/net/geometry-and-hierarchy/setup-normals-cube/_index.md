@@ -7,10 +7,6 @@ weight: 17
 url: /vi/net/geometry-and-hierarchy/setup-normals-cube/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thiết lập chuẩn trên Cube
 
 ## Giới thiệu
@@ -106,9 +102,3 @@ A2: Chắc chắn rồi! Bạn có thể tải xuống bản dùng thử miễn 
 ### Câu hỏi 5: Có tài nguyên bổ sung nào để học Aspose.3D không?
 
  A5: Khám phá cái mở rộng[tài liệu](https://reference.aspose.com/3d/net/) để khám phá thêm các tính năng và thủ thuật.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

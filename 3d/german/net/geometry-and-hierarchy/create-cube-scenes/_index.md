@@ -16,10 +16,6 @@ url: /de/net/geometry-and-hierarchy/create-cube-scenes/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Würfelszenen mit Aspose.3D für .NET erstellt
 
 ## Einführung
@@ -168,10 +164,3 @@ In diesem Leitfaden haben wir **wie man Würfel** Szenen Schritt für Schritt de
 **Zuletzt aktualisiert:** 2026-04-12  
 **Getestet mit:** Aspose.3D for .NET 24.11 (latest at time of writing)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

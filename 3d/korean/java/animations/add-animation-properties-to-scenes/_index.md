@@ -51,10 +51,6 @@ url: /ko/java/animations/add-animation-properties-to-scenes/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java와 Aspose.3D를 사용한 3D 장면 애니메이션 방법
 
 ## 소개
@@ -232,10 +228,3 @@ A: 예—뼈대 애니메이션, 모프 타깃, 커스텀 셰이더 등 고급 �
 - [Aspose.3D for Java로 FBX 파일 만들기 – 3D 그래픽스 튜토리얼](/3d/java/load-and-save/create-empty-3d-document/)
 - [Aspose.3D로 Java에서 3D 씬 저장 – 3D 파일 효율적으로 변환](/3d/java/load-and-save/save-3d-scenes/)
 - [Aspose.3D를 사용한 Java에서 쿼터니언으로 모델을 FBX로 내보내기](/3d/java/geometry/transform-3d-nodes-with-quaternions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

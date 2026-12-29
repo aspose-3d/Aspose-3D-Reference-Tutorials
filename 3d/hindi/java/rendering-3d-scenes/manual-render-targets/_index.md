@@ -51,10 +51,6 @@ url: /hi/java/rendering-3d-scenes/manual-render-targets/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # aspose 3d render texture – मैन्युअल रेंडर टार्गेट कंट्रोल के साथ जावा में रेंडर टेक्सचर बनाएं
 
 ## परिचय
@@ -247,11 +243,3 @@ ImageIO.write(image, "png", new File(output));
 - [जावा में 3D सीन रेंडर कैसे करें – बेसिक रेंडरिंग तकनीकें](/3d/java/rendering-3d-scenes/basic-rendering/)
 - [जावा 3D ग्राफ़िक्स ट्यूटोरियल - Aspose.3D के साथ 3D क्यूब सीन बनाएं](/3d/java/geometry/create-3d-cube-scene/)
 - [जावा के साथ FBX में टेक्सचर एम्बेड कैसे करें – Aspose.3D का उपयोग करके 3D ऑब्जेक्ट्स पर मैटीरियल लागू करें](/3d/java/geometry/apply-materials-to-3d-objects/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

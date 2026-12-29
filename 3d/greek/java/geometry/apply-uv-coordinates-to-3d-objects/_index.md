@@ -59,10 +59,6 @@ url: /el/java/geometry/apply-uv-coordinates-to-3d-objects/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Χαρτογράφηση UV 3D μοντέλων – Πώς να δημιουργήσετε συντεταγμένες UV και να εφαρμόσετε UV σε 3D αντικείμενα σε Java με το Aspose.3D
 
 ## Εισαγωγή
@@ -216,10 +212,3 @@ A: Δημιουργήστε πρόσθετα στιγμιότυπα `VertexEleme
 - [Πώς να ενσωματώσετε υφή σε FBX με Java – Εφαρμογή Υλικών σε 3D Αντικείμενα χρησιμοποιώντας Aspose.3D](/3d/java/geometry/apply-materials-to-3d-objects/)
 - [Ρύθμιση Κανονικών Γραφικών 3D σε Αντικείμενα σε Java με Aspose.3D](/3d/java/geometry/set-up-normals-on-3d-objects/)
 - [Δημιουργία Χαρτογράφησης UV Java – Διαχείριση Πολυγώνων σε 3D Μοντέλα με Java](/3d/java/polygon/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

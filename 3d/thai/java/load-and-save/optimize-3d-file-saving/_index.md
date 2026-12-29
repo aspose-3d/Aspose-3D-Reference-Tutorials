@@ -9,11 +9,6 @@ url: /th/java/load-and-save/optimize-3d-file-saving/
 weight: 16
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มประสิทธิภาพการบันทึกไฟล์ 3D ใน Java ด้วย Aspose.3D SaveOptions
 
 ## บทนำ
@@ -171,10 +166,3 @@ A: จำเป็นต้องมีไลเซนส์ Aspose.3D แบบ
 **อัปเดตล่าสุด:** 2026-02-25  
 **ทดสอบกับ:** Aspose.3D for Java 24.11 (ล่าสุด)  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

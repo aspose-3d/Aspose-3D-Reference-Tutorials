@@ -10,10 +10,6 @@ url: /hu/net/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan alkalmazzunk PBR – Szöveg konvertálása hálózattá az Aspose.3D for .NET
 
 ## Bevezetés
@@ -115,10 +111,3 @@ Adj hozzá realisztikus árnyékokat, kísérletezz egy **halszem lencse hatáss
 **Utolsó frissítés:** 2026-03-28  
 **Tesztelt verzió:** Aspose.3D 24.12 for .NET  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

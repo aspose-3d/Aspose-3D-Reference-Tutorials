@@ -10,10 +10,6 @@ url: /it/net/3d-scene/set-3d-properties/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Elenca le proprietà dei materiali nelle scene 3D con Aspose.3D
 
 ## Introduzione
@@ -188,10 +184,3 @@ R: Sì, la libreria è pienamente compatibile con .NET 6 e versioni successive
 **Ultimo aggiornamento:** 2026-03-28  
 **Testato con:** Aspose.3D 24.11 per .NET  
 **Autore:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

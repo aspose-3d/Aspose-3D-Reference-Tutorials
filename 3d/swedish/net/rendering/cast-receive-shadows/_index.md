@@ -7,10 +7,6 @@ weight: 10
 url: /sv/net/rendering/cast-receive-shadows/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bemästra skuggor i 3D-rendering med Aspose.3D för .NET
 
 ## Introduktion
@@ -75,9 +71,3 @@ S: Ja, Aspose.3D stöder ett brett utbud av 3D-filformat, vilket gör den mångs
  S: Ja, du kan hitta stöd och engagera dig i samhället på[Aspose.3D-forum](https://forum.aspose.com/c/3d/18).
 ### F: Kan jag prova Aspose.3D innan jag köper?
  A: Absolut! Utforska biblioteket med en gratis provperiod tillgänglig[här](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

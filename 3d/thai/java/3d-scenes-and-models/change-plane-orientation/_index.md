@@ -69,10 +69,6 @@ url: /th/java/3d-scenes-and-models/change-plane-orientation/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีส่งออก OBJ และเปลี่ยนการวางแนวของระนาบใน Java
 
 ## บทนำ
@@ -210,11 +206,3 @@ try {
 - [ส่งออกโมเดลเป็น FBX ด้วยควอเทอร์เนียนใน Java โดยใช้ Aspose.3D](/3d/java/geometry/transform-3d-nodes-with-quaternions/)
 - [เรียนรู้การส่งออกไฟล์ PLY ใน Java ด้วย Aspose.3D – วิธีส่งออก ply](/3d/java/point-clouds/ply-export-point-clouds-java/)
 - [บันทึกฉาก 3D ใน Java ด้วย Aspose.3D – แปลงไฟล์ 3D อย่างมีประสิทธิภาพ](/3d/java/load-and-save/save-3d-scenes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

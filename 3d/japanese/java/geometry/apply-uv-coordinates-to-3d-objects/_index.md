@@ -58,10 +58,6 @@ url: /ja/java/geometry/apply-uv-coordinates-to-3d-objects/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # uv マッピング 3D モデル – Java で Aspose.3D を使用して UV 座標を生成し、3D オブジェクトに UV を適用する方法
 
 ## はじめに
@@ -214,10 +210,3 @@ A: 異なる `TextureMapping` 値（例: `NORMAL`、`SPECULAR`）を持つ追加
 - [Java で FBX にテクスチャを埋め込む方法 – Aspose.3D を使用して 3D オブジェクトにマテリアルを適用する](/3d/java/geometry/apply-materials-to-3d-objects/)
 - [Java で Aspose.3D を使用してオブジェクトに 3D グラフィックス法線を設定する](/3d/java/geometry/set-up-normals-on-3d-objects/)
 - [Java で UV マッピングを作成 – Java を使用した 3D モデルのポリゴン操作](/3d/java/polygon/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -40,10 +40,6 @@ url: /fr/java/geometry/triangulate-meshes-for-optimized-rendering/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment trianguler un maillage pour un rendu optimisé en Java avec Aspose.3D
 
 La triangulation de maillage est la technique fondamentale pour convertir une géométrie polygonale complexe en triangles simples, que les navigateurs et les moteurs de rendu traitent le plus efficacement. Dans ce tutoriel, vous apprendrez **comment trianguler un maillage** en utilisant Aspose.3D pour Java, une étape qui **améliore directement les performances de rendu** et vous permet de **sauvegarder la scène au format FBX** pour les pipelines en aval.
@@ -156,10 +152,3 @@ En suivant les étapes ci‑dessus, vous savez maintenant **comment trianguler u
 **Dernière mise à jour:** 2026-05-24  
 **Testé avec:** Aspose.3D for Java 24.11  
 **Auteur:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

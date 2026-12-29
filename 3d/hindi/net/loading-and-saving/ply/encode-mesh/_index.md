@@ -7,10 +7,6 @@ weight: 13
 url: /hi/net/loading-and-saving/ply/encode-mesh/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PLY प्रारूप में एन्कोडिंग मेष
 
 ## परिचय
@@ -62,9 +58,3 @@ FileFormat.PLY.Encode(sphere, "sphere.ply");
  Aspose.3D फोरम पर जाएँ[यहाँ](https://forum.aspose.com/c/3d/18) समुदाय से जुड़ने और सहायता प्राप्त करने के लिए।
 ### 5. क्या Aspose.3D के लिए कोई निःशुल्क परीक्षण उपलब्ध है?
  निश्चित रूप से! निःशुल्क परीक्षण के साथ Aspose.3D की क्षमताओं का अन्वेषण करें[यहाँ](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

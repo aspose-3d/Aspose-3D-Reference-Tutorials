@@ -9,10 +9,6 @@ url: /sv/net/3d-modeling/linear-extrusion/slices-in-linear-extrusion/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man gör linjär extrusion med skivor med Aspose.3D för .NET
 
 ## Introduktion
@@ -162,10 +158,3 @@ Du har nu sett **hur man gör linjär extrusion** med skivor med Aspose.3D för 
 **Senast uppdaterad:** 2026-03-23  
 **Testat med:** Aspose.3D 24.11 för .NET (senaste vid skrivande stund)  
 **Författare:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

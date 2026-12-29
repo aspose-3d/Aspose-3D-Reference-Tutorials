@@ -7,10 +7,6 @@ weight: 16
 url: /cs/net/geometry-and-hierarchy/node-hierarchy/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pochopení hierarchie uzlů
 
 ## Úvod
@@ -135,9 +131,3 @@ A4: Rozhodně! Aspose.3D je všestranný a lze jej integrovat do projektů vývo
 ### Q5: Jaký je rozdíl mezi dočasnou licencí a plnou licencí?
 
 A5: Dočasná licence poskytuje krátkodobý přístup pro účely hodnocení, zatímco plná licence nabízí neomezené použití.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

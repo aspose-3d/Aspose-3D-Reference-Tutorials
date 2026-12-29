@@ -10,10 +10,6 @@ url: /es/net/geometry-and-hierarchy/concatenate-quaternions/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo concatenar cuaterniones con Aspose.3D para .NET
 
 ## Introducción
@@ -144,10 +140,3 @@ Ahora sabes **cómo concatenar cuaterniones** usando Aspose.3D para .NET, cómo 
 **Última actualización:** 2026-01-17  
 **Probado con:** Aspose.3D 24.11 para .NET  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

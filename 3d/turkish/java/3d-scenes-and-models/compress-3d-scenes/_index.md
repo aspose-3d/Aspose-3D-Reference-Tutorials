@@ -72,10 +72,6 @@ url: /tr/java/3d-scenes-and-models/compress-3d-scenes/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.3D for Java ile 3D modelleri küçültme
 
 Eğer 3D varlıkları web üzerinden, e-posta ile ya da bir bulut kovasında depoluyorsanız, büyük dosya boyutları hızla bir darboğaz haline gelebilir. Bu öğreticide Aspose.3D for Java kullanarak 3D sahneleri sıkıştırarak **3D modelleri aspose küçültmeyi** öğreneceksiniz. Bir sahne oluşturmayı, nesneler eklemeyi, dönüşümleri ayarlamayı ve sonunda görsel kaliteyi korurken dosyayı büyük ölçüde küçülten sıkıştırma seçenekleriyle sahneyi kaydetmeyi adım adım göstereceğiz. Bu adım‑adım **Aspose 3D öğreticisi**, **3D** varlıkları daha hızlı teslim ve daha düşük depolama maliyetleri için nasıl sıkıştıracağınızı tam olarak gösterir.
@@ -209,10 +205,3 @@ Yukarıdaki adımları, sahneye eklemek istediğiniz ek nesneler için tekrarlay
 - [Aspose.3D ile Java'da 3D Sahneleri Okuma](/3d/java/load-and-save/read-existing-3d-scenes/)
 - [Aspose.3D ile Java'da 3D Sahneleri Kaydetme – 3D Dosyalarını Verimli Dönüştürme](/3d/java/load-and-save/save-3d-scenes/)
 - [Aspose.3D for Java ile FBX Dosyası Oluşturma – 3D Grafik Öğreticisi](/3d/java/load-and-save/create-empty-3d-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

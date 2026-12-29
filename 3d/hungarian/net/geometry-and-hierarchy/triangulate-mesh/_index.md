@@ -7,10 +7,6 @@ weight: 22
 url: /hu/net/geometry-and-hierarchy/triangulate-mesh/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Háromszögelő háló
 
 ## Bevezetés
@@ -108,10 +104,3 @@ A2: Abszolút. Az Aspose.3D zökkenőmentesen integrálható asztali és webes a
 ### 5. kérdés: Kipróbálhatom ingyenesen az Aspose.3D-t a vásárlás előtt?
 
  A5: Természetesen! Letölthet egy ingyenes próbaverziót[itt](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

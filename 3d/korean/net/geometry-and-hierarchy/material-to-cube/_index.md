@@ -7,10 +7,6 @@ weight: 14
 url: /ko/net/geometry-and-hierarchy/material-to-cube/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 큐브에 재료 적용
 
 ## 소개
@@ -142,9 +138,3 @@ A3: 예, Aspose.3D는 3D 장면에서 애니메이션을 생성하고 조작하�
 ### Q5: 문제나 쿼리에 대한 지원을 어떻게 받을 수 있나요?
 
  A5: 다음을 방문하세요.[Aspose.3D 포럼](https://forum.aspose.com/c/3d/18) 지역사회와 연결하고 도움을 구합니다.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

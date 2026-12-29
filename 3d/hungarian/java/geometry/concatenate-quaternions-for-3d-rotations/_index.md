@@ -10,10 +10,6 @@ url: /hu/java/geometry/concatenate-quaternions-for-3d-rotations/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Forgatás kvaternió beállítása Java-ban az Aspose.3D használatával
 
 ## Bevezetés
@@ -156,10 +152,3 @@ A6: Teljesen. A kvaternió minden képkockában való frissítésével és a `se
 **Last Updated:** 2026-02-12  
 **Tested With:** Aspose.3D for Java 24.11 (latest at time of writing)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

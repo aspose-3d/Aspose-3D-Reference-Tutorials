@@ -78,10 +78,6 @@ url: /java/3d-objects-and-scenes/
 weight: 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to use Aspose to modify sphere radius in Java with XPath
 
 ## Introduction
@@ -179,11 +175,6 @@ You now have a complete, production‑ready workflow for **how to use Aspose** t
 - [Step by Step License Guide for Aspose.3D Java](/3d/java/licensing/)
 - [Save Rendered 3D Scenes to Image Files with Aspose.3D for Java](/3d/java/rendering-3d-scenes/render-to-file/)
 
-
-
-
-
-
 ```java
 // Example: modify sphere radius by traversing the scene graph
 Scene scene = new Scene();
@@ -200,10 +191,3 @@ for (Node childNode : scene.getRootNode().getChildNodes()) {
 // Save the updated scene
 scene.save("updated.fbx");
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

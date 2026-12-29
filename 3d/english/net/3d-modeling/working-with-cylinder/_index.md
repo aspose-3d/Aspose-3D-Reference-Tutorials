@@ -8,10 +8,6 @@ url: /net/3d-modeling/working-with-cylinder/
 date: 2026-03-26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Create Cylinder with Shear Bottom – Aspose.3D for .NET
 
 ## Introduction
@@ -148,10 +144,3 @@ A: The library is fully compatible with .NET Core, .NET 5+, and .NET 6+.
 **Last Updated:** 2026-03-26  
 **Tested With:** Aspose.3D for .NET (latest release)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

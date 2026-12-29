@@ -7,10 +7,6 @@ weight: 12
 url: /cs/net/meshes/convert-primitive-to-mesh/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod parametrického primitivu na síť
 
 ## Úvod
@@ -26,7 +22,6 @@ Primitivní tvary Aspose.3D slouží jako stavební bloky pro procedurální mod
 Ať už vytváříte 3D vizualizace, simulace nebo herní prostředky, primitiva Aspose.3D poskytují pevný základ pro procedurální modelování. Díky možnosti programově definovat a manipulovat s primitivy můžete zefektivnit proces vytváření 3D obsahu a efektivně vytvářet působivé 3D modely.
 
 V tomto tutoriálu se naučíte, jak pomocí Aspose.3D převádět primitivní tvary, jako jsou krabice, koule, válce a jehlany, na 3D sítě, což vám umožní programově vytvářet složité 3D modely.
-
 
 ## Předpoklady
 Než se pustíte do výukového programu, ujistěte se, že máte splněny následující předpoklady:
@@ -79,9 +74,3 @@ Ano, Aspose.3D podporuje širokou škálu .NET frameworků, což zajišťuje kom
  Ano, prozkoumejte Aspose.3D s[zkušební verze zdarma](https://releases.aspose.com/) vyzkoušet své schopnosti, než se zaváže.
 ### Mohu získat dočasnou licenci pro testovací účely?
  Ano, zabezpečit a[dočasná licence](https://purchase.aspose.com/temporary-license/) vyhodnotit Aspose.3D komplexně.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

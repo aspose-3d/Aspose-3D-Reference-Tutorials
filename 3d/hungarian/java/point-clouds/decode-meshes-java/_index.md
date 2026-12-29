@@ -67,10 +67,6 @@ url: /hu/java/point-clouds/decode-meshes-java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pontfelhőből Háló – Hálózatok dekódolása az Aspose.3D Java-val
 
 ## Bevezetés
@@ -200,11 +196,3 @@ A: A renderelést a saját motorod kezeli; az Aspose.3D a fájlmanipulációra �
 - [Hogyan konvertáljunk hálót pontfelhővé Java‑ban az Aspose.3D használatával](/3d/java/point-clouds/create-point-clouds-java/)
 - [Hogyan hozzunk létre sokszögeket 3D hálókban – Java útmutató az Aspose.3D‑val](/3d/java/transforming-3d-meshes/create-polygons-in-meshes/)
 - [Hogyan számítsuk ki a háló normáljait és adjunk normálvektorokat 3D hálókhoz Java‑ban (Az Aspose.3D használatával)](/3d/java/3d-mesh-data/generate-mesh-data/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

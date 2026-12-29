@@ -7,10 +7,6 @@ weight: 13
 url: /net/loading-and-saving/ply/encode-mesh/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Encoding Mesh to PLY Format
 
 ## Introduction
@@ -62,10 +58,3 @@ You can obtain a temporary license [here](https://purchase.aspose.com/temporary-
 Visit the Aspose.3D forum [here](https://forum.aspose.com/c/3d/18) to connect with the community and seek assistance.
 ### 5. Is there a free trial available for Aspose.3D?
 Certainly! Explore the capabilities of Aspose.3D with a free trial [here](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -9,10 +9,6 @@ url: /id/net/3d-modeling/primitive-3d-models/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat Model Kotak 3D dan Silinder dengan Aspose.3D
 
 ## Pendahuluan
@@ -142,10 +138,3 @@ A5: Ya, jelajahi lebih banyak tutorial dan contoh di [dokumentasi](https://refer
 **Penulis:** Aspose  
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

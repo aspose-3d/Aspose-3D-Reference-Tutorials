@@ -7,10 +7,6 @@ weight: 12
 url: /vi/net/meshes/convert-primitive-to-mesh/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi nguyên thủy tham số thành lưới
 
 ## Giới thiệu
@@ -26,7 +22,6 @@ Các hình dạng nguyên thủy của Aspose.3D đóng vai trò là khối xây
 Cho dù bạn đang tạo trực quan hóa 3D, mô phỏng hay nội dung trò chơi, các nguyên hàm của Aspose.3D cung cấp nền tảng vững chắc cho mô hình hóa quy trình. Với khả năng xác định và thao tác nguyên thủy theo chương trình, bạn có thể hợp lý hóa quy trình tạo nội dung 3D của mình và xây dựng các mô hình 3D ấn tượng một cách hiệu quả.
 
 Trong hướng dẫn này, bạn sẽ tìm hiểu cách chuyển đổi các hình dạng nguyên thủy như hình hộp, hình cầu, hình trụ và hình chóp thành lưới 3D bằng Aspose.3D, cho phép bạn tạo các mô hình 3D phức tạp theo chương trình.
-
 
 ## Điều kiện tiên quyết
 Trước khi đi sâu vào hướng dẫn, hãy đảm bảo bạn có sẵn các điều kiện tiên quyết sau:
@@ -79,9 +74,3 @@ Có, Aspose.3D hỗ trợ nhiều khung .NET, đảm bảo khả năng tương t
  Có, hãy khám phá Aspose.3D với[dùng thử miễn phí](https://releases.aspose.com/) để trải nghiệm khả năng của nó trước khi đưa ra cam kết.
 ### Tôi có thể xin giấy phép tạm thời cho mục đích thử nghiệm không?
  Có, bảo đảm một[giấy phép tạm thời](https://purchase.aspose.com/temporary-license/) để đánh giá Aspose.3D một cách toàn diện.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

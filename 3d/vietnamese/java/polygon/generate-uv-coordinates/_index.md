@@ -65,10 +65,6 @@ url: /vi/java/polygon/generate-uv-coordinates/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Tạo Tọa Độ UV Java – Tạo UV cho Mô Hình 3D
 
 ## Giới thiệu
@@ -220,9 +216,3 @@ A5: Có, bạn có thể mua giấy phép tạm thời [here](https://purchase.a
 - [Cách tạo UV – Áp dụng tọa độ UV cho đối tượng 3D trong Java với Aspose.3D](/3d/java/geometry/apply-uv-coordinates-to-3d-objects/)
 - [Tạo UV Mapping Java – Thao tác đa giác trong mô hình 3D với Java](/3d/java/polygon/)
 - [Cách xuất OBJ - Thay đổi hướng mặt phẳng để định vị cảnh 3D chính xác trong Java](/3d/java/3d-scenes-and-models/change-plane-orientation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

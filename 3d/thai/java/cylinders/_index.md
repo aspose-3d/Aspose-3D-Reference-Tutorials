@@ -38,10 +38,6 @@ url: /th/java/cylinders/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ทำงานกับทรงกระบอกใน Aspose.3D สำหรับ Java
 
 ## บทนำ
@@ -130,10 +126,3 @@ A: เรียก `scene.save("myModel.obj", FileFormat.OBJ)` สำหรั�
 - [วิธีสร้างโมเดล 3D - โมเดลพื้นฐานด้วย Aspose.3D for Java](/3d/java/primitive-3d-models/)
 - [ฝังเทกซ์เจอร์ FBX ใน Java – ใช้วัสดุกับวัตถุ 3D ด้วย Aspose.3D](/3d/java/geometry/apply-materials-to-3d-objects/)
 - [วิธีส่งออกฉากเป็น FBX และดึงข้อมูลฉาก 3D ใน Java](/3d/java/3d-scenes-and-models/get-scene-information/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

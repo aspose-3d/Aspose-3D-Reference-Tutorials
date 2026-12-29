@@ -7,10 +7,6 @@ weight: 12
 url: /th/java/rendering-3d-scenes/render-to-buffered-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เรนเดอร์ฉาก 3 มิติเป็นภาพที่บัฟเฟอร์เพื่อการประมวลผลเพิ่มเติมใน Java
 
 ## การแนะนำ
@@ -112,9 +108,3 @@ ImageIO.write(image, "png", new File(output));
 ### คำถามที่ 5: มีตัวเลือกการเรนเดอร์เพิ่มเติมหรือไม่
 
  A5: ใช่ สำรวจเอกสาร Aspose.3D[ที่นี่](https://reference.aspose.com/3d/java/) สำหรับข้อมูลที่ครอบคลุมเกี่ยวกับตัวเลือกการเรนเดอร์
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 11
 url: /ar/net/rendering/render-3d-model-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # عرض صورة نموذجية ثلاثية الأبعاد من الكاميرا
 
 ## مقدمة
@@ -95,9 +91,3 @@ scene.Render(cam, "Your Output Directory" + "Render3DModelImageFromCamera.png", 
  ج: راجع[توثيق](https://reference.aspose.com/3d/net/) للحصول على إرشادات متعمقة حول Aspose.3D لـ .NET.
 ### س: كيف يمكنني شراء Aspose.3D لـ .NET؟
  ج: قم بزيارة[صفحة الشراء](https://purchase.aspose.com/buy) للحصول على الترخيص الذي يناسب احتياجاتك.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

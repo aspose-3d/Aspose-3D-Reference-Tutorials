@@ -7,10 +7,6 @@ weight: 36
 url: /it/net/license/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Licenza
 
 ## introduzione
@@ -28,9 +24,3 @@ Sbloccare l'intero potenziale di Aspose.3D per .NET attraverso una licenza adegu
 ## Tutorial sulla licenza
 ### [Applicazione della licenza ad Aspose.3D per .NET](./apply-license/)
 Sblocca la potenza di Aspose.3D per .NET applicando una licenza senza problemi. Segui la nostra guida passo passo per un'esperienza di integrazione fluida.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

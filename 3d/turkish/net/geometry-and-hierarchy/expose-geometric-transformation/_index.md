@@ -7,10 +7,6 @@ weight: 13
 url: /tr/net/geometry-and-hierarchy/expose-geometric-transformation/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Geometrik Dönüşümün Ortaya Çıkarılması
 
 ## giriiş
@@ -104,9 +100,3 @@ Cevap1: Aspose.3D, çok çeşitli .NET çerçeveleriyle uyumludur ve çeşitli p
 ### S5: Aspose.3D for .NET'i nasıl satın alabilirim?
 
  Cevap5: Aspose.3D for .NET'i satın almak için şu adresi ziyaret edin:[satın alma sayfası](https://purchase.aspose.com/buy) Aspose'un web sitesinde.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

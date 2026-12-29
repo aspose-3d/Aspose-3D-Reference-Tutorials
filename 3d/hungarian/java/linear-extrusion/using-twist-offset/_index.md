@@ -70,10 +70,6 @@ url: /hu/java/linear-extrusion/using-twist-offset/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose 3D licenc használata csavarkésés eltolású extrúzióhoz Java-ban
 
 ## Bevezetés
@@ -203,15 +199,8 @@ A: Igen, nézd meg a [dokumentációt](https://reference.aspose.com/3d/java/) to
 **Tesztelve a következővel:** Aspose.3D for Java 24.11 (latest)  
 **Szerző:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó oktatóanyagok
 
 - [3D extrúzió létrehozása Java-val az Aspose.3D használatával](/3d/java/linear-extrusion/performing-linear-extrusion/)
 - [3D jelenet létrehozása csavarral lineáris extrúzióban – Aspose.3D for Java](/3d/java/linear-extrusion/applying-twist/)
 - [Hogyan állítsuk be az irányt lineáris extrúzióban az Aspose.3D for Java-val](/3d/java/linear-extrusion/setting-direction/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

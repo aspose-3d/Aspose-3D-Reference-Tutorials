@@ -34,10 +34,6 @@ url: /de/java/point-clouds/create-point-clouds-java/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mesh in Punktwolke konvertieren in Java mit Aspose 3D API
 
 In vielen Grafik-, Simulations- und Datenvisualisierungsprojekten muss man ein 3D‑Mesh in eine **Punktwolke** umwandeln. Dieses Tutorial zeigt Ihnen **wie man ein Mesh in eine Punktwolke konvertiert** mithilfe der **Aspose 3D API** für Java und anschließend das Ergebnis als kompakte DRACO‑Datei speichert. Am Ende haben Sie eine einsatzbereite Punktwolken‑Datei, die Sie mit nur wenigen Codezeilen in Rendering‑Engines, KI‑Pipelines oder AR/VR‑Anwendungen einspeisen können.
@@ -134,15 +130,8 @@ A: Detaillierte API‑Referenz ist verfügbar unter [Dokumentation](https://re
 **Getestet mit:** Aspose.3D Java 24.12  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Verwandte Tutorials
 
 - [aspose 3d Punktwolke – 3D‑Szenen als Punktwolken exportieren mit Aspose.3D für Java](/3d/java/point-clouds/export-3d-scenes-point-clouds-java/)
 - [Aspose 3D Punktwolke aus Kugeln in Java erzeugen](/3d/java/point-clouds/generate-point-clouds-spheres-java/)
 - [PLY‑Datei in Java importieren – PLY‑Punktwolken nahtlos laden](/3d/java/point-clouds/load-ply-point-clouds-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

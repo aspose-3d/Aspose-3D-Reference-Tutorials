@@ -16,10 +16,6 @@ url: /ru/net/geometry-and-hierarchy/create-cube-scenes/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать сцены куба с помощью Aspose.3D для .NET
 
 ## Введение
@@ -168,10 +164,3 @@ A: Получите временную лицензию [здесь](https://pur
 **Last Updated:** 2026-04-12  
 **Tested With:** Aspose.3D for .NET 24.11 (latest at time of writing)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

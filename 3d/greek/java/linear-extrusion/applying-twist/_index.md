@@ -67,10 +67,6 @@ url: /el/java/linear-extrusion/applying-twist/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose 3D Java: δημιουργία 3D σκηνής με στρίψιμο εξώθησης
 
 Σε αυτό το **java 3d scene** tutorial θα μάθετε πώς να **δημιουργήσετε μια 3D σκηνή**, να εφαρμόσετε ένα *linear extrusion twist* και τελικά να **εξάγετε αρχεία OBJ Java** χρησιμοποιώντας **Aspose 3D Java**. Είτε δημιουργείτε ένα στοιχείο παιχνιδιού, ένα πρωτότυπο CAD ή ένα οπτικό εφέ, η προσθήκη στρίψιμου κατά την εξώθηση δίνει στα μοντέλα σας μια δυναμική, σπειροειδή εμφάνιση που είναι αδύνατη με απλή εξώθηση.
@@ -238,10 +234,3 @@ scene.save(MyDir + "TwistInLinearExtrusion.obj", FileFormat.WAVEFRONTOBJ);
 - [Πώς να δημιουργήσετε σκηνή 3d με Twist Offset στην Linear Extrusion χρησιμοποιώντας Aspose.3D for Java](/3d/java/linear-extrusion/using-twist-offset/)
 - [Πώς να ορίσετε κατεύθυνση στην Linear Extrusion με Aspose.3D for Java](/3d/java/linear-extrusion/setting-direction/)
 - [Δημιουργία 3D Extrusion Java με Aspose.3D](/3d/java/linear-extrusion/performing-linear-extrusion/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

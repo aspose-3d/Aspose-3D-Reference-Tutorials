@@ -7,10 +7,6 @@ weight: 10
 url: /sv/net/materials/create-scene-embedded-texture/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa en scen med inbäddad textur
 
 ## Introduktion
@@ -115,9 +111,3 @@ S: Aspose.3D tillhandahåller animeringsmöjligheter; se dokumentationen för de
  A: Besök[Aspose.3D-forum](https://forum.aspose.com/c/3d/18) för samhällsstöd och diskussioner.
 ### F: Kan jag använda Aspose.3D för kommersiella projekt?
  S: Ja, du kan köpa en licens[här](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

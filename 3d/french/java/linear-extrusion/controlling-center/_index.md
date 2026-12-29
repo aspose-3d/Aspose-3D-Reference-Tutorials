@@ -71,10 +71,6 @@ url: /fr/java/linear-extrusion/controlling-center/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un maillage 3D Java – Centre dans l'extrusion linéaire
 
 ## Introduction
@@ -240,10 +236,3 @@ En terminant ce **java 3d graphics tutorial**, vous savez maintenant comment **c
 - [Créer une extrusion 3D Java avec Aspose.3D](/3d/java/linear-extrusion/performing-linear-extrusion/)
 - [Comment définir la direction dans l'extrusion linéaire avec Aspose.3D pour Java](/3d/java/linear-extrusion/setting-direction/)
 - [Créer une scène 3D avec torsion dans l'extrusion linéaire – Aspose.3D pour Java](/3d/java/linear-extrusion/applying-twist/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

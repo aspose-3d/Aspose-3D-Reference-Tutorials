@@ -7,10 +7,6 @@ weight: 17
 url: /zh-hant/net/geometry-and-hierarchy/setup-normals-cube/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在立方體上設定法線
 
 ## 介紹
@@ -106,9 +102,3 @@ A2：當然！您可以從以下位置下載免費試用版[這裡](https://rele
 ### Q5：學習Aspose.3D還有其他資源嗎？
 
  A5：探索廣泛[文件](https://reference.aspose.com/3d/net/)發現更多功能和技巧。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -9,10 +9,6 @@ url: /ko/java/transforming-3d-meshes/generate-tangent-binormal-data/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 3D 메쉬를 삼각형화하고 접선 및 바이노멀 데이터를 생성하는 방법
 
 실감 나는 3D 그래픽을 만들려면 종종 **how to triangulate mesh**(메시 삼각형화)와 적절한 쉐이딩을 위한 메쉬 접선 계산이 핵심입니다. 이 튜토리얼에서는 메쉬를 삼각형화하고, 접선 및 바이노멀 데이터를 생성하며, 업데이트된 씬을 저장하는 과정을 **Aspose.3D Java**를 사용해 단계별로 배웁니다. 끝까지 진행하면 Java 기반 3D 파이프라인에 바로 적용할 수 있는 견고하고 프로덕션 준비된 워크플로우를 얻게 됩니다.
@@ -58,7 +54,6 @@ MyDir = MyDir + "document.fbx";
 Scene scene = new Scene();
 scene.open(MyDir);
 ````
-
 
 > **Pro tip:** `"Your Document Directory"`를 머신의 절대 경로로 바꾸고, 파일 이름이 편집하려는 실제 FBX 파일과 일치하는지 확인하세요.
 
@@ -109,10 +104,3 @@ A: 정점 속성을 표시하는 3‑D 뷰어(예: Blender)에서 내보낸 파�
 **마지막 업데이트:** 2026-03-18  
 **테스트 환경:** Aspose.3D for Java 24.11  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

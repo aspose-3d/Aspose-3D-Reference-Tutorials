@@ -10,10 +10,6 @@ url: /de/net/3d-modeling/working-with-cylinder/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # So erstellen Sie einen Zylinder mit Scherunterseite – Aspose.3D für .NET
 
 ## Einführung
@@ -150,10 +146,3 @@ A: Die Bibliothek ist vollständig kompatibel mit .NET Core, .NET 5+ und .NET�
 **Zuletzt aktualisiert:** 2026-03-26  
 **Getestet mit:** Aspose.3D für .NET (neueste Version)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

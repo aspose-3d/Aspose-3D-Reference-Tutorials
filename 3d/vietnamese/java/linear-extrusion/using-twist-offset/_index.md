@@ -69,10 +69,6 @@ url: /vi/java/linear-extrusion/using-twist-offset/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sử dụng giấy phép Aspose 3D cho Twist Offset Extrusion trong Java
 
 ## Giới thiệu
@@ -203,15 +199,8 @@ A: Có, tham khảo [documentation](https://reference.aspose.com/3d/java/) để
 **Kiểm tra với:** Aspose.3D for Java 24.11 (latest)  
 **Tác giả:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Hướng dẫn liên quan
 
 - [Tạo 3D Extrusion Java với Aspose.3D](/3d/java/linear-extrusion/performing-linear-extrusion/)
 - [Tạo cảnh 3D với Twist trong Linear Extrusion – Aspose.3D for Java](/3d/java/linear-extrusion/applying-twist/)
 - [Cách đặt hướng trong Linear Extrusion với Aspose.3D cho Java](/3d/java/linear-extrusion/setting-direction/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

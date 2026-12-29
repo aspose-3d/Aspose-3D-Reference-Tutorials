@@ -10,10 +10,6 @@ url: /tr/net/animation/property-to-document/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.3D for .NET ile 3D Sahnelere Küp Nasıl Canlandırılır
 
 ## Giriş
@@ -196,10 +192,3 @@ Tebrikler! Aspose.3D for .NET kullanarak bir 3D sahnede **küp nasıl canlandır
 **Son Güncelleme:** 2026-03-28  
 **Test Edilen Versiyon:** Aspose.3D 24.11 for .NET  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

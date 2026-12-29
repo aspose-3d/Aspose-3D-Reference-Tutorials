@@ -40,10 +40,6 @@ url: /ru/java/geometry/triangulate-meshes-for-optimized-rendering/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как триангулировать сетку для оптимизированного рендеринга в Java с Aspose.3D
 
 Триангуляция сетки — это базовая техника преобразования сложной полигональной геометрии в простые треугольники, которые браузеры и движки рендеринга обрабатывают наиболее эффективно. В этом руководстве вы узнаете **как триангулировать сетку** с помощью Aspose.3D для Java, шаг, который напрямую **повышает производительность рендеринга** и позволяет **сохранить сцену в формате FBX** для последующих конвейеров.
@@ -157,10 +153,3 @@ scene.save(MyDir, FileFormat.FBX7400ASCII);
 **Последнее обновление:** 2026-05-24  
 **Тестировано с:** Aspose.3D for Java 24.11  
 **Автор:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

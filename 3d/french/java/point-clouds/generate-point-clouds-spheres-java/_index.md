@@ -43,10 +43,6 @@ url: /fr/java/point-clouds/generate-point-clouds-spheres-java/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Générer un nuage de points Aspose 3D à partir de sphères en Java
 
 ## Introduction
@@ -227,15 +223,8 @@ FileFormat.DRACO.encode(sphere, "Your Document Directory" + "sphere.drc", opt);
 // ExEnd:5
 ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriels associés
 
 - [Comment convertir un maillage en nuage de points en Java avec Aspose.3D](/3d/java/point-clouds/create-point-clouds-java/)
 - [Comment exporter PLY - Nuages de points avec Aspose.3D pour Java](/3d/java/point-clouds/export-point-clouds-ply-java/)
 - [Comment créer un maillage sphère en Java – Compresser les maillages 3D avec Google Draco](/3d/java/3d-mesh-data/compress-meshes-google-draco/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

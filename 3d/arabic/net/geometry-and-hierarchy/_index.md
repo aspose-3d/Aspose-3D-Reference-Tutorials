@@ -9,10 +9,6 @@ url: /ar/net/geometry-and-hierarchy/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # الهندسة والهرمية
 
 ## مقدمة
@@ -142,10 +138,3 @@ A: قم بتجميع التحويلات حيثما أمكن وأعد استخد�
 **المؤلف:** Aspose
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

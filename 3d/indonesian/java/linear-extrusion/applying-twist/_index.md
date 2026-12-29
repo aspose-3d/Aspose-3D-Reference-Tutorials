@@ -66,10 +66,6 @@ url: /id/java/linear-extrusion/applying-twist/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose 3D Java: buat adegan 3D dengan ekstrusi berputar
 
 Dalam tutorial **java 3d scene** ini Anda akan belajar cara **membuat adegan 3D**, menerapkan *linear extrusion twist*, dan akhirnya **mengekspor file OBJ Java** menggunakan **Aspose 3D Java**. Baik Anda membuat aset game, prototipe CAD, atau efek visual, menambahkan twist selama ekstrusi memberi model Anda tampilan dinamis seperti spiral yang tidak mungkin dicapai dengan ekstrusi biasa.
@@ -246,11 +242,3 @@ scene.save(MyDir + "TwistInLinearExtrusion.obj", FileFormat.WAVEFRONTOBJ);
 - [Cara membuat adegan 3d dengan Twist Offset dalam Linear Extrusion menggunakan Aspose.3D untuk Java](/3d/java/linear-extrusion/using-twist-offset/)
 - [Cara Mengatur Arah dalam Linear Extrusion dengan Aspose.3D untuk Java](/3d/java/linear-extrusion/setting-direction/)
 - [Buat Extrusi 3D Java dengan Aspose.3D](/3d/java/linear-extrusion/performing-linear-extrusion/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

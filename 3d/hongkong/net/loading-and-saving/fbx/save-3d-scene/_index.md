@@ -7,10 +7,6 @@ weight: 20
 url: /zh-hant/net/loading-and-saving/fbx/save-3d-scene/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將 3D 場景儲存到 FBX 文件
 
 ## 介紹
@@ -55,7 +51,6 @@ scene.Save(dstStream, FileFormat.FBX7500ASCII);
 ```
 
 使用以下命令將載入的 3D 場景儲存到記憶體流`Save`方法，指定所需的文件格式（在本例中為 FBX7500ASCII）。
-
 
 ### 步驟 3：將場景儲存到本機路徑
 
@@ -110,9 +105,3 @@ A2：當然！ Aspose.3D 與其他 .NET 函式庫無縫集成，增強了應用�
 ### Q5：Aspose.3D 有免費試用版嗎？
 
  A5：是的，透過抓住您的[免費試用](https://releases.aspose.com/)今天！
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

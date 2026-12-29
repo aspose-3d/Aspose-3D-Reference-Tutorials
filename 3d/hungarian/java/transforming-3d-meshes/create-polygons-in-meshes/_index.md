@@ -71,10 +71,6 @@ url: /hu/java/transforming-3d-meshes/create-polygons-in-meshes/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Poligonok létrehozása Java-ban – útmutató 3D hálókhoz az Aspose.3D használatával
 
 ## Bevezetés
@@ -186,15 +182,8 @@ A: Látogassa meg az **[Aspose.3D fórumot](https://forum.aspose.com/c/3d/18)** 
 **Tested With:** Aspose.3D for Java (latest release)  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó útmutatók
 
 - [Tanulja meg, hogyan trianguláljon hálókat a Java-ban az Aspose.3D használatával a teljesítmény‑optimalizált rendereléshez](/3d/java/geometry/triangulate-meshes-for-optimized-rendering/)
 - [Hogyan számítsa ki a háló normálvektorait és adjon hozzá normálokat 3D hálókhoz Java-ban (Az Aspose.3D használatával)](/3d/java/3d-mesh-data/generate-mesh-data/)
 - [Hogyan trianguláljon hálót és generáljon tangent‑ és binormal‑adatokat 3D hálókhoz Java-ban](/3d/java/transforming-3d-meshes/generate-tangent-binormal-data/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

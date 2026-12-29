@@ -9,10 +9,6 @@ url: /zh/net/license/apply-license/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 为 Aspose.3D for .NET 应用许可证
 
 ## 介绍
@@ -162,10 +158,3 @@ A5：请在 [here](https://purchase.aspose.com/buy) 进行购买。
 **最后更新：** 2026-01-25  
 **测试环境：** Aspose.3D 24.11 for .NET  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 14
 url: /es/net/geometry-and-hierarchy/material-to-cube/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aplicar material al cubo
 
 ## Introducción
@@ -142,9 +138,3 @@ R3: Sí, Aspose.3D brinda soporte integral para crear y manipular animaciones en
 ### P5: ¿Cómo puedo obtener asistencia para cualquier problema o consulta?
 
  A5: Visita el[Foro Aspose.3D](https://forum.aspose.com/c/3d/18) para conectarse con la comunidad y buscar ayuda.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

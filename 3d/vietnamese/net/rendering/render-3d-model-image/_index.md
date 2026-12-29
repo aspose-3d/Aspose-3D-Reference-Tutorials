@@ -7,10 +7,6 @@ weight: 11
 url: /vi/net/rendering/render-3d-model-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hiển thị hình ảnh mô hình 3D từ máy ảnh
 
 ## Giới thiệu
@@ -95,9 +91,3 @@ Trả lời: Có, bạn có thể khám phá các tính năng của Aspose.3D b�
  Đáp: Hãy tham khảo[tài liệu](https://reference.aspose.com/3d/net/) để được hướng dẫn chuyên sâu về Aspose.3D cho .NET.
 ### Câu hỏi: Làm cách nào để mua Aspose.3D cho .NET?
  Đáp: Hãy ghé thăm[trang mua hàng](https://purchase.aspose.com/buy) để có được giấy phép phù hợp nhất với nhu cầu của bạn.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

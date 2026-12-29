@@ -7,10 +7,6 @@ weight: 10
 url: /zh-hant/net/loading-and-saving/draco/decode-mesh/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 解碼網
 
 ## 介紹
@@ -61,9 +57,3 @@ var pointCloud = (PointCloud)FileFormat.Draco.Decode("Your Document Directory" +
 當然！抓住你的[免費試用](https://releases.aspose.com/)在做出任何承諾之前體驗 Aspose.3D 的強大功能。
 ### 短期專案需要臨時許可證嗎？
 前往[臨時執照](https://purchase.aspose.com/temporary-license/)並取得適合您專案需求的臨時許可證。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

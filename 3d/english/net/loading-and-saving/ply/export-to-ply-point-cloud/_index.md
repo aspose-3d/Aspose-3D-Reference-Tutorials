@@ -7,10 +7,6 @@ weight: 16
 url: /net/loading-and-saving/ply/export-to-ply-point-cloud/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exporting to PLY Format as Point Cloud
 
 ## Introduction
@@ -65,9 +61,3 @@ Visit the [Aspose.3D forum](https://forum.aspose.com/c/3d/18) to connect with th
 Yes, explore the features with a [free trial](https://releases.aspose.com/) before making a commitment.
 ### 5. How do I obtain a temporary license?
 For temporary licensing options, visit [this link](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

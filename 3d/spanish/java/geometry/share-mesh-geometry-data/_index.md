@@ -39,10 +39,6 @@ url: /es/java/geometry/share-mesh-geometry-data/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir malla a FBX y establecer el color del material en Java 3D
 
 ## Introducción
@@ -198,16 +194,8 @@ Sí, puedes crear una nueva `Scene`, añadir los nodos deseados y luego guardar 
 **Tested With:** Aspose.3D 24.11 for Java  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriales relacionados
 
 - [Cómo dividir la malla por material en Java usando Aspose.3D](/3d/java/3d-mesh-data/split-meshes-by-material/)
 - [Incrustar textura FBX en Java – Aplicar materiales a objetos 3D con Aspose.3D](/3d/java/geometry/apply-materials-to-3d-objects/)
 - [Cómo exportar escena a FBX y obtener información de la escena 3D en Java](/3d/java/3d-scenes-and-models/get-scene-information/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

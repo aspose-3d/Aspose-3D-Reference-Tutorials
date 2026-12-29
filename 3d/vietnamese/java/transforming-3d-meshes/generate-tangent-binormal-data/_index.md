@@ -11,10 +11,6 @@ url: /vi/java/transforming-3d-meshes/generate-tangent-binormal-data/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách phân tam giác Mesh và tạo dữ liệu Tangent và Binormal cho Mesh 3D trong Java
 
 Việc tạo đồ họa 3‑D thực tế thường phụ thuộc vào **cách phân tam giác mesh** và sau đó tính các tangent của mesh để shading đúng. Trong hướng dẫn này, bạn sẽ học từng bước cách phân tam giác một mesh, tạo dữ liệu tangent và binormal, và lưu cảnh đã cập nhật — tất cả đều sử dụng **Aspose.3D Java**. Khi kết thúc, bạn sẽ có một quy trình làm việc vững chắc, sẵn sàng cho sản xuất mà bạn có thể tích hợp vào bất kỳ pipeline 3‑D nào dựa trên Java.
@@ -62,7 +58,6 @@ MyDir = MyDir + "document.fbx";
 Scene scene = new Scene();
 scene.open(MyDir);
 ````
-
 
 > **Mẹo chuyên nghiệp:** Thay thế `"Your Document Directory"` bằng đường dẫn tuyệt đối trên máy của bạn, và đảm bảo tên tệp khớp với tệp FBX thực tế mà bạn muốn chỉnh sửa.
 
@@ -115,10 +110,3 @@ A: Mở tệp đã xuất trong một trình xem 3‑D hiển thị các thuộc
 **Cập nhật lần cuối:** 2026-03-18  
 **Được kiểm tra với:** Aspose.3D for Java 24.11  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

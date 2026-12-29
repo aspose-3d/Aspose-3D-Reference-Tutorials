@@ -51,10 +51,6 @@ url: /cs/java/polygon/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipulace s polygony ve 3D modelech pomocí Javy
 
 ## Úvod
@@ -142,11 +138,3 @@ A: OBJ, FBX, glTF a STL (při použití rozšířeného STL formátu) všechny z
 - [Jak vytvořit UV souřadnice pro Java 3D modely](/3d/java/polygon/generate-uv-coordinates/)
 - [Jak generovat UV souřadnice – aplikovat UV na 3D objekty v Javě s Aspose.3D](/3d/java/geometry/apply-uv-coordinates-to-3d-objects/)
 - [Jak použít Aspose – převést polygony na trojúhelníky v Java 3D](/3d/java/polygon/convert-polygons-triangles/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

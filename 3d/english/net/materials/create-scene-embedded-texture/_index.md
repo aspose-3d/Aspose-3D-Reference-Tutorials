@@ -7,10 +7,6 @@ weight: 10
 url: /net/materials/create-scene-embedded-texture/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Creating a Scene with Embedded Texture
 
 ## Introduction
@@ -115,10 +111,3 @@ A: Yes, you can download the trial version [here](https://releases.aspose.com/).
 A: Visit the [Aspose.3D forum](https://forum.aspose.com/c/3d/18) for community support and discussions.
 ### Q: Can I use Aspose.3D for commercial projects?
 A: Yes, you can purchase a license [here](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 19
 url: /ja/net/geometry-and-hierarchy/transformation-node-euler-angles/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # オイラー角によるノードの変換
 
 ## 導入
@@ -49,7 +45,6 @@ Scene scene = new Scene();
 ```
 
 まず、を使用して新しい 3D シーンを作成します。`Scene`クラス。
-
 
 ## ステップ 2: プリミティブ ボックスを使用してメッシュを作成する
 
@@ -119,9 +114,3 @@ A2: はい、複数の変換を組み合わせて適用して、複雑な効果�
 ### Q5: サポートが必要ですか、それとも具体的な質問がありますか?
 
  A5: にアクセスしてください。[Aspose.3D フォーラム](https://forum.aspose.com/c/3d/18)コミュニティサポートのために。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

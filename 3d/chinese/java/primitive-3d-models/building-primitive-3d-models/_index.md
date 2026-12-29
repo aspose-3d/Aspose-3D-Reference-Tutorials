@@ -58,10 +58,6 @@ url: /zh/java/primitive-3d-models/building-primitive-3d-models/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 导出场景为 FBX 并使用 Aspose.3D Java 构建圆柱体
 
 ## 介绍
@@ -187,8 +183,3 @@ A: 您可以通过网站获取 [temporary license](https://purchase.aspose.com/t
 - [如何将场景导出为 FBX 并在 Java 中检索 3D 场景信息](/3d/java/3d-scenes-and-models/get-scene-information/)
 - [如何在 Java 中导出 FBX 并构建节点层次结构](/3d/java/geometry/build-node-hierarchies/)
 - [如何使用 Aspose.3D for Java 创建圆柱体模型](/3d/java/cylinders/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

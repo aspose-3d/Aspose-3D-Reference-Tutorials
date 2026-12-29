@@ -43,10 +43,6 @@ url: /hu/java/point-clouds/generate-point-clouds-spheres-java/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose 3D pontfelhő generálása gömbökből Java-ban
 
 ## Bevezetés
@@ -227,15 +223,8 @@ FileFormat.DRACO.encode(sphere, "Your Document Directory" + "sphere.drc", opt);
 // ExEnd:5
 ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó oktatóanyagok
 
 - [Hogyan konvertáljunk hálót pontfelhővé Java-ban az Aspose.3D használatával](/3d/java/point-clouds/create-point-clouds-java/)
 - [Hogyan exportáljunk PLY - pontfelhőket az Aspose.3D for Java-val](/3d/java/point-clouds/export-point-clouds-ply-java/)
 - [Hogyan hozzunk létre gömb hálót Java-ban – 3D hálók tömörítése a Google Draco-val](/3d/java/3d-mesh-data/compress-meshes-google-draco/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

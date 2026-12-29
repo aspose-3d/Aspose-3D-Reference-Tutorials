@@ -7,10 +7,6 @@ weight: 10
 url: /cs/net/3d-modeling/linear-extrusion/center-in-linear-extrusion/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Střed v lineárním vytlačování
 
 ## Úvod
@@ -115,10 +111,3 @@ A1: Aspose.3D primárně podporuje .NET jazyky jako C# a VB.NET.
 ### Q5: Kde mohu zakoupit licenci Aspose.3D for .NET?
 
  A5: Kupte si licenci[tady](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

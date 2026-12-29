@@ -7,10 +7,6 @@ weight: 16
 url: /tr/net/loading-and-saving/ply/export-to-ply-point-cloud/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nokta Bulutu Olarak PLY Formatına Aktarma
 
 ## giriiş
@@ -65,9 +61,3 @@ Aspose.3D, çeşitli .NET çerçevelerini destekleyerek çok çeşitli geliştir
  Evet, özellikleri bir[ücretsiz deneme](https://releases.aspose.com/) bir taahhütte bulunmadan önce.
 ### 5. Geçici lisansı nasıl alabilirim?
  Geçici lisanslama seçenekleri için şu adresi ziyaret edin:[bu bağlantı](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

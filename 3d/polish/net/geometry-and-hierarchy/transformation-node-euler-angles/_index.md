@@ -7,10 +7,6 @@ weight: 19
 url: /pl/net/geometry-and-hierarchy/transformation-node-euler-angles/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Transformacja węzła według kątów Eulera
 
 ## Wstęp
@@ -49,7 +45,6 @@ Scene scene = new Scene();
 ```
 
  Zacznij od utworzenia nowej sceny 3D za pomocą narzędzia`Scene` klasa.
-
 
 ## Krok 2: Utwórz siatkę za pomocą prymitywnego pudełka
 
@@ -119,9 +114,3 @@ Odpowiedź 2: Tak, możesz łączyć i stosować wiele transformacji, aby uzyska
 ### P5: Potrzebujesz pomocy lub masz konkretne pytania?
 
  A5: Odwiedź[Forum Aspose.3D](https://forum.aspose.com/c/3d/18) za wsparcie społeczności.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

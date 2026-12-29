@@ -7,10 +7,6 @@ weight: 15
 url: /tr/net/meshes/convert-sphere-mesh-triangle-memory-layout/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Özel Bellek Düzeni ile Sphere Mesh'i Üçgen Mesh'e Dönüştürme
 
 ## giriiş
@@ -80,9 +76,3 @@ C: Evet, Aspose.3D for .NET çeşitli .NET çerçeveleriyle uyumludur.
  C: Aspose.3D for .NET belgelerini inceleyin ve[GitHub deposu](https://github.com/aspose-3d/Aspose.3D-for-.NET) Örnek projeler için.
 ### S: Aspose.3D for .NET desteği için aktif bir topluluk var mı?
  C: Evet, katılın[Aspose.3D for .NET forumu](https://forum.aspose.com/c/3d/18) toplumdan yardım almak için.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

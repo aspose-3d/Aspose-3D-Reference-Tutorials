@@ -64,10 +64,6 @@ url: /ja/java/linear-extrusion/applying-twist/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose 3D Java: ツイスト押し出しで3Dシーンを作成する
 
 この **java 3d scene** チュートリアルでは、**3Dシーンの作成**方法、*線形押し出しツイスト*の適用、そして最終的に **Aspose 3D Java** を使用して **OBJ Java** ファイルを **エクスポート** する方法を学びます。ゲームアセット、CADプロトタイプ、またはビジュアルエフェクトを作成する場合でも、押し出し時にツイストを加えることで、モデルに動的で螺旋状の外観が得られ、単純な押し出しでは不可能です。
@@ -249,10 +245,3 @@ scene.save(MyDir + "TwistInLinearExtrusion.obj", FileFormat.WAVEFRONTOBJ);
 - [Aspose.3D for Java を使用した線形押し出しでツイストオフセットを持つ 3D シーンの作成方法](/3d/java/linear-extrusion/using-twist-offset/)
 - [Aspose.3D for Java で線形押し出しの方向を設定する方法](/3d/java/linear-extrusion/setting-direction/)
 - [Aspose.3D を使用した Java での 3D 押し出しの作成](/3d/java/linear-extrusion/performing-linear-extrusion/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

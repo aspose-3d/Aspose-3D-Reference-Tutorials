@@ -68,14 +68,6 @@ url: /ar/java/geometry/build-node-hierarchies/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
-  
-  
-  
-
 # كيفية بناء التسلسل الهرمي وتصدير FBX في Java باستخدام Aspose.3D  
 
 ## مقدمة  
@@ -228,11 +220,3 @@ A: راجع [documentation](https://reference.aspose.com/3d/java/) للحصول 
 - [دليل رسومات Java 3D - إنشاء مشهد مكعب ثلاثي الأبعاد باستخدام Aspose.3D](/3d/java/geometry/create-3d-cube-scene/)
 - [تطبيق التحولات الهندسية على عقدة باستخدام Aspose.3D Java API](/3d/java/geometry/expose-geometric-transformations/)
 - [حفظ مشاهد 3D في Java باستخدام Aspose.3D – تحويل ملفات 3D بفعالية](/3d/java/load-and-save/save-3d-scenes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

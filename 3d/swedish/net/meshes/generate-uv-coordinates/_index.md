@@ -7,10 +7,6 @@ weight: 11
 url: /sv/net/meshes/generate-uv-coordinates/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Generera UV-koordinater
 
 ## Introduktion
@@ -80,9 +76,3 @@ Den kostnadsfria provperioden har vissa funktionsbegränsningar, men du kan uppl
  Ja, du kan få en[tillfällig licens](https://purchase.aspose.com/temporary-license/) för testning och utvärdering.
 ### F: Var kan jag hitta ytterligare handledning och resurser?
  Utforska[Aspose.3D-dokumentation](https://reference.aspose.com/3d/net/) för omfattande guider och exempel.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

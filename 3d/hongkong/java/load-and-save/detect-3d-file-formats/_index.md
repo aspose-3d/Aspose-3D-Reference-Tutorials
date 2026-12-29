@@ -8,10 +8,6 @@ url: /zh-hant/java/load-and-save/detect-3d-file-formats/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中使用 Aspose.3D 讀取 3D 檔案
 
 ## 簡介
@@ -125,10 +121,3 @@ A：可以，使用 `FileFormat.detect(byte[] data)` 之重載直接傳入原始
 **最後更新：** 2026-03-02  
 **測試環境：** Aspose.3D 24.11 for Java  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

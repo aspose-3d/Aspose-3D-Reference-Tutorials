@@ -68,14 +68,6 @@ url: /id/java/geometry/build-node-hierarchies/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
-  
-  
-  
-
 # Cara membangun hierarki dan mengekspor FBX di Java dengan Aspose.3D  
 
 ## Pendahuluan  
@@ -228,11 +220,3 @@ Menguasai **create child nodes**, **add mesh to node**, dan **how to export FBX*
 - [Tutorial Grafik 3D Java - Buat Scene Kubus 3D dengan Aspose.3D](/3d/java/geometry/create-3d-cube-scene/)
 - [Terapkan Transformasi Geometrik ke Node Menggunakan Aspose.3D Java API](/3d/java/geometry/expose-geometric-transformations/)
 - [Simpan Scene 3D di Java dengan Aspose.3D – Konversi File 3D Secara Efisien](/3d/java/load-and-save/save-3d-scenes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

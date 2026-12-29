@@ -47,10 +47,6 @@ url: /ja/java/transforming-3d-meshes/
 weight: 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 3D グラフィックスチュートリアル – 3D メッシュの作成と変換
 
 ## はじめに
@@ -95,8 +91,6 @@ Aspose.3D は **30+** の入出力フォーマット（OBJ、STL、FBX、GLTF �
 
 `Box` は長方形プリズムのプリミティブを表し、`toMesh()` はそれをメッシュオブジェクトに変換します。  
 `Box` プリミティブをインスタンス化し、`toMesh()` メソッドを呼び出し、`Scene.save()` でメッシュをエクスポートします。この変換により、単純な幾何形状が完全なメッシュに変わり、さらに編集、テクスチャ付け、アニメーションが可能になります。プロセスは数回の API 呼び出しだけで済み、すべての標準プリミティブタイプで機能します。
-
-
 
 ## ポリゴンに取り組む
 [Aspose.3D で 3D メッシュにポリゴンを作成](./create-polygons-in-meshes/)
@@ -143,17 +137,8 @@ A: ドキュメントには JavaFX、Swing、Android 向けのプラットフォ
 **テスト環境:** Aspose.3D 24.9 for Java  
 **作者:** Aspose  
 
-
-
 ## 関連チュートリアル
 
 - [Aspose Java でメッシュ作成 – Euler 角で 3D ノードを変換](/3d/java/geometry/transform-3d-nodes-with-euler-angles/)
 - [java 3d graphics tutorial – 行列の連結 Aspose.3D](/3d/java/geometry/transform-3d-nodes-with-matrices/)
 - [3D メッシュでポリゴンを作成する方法 – Aspose.3D を使用した Java チュートリアル](/3d/java/transforming-3d-meshes/create-polygons-in-meshes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

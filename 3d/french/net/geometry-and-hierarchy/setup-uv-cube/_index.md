@@ -10,10 +10,6 @@ url: /fr/net/geometry-and-hierarchy/setup-uv-cube/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment définir les UV sur un cube
 
 ## Introduction
@@ -155,13 +151,6 @@ R4 : Visitez le forum de support [ici](https://forum.aspose.com/c/3d/18).
 ### Q5 : Des licences temporaires sont‑elles disponibles ?
 
 R5 : Oui, vous pouvez obtenir une licence temporaire [ici](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

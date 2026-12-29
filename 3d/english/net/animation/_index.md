@@ -8,10 +8,6 @@ url: /net/animation/
 date: 2026-03-28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Animate 3D Scenes with Aspose.3D for .NET
 
 ## Introduction
@@ -101,10 +97,3 @@ Unlock the magic of 3D animation with Aspose.3D for .NET. Effortlessly set up ta
 **Author:** Aspose  
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

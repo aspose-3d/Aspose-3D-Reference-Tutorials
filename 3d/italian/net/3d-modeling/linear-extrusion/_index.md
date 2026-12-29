@@ -10,10 +10,6 @@ url: /it/net/3d-modeling/linear-extrusion/
 weight: 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Estrusione Lineare
 
 ## Introduzione
@@ -91,10 +87,3 @@ A: Riutilizza gli oggetti geometria, limita il numero di vertici per fetta e abi
 **Ultimo Aggiornamento:** 2026-03-21  
 **Testato Con:** Aspose.3D per .NET (ultima versione)  
 **Autore:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

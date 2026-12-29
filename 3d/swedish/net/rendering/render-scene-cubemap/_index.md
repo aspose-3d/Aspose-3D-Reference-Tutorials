@@ -7,10 +7,6 @@ weight: 14
 url: /sv/net/rendering/render-scene-cubemap/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Återge scen till Cubemap med sex ansikten
 
 ## Introduktion
@@ -92,9 +88,3 @@ Ja, Aspose.3D stöder olika 3D-filformat, vilket ger flexibilitet i dina projekt
 Absolut! Aspose.3D stöder rendering av animerade 3D-scener.
 ### F: Var kan jag hitta detaljerad dokumentation?
  Referera till[Aspose.3D-dokumentation](https://reference.aspose.com/3d/net/) för fördjupad information.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

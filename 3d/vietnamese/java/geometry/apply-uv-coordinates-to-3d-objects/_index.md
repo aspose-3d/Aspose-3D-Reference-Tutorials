@@ -59,10 +59,6 @@ url: /vi/java/geometry/apply-uv-coordinates-to-3d-objects/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ánh xạ UV cho mô hình 3D – Cách tạo tọa độ UV và áp dụng UV cho các đối tượng 3D trong Java với Aspose.3D
 
 ## Giới thiệu
@@ -216,11 +212,3 @@ Trong hướng dẫn này, chúng ta đã tìm hiểu **cách tạo tọa độ 
 - [Cách nhúng texture trong FBX với Java – Áp dụng vật liệu cho đối tượng 3D bằng Aspose.3D](/3d/java/geometry/apply-materials-to-3d-objects/)
 - [Cài đặt chuẩn độ bóng 3D trên các đối tượng trong Java với Aspose.3D](/3d/java/geometry/set-up-normals-on-3d-objects/)
 - [Tạo UV Mapping Java – Thao tác đa giác trong mô hình 3D với Java](/3d/java/polygon/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

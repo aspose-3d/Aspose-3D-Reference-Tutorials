@@ -7,10 +7,6 @@ weight: 13
 url: /el/net/loading-and-saving/pdf/extract-all-3d-scenes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εξαγωγή όλων των τρισδιάστατων σκηνών
 
 ## Εισαγωγή
@@ -99,9 +95,3 @@ A1: Ναι, το Aspose.3D υποστηρίζει ένα ευρύ φάσμα μ�
 ### Ε5: Χρειάζεστε βοήθεια ή θέλετε να συνδεθείτε με την κοινότητα Aspose.3D;
 
  A5: Επισκεφθείτε το φόρουμ υποστήριξής μας[εδώ](https://forum.aspose.com/c/3d/18).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

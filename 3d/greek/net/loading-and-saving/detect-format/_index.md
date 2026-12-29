@@ -7,10 +7,6 @@ weight: 12
 url: /el/net/loading-and-saving/detect-format/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μορφή ανίχνευσης
 
 ## Εισαγωγή
@@ -99,9 +95,3 @@ A1: Ναι, το Aspose.3D υποστηρίζει ένα ευρύ φάσμα μ�
 ### Ε5: Μπορώ να δοκιμάσω το Aspose.3D δωρεάν πριν το αγοράσω;
 
  Α5: Σίγουρα! Κατεβάστε τη δωρεάν δοκιμαστική έκδοση από[Εκδόσεις Aspose.3D](https://releases.aspose.com/) να βιώσουν τις δυνατότητές του από πρώτο χέρι.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

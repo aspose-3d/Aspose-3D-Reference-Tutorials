@@ -52,10 +52,6 @@ url: /it/java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea animazione a fotogrammi chiave, comprimi i dati della mesh con Aspose.3D
 
 Se stai cercando **come creare animazione a fotogrammi chiave** in Java mantenendo le tue scene leggere, sei nel posto giusto. Questo hub raccoglie i tutorial più completi di Aspose.3D per Java, dalle basi della licenza alla compressione avanzata delle mesh e all'animazione a fotogrammi chiave. Che tu stia creando un'animazione 3D in tempo reale, una vetrina di prodotto o una simulazione scientifica, queste guide passo‑passo ti aiuteranno a fornire movimenti fluidi e tempi di caricamento rapidi.
@@ -149,10 +145,3 @@ A: Applica la semplificazione della mesh, rimuovi i vertici inutilizzati e abili
 **Ultimo aggiornamento:** 2026-12-13  
 **Testato con:** Aspose.3D for Java 24.12 (latest release)  
 **Autore:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

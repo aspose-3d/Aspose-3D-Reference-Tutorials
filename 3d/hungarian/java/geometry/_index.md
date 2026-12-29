@@ -52,10 +52,6 @@ url: /hu/java/geometry/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozzunk létre 3D kockát Java-val az Aspose.3D segítségével, és alkalmazzunk PBR anyagokat
 
 ## Bevezetés a 3D kocka Java-ban történő létrehozásába és a PBR anyagok alkalmazásába
@@ -176,10 +172,3 @@ A: Az Aspose.3D GitHub tárolója és a hivatalos dokumentációs oldal nyújt k
 - [Hogyan frissítsük a 3D anyagokat PBR-re Java-ban az Aspose.3D segítségével](/3d/java/load-and-save/upgrade-materials-to-pbr/)
 - [Hogyan ágyazzunk be textúrát FBX-be Java-val – Anyagok alkalmazása 3D objektumokra az Aspose.3D segítségével](/3d/java/geometry/apply-materials-to-3d-objects/)
 - [Java 3D grafika tutorial – 3D kocka jelenet létrehozása az Aspose.3D segítségével](/3d/java/geometry/create-3d-cube-scene/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

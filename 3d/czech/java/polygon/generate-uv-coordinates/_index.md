@@ -65,10 +65,6 @@ url: /cs/java/polygon/generate-uv-coordinates/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit UV souřadnice v Javě – Generovat UV pro 3D modely
 
 ## Úvod
@@ -222,10 +218,3 @@ A5: Ano, můžete získat dočasnou licenci [zde](https://purchase.aspose.com/te
 - [Jak vytvořit UV – Použít UV souřadnice na 3D objekty v Javě s Aspose.3D](/3d/java/geometry/apply-uv-coordinates-to-3d-objects/)
 - [Vytvořit UV mapování v Javě – Manipulace s polygonem v 3D modelech s Javou](/3d/java/polygon/)
 - [Jak exportovat OBJ – Úprava orientace roviny pro přesné umístění 3D scény v Javě](/3d/java/3d-scenes-and-models/change-plane-orientation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

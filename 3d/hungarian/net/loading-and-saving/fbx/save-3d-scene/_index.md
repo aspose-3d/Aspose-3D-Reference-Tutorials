@@ -7,10 +7,6 @@ weight: 20
 url: /hu/net/loading-and-saving/fbx/save-3d-scene/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 3D jelenet mentése FBX fájlba
 
 ## Bevezetés
@@ -55,7 +51,6 @@ scene.Save(dstStream, FileFormat.FBX7500ASCII);
 ```
 
  Mentse a betöltött 3D jelenetet egy memóriafolyamba a segítségével`Save` módszerrel, megadva a kívánt fájlformátumot (jelen esetben FBX7500ASCII).
-
 
 ### 3. lépés: Jelenet mentése helyi útvonalra
 
@@ -110,9 +105,3 @@ A2: Abszolút! Az Aspose.3D zökkenőmentesen integrálódik más .NET-könyvtá
 ### 5. kérdés: Elérhető az Aspose.3D ingyenes próbaverziója?
 
  5. válasz: Igen, fedezze fel az Aspose.3D szolgáltatásait úgy, hogy megragadja a sajátját[ingyenes próbaverzió](https://releases.aspose.com/) Ma!
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

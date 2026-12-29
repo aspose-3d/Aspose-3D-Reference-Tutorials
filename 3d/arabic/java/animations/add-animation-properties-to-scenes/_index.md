@@ -53,10 +53,6 @@ url: /ar/java/animations/add-animation-properties-to-scenes/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تحريك المشاهد ثلاثية الأبعاد في جافا باستخدام Aspose.3D
 
 ## مقدمة
@@ -234,10 +230,3 @@ scene.save(MyDir, FileFormat.FBX7500ASCII);
 - [إنشاء ملف FBX باستخدام Aspose.3D لجافا – درس رسومات ثلاثية الأبعاد](/3d/java/load-and-save/create-empty-3d-document/)
 - [حفظ المشاهد ثلاثية الأبعاد في جافا باستخدام Aspose.3D – تحويل ملفات 3D بكفاءة](/3d/java/load-and-save/save-3d-scenes/)
 - [تصدير نموذج إلى FBX باستخدام الكواتيرنيونات في جافا باستخدام Aspose.3D](/3d/java/geometry/transform-3d-nodes-with-quaternions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

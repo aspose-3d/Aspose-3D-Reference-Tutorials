@@ -7,10 +7,6 @@ weight: 11
 url: /nl/net/loading-and-saving/ply/decode-mesh/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mesh decoderen vanuit PLY-formaat
 
 ## Invoering
@@ -63,9 +59,3 @@ EEN: Inderdaad! Met Aspose.3D kunt u uw mesh aanpassen en verbeteren, waardoor u
 EEN: Zeker! Grijp uw[gratis proefperiode](https://releases.aspose.com/) en ervaar de magie van Aspose.3D uit de eerste hand.
 ### Vraag: Hoe kan ik een tijdelijke licentie verkrijgen voor uitgebreid testen?
  Een bezoek[deze link](https://purchase.aspose.com/temporary-license/) om een tijdelijke licentie te verkrijgen voor een meeslepende proefervaring.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

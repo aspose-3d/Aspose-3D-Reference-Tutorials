@@ -7,10 +7,6 @@ weight: 11
 url: /ru/net/3d-modeling/linear-extrusion/direction-in-linear-extrusion/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Направление линейной экструзии
 
 ## Введение
@@ -116,9 +112,3 @@ scene.Save("Your Output Directory" + "DirectionInLinearExtrusion.obj", FileForma
 ### Вопрос 5: Где я могу найти подробную документацию по Aspose.3D для .NET?
 
  A5: обратитесь к подробному[Документация Aspose.3D .NET](https://reference.aspose.com/3d/net/) для более подробной информации.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 13
 url: /fr/net/rendering/render-panorama-view/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rendre facilement des panoramas 3D avec Aspose.3D pour .NET
 
 ## Introduction
@@ -94,9 +90,3 @@ Ajustez les paramètres de rendu et les dimensions cibles en fonction des exigen
 Oui, en incorporant Aspose.3D pour .NET dans votre projet Web .NET.
 ### Q : Existe-t-il un forum communautaire pour le support d'Aspose.3D ?
  Oui, visitez le[Forum Aspose.3D](https://forum.aspose.com/c/3d/18) pour le soutien de la communauté.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

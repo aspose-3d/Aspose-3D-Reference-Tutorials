@@ -10,10 +10,6 @@ url: /pl/net/animation/property-to-document/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak animować sześcian w scenach 3D przy użyciu Aspose.3D dla .NET
 
 ## Wprowadzenie
@@ -204,10 +200,3 @@ Gratulacje! Właśnie opanowałeś **jak animować sześcian** w scenie 3D przy 
 **Last Updated:** 2026-03-28  
 **Tested With:** Aspose.3D 24.11 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

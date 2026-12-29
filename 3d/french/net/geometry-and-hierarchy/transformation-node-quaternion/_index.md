@@ -10,10 +10,6 @@ url: /fr/net/geometry-and-hierarchy/transformation-node-quaternion/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Appliquer une rotation quaternion au nœud de transformation dans Aspose.3D pour .NET
 
 ## Introduction
@@ -172,10 +168,3 @@ Félicitations ! Vous avez appris **comment appliquer une rotation quaternion**,
 **Dernière mise à jour :** 2026-01-22  
 **Testé avec :** Aspose.3D 24.11 pour .NET  
 **Auteur :** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -35,10 +35,6 @@ url: /th/java/load-and-save/
 weight: 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ทำงานกับไฟล์ 3D ใน Java - สร้าง, โหลด, บันทึก & แปลง
 
 ## บทนำ
@@ -144,15 +140,8 @@ SaveOptions กำหนดการตั้งค่าการส่งอ�
 **Tested With:** Aspose.3D for Java (latest stable release)  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [Java 3D Graphics Tutorial - Create Empty 3D Document](/3d/java/load-and-save/create-empty-3d-document/)
 - [Java 3D Graphics Tutorial - Create a 3D Cube Scene with Aspose.3D](/3d/java/geometry/create-3d-cube-scene/)
 - [convert 3d file java – Save 3D Scenes with Aspose.3D](/3d/java/load-and-save/save-3d-scenes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

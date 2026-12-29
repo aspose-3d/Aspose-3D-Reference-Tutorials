@@ -78,10 +78,6 @@ url: /ru/java/3d-mesh-data/compress-meshes-google-draco/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как уменьшить размер 3d модели с помощью сферической сетки Java и Draco
 
 ## Введение
@@ -230,10 +226,3 @@ A: Да, присоединяйтесь к обсуждению на **[Фору
 - [Уменьшить размер 3D файла – Сжать сцены с Aspose.3D for Java](/3d/java/3d-scenes-and-models/compress-3d-scenes/)
 - [Создать облако точек Draco из сфер с помощью Aspose.3D for Java](/3d/java/point-clouds/generate-point-clouds-spheres-java/)
 - [Узнать, как триангулировать сетки для оптимизированного рендеринга в Java с использованием Aspose.3D](/3d/java/geometry/triangulate-meshes-for-optimized-rendering/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

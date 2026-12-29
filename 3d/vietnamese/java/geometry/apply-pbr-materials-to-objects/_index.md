@@ -53,10 +53,6 @@ url: /vi/java/geometry/apply-pbr-materials-to-objects/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách xuất STL trong Java – Tạo cảnh 3D với Aspose.3D
 
 ## Giới thiệu
@@ -195,10 +191,3 @@ Các tham số vật liệu nhất quán đảm bảo mỗi mô hình được t
 - [Tạo Cảnh 3D Java với Aspose 3D Java](/3d/java/3d-scenes-and-models/)
 - [Cách xuất Scene sang FBX và lấy thông tin Scene 3D trong Java](/3d/java/3d-scenes-and-models/get-scene-information/)
 - [Cách xuất OBJ - Thay đổi hướng mặt phẳng để định vị chính xác Cảnh 3D trong Java](/3d/java/3d-scenes-and-models/change-plane-orientation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

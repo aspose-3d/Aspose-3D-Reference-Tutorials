@@ -39,10 +39,6 @@ url: /cs/java/cylinders/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Práce s válci v Aspose.3D pro Java
 
 ## Úvod
@@ -131,10 +127,3 @@ A: Zavolejte `scene.save("myModel.obj", FileFormat.OBJ)` pro OBJ nebo `scene.sav
 - [Jak modelovat 3D - Primitivní modely s Aspose.3D pro Java](/3d/java/primitive-3d-models/)
 - [Vložit texturu FBX v Javě – Aplikovat materiály na 3D objekty s Aspose.3D](/3d/java/geometry/apply-materials-to-3d-objects/)
 - [Jak exportovat scénu do FBX a získat informace o 3D scéně v Javě](/3d/java/3d-scenes-and-models/get-scene-information/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

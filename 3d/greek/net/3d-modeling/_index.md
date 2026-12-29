@@ -50,10 +50,6 @@ url: /el/net/3d-modeling/
 weight: 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία μοντέλων 3δ κυλίνδρων
 
 ## Εισαγωγή
@@ -160,15 +156,8 @@ A: Όχι. Το Aspose.3D είναι μια καθαρά .NET βιβλιοθήκ
 **Δοκιμή με:** Aspose.3D 24.11 for .NET  
 **Συγγραφέας:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Σχετικά Μαθήματα
 
 - [Αλλαγή Προσανατολισμού Επιπέδου σε 3D Σκηνές – Aspose.3D for .NET](/3d/net/3d-modeling/change-plane-orientation/)
 - [Πώς να Αποθηκεύσετε Πλέγμα – Οδηγός 3D Σκηνής με Aspose.3D for .NET](/3d/net/3d-scene/)
 - [Πώς να Δημιουργήσετε Πλέγμα – Εργασία με Δεδομένα Γεωμετρίας Πλέγματος](/3d/net/geometry-and-hierarchy/mesh-geometry-data/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

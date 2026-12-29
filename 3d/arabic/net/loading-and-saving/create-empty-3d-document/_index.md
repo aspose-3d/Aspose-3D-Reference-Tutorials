@@ -7,10 +7,6 @@ weight: 11
 url: /ar/net/loading-and-saving/create-empty-3d-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مستند ثلاثي الأبعاد فارغ
 
 ## مقدمة
@@ -90,9 +86,3 @@ Console.WriteLine("\nAn empty 3D document created successfully.\nFile saved at "
 ### س5: أين يمكنني شراء Aspose.3D لـ .NET؟
 
  ج5: يمكنك شراء المكتبة[هنا](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

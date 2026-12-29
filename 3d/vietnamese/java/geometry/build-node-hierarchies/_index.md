@@ -68,14 +68,6 @@ url: /vi/java/geometry/build-node-hierarchies/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
-  
-  
-  
-
 # Cách xây dựng cây phân cấp và xuất FBX trong Java với Aspose.3D  
 
 ## Giới thiệu  
@@ -228,11 +220,3 @@ Việc thành thạo **create child nodes**, **add mesh to node**, và **how to 
 - [Hướng dẫn Đồ họa 3D Java - Tạo cảnh khối lập phương 3D với Aspose.3D](/3d/java/geometry/create-3d-cube-scene/)
 - [Áp dụng Biến đổi Hình học cho Node bằng Aspose.3D Java API](/3d/java/geometry/expose-geometric-transformations/)
 - [Lưu Cảnh 3D trong Java với Aspose.3D – Chuyển Đổi File 3D Hiệu Quả](/3d/java/load-and-save/save-3d-scenes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -10,10 +10,6 @@ url: /es/net/3d-scene/save-3d-meshes-binary-format/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Guardar malla 3D en formato binario personalizado usando Aspose.3D para .NET
 
 ## Introducción
@@ -195,10 +191,3 @@ A: Implementa un lector binario correspondiente que lea la matriz de transformac
 **Última actualización:** 2026-03-28  
 **Probado con:** Aspose.3D 24.11 for .NET (latest at time of writing)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

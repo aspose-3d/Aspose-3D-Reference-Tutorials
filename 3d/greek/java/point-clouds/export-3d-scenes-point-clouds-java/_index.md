@@ -44,10 +44,6 @@ url: /el/java/point-clouds/export-3d-scenes-point-clouds-java/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εξαγωγή 3Δ Σκηνών ως Σύννεφα Σημείων με Aspose.3D για Java
 
 ## Εισαγωγή
@@ -174,15 +170,8 @@ A: Προς το παρόν μόνο το OBJ υποστηρίζεται για 
 **Δοκιμή Με:** Aspose.3D for Java 24.12  
 **Συγγραφέας:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Σχετικά Μαθήματα
 
 - [Πώς να Μετατρέψετε Πλέγμα σε Σύννεφο Σημείων στη Java με Aspose.3D](/3d/java/point-clouds/create-point-clouds-java/)
 - [Πώς να Εξάγετε PLY - Σύννεφα Σημείων με Aspose.3D για Java](/3d/java/point-clouds/export-point-clouds-ply-java/)
 - [Εισαγωγή Αρχείου PLY Java – Φόρτωση Σύννεφων Σημείων PLY Απρόσκοπτα](/3d/java/point-clouds/load-ply-point-clouds-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

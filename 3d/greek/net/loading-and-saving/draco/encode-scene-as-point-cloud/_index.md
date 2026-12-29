@@ -7,10 +7,6 @@ weight: 14
 url: /el/net/loading-and-saving/draco/encode-scene-as-point-cloud/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Κωδικοποίηση σκηνής ως Point Cloud
 
 ## Εισαγωγή
@@ -66,9 +62,3 @@ FileFormat.Draco.Encode(sphere, outputPath + outputFileName, saveOptions);
  Επισκεφτείτε το φόρουμ Aspose.3D[εδώ](https://forum.aspose.com/c/3d/18) για κοινοτική υποστήριξη και συζητήσεις.
 ### Χρειάζομαι προσωρινή άδεια για δοκιμές;
  Ναι, εάν δοκιμάζετε τη βιβλιοθήκη, μπορείτε να αποκτήσετε μια προσωρινή άδεια[εδώ](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

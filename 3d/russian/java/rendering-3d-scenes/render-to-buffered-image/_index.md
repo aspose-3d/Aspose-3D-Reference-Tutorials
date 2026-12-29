@@ -7,10 +7,6 @@ weight: 12
 url: /ru/java/rendering-3d-scenes/render-to-buffered-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Рендеринг 3D-сцен в буферизованные изображения для дальнейшей обработки в Java
 
 ## Введение
@@ -112,9 +108,3 @@ ImageIO.write(image, "png", new File(output));
 ### Вопрос 5. Доступны ли дополнительные параметры рендеринга?
 
  A5: Да, изучите документацию Aspose.3D.[здесь](https://reference.aspose.com/3d/java/) для получения исчерпывающей информации о вариантах рендеринга.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 22
 url: /fr/net/meshes/split-mesh-by-material/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Fractionnement du maillage par matériau
 
 ## Introduction
@@ -77,9 +73,3 @@ Généralement, la stratégie CloneData peut avoir des performances légèrement
 Oui, vous pouvez restituer et visualiser les sous-maillages résultants à l'aide des capacités de rendu Aspose.3D.
 ### Q : Aspose.3D est-il adapté au développement de jeux ?
 Bien qu'il soit principalement utilisé pour la modélisation et le rendu, Aspose.3D peut être intégré aux pipelines de développement de jeux pour des tâches spécifiques.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

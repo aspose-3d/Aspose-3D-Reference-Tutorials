@@ -7,10 +7,6 @@ weight: 10
 url: /ja/net/meshes/build-tangent-binormal-data/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 接線データと従法線データの構築
 
 ## 導入
@@ -91,9 +87,3 @@ Aspose.3D は、OBJ、STL、glTF などの多数の形式をサポートして�
  Aspose.3D には、次の場所に包括的なドキュメント ポータルがあります。[ここ](https://docs.aspose.com/3d/net/)。さらに、Aspose コミュニティ フォーラム (次のサイト)[ここ](https://forum.aspose.com/)はいつも親切な開発者で賑わっています。
 ### Aspose.3D を商用プロジェクトに使用できますか? 
 はい！ Aspose.3D は、ニーズに合わせてさまざまなライセンス オプションを提供します。料金ページは次のとおりです。[ここ](https://purchase.aspose.com/buy)
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

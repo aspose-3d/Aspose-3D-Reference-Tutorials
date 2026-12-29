@@ -50,10 +50,6 @@ url: /hu/java/transforming-3d-meshes/
 weight: 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 3D grafikai útmutató – 3D hálók létrehozása és átalakítása
 
 ## Bevezetés
@@ -92,8 +88,6 @@ Töltsön be egy meglévő hálót, alkalmazzon méretezést, forgást vagy elto
 ## Hogyan konvertáljuk a Box-ot hálóvá?
 `Box` egy téglalap‑prizmát ábrázoló primitív, és a `toMesh()` átalakítja háló objektummá.  
 Hozzon létre egy `Box` primitívet, hívja meg a `toMesh()` metódusát, majd exportálja a hálót a `Scene.save()` segítségével. Ez a konverzió egy egyszerű geometriai alakzatot teljes értékű hálóvá alakít, amelyet tovább szerkeszthet, textúrázhat vagy animálhat. A folyamat csak néhány API hívást igényel, és minden szabványos primitív típusra működik.
-
-
 
 ## Merüljön el a poligonokban
 [Poligonok létrehozása 3D hálókban az Aspose.3D segítségével](./create-polygons-in-meshes/)
@@ -140,17 +134,8 @@ A: A dokumentáció platform‑specifikus példákat tartalmaz a JavaFX, Swing �
 **Tesztelve ezzel:** Aspose.3D 24.9 for Java  
 **Szerző:** Aspose  
 
-
-
 ## Kapcsolódó oktatóanyagok
 
 - [Mesh létrehozása Aspose Java – 3D csomópontok átalakítása Euler‑szögekkel](/3d/java/geometry/transform-3d-nodes-with-euler-angles/)
 - [java 3d grafikai útmutató – Mátrixok összefűzése Aspose.3D](/3d/java/geometry/transform-3d-nodes-with-matrices/)
 - [Poligonok létrehozása 3D hálókban – Java oktatóanyag az Aspose.3D‑vel](/3d/java/transforming-3d-meshes/create-polygons-in-meshes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

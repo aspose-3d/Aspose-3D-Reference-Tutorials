@@ -7,10 +7,6 @@ weight: 10
 url: /hi/net/rendering/cast-receive-shadows/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET के लिए Aspose.3D के साथ 3D रेंडरिंग में छाया में महारत हासिल करना
 
 ## परिचय
@@ -75,9 +71,3 @@ scene.Render(camera, "Your Output Directory" + "CastAndReceiveShadow_out.png", n
  उत्तर: हां, आप समर्थन पा सकते हैं और समुदाय के साथ जुड़ सकते हैं[Aspose.3D फोरम](https://forum.aspose.com/c/3d/18).
 ### प्रश्न: क्या मैं खरीदने से पहले Aspose.3D आज़मा सकता हूँ?
  उत्तर: बिल्कुल! निःशुल्क परीक्षण के साथ लाइब्रेरी का अन्वेषण करें[यहाँ](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

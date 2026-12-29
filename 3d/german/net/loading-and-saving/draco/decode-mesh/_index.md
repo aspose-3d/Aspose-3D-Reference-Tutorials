@@ -7,10 +7,6 @@ weight: 10
 url: /de/net/loading-and-saving/draco/decode-mesh/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dekodierungsnetz
 
 ## Einführung
@@ -61,9 +57,3 @@ Absolut! Aspose.3D unterstützt eine Vielzahl von Mesh-Formaten und gewährleist
  Sicherlich! Schnapp dir dein[Kostenlose Testphase](https://releases.aspose.com/) um die Leistungsfähigkeit von Aspose.3D zu erleben, bevor Sie irgendwelche Verpflichtungen eingehen.
 ### Benötigen Sie eine temporäre Lizenz für ein kurzfristiges Projekt?
  Gehen Sie zu[Temporäre Lizenz](https://purchase.aspose.com/temporary-license/) und erwerben Sie eine temporäre Lizenz, die auf die Anforderungen Ihres Projekts zugeschnitten ist.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

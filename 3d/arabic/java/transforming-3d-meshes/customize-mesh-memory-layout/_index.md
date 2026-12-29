@@ -46,10 +46,6 @@ url: /ar/java/transforming-3d-meshes/customize-mesh-memory-layout/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تحويل الشبكة إلى مثلث وتخصيص التخطيط في جافا
 
 ## المقدمة
@@ -179,9 +175,3 @@ System.out.println("\nConverted a Box mesh to triangle mesh with custom memory l
 - [تعلم كيفية تحويل الشبكات إلى مثلثات لتحسين العرض في جافا باستخدام Aspose.3D](/3d/java/geometry/triangulate-meshes-for-optimized-rendering/)
 - [كيفية حساب أعمدة الشبكة وإضافة أعمدة إلى شبكات 3D في جافا (باستخدام Aspose.3D)](/3d/java/3d-mesh-data/generate-mesh-data/)
 - [كيفية تقسيم الشبكة حسب المادة في جافا باستخدام Aspose.3D](/3d/java/3d-mesh-data/split-meshes-by-material/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

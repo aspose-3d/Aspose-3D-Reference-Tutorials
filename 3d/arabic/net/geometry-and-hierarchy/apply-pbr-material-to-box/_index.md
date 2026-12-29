@@ -15,16 +15,11 @@ url: /ar/net/geometry-and-hierarchy/apply-pbr-material-to-box/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تطبيق مادة PBR على صندوق
 
 ## مقدمة
 
 مرحبًا بكم في عالم الرسومات ثلاثية الأبعاد الرائع! في هذا الدليل التعليمي خطوة بخطوة، **ستتعلم كيفية تطبيق مادة PBR** على صندوق باستخدام Aspose.3D لـ .NET. سنشرح كيفية إنشاء مادة PBR، وإضافتها إلى شبكة، وأخيرًا **تصديرها كملف STL ASCII** لتتمكن من استخدام النموذج في أي عملية لاحقة. سواء كنت تقوم ببناء نموذج أولي للعبة، أو برنامج لعرض المنتجات، أو نموذج أولي سريع للطباعة ثلاثية الأبعاد، فإن إتقان هذه العملية يفتح لك آفاقًا جديدة للعرض الواقعي القائم على الفيزياء (PBR) في تطبيقات .NET الخاصة بك.
-
 
 ##ترخيص سريع
 
@@ -140,8 +135,3 @@ scene.Save("Your Output Directory" + "PBR_Material_Box_Out.stl", FileFormat.STLA
 **آخر تحديث:** 2026-04-12  
 **تم الاختبار مع:** Aspose.3D 24.11 for .NET  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

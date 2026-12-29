@@ -63,10 +63,6 @@ url: /it/java/cylinders/creating-cylinders-with-sheared-bottom/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come creare un cilindro inclinato in Java con Aspose.3D
 
 ## Introduzione
@@ -222,9 +218,3 @@ A: Le opzioni di acquisto sono disponibili sulla [pagina di acquisto Aspose.3D](
 - [Crea scena 3D Java con Aspose 3D Java](/3d/java/3d-scenes-and-models/)
 - [tutorial grafica 3d java – Concatenare matrici Aspose.3D](/3d/java/geometry/transform-3d-nodes-with-matrices/)
 - [Tutorial grafica 3D Java - Crea una scena cubo 3D con Aspose.3D](/3d/java/geometry/create-3d-cube-scene/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

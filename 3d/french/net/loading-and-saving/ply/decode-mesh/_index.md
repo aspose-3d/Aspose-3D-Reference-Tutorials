@@ -7,10 +7,6 @@ weight: 11
 url: /fr/net/loading-and-saving/ply/decode-mesh/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Décoder le maillage à partir du format PLY
 
 ## Introduction
@@ -63,9 +59,3 @@ R : En effet ! Aspose.3D vous permet d'ajuster et d'améliorer votre maillage, v
  : Certainement ! Prenez votre[essai gratuit](https://releases.aspose.com/) et découvrez la magie d'Aspose.3D.
 ### Q : Comment puis-je obtenir une licence temporaire pour des tests étendus ?
  Une visite[ce lien](https://purchase.aspose.com/temporary-license/) pour obtenir une licence temporaire pour une expérience d'essai immersive.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

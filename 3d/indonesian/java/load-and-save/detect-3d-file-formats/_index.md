@@ -10,10 +10,6 @@ url: /id/java/load-and-save/detect-3d-file-formats/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Membaca File 3D di Java dengan Aspose.3D
 
 ## Perkenalan
@@ -127,10 +123,3 @@ Dalam tutorial ini kami membahas **cara membaca file 3d** di Java dengan terlebi
 **Terakhir Diperbarui:** 2026-03-02
 **Diuji Dengan:** Aspose.3D 24.11 untuk Java
 **Pengarang:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 13
 url: /ja/net/loading-and-saving/pdf/extract-all-3d-scenes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # すべての 3D シーンを抽出する
 
 ## 導入
@@ -99,9 +95,3 @@ A2: もちろんです！ Aspose.3D は、基本的なシーンから複雑な 3
 ### Q5: サポートが必要ですか、それとも Aspose.3D コミュニティとつながりたいですか?
 
  A5: サポート フォーラムにアクセスしてください。[ここ](https://forum.aspose.com/c/3d/18).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

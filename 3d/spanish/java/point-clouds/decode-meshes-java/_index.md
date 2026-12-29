@@ -67,10 +67,6 @@ url: /es/java/point-clouds/decode-meshes-java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nube de puntos a malla – Decodificar mallas con Aspose.3D Java
 
 ## Introducción
@@ -200,10 +196,3 @@ R: El renderizado lo maneja su propio motor; Aspose.3D se centra en la manipulac
 - [Cómo convertir malla a nube de puntos en Java con Aspose.3D](/3d/java/point-clouds/create-point-clouds-java/)
 - [Cómo crear polígonos en mallas 3D – Tutorial Java con Aspose.3D](/3d/java/transforming-3d-meshes/create-polygons-in-meshes/)
 - [Cómo calcular normales de malla y añadir normales a mallas 3D en Java (Usando Aspose.3D)](/3d/java/3d-mesh-data/generate-mesh-data/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

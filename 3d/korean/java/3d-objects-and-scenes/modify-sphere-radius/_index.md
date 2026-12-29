@@ -80,10 +80,6 @@ url: /ko/java/3d-objects-and-scenes/modify-sphere-radius/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 3D 구체 만들기 및 OBJ로 내보내기
 
 ## 소개
@@ -223,9 +219,3 @@ A: 물론입니다 – `scene.save` 호출 시 `FileFormat` 열거형을 `FileFo
 - [Java에서 Aspose.3D Java API를 사용하여 3D 객체에 노멀 설정하기](/3d/java/geometry/set-up-normals-on-3d-objects/)
 - [Java로 FBX에 텍스처 삽입하기 – Aspose.3D를 사용하여 3D 객체에 재질 적용](/3d/java/geometry/apply-materials-to-3d-objects/)
 - [Java에서 평면 방향 변경 및 OBJ 내보내기](/3d/java/3d-scenes-and-models/change-plane-orientation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -71,10 +71,6 @@ url: /de/java/transforming-3d-meshes/create-polygons-in-meshes/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Polygone in Java erstellen – Tutorial für 3D-Meshes mit Aspose.3D
 
 ## Einleitung
@@ -186,15 +182,8 @@ A: Besuchen Sie das **[Aspose.3D forum](https://forum.aspose.com/c/3d/18)** für
 **Getestet mit:** Aspose.3D for Java (latest release)  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Verwandte Tutorials
 
 - [Erfahren Sie, wie Sie Meshes für optimiertes Rendering in Java mit Aspose.3D triangulieren](/3d/java/geometry/triangulate-meshes-for-optimized-rendering/)
 - [Wie man Mesh-Normalen berechnet und Normalen zu 3D-Meshes in Java hinzufügt (mit Aspose.3D)](/3d/java/3d-mesh-data/generate-mesh-data/)
 - [Wie man Meshes trianguliert und Tangenten‑ und Binormaldaten für 3D-Meshes in Java erzeugt](/3d/java/transforming-3d-meshes/generate-tangent-binormal-data/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

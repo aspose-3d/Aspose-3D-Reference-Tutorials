@@ -38,10 +38,6 @@ url: /cs/java/polygon/convert-polygons-triangles/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak triangulovat síť – Převést polygonové tvary na trojúhelníky v Java 3D pomocí Aspose
 
 ## Úvod
@@ -160,11 +156,3 @@ Nyní víte **jak triangulovat síť** soubory s Aspose.3D pro Java, převést s
 - [Jak vypočítat normály sítě a přidat normály k 3D sítím v Javě (pomocí Aspose.3D)](/3d/java/3d-mesh-data/generate-mesh-data/)
 - [Jak rozdělit síť podle materiálu v Javě pomocí Aspose.3D](/3d/java/3d-mesh-data/split-meshes-by-material/)
 - [Jak triangulovat síť a generovat data tangent a binormál pro 3D sítě v Javě](/3d/java/transforming-3d-meshes/generate-tangent-binormal-data/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

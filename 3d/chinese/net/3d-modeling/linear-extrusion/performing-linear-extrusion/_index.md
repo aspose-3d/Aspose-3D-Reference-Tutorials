@@ -8,10 +8,6 @@ url: /zh/net/3d-modeling/linear-extrusion/performing-linear-extrusion/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 执行线性拉伸
 
 ## 介绍：
@@ -131,10 +127,3 @@ A5: 当然！在 [here](https://releases.aspose.com/) 下载免费试用版，�
 **最后更新：** 2026-03-23  
 **测试环境：** Aspose.3D for .NET（最新发布）  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -40,10 +40,6 @@ url: /vi/java/geometry/triangulate-meshes-for-optimized-rendering/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách thực hiện tam giác hoá lưới để tối ưu hoá việc render trong Java với Aspose.3D
 
 Tam giác hoá lưới là kỹ thuật nền tảng để chuyển đổi hình học đa giác phức tạp thành các tam giác đơn giản, mà các trình duyệt và engine render xử lý hiệu quả nhất. Trong hướng dẫn này, bạn sẽ học **cách tam giác hoá lưới** bằng cách sử dụng Aspose.3D cho Java, một bước giúp **cải thiện hiệu năng render** và cho phép bạn **lưu cảnh dưới dạng FBX** cho các pipeline tiếp theo.
@@ -146,10 +142,3 @@ Bằng cách thực hiện các bước trên, bạn đã biết **cách tam gi�
 **Cập nhật lần cuối:** 2026-05-24  
 **Kiểm tra với:** Aspose.3D for Java 24.11  
 **Tác giả:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

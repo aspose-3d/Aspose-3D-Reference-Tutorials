@@ -70,10 +70,6 @@ url: /tr/java/transforming-3d-meshes/convert-primitives-to-meshes/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 3D Grafik Öğreticisi: Primitifleri Mesh'lere Dönüştürme
 
 ## Giriş
@@ -201,8 +197,3 @@ Bu adımları izleyerek **bir kutuyu mesh'e dönüştürdünüz**, mesh'i sahney
 - [Java 3D Grafik Öğreticisi - Aspose.3D ile 3D Küp Sahnesi Oluşturma](/3d/java/geometry/create-3d-cube-scene/)
 - [3D Mesh'lerde Çokgen Oluşturma – Aspose.3D ile Java Öğreticisi](/3d/java/transforming-3d-meshes/create-polygons-in-meshes/)
 - [Mesh Normal'lerini Hesaplama ve 3D Mesh'lere Normal Ekleme (Aspose.3D Kullanarak)](/3d/java/3d-mesh-data/generate-mesh-data/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

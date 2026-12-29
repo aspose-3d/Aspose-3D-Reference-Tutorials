@@ -80,10 +80,6 @@ url: /hu/java/3d-scenes-and-models/get-scene-information/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan definiáljunk egységeket és exportáljunk jelenetet FBX-be Java-ban
 
 ## Bevezetés
@@ -219,10 +215,3 @@ V: Teljesen. Töltsd be a fájlt a `new Scene("input.fbx")`‑val, módosítsd a
 
 - [3D fájlméret csökkentése – Jelenetek tömörítése az Aspose.3D for Java-val](/3d/java/3d-scenes-and-models/compress-3d-scenes/)
 - [Hogyan állítsuk be a vector3 színt Java-ban: Diffúz szín módosítása és 3D tulajdonságok kezelése Java jelenetekben az Aspose.3D használatával](/3d/java/3d-scenes-and-models/managing-3d-properties-scenes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

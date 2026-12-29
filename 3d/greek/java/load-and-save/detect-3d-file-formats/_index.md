@@ -10,10 +10,6 @@ url: /el/java/load-and-save/detect-3d-file-formats/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να διαβάσετε αρχεία 3D σε Java με το Aspose.3D
 
 ## Εισαγωγή
@@ -127,10 +123,3 @@ A: Ναι, χρησιμοποιήστε την υπερφόρτωση `FileForma
 **Τελευταία ενημέρωση:** 2026-03-02
 **Δοκιμάστηκε με:** Aspose.3D 24.11 για Java
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

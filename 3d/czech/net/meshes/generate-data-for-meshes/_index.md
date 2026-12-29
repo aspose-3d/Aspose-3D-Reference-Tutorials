@@ -7,10 +7,6 @@ weight: 20
 url: /cs/net/meshes/generate-data-for-meshes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Generování normálních dat pro sítě
 
 ## Úvod
@@ -72,9 +68,3 @@ Ano, Aspose.3D podporuje různé 3D formáty, včetně FBX, STL a dalších. Odk
  K dispozici je obsáhlá dokumentace[tady](https://reference.aspose.com/3d/net/).
 ### Co když potřebuji zakoupit licenci pro Aspose.3D?
  Licenci si můžete zakoupit od[nákupní stránku](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

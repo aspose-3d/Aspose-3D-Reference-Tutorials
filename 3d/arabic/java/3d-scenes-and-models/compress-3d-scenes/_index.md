@@ -71,10 +71,6 @@ url: /ar/java/3d-scenes-and-models/compress-3d-scenes/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تقليل حجم نماذج 3D باستخدام Aspose.3D للـ Java
 
 إذا كنت تقوم بتسليم أصول 3D عبر الويب، أو عبر البريد الإلكتروني، أو تخزينها في حاوية سحابة، فإن الأحجام الكبيرة للملفات يمكن أن تصبح عنق زجاجة سريعًا. في هذا الدرس ستتعلم **كيفية تقليل حجم نماذج 3D باستخدام Aspose** عن طريق ضغط مشاهد 3D باستخدام Aspose.3D للـ Java. سنستعرض إنشاء مشهد، إضافة كائنات، تعديل التحولات، وأخيرًا حفظ المشهد بخيارات الضغط التي تحافظ على جودة الصورة بينما تقلص حجم الملف بشكل كبير. هذا **دليل Aspose 3D خطوة بخطوة** يوضح بالضبط **كيفية ضغط أصول 3D** لتسليم أسرع وتكاليف تخزين أقل.
@@ -208,10 +204,3 @@ scene.save(MyDir + "compressed_scene.amf", opt);
 - [قراءة مشاهد 3D في Java باستخدام Aspose.3D](/3d/java/load-and-save/read-existing-3d-scenes/)
 - [حفظ مشاهد 3D في Java باستخدام Aspose.3D – تحويل ملفات 3D بكفاءة](/3d/java/load-and-save/save-3d-scenes/)
 - [إنشاء ملف FBX باستخدام Aspose.3D للـ Java – درس رسومات 3D](/3d/java/load-and-save/create-empty-3d-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

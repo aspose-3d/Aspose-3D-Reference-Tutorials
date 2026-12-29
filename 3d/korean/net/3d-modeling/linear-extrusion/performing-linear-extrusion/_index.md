@@ -9,10 +9,6 @@ url: /ko/net/3d-modeling/linear-extrusion/performing-linear-extrusion/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 선형 압출 수행
 
 ## 소개:
@@ -132,10 +128,3 @@ A5: 네! 무료 체험판은 [여기](https://releases.aspose.com/)에서 다운
 **마지막 업데이트:** 2026-03-23  
 **테스트 환경:** Aspose.3D for .NET (latest release)  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

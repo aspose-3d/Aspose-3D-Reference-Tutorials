@@ -120,10 +120,6 @@ url: /ko/java/licensing/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.3D for Java 시작하기
 
 ## 소개
@@ -201,10 +197,3 @@ A: `setLicense()`를 호출한 후 고해상도 렌더링과 같은 프리미엄
 - [Java 3D 그래픽 튜토리얼 - Aspose.3D로 3D 큐브 씬 만들기](/3d/java/geometry/create-3d-cube-scene/)
 - [Java에서 3D 파일 변환 – Aspose.3D로 3D 씬 저장](/3d/java/load-and-save/save-3d-scenes/)
 - [3D 파일 크기 줄이기 – Aspose.3D for Java로 씬 압축](/3d/java/3d-scenes-and-models/compress-3d-scenes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

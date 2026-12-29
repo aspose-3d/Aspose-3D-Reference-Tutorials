@@ -10,10 +10,6 @@ url: /tr/net/3d-scene/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.3D ile 3D Sahnelere Mesh Kaydetme
 
 ## Giriş
@@ -89,10 +85,3 @@ C: Aspose, kalıcı ve abonelik lisansları sunar; değerlendirme için ücretsi
 **Son Güncelleme:** 2026-03-26  
 **Test Edilen:** Aspose.3D for .NET 24.11  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 18
 url: /ko/net/loading-and-saving/rvm/read-existing-attributes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 속성이 있는 장면 읽기
 
 ## 소개
@@ -40,15 +36,12 @@ using Aspose.ThreeD;
 
 이러한 네임스페이스는 3D 조작을 위한 필수 구성 요소를 제공합니다.
 
-
-
 ## 1단계: RVM 파일 로드
 ```csharp
 Scene scene = Scene.FromFile("att-test.rvm");
 ```
 
 Aspose.3D는 외부 속성 파일을 로드합니다.`att-test.att` `att-test.attrib` 또는`att-test.txt` 동일한 디렉토리에 있으면 자동으로.
-
 
 ## 2단계: 속성 파일을 수동으로 로드
 
@@ -85,9 +78,3 @@ A4: You can acquire a temporary license [here](https://buy.aspose.com/temporary-
 ### Q5: Where can I purchase Aspose.3D for .NET?
 
 A5: Visit the [purchase page](https://buy.aspose.com/buy)에서 Aspose.3D 정식 버전을 다운로드할 수 있습니다.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

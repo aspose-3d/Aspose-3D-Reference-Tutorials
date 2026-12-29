@@ -7,10 +7,6 @@ weight: 10
 url: /ja/net/loading-and-saving/cancellation-token/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # CancelToken の使用
 
 ## 導入
@@ -126,9 +122,3 @@ catch (ImportException e)
 ### Q5: Aspose.3D for .NET の最新バージョンは何ですか?
 
  A5: をチェックして最新の状態を維持してください。[ダウンロードページ](https://releases.aspose.com/3d/net/)最新リリース用。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

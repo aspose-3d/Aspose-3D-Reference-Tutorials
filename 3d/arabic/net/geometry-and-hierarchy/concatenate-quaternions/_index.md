@@ -9,10 +9,6 @@ url: /ar/net/geometry-and-hierarchy/concatenate-quaternions/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية دمج الكواتيرنيونات باستخدام Aspose.3D لـ .NET
 
 ## المقدمة
@@ -143,10 +139,3 @@ Console.WriteLine("\nQuaternions concatenated successfully.\nFile saved at " + o
 **آخر تحديث:** 2026-01-17  
 **تم الاختبار مع:** Aspose.3D 24.11 لـ .NET  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

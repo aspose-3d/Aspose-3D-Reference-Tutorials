@@ -51,10 +51,6 @@ url: /zh/java/load-and-save/upgrade-materials-to-pbr/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中使用 Aspose.3D 升级 3D 材质至 PBR
 
 ## 介绍
@@ -169,18 +165,11 @@ s.getRootNode().createChildNode("box1", box).setMaterial(mat);
 **测试版本：** Aspose.3D 24.10 for Java  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相关教程
 
 - [使用 Aspose.3D 创建 3D 立方体并应用 PBR 材质（Java）](/3d/java/geometry/)
 - [创建 3D 文档（Java）——处理 3D 文件（创建、加载、保存与转换）](/3d/java/load-and-save/)
 - [使用 Aspose.3D for Java 将渲染的 3D 场景保存为图像文件](/3d/java/rendering-3d-scenes/render-to-file/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```java
 // ExStart:SaveInGLTF

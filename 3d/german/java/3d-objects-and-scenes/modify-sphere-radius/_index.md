@@ -82,10 +82,6 @@ url: /de/java/3d-objects-and-scenes/modify-sphere-radius/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erstelle 3d Kugel und exportiere sie als OBJ
 
 ## Einleitung
@@ -225,9 +221,3 @@ A: Absolut – ändern Sie einfach das `FileFormat`‑Enum beim Aufruf von `scen
 - [Wie man Normalen auf 3D‑Objekten in Java mit Aspose.3D Java API festlegt](/3d/java/geometry/set-up-normals-on-3d-objects/)
 - [Wie man Textur in FBX mit Java einbettet – Materialien auf 3D‑Objekte mit Aspose.3D anwenden](/3d/java/geometry/apply-materials-to-3d-objects/)
 - [Wie man die Ebenenorientierung ändert und OBJ in Java exportiert](/3d/java/3d-scenes-and-models/change-plane-orientation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

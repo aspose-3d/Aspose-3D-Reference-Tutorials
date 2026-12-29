@@ -47,10 +47,6 @@ url: /cs/java/transforming-3d-meshes/customize-mesh-memory-layout/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak převést síť na trojúhelník a přizpůsobit rozvržení v Javě
 
 ## Úvod
@@ -182,9 +178,3 @@ A: Ano, dočasnou licenci lze získat [temporary license purchase](https://purch
 - [Naučte se triangulovat sítě pro optimalizované renderování v Javě pomocí Aspose.3D](/3d/java/geometry/triangulate-meshes-for-optimized-rendering/)
 - [Jak vypočítat normály sítě a přidat normály do 3D sítí v Javě (pomocí Aspose.3D)](/3d/java/3d-mesh-data/generate-mesh-data/)
 - [Jak rozdělit síť podle materiálu v Javě pomocí Aspose.3D](/3d/java/3d-mesh-data/split-meshes-by-material/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

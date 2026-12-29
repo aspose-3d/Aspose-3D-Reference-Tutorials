@@ -34,10 +34,6 @@ url: /sv/java/point-clouds/create-point-clouds-java/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konvertera mesh till punktmoln i Java med Aspose 3D API
 
 I många grafik-, simulerings- och datavisualiseringsprojekt behöver du omvandla ett 3D‑mesh till ett **punktmoln**. Denna handledning visar dig **hur du konverterar mesh till punktmoln** med hjälp av **Aspose 3D API** för Java, och sedan sparar resultatet som en kompakt DRACO‑fil. I slutet har du en färdig‑att‑använda punktmolnsfil som du kan mata in i renderingsmotorer, AI‑pipelines eller AR/VR‑applikationer med bara några rader kod.
@@ -134,15 +130,8 @@ A: Detaljerad API‑referens finns på [documentation](https://reference.aspos
 **Testat med:** Aspose.3D Java 24.12  
 **Författare:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Relaterade handledningar
 
 - [aspose 3d punktmoln - Exportera 3D‑scener som punktmoln med Aspose.3D för Java](/3d/java/point-clouds/export-3d-scenes-point-clouds-java/)
 - [Generera Aspose 3D punktmoln från sfärer i Java](/3d/java/point-clouds/generate-point-clouds-spheres-java/)
 - [Importera PLY‑fil Java – Ladda PLY‑punktmoln sömlöst](/3d/java/point-clouds/load-ply-point-clouds-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

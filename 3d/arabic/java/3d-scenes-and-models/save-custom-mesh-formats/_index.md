@@ -69,10 +69,6 @@ url: /ar/java/3d-scenes-and-models/save-custom-mesh-formats/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تحويل FBX إلى شبكة وكتابة ملفات ثنائية في Java
 
 ## مقدمة
@@ -238,11 +234,3 @@ try (DataOutputStream writer = new DataOutputStream(new BufferedOutputStream(new
 - [حفظ المشاهد ثلاثية الأبعاد في Java باستخدام Aspose.3D – تحويل ملفات 3D بكفاءة](/3d/java/load-and-save/save-3d-scenes/)
 - [تعلم كيفية مثلثية الشبكات لتحسين العرض في Java باستخدام Aspose.3D](/3d/java/geometry/triangulate-meshes-for-optimized-rendering/)
 - [تحويل الشبكة إلى FBX وتعيين لون المادة في Java 3D باستخدام Aspose.3D](/3d/java/geometry/share-mesh-geometry-data/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

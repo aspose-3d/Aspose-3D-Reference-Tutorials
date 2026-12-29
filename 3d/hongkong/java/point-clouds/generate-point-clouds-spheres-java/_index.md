@@ -41,10 +41,6 @@ url: /zh-hant/java/point-clouds/generate-point-clouds-spheres-java/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中從球體生成 Aspose 3D 點雲
 
 ## 簡介
@@ -225,15 +221,8 @@ FileFormat.DRACO.encode(sphere, "Your Document Directory" + "sphere.drc", opt);
 // ExEnd:5
 ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相關教學
 
 - [如何在 Java 中使用 Aspose.3D 將網格轉換為點雲](/3d/java/point-clouds/create-point-clouds-java/)
 - [如何使用 Aspose.3D for Java 匯出 PLY - 點雲](/3d/java/point-clouds/export-point-clouds-ply-java/)
 - [如何在 Java 中建立球體網格 – 使用 Google Draco 壓縮 3D 網格](/3d/java/3d-mesh-data/compress-meshes-google-draco/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

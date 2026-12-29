@@ -7,10 +7,6 @@ weight: 19
 url: /ru/net/loading-and-saving/pdf/save-3d-in-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Сохранение 3D в PDF
 
 ## Введение
@@ -104,9 +100,3 @@ scene.Save("Your Output Directory" + "output_out.pdf", opt);
 ### В5: Как я могу получить временную лицензию на Aspose.3D для .NET?
 
  A5: Чтобы получить временную лицензию, посетите[эта ссылка](https://purchase.aspose.com/temporary-license/) и следуйте предоставленным инструкциям.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

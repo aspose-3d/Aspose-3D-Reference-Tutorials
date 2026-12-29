@@ -44,10 +44,6 @@ url: /hi/java/point-clouds/export-3d-scenes-point-clouds-java/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.3D for Java के साथ 3D दृश्यों को पॉइंट क्लाउड के रूप में निर्यात करें
 
 ## परिचय
@@ -177,15 +173,8 @@ A: वर्तमान में केवल OBJ ही पॉइंट‑क
 **परीक्षण किया गया:** Aspose.3D for Java 24.12  
 **लेखक:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## संबंधित ट्यूटोरियल
 
 - [Java में Aspose.3D के साथ मेष को पॉइंट क्लाउड में कैसे बदलें](/3d/java/point-clouds/create-point-clouds-java/)
 - [Aspose.3D for Java के साथ PLY - पॉइंट क्लाउड निर्यात कैसे करें](/3d/java/point-clouds/export-point-clouds-ply-java/)
 - [Java में PLY फ़ाइल आयात – PLY पॉइंट क्लाउड को सहजता से लोड करें](/3d/java/point-clouds/load-ply-point-clouds-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -7,10 +7,6 @@ weight: 12
 url: /hu/net/meshes/convert-primitive-to-mesh/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Paraméteres primitív átalakítása hálóvá
 
 ## Bevezetés
@@ -26,7 +22,6 @@ Az Aspose.3D primitív alakzatai a procedurális modellezés építőköveiként
 Akár 3D-s vizualizációkat, szimulációkat vagy játékeszközöket hoz létre, az Aspose.3D primitívei szilárd alapot biztosítanak az eljárási modellezéshez. A primitívek programozott meghatározásának és manipulálásának képességével korszerűsítheti a 3D tartalomlétrehozó folyamatot, és hatékonyan építhet lenyűgöző 3D modelleket.
 
 Ebből az oktatóanyagból megtudhatja, hogyan alakíthat át primitív alakzatokat, például dobozokat, gömböket, hengereket és piramisokat 3D-s hálókká az Aspose.3D segítségével, amely lehetővé teszi összetett 3D modellek programozott létrehozását.
-
 
 ## Előfeltételek
 Mielőtt belevágna az oktatóanyagba, győződjön meg arról, hogy a következő előfeltételek teljesülnek:
@@ -79,9 +74,3 @@ Igen, az Aspose.3D a .NET-keretrendszerek széles skáláját támogatja, biztos
  Igen, fedezze fel az Aspose.3D-t a[ingyenes próbaverzió](https://releases.aspose.com/) hogy megtapasztalja képességeit, mielőtt kötelezettséget vállalna.
 ### Kaphatok ideiglenes licencet tesztelési célból?
  Igen, biztonságos a[ideiglenes engedély](https://purchase.aspose.com/temporary-license/) hogy átfogóan értékelje az Aspose.3D-t.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

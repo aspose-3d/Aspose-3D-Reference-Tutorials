@@ -8,10 +8,6 @@ url: /zh-hant/net/geometry-and-hierarchy/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 幾何與層級結構
 
 ## 介紹
@@ -152,10 +148,3 @@ A: 盡可能批次處理變換並重複使用矩陣物件以減少分配；「Tr
 **最後更新：** 2026-03-31  
 **測試環境：** Aspose.3D for .NET（最新）  
 **作者：** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

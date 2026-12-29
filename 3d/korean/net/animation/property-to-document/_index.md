@@ -9,10 +9,6 @@ url: /ko/net/animation/property-to-document/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.3D for .NET을 사용하여 3D 씬에서 큐브 애니메이션하는 방법
 
 ## 소개
@@ -191,10 +187,3 @@ A: 각 큐브마다 별도 노드를 만들고, 해당 속성을 가져와 독�
 **마지막 업데이트:** 2026-03-28  
 **테스트 환경:** Aspose.3D 24.11 for .NET  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

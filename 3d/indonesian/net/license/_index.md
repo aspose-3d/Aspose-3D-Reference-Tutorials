@@ -9,10 +9,6 @@ url: /id/net/license/
 weight: 36
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # License
 
 ## Introduction
@@ -80,13 +76,6 @@ A: Ya, setiap domain aplikasi harus memuat lisensi pada runtime.
 A: Tentu – sematkan file `.lic` sebagai embedded resource dan muat melalui stream.
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ## License Tutorials
 ### [Applying License to Aspose.3D for .NET](./apply-license/)

@@ -7,10 +7,6 @@ weight: 14
 url: /id/net/geometry-and-hierarchy/material-to-cube/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menerapkan Bahan ke Kubus
 
 ## Perkenalan
@@ -142,9 +138,3 @@ A3: Ya, Aspose.3D memberikan dukungan komprehensif untuk membuat dan memanipulas
 ### Q5: Bagaimana saya bisa mendapatkan dukungan untuk masalah atau pertanyaan apa pun?
 
  A5: Kunjungi[Forum Aspose.3D](https://forum.aspose.com/c/3d/18) untuk berhubungan dengan masyarakat dan mencari bantuan.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

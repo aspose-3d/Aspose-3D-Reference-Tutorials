@@ -69,10 +69,6 @@ url: /th/java/transforming-3d-meshes/convert-primitives-to-meshes/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บทแนะนำกราฟิก 3D ด้วย Java: แปลง Primitive เป็น Mesh
 
 ## บทนำ
@@ -200,9 +196,3 @@ A: เข้าร่วมการสนทนาบน **[Aspose.3D forum](ht
 - [บทแนะนำกราฟิก 3D ด้วย Java - สร้างฉากลูกบาศก์ 3D ด้วย Aspose.3D](/3d/java/geometry/create-3d-cube-scene/)
 - [วิธีสร้าง Polygon ใน Mesh 3D – บทแนะนำ Java กับ Aspose.3D](/3d/java/transforming-3d-meshes/create-polygons-in-meshes/)
 - [วิธีคำนวณ Normal ของ Mesh และเพิ่ม Normal ให้กับ Mesh 3D ใน Java (ใช้ Aspose.3D)](/3d/java/3d-mesh-data/generate-mesh-data/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

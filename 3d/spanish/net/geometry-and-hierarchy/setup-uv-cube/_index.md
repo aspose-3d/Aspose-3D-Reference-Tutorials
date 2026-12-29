@@ -7,10 +7,6 @@ weight: 18
 url: /es/net/geometry-and-hierarchy/setup-uv-cube/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Configurar UV en Cube
 
 ## Introducción
@@ -125,9 +121,3 @@ A1: Aspose.3D para .NET es una poderosa biblioteca para modelado y manipulación
 ### P5: ¿Hay licencias temporales disponibles?
 
  R5: Sí, puedes obtener una licencia temporal[aquí](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

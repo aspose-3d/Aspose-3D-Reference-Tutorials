@@ -8,10 +8,6 @@ url: /zh/net/geometry-and-hierarchy/triangulate-mesh/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Aspose.3D for .NET 中对网格进行三角化
 
 ## 介绍
@@ -135,10 +131,3 @@ A5: 当然！您可以在 [此处](https://releases.aspose.com/) 下载免费试
 
 恭喜！您已成功学习 **如何在 Aspose.3D for .NET 中对网格进行三角化**。这款强大的库为您在 .NET 应用中进行 3‑D 建模和操作提供了无限可能。欢迎尝试**测试环境：** Aspose.3D 24.11 for .NET  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

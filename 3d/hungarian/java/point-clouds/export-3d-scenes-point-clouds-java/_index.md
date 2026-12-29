@@ -45,10 +45,6 @@ url: /hu/java/point-clouds/export-3d-scenes-point-clouds-java/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 3D jelenetek exportálása pontfelhőként az Aspose.3D for Java segítségével
 
 ## Bevezetés
@@ -177,15 +173,8 @@ A: Jelenleg csak az OBJ támogatott a pontfelhő exporthoz; szükség esetén ko
 **Tesztelve:** Aspose.3D for Java 24.12  
 **Szerző:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó útmutatók
 
 - [Hogyan konvertáljon hálót pontfelhővé Java-ban az Aspose.3D segítségével](/3d/java/point-clouds/create-point-clouds-java/)
 - [Hogyan exportáljon PLY - Pontfelhőket az Aspose.3D for Java segítségével](/3d/java/point-clouds/export-point-clouds-ply-java/)
 - [PLY fájl importálása Java-ban – PLY pontfelhők zökkenőmentes betöltése](/3d/java/point-clouds/load-ply-point-clouds-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

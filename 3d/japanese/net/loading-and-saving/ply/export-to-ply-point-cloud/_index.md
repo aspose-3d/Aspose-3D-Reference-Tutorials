@@ -7,10 +7,6 @@ weight: 16
 url: /ja/net/loading-and-saving/ply/export-to-ply-point-cloud/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 点群として PLY 形式にエクスポート
 
 ## 導入
@@ -65,9 +61,3 @@ Aspose.3D はさまざまな .NET フレームワークをサポートし、幅�
 はい、機能を調べてください[無料トライアル](https://releases.aspose.com/)約束をする前に。
 ### 5. 一時ライセンスを取得するにはどうすればよいですか?
 一時ライセンスのオプションについては、次のサイトをご覧ください。[このリンク](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -16,10 +16,6 @@ url: /hu/net/animation/setup-target-camera/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kamera hozzáadása a jelenethez és célpontok beállítása 3D animációhoz
 
 ## Bevezetés
@@ -152,10 +148,3 @@ Most már megtanultad, hogyan **add camera to scene**, állítsd be a célpontj�
 **Legutóbb frissítve:** 2026-04-08  
 **Tesztelve:** Aspose.3D 24.11 for .NET (latest at time of writing)  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

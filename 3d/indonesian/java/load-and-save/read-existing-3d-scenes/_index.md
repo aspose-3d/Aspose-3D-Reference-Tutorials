@@ -37,10 +37,6 @@ url: /id/java/load-and-save/read-existing-3d-scenes/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Baca 3D Scene Java: Muat Adegan 3D yang Ada dengan Mudah menggunakan Aspose.3D
 
 ## Pendahuluan
@@ -170,10 +166,3 @@ Selamat! Anda kini tahu cara **membaca file 3d scene java** menggunakan Aspose.3
 - [konversi file 3d java – Simpan Adegan 3D dengan Aspose.3D](/3d/java/load-and-save/save-3d-scenes/)
 - [Cara Membaca File 3D di Java dengan Aspose.3D](/3d/java/load-and-save/detect-3d-file-formats/)
 - [Simpan Adegan 3D yang Dirender ke File Gambar dengan Aspose.3D untuk Java](/3d/java/rendering-3d-scenes/render-to-file/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

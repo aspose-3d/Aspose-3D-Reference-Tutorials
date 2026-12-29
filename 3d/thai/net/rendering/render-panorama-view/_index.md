@@ -7,10 +7,6 @@ weight: 13
 url: /th/net/rendering/render-panorama-view/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เรนเดอร์ภาพพาโนรามา 3 มิติได้อย่างง่ายดายด้วย Aspose.3D สำหรับ .NET
 
 ## การแนะนำ
@@ -94,9 +90,3 @@ Aspose.3D สำหรับ .NET ให้เอฟเฟกต์หลัง�
 ใช่ โดยการรวม Aspose.3D สำหรับ .NET เข้ากับโปรเจ็กต์เว็บ .NET ของคุณ
 ### ถาม: มีฟอรัมชุมชนสำหรับการสนับสนุน Aspose.3D หรือไม่
  ใช่แล้ว แวะมาที่.[ฟอรั่ม Aspose.3D](https://forum.aspose.com/c/3d/18) เพื่อสนับสนุนชุมชน
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

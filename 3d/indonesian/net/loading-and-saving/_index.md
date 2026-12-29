@@ -7,10 +7,6 @@ weight: 27
 url: /id/net/loading-and-saving/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Memuat dan Menyimpan
 
 ## Perkenalan
@@ -53,7 +49,6 @@ Jelajahi kemungkinan pengembangan 3D tanpa batas dengan Aspose.3D untuk .NET. Mu
 ### Menyimpan 3D dalam PDF
  Jelajahi Aspose.3D untuk .NET. Pustaka pilihan Anda untuk pemodelan dan rendering 3D yang lancar. Simpan model 3D dalam PDF dengan mudah.[Baca selengkapnya](./pdf/save-3d-in-pdf/)
 
-
 ## [Format Segitiga Stanford - PLY](ply)
 ### Enkode mesh ke dalam format PLY secara langsung
  Pengodean langsung data mesh ke dalam file PLY, menyederhanakan proses penyimpanan model 3D.[Baca selengkapnya](ply/encode-mesh)
@@ -63,12 +58,10 @@ Jelajahi kemungkinan pengembangan 3D tanpa batas dengan Aspose.3D untuk .NET. Mu
 ### Enkode adegan ke dalam Draco sebagai point cloud
 Encode mesh sebagai point cloud dalam format PLY, memungkinkan representasi data 3D yang efisien.[Baca selengkapnya](ply/export-to-ply-point-cloud)
 
-
 ## [Dukungan RVM Aveva PDMS](rvm)
 
 ### Membaca Atribut RVM ke Adegan 3D
  Membaca atribut dari file eksternal dan mengintegrasikannya dengan mulus ke dalam adegan RVM.[Baca selengkapnya](./rvm/read-existing-attributes/)
-
 
 ## [Dukungan Google Draco](draco)
 ### Enkode mesh ke dalam format Draco secara langsung
@@ -91,7 +84,6 @@ Ekspor data pengguna khusus ke file glTF, memperkaya model 3D dengan informasi t
 ### Konversi material non-PBR ke PBR
  Konversi material non-PBR (Physically Based Rendering) menjadi material PBR selama ekspor glTF.[Baca selengkapnya](./gltf/non-pbr-to-pbr-material-conversion)
 
-
 ## [Dukungan Autodesk FBX](fbx)
 ### Sematkan tekstur ke file FBX
 Sematkan tekstur langsung ke file FBX. Fitur ini menyederhanakan proses pengemasan aset 3D dengan memasukkan data tekstur ke dalam file FBX itu sendiri.
@@ -111,9 +103,3 @@ Ekspor metadata seperti properti pemandangan, atribut objek, dan data relevan la
 ### Muat tekstur yang disematkan dari USDZ ke memori
 
 Akses ke data tekstur yang tertanam dalam file USDZ.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

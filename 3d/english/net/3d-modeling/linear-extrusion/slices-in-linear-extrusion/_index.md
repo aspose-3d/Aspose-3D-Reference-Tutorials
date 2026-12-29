@@ -8,10 +8,6 @@ url: /net/3d-modeling/linear-extrusion/slices-in-linear-extrusion/
 date: 2026-03-23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Linear Extrusion with Slices Using Aspose.3D for .NET
 
 ## Introduction
@@ -162,10 +158,3 @@ You’ve now seen **how to linear extrusion** with slices using Aspose.3D for .N
 **Last Updated:** 2026-03-23  
 **Tested With:** Aspose.3D 24.11 for .NET (latest at time of writing)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

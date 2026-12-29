@@ -48,10 +48,6 @@ url: /zh/java/geometry/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.3D 在 Java 中创建 3D 立方体并应用 PBR 材质
 
 ## 创建 3D 立方体 Java 并应用 PBR 材质的介绍
@@ -187,10 +183,3 @@ Aspose.3D 提供了简洁的高级 API，省去了手写底层矩阵运算的需
 - [如何在 Java 中使用 Aspose.3D 将 3D 材质升级为 PBR](/3d/java/load-and-save/upgrade-materials-to-pbr/)
 - [如何在 Java 中将纹理嵌入 FBX – 使用 Aspose.3D 为 3D 对象应用材质](/3d/java/geometry/apply-materials-to-3d-objects/)
 - [Java 3D 图形教程 - 使用 Aspose.3D 创建 3D 立方体场景](/3d/java/geometry/create-3d-cube-scene/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -64,10 +64,6 @@ url: /ja/java/polygon/generate-uv-coordinates/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでUV座標を作成する方法 – 3DモデルのUVを生成
 
 ## はじめに
@@ -221,10 +217,3 @@ A5: はい、一時ライセンスは [here](https://purchase.aspose.com/tempora
 - [UV の作成方法 – Aspose.3D を使用した Java の 3D オブジェクトへの UV 座標適用](/3d/java/geometry/apply-uv-coordinates-to-3d-objects/)
 - [UV マッピング作成 Java – Java での 3D モデルのポリゴン操作](/3d/java/polygon/)
 - [OBJ のエクスポート方法 - Java での正確な 3D シーン位置決めのための平面向き変更](/3d/java/3d-scenes-and-models/change-plane-orientation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

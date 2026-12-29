@@ -82,10 +82,6 @@ url: /el/java/3d-objects-and-scenes/modify-sphere-radius/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία 3d σφαίρας και εξαγωγή σε OBJ
 
 ## Εισαγωγή
@@ -225,9 +221,3 @@ A: Απόλυτα – απλώς αλλάξτε το enum `FileFormat` όταν 
 - [Πώς να ορίσετε Normals σε 3D αντικείμενα σε Java χρησιμοποιώντας το Aspose.3D Java API](/3d/java/geometry/set-up-normals-on-3d-objects/)
 - [Πώς να ενσωματώσετε υφή σε FBX με Java – Εφαρμογή υλικών σε 3D αντικείμενα χρησιμοποιώντας το Aspose.3D](/3d/java/geometry/apply-materials-to-3d-objects/)
 - [Πώς να αλλάξετε τον προσανατολισμό του επιπέδου και να εξάγετε OBJ σε Java](/3d/java/3d-scenes-and-models/change-plane-orientation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

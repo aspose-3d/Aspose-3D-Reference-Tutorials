@@ -7,10 +7,6 @@ weight: 15
 url: /ar/net/loading-and-saving/custom-load-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # خيارات التحميل المخصصة
 
 ## مقدمة
@@ -189,9 +185,3 @@ private static void FBXLoadOptions()
 ### س5: أين يمكنني طلب الدعم لـ Aspose.3D لـ .NET؟
 
  ج5: قم بزيارة[منتدى Aspose.3D](https://forum.aspose.com/c/3d/18) لدعم المجتمع ومساعدته.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -10,10 +10,6 @@ url: /nl/net/3d-modeling/working-with-cylinder/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een Cilinder met Schuine Bodem te Maken – Aspose.3D voor .NET
 
 ## Inleiding
@@ -150,10 +146,3 @@ A: De bibliotheek is volledig compatibel met .NET Core, .NET 5+ en .NET 6+.
 **Laatst bijgewerkt:** 2026-03-26  
 **Getest met:** Aspose.3D voor .NET (laatste release)  
 **Auteur:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

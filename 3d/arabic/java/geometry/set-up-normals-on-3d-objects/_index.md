@@ -56,10 +56,6 @@ url: /ar/java/geometry/set-up-normals-on-3d-objects/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إعداد المتجهات العمودية للرسومات ثلاثية الأبعاد على الكائنات في Java باستخدام Aspose.3D
 
 ## مقدمة
@@ -181,15 +177,9 @@ elementNormal.setData(normals);
 ```java
 System.out.println("\nNormals have been set up successfully on the cube.");
 ```
-{{< blocks/products/products-backtop-button >}}
 
 ## دروس ذات صلة
 
 - [إدراج قوام FBX في Java – تطبيق المواد على كائنات 3D باستخدام Aspose.3D](/3d/java/geometry/apply-materials-to-3d-objects/)
 - [كيفية إنشاء UVs – تطبيق إحداثيات UV على كائنات 3D في Java باستخدام Aspose.3D](/3d/java/geometry/apply-uv-coordinates-to-3d-objects/)
 - [كيفية مثلثية Mesh لتحسين العرض في Java باستخدام Aspose.3D](/3d/java/geometry/triangulate-meshes-for-optimized-rendering/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

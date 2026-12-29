@@ -7,10 +7,6 @@ weight: 13
 url: /zh-hant/net/loading-and-saving/ply/encode-mesh/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將網格編碼為 PLY 格式
 
 ## 介紹
@@ -62,9 +58,3 @@ FileFormat.PLY.Encode(sphere, "sphere.ply");
 請造訪 Aspose.3D 論壇[這裡](https://forum.aspose.com/c/3d/18)與社區聯繫並尋求協助。
 ### 5. Aspose.3D 有免費試用版嗎？
 當然！透過免費試用探索 Aspose.3D 的功能[這裡](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 21
 url: /el/net/meshes/split-all-meshes-by-material/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Διαχωρισμός όλων των ματιών της σκηνής ανά υλικό
 
 ## Εισαγωγή
@@ -72,9 +68,3 @@ Console.WriteLine("\nSplitting all meshes of a scene per material successfully.\
  Επισκέψου το[Aspose.3D φόρουμ](https://forum.aspose.com/c/3d/18) για κοινοτική υποστήριξη και συζητήσεις.
 ### 5. Μπορώ να αποκτήσω προσωρινή άδεια;
  Ναι, μπορείτε να πάρετε μια προσωρινή άδεια[εδώ](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

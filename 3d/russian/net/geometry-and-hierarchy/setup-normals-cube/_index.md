@@ -7,10 +7,6 @@ weight: 17
 url: /ru/net/geometry-and-hierarchy/setup-normals-cube/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Настройка нормалей в кубе
 
 ## Введение
@@ -106,9 +102,3 @@ Console.WriteLine("\nNormals have been set up successfully on the cube.");
 ### В5: Есть ли дополнительные ресурсы для изучения Aspose.3D?
 
  A5: Исследуйте обширные[документация](https://reference.aspose.com/3d/net/) чтобы узнать больше о функциях и советах.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

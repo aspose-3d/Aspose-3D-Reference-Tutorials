@@ -7,10 +7,6 @@ weight: 12
 url: /hi/net/loading-and-saving/detect-format/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # प्रारूप का पता लगाना
 
 ## परिचय
@@ -99,9 +95,3 @@ A1: हाँ, Aspose.3D आपकी परियोजनाओं में �
 ### Q5: क्या मैं खरीदने से पहले Aspose.3D को निःशुल्क आज़मा सकता हूँ?
 
  ए5: निश्चित रूप से! से नि:शुल्क परीक्षण संस्करण डाउनलोड करें[Aspose.3D रिलीज़](https://releases.aspose.com/) इसकी क्षमताओं को प्रत्यक्ष रूप से अनुभव करना।
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

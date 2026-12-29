@@ -7,10 +7,6 @@ weight: 26
 url: /pt/net/meshes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Malhas
 
 ## Introdução
@@ -29,20 +25,17 @@ Permite aos usuários triangular todos os polígonos em uma cena, simplificando 
 
 [Leia o tutorial: Construindo dados tangentes e binormais](./convert-polygons-to-triangles/)
 
- 
 ## Gerar coordenadas de textura para malha
 
 Aspose.3D facilita a geração de coordenadas de textura para malhas, melhorando seu realismo visual e compatibilidade com renderização mapeada por textura. Este recurso automatiza o processo de atribuição de coordenadas UV aos vértices da malha, garantindo mapeamento de textura preciso e maior fidelidade visual em cenas e modelos 3D.
 
 [Leia o tutorial: Gerar coordenada de textura](./generate-uv-coordinates/)
 
-
 ## Convertendo Primitivo em Malha
 
 Descubra o poder do Aspose.3D para .NET! Aprenda como converter primitivos sem esforço como Box/Sphere/Cylinder em Mesh versátil, elevando seu jogo gráfico 3D. Nosso guia passo a passo garante um processo de integração perfeito.
 
 [Leia o tutorial: Convertendo Primitivo em Malha](./convert-primitive-to-mesh/)
-
 
 ## Converta Sphere Mesh em Triangle Mesh com layout de memória personalizado
 
@@ -75,9 +68,3 @@ Domine a arte de dividir malhas 3D por material com Aspose.3D para .NET. Melhore
 [Leia o tutorial: Dividir malha por material](./split-mesh-by-material/)
 
 Concluindo, nossos tutoriais Aspose.3D for .NET oferecem um guia abrangente para dominar vários aspectos da modelagem 3D. Mergulhe, aprimore suas habilidades e eleve seu jogo de desenvolvimento 3D!
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

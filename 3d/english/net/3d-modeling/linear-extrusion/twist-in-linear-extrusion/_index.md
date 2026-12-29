@@ -8,10 +8,6 @@ url: /net/3d-modeling/linear-extrusion/twist-in-linear-extrusion/
 date: 2026-03-23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Create Extrusion with a Twist in Linear Extrusion
 
 ## Introduction
@@ -146,10 +142,3 @@ A: Join the Aspose.3D community at **[Aspose Forum](https://forum.aspose.com/c/3
 **Last Updated:** 2026-03-23  
 **Tested With:** Aspose.3D 24.11 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

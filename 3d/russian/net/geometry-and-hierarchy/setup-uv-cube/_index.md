@@ -7,10 +7,6 @@ weight: 18
 url: /ru/net/geometry-and-hierarchy/setup-uv-cube/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Настройка UV на кубе
 
 ## Введение
@@ -125,9 +121,3 @@ A1: Aspose.3D for .NET — это мощная библиотека для 3D-м
 ### Вопрос 5: Доступны ли временные лицензии?
 
  О5: Да, вы можете получить временную лицензию.[здесь](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

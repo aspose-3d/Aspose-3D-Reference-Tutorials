@@ -7,10 +7,6 @@ weight: 12
 url: /id/net/rendering/fisheye-lens-effect-3d-scene/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menerapkan Efek Lensa Fisheye dengan Aspose.3D untuk .NET
 
 ## Perkenalan
@@ -83,9 +79,3 @@ Anda dapat menyesuaikan properti lampu, seperti posisi, jenis, dan warna, untuk 
 Ukuran adegan 3D terutama dibatasi oleh sumber daya sistem. Pastikan perangkat keras Anda dapat menangani ukuran pemandangan Anda.
 ### Bisakah saya menggunakan format keluaran lain selain PNG untuk hasil efek mata ikan?
 Ya, Anda dapat memodifikasi kode untuk menyimpan keluaran dalam format gambar berbeda berdasarkan kebutuhan Anda.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

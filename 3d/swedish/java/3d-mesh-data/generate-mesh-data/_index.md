@@ -74,10 +74,6 @@ url: /sv/java/3d-mesh-data/generate-mesh-data/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man beräknar meshnormaler och lägger till dem i 3D-meshar i Java med Aspose.3D
 
 ## Introduktion  
@@ -222,11 +218,3 @@ A: Ja, Aspose.3D tillhandahåller `PolygonModifier.generateTangentBinormal(mesh)
 - [Hur man sätter normaler på 3D-objekt i Java med Aspose.3D Java API](/3d/java/geometry/set-up-normals-on-3d-objects/)
 - [Hur man triangulerar mesh och genererar tangent- och binormaldata för 3D-meshar i Java](/3d/java/transforming-3d-meshes/generate-tangent-binormal-data/)
 - [Lär dig hur man skapar UV-koordinater i Java – Generera UV för 3D-modeller med Aspose.3D](/3d/java/polygon/generate-uv-coordinates/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -69,10 +69,6 @@ url: /ko/java/3d-scenes-and-models/change-plane-orientation/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OBJ 내보내기 및 Java에서 평면 방향 변경 방법
 
 ## 소개
@@ -208,10 +204,3 @@ A: 물론입니다. `Scene.save` 메서드는 FBX, STL 등 여러 형식을 지�
 - [Aspose.3D를 사용한 Java에서 쿼터니언으로 모델을 FBX로 내보내기](/3d/java/geometry/transform-3d-nodes-with-quaternions/)
 - [Aspose.3D와 함께 Java에서 PLY 파일 내보내기 배우기 – ply 내보내기 방법](/3d/java/point-clouds/ply-export-point-clouds-java/)
 - [Aspose.3D와 함께 Java에서 3D 씬 저장 – 3D 파일 효율적으로 변환](/3d/java/load-and-save/save-3d-scenes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

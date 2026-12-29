@@ -7,10 +7,6 @@ weight: 11
 url: /ar/net/loading-and-saving/amf/export-scene-compressed-amf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تصدير مشهد ثلاثي الأبعاد إلى تنسيق AMF مضغوط
 
 ## مقدمة
@@ -104,9 +100,3 @@ A2: نعم، يوفر Aspose.3D خيارات لتمكين الضغط لتنسي�
 ### س5: أين يمكنني العثور على دعم إضافي ومناقشات مجتمعية؟
 
  ج5: قم بزيارة[منتدى Aspose.3D](https://forum.aspose.com/c/3d/18) للدعم والمناقشات.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

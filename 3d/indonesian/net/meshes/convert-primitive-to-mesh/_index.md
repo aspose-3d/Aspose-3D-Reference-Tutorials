@@ -7,10 +7,6 @@ weight: 12
 url: /id/net/meshes/convert-primitive-to-mesh/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengubah Parametrik Primitif menjadi Mesh
 
 ## Perkenalan
@@ -26,7 +22,6 @@ Bentuk primitif Aspose.3D berfungsi sebagai blok bangunan untuk pemodelan prosed
 Baik Anda membuat visualisasi 3D, simulasi, atau aset game, primitif Aspose.3D memberikan dasar yang kuat untuk pemodelan prosedural. Dengan kemampuan untuk mendefinisikan dan memanipulasi primitif secara terprogram, Anda dapat menyederhanakan alur pembuatan konten 3D dan membuat model 3D yang mengesankan secara efisien.
 
 Dalam tutorial ini, Anda akan mempelajari cara mengubah bentuk primitif seperti kotak, bola, silinder, dan piramida menjadi jerat 3D menggunakan Aspose.3D, sehingga memungkinkan Anda membuat model 3D kompleks secara terprogram.
-
 
 ## Prasyarat
 Sebelum masuk ke tutorial, pastikan Anda memiliki prasyarat berikut:
@@ -79,9 +74,3 @@ Ya, Aspose.3D mendukung berbagai kerangka .NET, memastikan kompatibilitas dengan
  Ya, jelajahi Aspose.3D dengan[uji coba gratis](https://releases.aspose.com/) untuk merasakan kemampuannya sebelum membuat komitmen.
 ### Bisakah saya mendapatkan lisensi sementara untuk tujuan pengujian?
  Ya, amankan a[izin sementara](https://purchase.aspose.com/temporary-license/) untuk mengevaluasi Aspose.3D secara komprehensif.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

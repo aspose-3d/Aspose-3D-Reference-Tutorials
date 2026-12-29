@@ -68,10 +68,6 @@ url: /ko/java/3d-scenes-and-models/
 weight: 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java와 Aspose 3D를 사용하여 obj 내보내기 및 3D 씬 만들기
 
 ## 소개
@@ -215,10 +211,3 @@ Aspose 3D Java로 Java 애플리케이션에서 3D 속성을 원활하게 �
 - [Java에서 평면 방향을 변경하고 OBJ로 내보내는 방법](/3d/java/3d-scenes-and-models/change-plane-orientation/)
 - [3D 파일 크기 감소 – Aspose.3D for Java로 씬 압축](/3d/java/3d-scenes-and-models/compress-3d-scenes/)
 - [Java에서 3D 씬 읽기 - Aspose.3D로 기존 3D 씬을 손쉽게 로드](/3d/java/load-and-save/read-existing-3d-scenes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

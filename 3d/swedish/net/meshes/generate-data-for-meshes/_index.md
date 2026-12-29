@@ -7,10 +7,6 @@ weight: 20
 url: /sv/net/meshes/generate-data-for-meshes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Generera normala data för maskor
 
 ## Introduktion
@@ -72,9 +68,3 @@ Ja, Aspose.3D stöder olika 3D-format, inklusive FBX, STL och mer. Referera till
  Den omfattande dokumentationen finns tillgänglig[här](https://reference.aspose.com/3d/net/).
 ### Vad händer om jag behöver köpa en licens för Aspose.3D?
  Du kan köpa en licens från[köpsidan](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

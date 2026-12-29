@@ -7,10 +7,6 @@ weight: 13
 url: /ar/net/loading-and-saving/ply/encode-mesh/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تشفير الشبكة إلى تنسيق PLY
 
 ## مقدمة
@@ -62,9 +58,3 @@ FileFormat.PLY.Encode(sphere, "sphere.ply");
  قم بزيارة منتدى Aspose.3D[هنا](https://forum.aspose.com/c/3d/18) للتواصل مع المجتمع وطلب المساعدة.
 ### 5. هل هناك نسخة تجريبية مجانية متاحة لـ Aspose.3D؟
  بالتأكيد! استكشف إمكانيات Aspose.3D من خلال النسخة التجريبية المجانية[هنا](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -16,10 +16,6 @@ url: /tr/net/animation/setup-target-camera/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sahneye Kamera Ekle ve 3D Animasyon İçin Hedefleri Ayarla
 
 ## Giriş
@@ -149,10 +145,3 @@ Artık **add camera to scene** nasıl yapılacağını, hedefini nasıl ayarlaya
 **Son Güncelleme:** 2026-04-08  
 **Test Edilen:** Aspose.3D 24.11 for .NET (latest at time of writing)  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

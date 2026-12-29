@@ -7,10 +7,6 @@ weight: 11
 url: /pt/net/loading-and-saving/create-empty-3d-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criando um documento 3D vazio
 
 ## Introdução
@@ -90,9 +86,3 @@ A1: Sim, o Aspose.3D for .NET fornece uma interface amigável, tornando-o acess�
 ### Q5: Onde posso comprar o Aspose.3D para .NET?
 
  A5: Você pode comprar a biblioteca[aqui](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

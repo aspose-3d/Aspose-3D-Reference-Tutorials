@@ -7,10 +7,6 @@ weight: 10
 url: /nl/net/rendering/cast-receive-shadows/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Schaduwen beheersen in 3D-rendering met Aspose.3D voor .NET
 
 ## Invoering
@@ -75,9 +71,3 @@ A: Ja, Aspose.3D ondersteunt een breed scala aan 3D-bestandsformaten, waardoor h
  A: Ja, u kunt ondersteuning vinden en in contact komen met de gemeenschap op de[Aspose.3D-forum](https://forum.aspose.com/c/3d/18).
 ### Vraag: Kan ik Aspose.3D uitproberen voordat ik een aankoop doe?
  EEN: Absoluut! Verken de bibliotheek met een gratis proefversie[hier](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

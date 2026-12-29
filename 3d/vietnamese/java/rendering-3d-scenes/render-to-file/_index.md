@@ -7,10 +7,6 @@ weight: 13
 url: /vi/java/rendering-3d-scenes/render-to-file/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu cảnh 3D được kết xuất vào tệp hình ảnh bằng Aspose.3D cho Java
 
 ## Giới thiệu
@@ -97,9 +93,3 @@ Chúc mừng! Bạn đã lưu thành công cảnh 3D được hiển thị vào 
 ### Câu hỏi 5: Tôi có thể dùng thử Aspose.3D cho Java trước khi mua không?
 
  A5: Chắc chắn rồi! Tải về phiên bản dùng thử miễn phí[đây](https://releases.aspose.com/) để trải nghiệm trực tiếp các khả năng.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

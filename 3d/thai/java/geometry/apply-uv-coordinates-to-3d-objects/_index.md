@@ -58,10 +58,6 @@ url: /th/java/geometry/apply-uv-coordinates-to-3d-objects/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การทำ uv mapping โมเดล 3 มิติ – วิธีสร้างพิกัด UV และนำ UV ไปใช้กับวัตถุ 3 มิติใน Java ด้วย Aspose.3D
 
 ## บทนำ
@@ -218,10 +214,3 @@ A: สร้างอินสแตนซ์ `VertexElementUV` เพิ่ม�
 - [How to Embed Texture in FBX with Java – Apply Materials to 3D Objects using Aspose.3D](/3d/java/geometry/apply-materials-to-3d-objects/)
 - [Set Up 3D Graphics Normals on Objects in Java with Aspose.3D](/3d/java/geometry/set-up-normals-on-3d-objects/)
 - [Create UV Mapping Java – Polygon Manipulation in 3D Models with Java](/3d/java/polygon/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

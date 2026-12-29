@@ -8,10 +8,6 @@ url: /net/3d-scene/save-3d-meshes-binary-format/
 date: 2026-03-28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Save 3D mesh in custom binary format using Aspose.3D for .NET
 
 ## Introduction
@@ -201,10 +197,3 @@ A: Implement a matching binary reader that reads the transform matrix, vertex co
 **Last Updated:** 2026-03-28  
 **Tested With:** Aspose.3D 24.11 for .NET (latest at time of writing)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

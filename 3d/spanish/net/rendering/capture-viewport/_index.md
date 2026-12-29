@@ -7,10 +7,6 @@ weight: 11
 url: /es/net/rendering/capture-viewport/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Capturar ventanas gráficas en escenas 3D
 
 ## Introducción
@@ -130,9 +126,3 @@ R2: Si bien Aspose.3D está diseñado principalmente para gráficos y visualizac
 ### P5: ¿Cómo puedo buscar ayuda o participar en la comunidad?
 
  A5: Únase a la comunidad Aspose.3D en el[Foro de soporte](https://forum.aspose.com/c/3d/18) para asistencia y colaboración.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 16
 url: /ko/net/loading-and-saving/ply/export-to-ply-point-cloud/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 포인트 클라우드로 PLY 형식으로 내보내기
 
 ## 소개
@@ -65,9 +61,3 @@ Aspose.3D는 다양한 .NET 프레임워크를 지원하여 광범위한 개발 
  예, 다음을 통해 기능을 살펴보세요.[무료 시험판](https://releases.aspose.com/) 약속을 하기 전에.
 ### 5. 임시면허는 어떻게 취득하나요?
  임시 라이선스 옵션을 보려면 다음을 방문하세요.[이 링크](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

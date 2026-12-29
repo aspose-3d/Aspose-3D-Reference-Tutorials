@@ -7,10 +7,6 @@ weight: 18
 url: /th/net/meshes/create-polygon-in-mesh/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การสร้างรูปหลายเหลี่ยมใน Mesh
 
 ## การแนะนำ
@@ -65,9 +61,3 @@ mesh.CreatePolygon(0, 1, 2, 3);
  ตอบ: สำรวจอย่างกว้างขวาง[เอกสารประกอบ](https://reference.aspose.com/3d/net/) พร้อมสำหรับข้อมูลเชิงลึก
 ### ถาม: ฉันจะซื้อ Aspose.3D สำหรับ .NET ได้อย่างไร
  ตอบ: เยี่ยมชม[หน้าซื้อ](https://purchase.aspose.com/buy) เพื่อรับใบอนุญาตของคุณและปลดล็อคศักยภาพสูงสุดของ Aspose.3D
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

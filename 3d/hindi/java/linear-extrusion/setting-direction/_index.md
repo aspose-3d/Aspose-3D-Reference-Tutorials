@@ -44,10 +44,6 @@ url: /hi/java/linear-extrusion/setting-direction/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 3D मॉडलों में एक्सट्रूज़न दिशा बदलें – Aspose.3D Java
 
 ## परिचय
@@ -162,15 +158,8 @@ scene.save(MyDir + "DirectionInLinearExtrusion.obj", FileFormat.WAVEFRONTOBJ);
 **परीक्षण किया गया:** Aspose.3D for Java (latest release)  
 **लेखक:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## संबंधित ट्यूटोरियल
 
 - [कैसे एक्सट्रूड करें - जावा में लीनियर एक्सट्रूज़न के साथ 3D मॉडल बनाना](/3d/java/linear-extrusion/)
 - [Aspose.3D के साथ जावा में 3D एक्सट्रूज़न बनाएं](/3d/java/linear-extrusion/performing-linear-extrusion/)
 - [जावा 3D ग्राफ़िक्स ट्यूटोरियल – लीनियर एक्सट्रूज़न में सेंटर](/3d/java/linear-extrusion/controlling-center/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

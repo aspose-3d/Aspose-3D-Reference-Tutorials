@@ -68,10 +68,6 @@ url: /ko/java/3d-scenes-and-models/save-custom-mesh-formats/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # FBX를 메시로 변환하고 Java에서 바이너리 파일 쓰는 방법
 
 ## 소개
@@ -237,10 +233,3 @@ A: 헤더 섹션에 버전 번호를 추가하고, 선택적 속성(법선, UV) 
 - [Java에서 Aspose.3D로 3D 씬 저장 – 3D 파일 효율적으로 변환](/3d/java/load-and-save/save-3d-scenes/)
 - [Java에서 Aspose.3D를 사용해 최적화된 렌더링을 위한 메쉬 삼각분할 학습](/3d/java/geometry/triangulate-meshes-for-optimized-rendering/)
 - [Aspose.3D를 이용해 Java 3D에서 메쉬를 FBX로 변환하고 재질 색상 설정](/3d/java/geometry/share-mesh-geometry-data/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

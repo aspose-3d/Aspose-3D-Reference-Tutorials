@@ -9,10 +9,6 @@ url: /it/net/3d-modeling/primitive-3d-models/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea modelli di scatola 3D e cilindro con Aspose.3D
 
 ## Introduzione
@@ -142,10 +138,3 @@ A5: Sì, esplora più tutorial ed esempi nella [documentazione](https://referenc
 **Author:** Aspose  
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

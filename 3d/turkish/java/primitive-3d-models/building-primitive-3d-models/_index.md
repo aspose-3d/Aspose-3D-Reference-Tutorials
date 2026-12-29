@@ -59,10 +59,6 @@ url: /tr/java/primitive-3d-models/building-primitive-3d-models/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sahneyi FBX olarak dışa aktar ve Aspose.3D Java ile silindir oluştur
 
 ## Giriş
@@ -189,8 +185,3 @@ Artık **sahneyi FBX olarak dışa aktarmayı** ve Aspose.3D for Java kullanarak
 - [Java'da Sahneyi FBX Olarak Dışa Aktarma ve 3D Sahne Bilgilerini Alma](/3d/java/3d-scenes-and-models/get-scene-information/)
 - [Java'da FBX Dışa Aktarma ve Düğüm Hiyerarşileri Oluşturma](/3d/java/geometry/build-node-hierarchies/)
 - [Aspose.3D for Java ile Silindir Modelleri Oluşturma](/3d/java/cylinders/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

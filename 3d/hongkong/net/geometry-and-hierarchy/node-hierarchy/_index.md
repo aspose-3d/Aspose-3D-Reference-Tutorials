@@ -7,10 +7,6 @@ weight: 16
 url: /zh-hant/net/geometry-and-hierarchy/node-hierarchy/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 了解節點層次結構
 
 ## 介紹
@@ -135,9 +131,3 @@ A4：當然！ Aspose.3D 用途廣泛，可整合到遊戲開發專案中。
 ### Q5: 臨時許可證和正式許可證有什麼不同？
 
 A5：臨時許可證提供用於評估目的的短期訪問，而完整許可證則提供無限制的使用。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

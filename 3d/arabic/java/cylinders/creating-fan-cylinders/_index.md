@@ -49,10 +49,6 @@ url: /ar/java/cylinders/creating-fan-cylinders/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء شكل مروحة أسطوانية باستخدام Aspose.3D للـ Java
 
 ## مقدمة
@@ -199,10 +195,3 @@ scene.save("Your Document Directory" + "CreateFanCylinder.obj", FileFormat.WAVEF
 - [كيفية إنشاء نماذج أسطوانية باستخدام Aspose.3D للـ Java](/3d/java/cylinders/)
 - [ترخيص Aspose المؤقت – إنشاء أسطوانة مع قمة مائلة (Java)](/3d/java/cylinders/creating-cylinders-with-offset-top/)
 - [كيفية تغيير اتجاه السطح وتصدير OBJ في Java](/3d/java/3d-scenes-and-models/change-plane-orientation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

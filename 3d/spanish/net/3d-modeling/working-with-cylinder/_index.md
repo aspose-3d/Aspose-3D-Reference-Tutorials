@@ -10,10 +10,6 @@ url: /es/net/3d-modeling/working-with-cylinder/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo crear un cilindro con base sesgada – Aspose.3D para .NET
 
 ## Introducción
@@ -150,10 +146,3 @@ R: La biblioteca es totalmente compatible con .NET Core, .NET 5+ y .NET 6+.
 **Última actualización:** 2026-03-26  
 **Probado con:** Aspose.3D for .NET (última versión)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

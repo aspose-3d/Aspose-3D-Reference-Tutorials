@@ -7,10 +7,6 @@ weight: 13
 url: /ar/java/rendering-3d-scenes/render-to-file/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ المشاهد ثلاثية الأبعاد المعروضة في ملفات الصور باستخدام Aspose.3D لـ Java
 
 ## مقدمة
@@ -97,9 +93,3 @@ scene.render(camera, output, new Dimension(1024, 1024), "png");
 ### س5: هل يمكنني تجربة Aspose.3D لـ Java قبل الشراء؟
 
  ج5: بالتأكيد! حمل النسخة التجريبية المجانية[هنا](https://releases.aspose.com/) لتجربة القدرات بشكل مباشر.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

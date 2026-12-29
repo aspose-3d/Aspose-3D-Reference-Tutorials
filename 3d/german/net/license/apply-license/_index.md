@@ -7,10 +7,6 @@ weight: 10
 url: /de/net/license/apply-license/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Anwenden der Lizenz auf Aspose.3D für .NET
 
 ## Einführung
@@ -124,9 +120,3 @@ Glückwunsch! Sie haben erfolgreich gelernt, wie Sie eine Lizenz für Aspose.3D 
 ### F5: Wie kann ich eine Lizenz erwerben?
 
  A5: Kaufen Sie Ihre Lizenz[Hier](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

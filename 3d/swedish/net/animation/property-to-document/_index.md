@@ -10,10 +10,6 @@ url: /sv/net/animation/property-to-document/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så animera en kub i 3D‑scener med Aspose.3D för .NET
 
 ## Introduktion
@@ -194,10 +190,3 @@ Grattis! Du har just bemästrat **how to animate cube** i en 3D‑scen med Aspos
 **Senast uppdaterad:** 2026-03-28  
 **Testad med:** Aspose.3D 24.11 för .NET  
 **Författare:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

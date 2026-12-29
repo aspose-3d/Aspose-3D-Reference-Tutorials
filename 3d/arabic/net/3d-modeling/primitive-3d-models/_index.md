@@ -9,10 +9,6 @@ url: /ar/net/3d-modeling/primitive-3d-models/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء نماذج صندوق وأسطوانة ثلاثية الأبعاد باستخدام Aspose.3D
 
 ## المقدمة
@@ -142,10 +138,3 @@ Console.WriteLine("\nBuilding a scene from primitive 3D models successfully.\nFi
 **المؤلف:** Aspose  
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

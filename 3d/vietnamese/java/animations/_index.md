@@ -54,10 +54,6 @@ url: /vi/java/animations/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo hoạt ảnh cho các đối tượng 3d bằng đường dẫn camera trong Java
 
 ## Giới thiệu
@@ -164,10 +160,3 @@ A: Giữ số lượng key‑frame ở mức hợp lý, tái sử dụng các tr
 - [Cách Đặt Vị Trí Camera và Khởi Tạo Cảnh 3D trong Java | Hướng dẫn Aspose.3D](/3d/java/animations/set-up-target-camera/)
 - [Nội suy Tuyến tính 3D - Cách Hoạt ảnh Cảnh 3D trong Java – Thêm Thuộc tính Hoạt ảnh với Aspose.3D](/3d/java/animations/add-animation-properties-to-scenes/)
 - [Cách Xuất Cảnh sang FBX và Lấy Thông tin Cảnh 3D trong Java](/3d/java/3d-scenes-and-models/get-scene-information/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

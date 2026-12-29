@@ -8,10 +8,6 @@ url: /zh-hant/net/3d-scene/information-to-scene/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Aspose.3D 中加入供應商資訊並儲存 FBX 場景
 
 ## 介紹
@@ -126,10 +122,3 @@ A: 請參考[文件說明](https://reference.aspose.com/3d/net/)以取得深入�
 **最後更新：** 2026-03-26  
 **測試環境：** Aspose.3D 24.11 for .NET  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

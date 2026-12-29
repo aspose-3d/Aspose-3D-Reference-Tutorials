@@ -37,10 +37,6 @@ url: /cs/java/load-and-save/read-existing-3d-scenes/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Načtení 3D scény v Javě: Jednoduché načtení existujících 3D scén pomocí Aspose.3D
 
 ## Úvod
@@ -172,11 +168,3 @@ Gratulujeme! Nyní víte, jak **číst 3d scene java** soubory pomocí Aspose.3D
 - [převod 3d souboru java – Uložení 3D scén s Aspose.3D](/3d/java/load-and-save/save-3d-scenes/)
 - [Jak číst 3D soubory v Javě s Aspose.3D](/3d/java/load-and-save/detect-3d-file-formats/)
 - [Uložení renderovaných 3D scén do obrazových souborů s Aspose.3D pro Javu](/3d/java/rendering-3d-scenes/render-to-file/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 22
 url: /pt/net/geometry-and-hierarchy/triangulate-mesh/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Malha Triangulante
 
 ## Introdução
@@ -108,10 +104,3 @@ A2: Absolutamente. Aspose.3D pode ser perfeitamente integrado em aplicativos de 
 ### Q5: Posso experimentar o Aspose.3D gratuitamente antes de comprar?
 
  A5: Certamente! Você pode baixar uma versão de teste gratuita[aqui](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 15
 url: /el/net/geometry-and-hierarchy/mesh-geometry-data/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εργασία με δεδομένα γεωμετρίας πλέγματος
 
 ## Εισαγωγή
@@ -132,9 +128,3 @@ A1: Το Aspose.3D έχει σχεδιαστεί κυρίως για .NET, αλ�
 ### Ε5: Ποιες μορφές αρχείων υποστηρίζονται για την αποθήκευση σκηνών 3D;
 
  A5: Το Aspose.3D υποστηρίζει διάφορες μορφές αρχείων, συμπεριλαμβανομένων των FBX, STL και άλλων. Αναφέρομαι στο[τεκμηρίωση](https://reference.aspose.com/3d/net/) για μια πλήρη λίστα.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

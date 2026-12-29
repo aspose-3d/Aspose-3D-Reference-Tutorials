@@ -62,10 +62,6 @@ url: /hu/java/3d-objects-and-scenes/xpath-like-object-queries/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Objektumok kiválasztása név szerint Java 3D jelenetben – XPath‑szerű lekérdezések az Aspose.3D-val
 
 ## Bevezetés  
@@ -244,11 +240,3 @@ import java.util.List;
 - [Hogyan használjuk az XPath‑ot a gömb sugárának módosításához Java‑ban az Aspose.3D‑val](/3d/java/3d-objects-and-scenes/)
 - [3D jelenetek olvasása Java‑ban az Aspose.3D‑val](/3d/java/load-and-save/read-existing-3d-scenes/)
 - [Geometriai transzformációk alkalmazása egy csomópontra az Aspose.3D Java API használatával](/3d/java/geometry/expose-geometric-transformations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

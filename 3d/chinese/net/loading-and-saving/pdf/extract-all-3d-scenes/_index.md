@@ -7,10 +7,6 @@ weight: 13
 url: /zh/net/loading-and-saving/pdf/extract-all-3d-scenes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 提取所有 3D 场景
 
 ## 介绍
@@ -99,9 +95,3 @@ A2：当然！ Aspose.3D 适合从事任何复杂项目的开发人员，从基�
 ### Q5：需要帮助或想要与 Aspose.3D 社区建立联系？
 
  A5：访问我们的支持论坛[这里](https://forum.aspose.com/c/3d/18).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 15
 url: /hi/net/loading-and-saving/custom-load-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # कस्टम लोड विकल्प
 
 ## परिचय
@@ -189,9 +185,3 @@ A4: हाँ, आप डाउनलोड करके .NET के लिए A
 ### Q5: मैं .NET के लिए Aspose.3D के लिए समर्थन कहाँ से प्राप्त कर सकता हूँ?
 
  A5: पर जाएँ[Aspose.3D फोरम](https://forum.aspose.com/c/3d/18) सामुदायिक समर्थन और सहायता के लिए।
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

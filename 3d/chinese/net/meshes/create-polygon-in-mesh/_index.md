@@ -7,10 +7,6 @@ weight: 18
 url: /zh/net/meshes/create-polygon-in-mesh/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在网格中创建多边形
 
 ## 介绍
@@ -65,9 +61,3 @@ mesh.CreatePolygon(0, 1, 2, 3);
 答：广泛探索[文档](https://reference.aspose.com/3d/net/)可用于深入见解。
 ### 问：如何购买 Aspose.3D for .NET？
 答：访问[购买页面](https://purchase.aspose.com/buy)获取您的许可证并释放 Aspose.3D 的全部潜力。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -10,10 +10,6 @@ url: /it/net/3d-modeling/working-with-cylinder/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come creare un cilindro con base inclinata – Aspose.3D per .NET
 
 ## Introduzione
@@ -150,10 +146,3 @@ A: La libreria è pienamente compatibile con .NET Core, .NET 5+ e .NET 6+.
 **Ultimo aggiornamento:** 2026-03-26  
 **Testato con:** Aspose.3D per .NET (ultima release)  
 **Autore:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 12
 url: /tr/java/rendering-3d-scenes/render-to-buffered-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java'da Daha İleri İşleme için 3B Sahneleri Arabelleğe Alınmış Görüntülere Dönüştürme
 
 ## giriiş
@@ -112,9 +108,3 @@ Tebrikler! 3D sahneleri ara belleğe alınmış görüntülere dönüştürmek i
 ### S5: Ek görüntü oluşturma seçenekleri mevcut mu?
 
  Cevap5: Evet, Aspose.3D belgelerini inceleyin[Burada](https://reference.aspose.com/3d/java/) İşleme seçenekleri hakkında kapsamlı bilgi için.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -65,10 +65,6 @@ url: /hu/java/point-clouds/export-point-clouds-ply-java/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan konvertáljunk pontfelhőt PLY formátumba az Aspose.3D for Java segítségével
 
 ## Bevezetés
@@ -200,8 +196,3 @@ A5: Az Aspose.3D for Java licencet vásárolhat [itt](https://purchase.aspose.co
 - [Hogyan konvertáljunk hálót pontfelhővé Java‑ban az Aspose.3D segítségével](/3d/java/point-clouds/create-point-clouds-java/)
 - [Aspose 3D pontfelhő generálása gömbökből Java‑ban](/3d/java/point-clouds/generate-point-clouds-spheres-java/)
 - [PLY fájl importálása Java‑ban – PLY pontfelhők zökkenőmentes betöltése](/3d/java/point-clouds/load-ply-point-clouds-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

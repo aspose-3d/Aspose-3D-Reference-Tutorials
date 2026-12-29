@@ -7,10 +7,6 @@ weight: 10
 url: /ar/net/rendering/cast-receive-shadows/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إتقان الظلال في العرض ثلاثي الأبعاد باستخدام Aspose.3D لـ .NET
 
 ## مقدمة
@@ -75,9 +71,3 @@ scene.Render(camera, "Your Output Directory" + "CastAndReceiveShadow_out.png", n
  ج: نعم، يمكنك العثور على الدعم والتفاعل مع المجتمع على الموقع[منتدى Aspose.3D](https://forum.aspose.com/c/3d/18).
 ### س: هل يمكنني تجربة Aspose.3D قبل الشراء؟
  ج: بالتأكيد! استكشف المكتبة مع توفر نسخة تجريبية مجانية[هنا](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

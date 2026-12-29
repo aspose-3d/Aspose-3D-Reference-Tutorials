@@ -80,10 +80,6 @@ url: /ko/java/3d-mesh-data/split-meshes-by-material/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 Aspose.3D를 사용하여 재질별 mesh 분할 방법
 
 ## 소개
@@ -244,10 +240,3 @@ A: Aspose 커뮤니티 포럼([Aspose.3D forum](https://forum.aspose.com/c/3d/18
 - [Java에서 Mesh Normal을 계산하고 3D Mesh에 Normal 추가하기 (Aspose.3D 사용)](/3d/java/3d-mesh-data/generate-mesh-data/)
 - [Aspose.3D를 사용해 Java에서 최적화된 렌더링을 위한 Mesh 삼각분할 방법 배우기](/3d/java/geometry/triangulate-meshes-for-optimized-rendering/)
 - [3D 모델 크기 축소: Draco를 사용해 Java에서 구형 Mesh 생성](/3d/java/3d-mesh-data/compress-meshes-google-draco/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 26
 url: /tr/net/meshes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kafesler
 
 ## giriiş
@@ -29,20 +25,17 @@ Kullanıcıların bir sahnedeki tüm çokgenleri üçgenleştirmesine olanak tan
 
 [Eğiticiyi okuyun: Teğet ve Binormal Veri Oluşturma](./convert-polygons-to-triangles/)
 
- 
 ## Mesh için doku koordinatı oluştur
 
 Aspose.3D, kafesler için doku koordinatlarının oluşturulmasını kolaylaştırarak bunların görsel gerçekçiliğini ve doku eşlemeli görüntülemeyle uyumluluğunu artırır. Bu özellik, UV koordinatlarını ağ köşelerine atama sürecini otomatikleştirerek, 3B sahnelerde ve modellerde doğru doku haritalaması ve gelişmiş görsel doğruluk sağlar.
 
 [Eğiticiyi okuyun: Doku koordinatı oluşturma](./generate-uv-coordinates/)
 
-
 ## Primitive'i Mesh'e Dönüştürme
 
 Aspose.3D for .NET'in gücünü keşfedin! Kutu/Küre/Silindir gibi temel öğeleri zahmetsizce çok yönlü Mesh'e dönüştürerek 3D grafik oyununuzu nasıl geliştireceğinizi öğrenin. Adım adım kılavuzumuz kusursuz bir entegrasyon süreci sağlar.
 
 [Eğiticiyi okuyun: İlkel'i Mesh'e Dönüştürme](./convert-primitive-to-mesh/)
-
 
 ## Özel bellek düzeniyle Sphere Mesh'i Üçgen Mesh'e dönüştürün
 
@@ -75,9 +68,3 @@ Aspose.3D for .NET ile 3D ağları malzemeye göre bölme sanatında ustalaşın
 [Eğiticiyi okuyun: Mesh'i Malzemeye Göre Böl](./split-mesh-by-material/)
 
 Sonuç olarak Aspose.3D for .NET eğitimlerimiz, 3D modellemenin çeşitli yönlerinde uzmanlaşmak için kapsamlı bir rehber sunuyor. Dalış yapın, becerilerinizi geliştirin ve 3D geliştirme oyununuzu yükseltin!
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

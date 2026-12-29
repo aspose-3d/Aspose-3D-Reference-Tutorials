@@ -54,10 +54,6 @@ url: /el/java/geometry/create-3d-cube-scene/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εκμάθηση γραφικών Java 3D: Δημιουργία σκηνής 3D κύβου με Aspose.3D
 
 ## Εισαγωγή
@@ -195,11 +191,3 @@ A: Μπορείτε να αποκτήσετε προσωρινή άδεια [her
 - [Δημιουργία 3D Σκηνής Java - Εφαρμογή Υλικών PBR με Aspose.3D](/3d/java/geometry/apply-pbr-materials-to-objects/)
 - [java 3d graphics tutorial – Συνένωση Πινάκων Aspose.3D](/3d/java/geometry/transform-3d-nodes-with-matrices/)
 - [Δημιουργία Κινούμενης 3D Σκηνής σε Java – Εκμάθηση Aspose.3D](/3d/java/animations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -8,10 +8,6 @@ url: /net/geometry-and-hierarchy/setup-uv-cube/
 date: 2026-01-22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Set UV on Cube
 
 ## Introduction
@@ -159,13 +155,6 @@ A4: Visit the support forum [here](https://forum.aspose.com/c/3d/18).
 ### Q5: Are temporary licenses available?
 
 A5: Yes, you can obtain a temporary license [here](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

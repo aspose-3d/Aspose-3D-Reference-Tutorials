@@ -7,10 +7,6 @@ weight: 27
 url: /pl/net/loading-and-saving/fbx
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obsługa Autodesk FBX
 
 ## Wstęp
@@ -32,9 +28,3 @@ Aspose.3D umożliwia użytkownikom łatwe zapisywanie scen 3D w plikach FBX. Dzi
 Wyrusz w podróż pełną nieograniczonych możliwości dzięki Aspose.3D dla .NET. Niezależnie od tego, czy jesteś nowicjuszem, czy doświadczonym programistą, nasze samouczki są dostosowane do wszystkich poziomów umiejętności. Zmień swoje doświadczenie w modelowaniu 3D - odkrywaj, twórz i wprowadzaj innowacje dzięki Aspose.3D dla .NET.
 
 Gotowy do podniesienia swoich umiejętności modelowania 3D? Zacznij przeglądać samouczki. Uwolnij pełny potencjał Aspose.3D dla .NET i twórz swoje arcydzieła 3D bez wysiłku.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

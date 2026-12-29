@@ -7,10 +7,6 @@ weight: 20
 url: /id/net/loading-and-saving/fbx/save-3d-scene/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menyimpan Adegan 3D ke file FBX
 
 ## Perkenalan
@@ -55,7 +51,6 @@ scene.Save(dstStream, FileFormat.FBX7500ASCII);
 ```
 
  Simpan adegan 3D yang dimuat ke aliran memori menggunakan`Save` metode, menentukan format file yang diinginkan (dalam hal ini, FBX7500ASCII).
-
 
 ### Langkah 3: Simpan Adegan ke Jalur Lokal
 
@@ -110,9 +105,3 @@ A2: Tentu saja! Aspose.3D terintegrasi secara mulus dengan perpustakaan .NET lai
 ### Q5: Apakah ada uji coba gratis yang tersedia untuk Aspose.3D?
 
  A5: Ya, jelajahi fitur Aspose.3D dengan mengambil[uji coba gratis](https://releases.aspose.com/) Hari ini!
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

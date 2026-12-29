@@ -7,10 +7,6 @@ weight: 27
 url: /it/net/loading-and-saving/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Caricamento e salvataggio
 
 ## introduzione
@@ -53,7 +49,6 @@ Esplora le possibilità illimitate dello sviluppo 3D con Aspose.3D per .NET. Car
 ### Salvataggio del 3D in PDF
  Esplora Aspose.3D per .NET. La tua libreria di riferimento per la modellazione e il rendering 3D senza soluzione di continuità. Salva facilmente i modelli 3D in PDF.[Per saperne di più](./pdf/save-3d-in-pdf/)
 
-
 ## [Formato triangolo Stanford - PLY](ply)
 ### Codifica direttamente una mesh nel formato PLY
  Codifica diretta dei dati mesh nei file PLY, semplificando il processo di salvataggio dei modelli 3D.[Per saperne di più](ply/encode-mesh)
@@ -63,12 +58,10 @@ Esplora le possibilità illimitate dello sviluppo 3D con Aspose.3D per .NET. Car
 ### Codifica la scena in Draco come nuvola di punti
 Codifica le mesh come nuvole di punti nel formato PLY, consentendo una rappresentazione efficiente dei dati 3D.[Per saperne di più](ply/export-to-ply-point-cloud)
 
-
 ## [Aveva supporto PDMS RVM](rvm)
 
 ### Lettura degli attributi RVM nella scena 3D
  Leggere gli attributi da un file esterno e integrarli perfettamente nella scena RVM.[Per saperne di più](./rvm/read-existing-attributes/)
-
 
 ## [Supporto Google Draco](draco)
 ### Codifica direttamente una mesh nel formato Draco
@@ -91,7 +84,6 @@ Esporta i dati utente personalizzati in file glTF, arricchendo i modelli 3D con 
 ### Conversione di materiale da non PBR a PBR
  Conversione di materiali non PBR (rendering basato sulla fisica) in materiali PBR durante l'esportazione glTF.[Per saperne di più](./gltf/non-pbr-to-pbr-material-conversion)
 
-
 ## [Supporto per Autodesk FBX](fbx)
 ### Incorpora texture nel file FBX
 Incorpora texture direttamente nei file FBX. Questa funzionalità semplifica il processo di confezionamento delle risorse 3D includendo i dati delle texture all'interno del file FBX stesso.
@@ -111,9 +103,3 @@ Esporta metadati come proprietà della scena, attributi dell'oggetto e altri dat
 ### Carica texture incorporate da USDZ in memoria
 
 Accesso ai dati di texture incorporati nei file USDZ.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

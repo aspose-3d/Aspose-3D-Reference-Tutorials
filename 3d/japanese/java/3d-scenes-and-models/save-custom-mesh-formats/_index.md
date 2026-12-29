@@ -66,10 +66,6 @@ url: /ja/java/3d-scenes-and-models/save-custom-mesh-formats/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # FBX をメッシュに変換し、Java でバイナリファイルを書き込む方法
 
 ## はじめに
@@ -236,10 +232,3 @@ A: ヘッダーセクションにバージョン番号を追加し、オプシ�
 - [Aspose.3D を使用した Java での 3D シーン保存 – 3D ファイルを効率的に変換](/3d/java/load-and-save/save-3d-scenes/)
 - [Aspose.3D を使用した Java での最適化レンダリングのためのメッシュ三角形化方法](/3d/java/geometry/triangulate-meshes-for-optimized-rendering/)
 - [Aspose.3D を使用した Java 3D でメッシュを FBX に変換し、マテリアルカラーを設定](/3d/java/geometry/share-mesh-geometry-data/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

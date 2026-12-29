@@ -7,10 +7,6 @@ weight: 20
 url: /es/net/meshes/generate-data-for-meshes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Generando datos normales para mallas
 
 ## Introducción
@@ -72,9 +68,3 @@ Sí, Aspose.3D admite varios formatos 3D, incluidos FBX, STL y más. Referirse a
  La documentación completa está disponible.[aquí](https://reference.aspose.com/3d/net/).
 ### ¿Qué pasa si necesito comprar una licencia para Aspose.3D?
  Puede comprar una licencia en el[pagina de compra](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

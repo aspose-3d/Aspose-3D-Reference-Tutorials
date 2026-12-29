@@ -9,10 +9,6 @@ url: /th/net/3d-scene/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีบันทึก Mesh ในฉาก 3D ด้วย Aspose.3D
 
 ## บทนำ
@@ -92,10 +88,3 @@ weight: 21
 **อัปเดตล่าสุด:** 2026-03-26  
 **ทดสอบด้วย:** Aspose.3D for .NET 24.11  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

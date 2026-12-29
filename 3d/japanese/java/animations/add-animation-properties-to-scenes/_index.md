@@ -49,10 +49,6 @@ url: /ja/java/animations/add-animation-properties-to-scenes/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでAspose.3Dを使用して3Dシーンをアニメーション化する方法
 
 ## はじめに
@@ -231,10 +227,3 @@ A: はい。スケルトンアニメーション、モーフターゲット、�
 - [Aspose.3D for Java で FBX ファイルを作成 – 3D グラフィックチュートリアル](/3d/java/load-and-save/create-empty-3d-document/)
 - [Aspose.3D で Java の 3D シーンを保存 – 3D ファイルを効率的に変換](/3d/java/load-and-save/save-3d-scenes/)
 - [Aspose.3D を使用した Java のクォータニオンによるモデルの FBX へのエクスポート](/3d/java/geometry/transform-3d-nodes-with-quaternions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

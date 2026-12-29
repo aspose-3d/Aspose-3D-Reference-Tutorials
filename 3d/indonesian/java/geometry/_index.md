@@ -52,10 +52,6 @@ url: /id/java/geometry/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara membuat kubus 3D Java dengan Aspose.3D dan menerapkan material PBR
 
 ## Pengenalan membuat kubus 3D Java dan menerapkan material PBR
@@ -178,11 +174,3 @@ A: Repository Aspose.3D di GitHub dan situs dokumentasi resmi menyediakan contoh
 - [Cara Meningkatkan Material 3D ke PBR di Java dengan Aspose.3D](/3d/java/load-and-save/upgrade-materials-to-pbr/)
 - [Cara Menyematkan Tekstur dalam FBX dengan Java – Terapkan Material ke Objek 3D menggunakan Aspose.3D](/3d/java/geometry/apply-materials-to-3d-objects/)
 - [Tutorial Grafis 3D Java - Buat Adegan Kubus 3D dengan Aspose.3D](/3d/java/geometry/create-3d-cube-scene/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 28
 url: /tr/net/materials/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Malzemeler
 
 ## giriiş
@@ -37,9 +33,3 @@ Aspose.3D for .NET'in potansiyelini bugün ortaya çıkarın. Kitaplığı indir
 Aspose.3D for .NET'i kullanarak gömülü dokularla büyüleyici 3D sahneler oluşturun. Çarpıcı sonuçlar için adım adım kılavuzumuzu izleyin.
 ### [Gömülü Dokuları Atma](./dump-embedded-textures/)
 Aspose.3D for .NET ile 3D modellerdeki gömülü dokuların sırlarını açığa çıkarın. Sorunsuz entegrasyon için adım adım kılavuzumuza göz atın. Şimdi ücretsiz deneme sürümünü indirin!
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ url: /fr/java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer une animation image‑clé, compresser les données de maillage avec Aspose.3D
 
 Si vous cherchez **comment créer une animation image‑clé** en Java tout en gardant vos scènes légères, vous êtes au bon endroit. Ce hub rassemble les tutoriels les plus complets d’Aspose.3D pour Java, des bases de la licence à la compression avancée de maillage et à l’animation image‑clé. Que vous construisiez une animation 3D en temps réel, une vitrine produit ou une simulation scientifique, ces guides pas à pas vous aideront à offrir un mouvement fluide et des temps de chargement rapides.
@@ -150,10 +146,3 @@ R : Appliquez la simplification du maillage, supprimez les sommets inutilisés
 **Dernière mise à jour :** 2026-12-13  
 **Testé avec :** Aspose.3D for Java 24.12 (latest release)  
 **Auteur :** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

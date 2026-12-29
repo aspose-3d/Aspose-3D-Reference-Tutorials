@@ -10,10 +10,6 @@ url: /nl/net/3d-scene/save-3d-meshes-binary-format/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Opslaan van 3D-mesh in aangepast binair formaat met Aspose.3D voor .NET
 
 ## Introductie
@@ -201,10 +197,3 @@ A: Implementeer een bijpassende binaire lezer die de transformatiesmatrix, verte
 **Last Updated:** 2026-03-28  
 **Tested With:** Aspose.3D 24.11 for .NET (latest at time of writing)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

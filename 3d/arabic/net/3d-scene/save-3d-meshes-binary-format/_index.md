@@ -9,10 +9,6 @@ url: /ar/net/3d-scene/save-3d-meshes-binary-format/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ شبكة 3D في تنسيق ثنائي مخصص باستخدام Aspose.3D لـ .NET
 
 ## المقدمة
@@ -195,10 +191,3 @@ A5: نعم، يمكنك شراء Aspose.3D من [صفحة الشراء](https://
 **آخر تحديث:** 2026-03-28  
 **تم الاختبار مع:** Aspose.3D 24.11 لـ .NET (latest at time of writing)  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

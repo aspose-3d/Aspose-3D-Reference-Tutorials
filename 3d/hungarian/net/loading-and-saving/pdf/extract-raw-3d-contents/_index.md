@@ -7,10 +7,6 @@ weight: 14
 url: /hu/net/loading-and-saving/pdf/extract-raw-3d-contents/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nyers 3D-tartalom kinyerése PDF-ből
 
 ## Bevezetés
@@ -96,9 +92,3 @@ Gratulálunk! Sikeresen megtanulta, hogyan bonthat ki nyers 3D tartalmat egy PDF
 ### 5. kérdés: Elérhető az Aspose.3D dokumentációja?
 
  V5: Igen, a dokumentáció megtalálható[itt](https://reference.aspose.com/3d/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

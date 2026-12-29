@@ -7,10 +7,6 @@ weight: 11
 url: /hu/net/rendering/render-3d-model-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 3D-s modellkép renderelése a kamerából
 
 ## Bevezetés
@@ -95,9 +91,3 @@ V: Igen, felfedezheti az Aspose.3D szolgáltatásait, ha megszerez a[ingyenes pr
  V: Lásd a[dokumentáció](https://reference.aspose.com/3d/net/) Aspose.3D for .NET részletes útmutatásért.
 ### K: Hogyan vásárolhatom meg az Aspose.3D-t .NET-hez?
  V: Látogassa meg a[vásárlási oldal](https://purchase.aspose.com/buy) hogy megszerezze az igényeinek leginkább megfelelő licencet.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

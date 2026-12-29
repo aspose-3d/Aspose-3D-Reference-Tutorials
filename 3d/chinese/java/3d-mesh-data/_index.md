@@ -68,10 +68,6 @@ url: /zh/java/3d-mesh-data/
 weight: 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中减小 3D 文件大小并按材质拆分网格
 
 ## 介绍
@@ -167,10 +163,3 @@ Aspose.3D 提供简洁的高级 API，抽象底层数学，同时让您完全控
 - [减小 3D 模型大小：在 Java 中使用 Draco 创建球体网格](/3d/java/3d-mesh-data/compress-meshes-google-draco/)
 - [如何计算网格法线并在 Java 中为 3D 网格添加法线（使用 Aspose.3D）](/3d/java/3d-mesh-data/generate-mesh-data/)
 - [减小 3D 文件大小 – 使用 Aspose.3D for Java 压缩场景](/3d/java/3d-scenes-and-models/compress-3d-scenes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

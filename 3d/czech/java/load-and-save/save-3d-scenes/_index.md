@@ -57,10 +57,6 @@ url: /cs/java/load-and-save/save-3d-scenes/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # převést 3d soubor java – Uložte 3D scény pomocí Aspose.3D pro Java
 
 ## Úvod
@@ -210,15 +206,8 @@ V tomto tutoriálu jsme ukázali, jak **convert 3d file java** projekty načíst
 **Testováno s:** Aspose.3D for Java 24.12 (latest at time of writing)  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Související tutoriály
 
 - [Vytvořit 3D dokument Java – Práce s 3D soubory (vytvořit, načíst, uložit a převést)](/3d/java/load-and-save/)
 - [Číst 3D scénu Java – Jednoduše načíst existující 3D scény pomocí Aspose.3D](/3d/java/load-and-save/read-existing-3d-scenes/)
 - [Zmenšit velikost 3D souboru – Komprimovat scény pomocí Aspose.3D pro Java](/3d/java/3d-scenes-and-models/compress-3d-scenes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

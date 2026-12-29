@@ -7,10 +7,6 @@ weight: 11
 url: /el/net/loading-and-saving/amf/export-scene-compressed-amf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εξαγωγή 3D σκηνής σε συμπιεσμένη μορφή AMF
 
 ## Εισαγωγή
@@ -104,9 +100,3 @@ A4: Το Aspose.3D έχει σχεδιαστεί για να χειρίζετα�
 ### Ε5: Πού μπορώ να βρω πρόσθετη υποστήριξη και συζητήσεις στην κοινότητα;
 
  A5: Επισκεφθείτε το[Aspose.3D φόρουμ](https://forum.aspose.com/c/3d/18) για υποστήριξη και συζητήσεις.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

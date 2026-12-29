@@ -7,10 +7,6 @@ weight: 11
 url: /ru/net/loading-and-saving/amf/export-scene-compressed-amf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Экспорт 3D-сцены в сжатый формат AMF
 
 ## Введение
@@ -104,9 +100,3 @@ A4: Aspose.3D предназначен для обработки сцен раз
 ### Вопрос 5. Где я могу найти дополнительную поддержку и обсуждения в сообществе?
 
  A5: Посетите[Форум Aspose.3D](https://forum.aspose.com/c/3d/18) за поддержку и обсуждения.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

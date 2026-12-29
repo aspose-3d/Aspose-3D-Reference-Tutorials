@@ -71,10 +71,6 @@ url: /ja/java/3d-mesh-data/generate-mesh-data/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでAspose.3Dを使用してメッシュ法線を計算し、3Dメッシュに追加する方法
 
 ## はじめに  
@@ -217,11 +213,3 @@ A: はい、Aspose.3D は `PolygonModifier.generateTangentBinormal(mesh)` を提
 - [JavaでAspose.3D Java APIを使用して3Dオブジェクトに法線を設定する方法](/3d/java/geometry/set-up-normals-on-3d-objects/)
 - [Javaでメッシュを三角形化し、接線とバイノーマルデータを生成する方法](/3d/java/transforming-3d-meshes/generate-tangent-binormal-data/)
 - [JavaでUV座標を作成する方法 – Aspose.3Dで3Dモデル用UVを生成する](/3d/java/polygon/generate-uv-coordinates/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

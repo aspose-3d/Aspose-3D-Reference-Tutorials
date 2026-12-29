@@ -14,10 +14,6 @@ url: /zh/net/animation/setup-target-camera/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将相机添加到场景并设置 3D 动画的目标
 
 ## 介绍
@@ -147,10 +143,3 @@ A: 在 [here](https://purchase.aspose.com/temporary-license/) 获取临时许可
 **最后更新：** 2026-04-08  
 **测试环境：** Aspose.3D 24.11 for .NET (latest at time of writing)  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

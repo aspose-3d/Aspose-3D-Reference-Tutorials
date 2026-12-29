@@ -37,10 +37,6 @@ url: /zh-hant/java/polygon/convert-polygons-triangles/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 3D 中使用 Aspose 將多邊形轉換為三角形 – 三角化網格
 
 ## 介紹
@@ -152,11 +148,3 @@ A: 有，您可參考 [temporary license](https://purchase.aspose.com/temporary-
 - [如何在 Java 中計算網格法線並為 3D 網格新增法線（使用 Aspose.3D）](/3d/java/3d-mesh-data/generate-mesh-data/)
 - [如何在 Java 中使用 Aspose.3D 按材質分割網格](/3d/java/3d-mesh-data/split-meshes-by-material/)
 - [如何在 Java 中三角化網格並產生切線與雙法線資料](/3d/java/transforming-3d-meshes/generate-tangent-binormal-data/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

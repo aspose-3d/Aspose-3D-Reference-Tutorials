@@ -14,10 +14,6 @@ keywords:
 - create box mesh
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Apply PBR Material to a Box
 
 ## Introduction
@@ -138,8 +134,3 @@ Venturing into 3D graphics with Aspose.3D for .NET opens doors to endless creati
 **Last Updated:** 2026-04-12  
 **Tested With:** Aspose.3D 24.11 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

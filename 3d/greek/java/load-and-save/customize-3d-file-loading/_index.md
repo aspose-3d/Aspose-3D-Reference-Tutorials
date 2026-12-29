@@ -11,10 +11,6 @@ url: /el/java/load-and-save/customize-3d-file-loading/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Flip Coordinate System – Προσαρμόστε τη φόρτωση αρχείων 3D σε Java με το Aspose.3D
 
 Στο συνεχώς εξελισσόμενο τοπίο του 3D σχεδιασμού και ανάπτυξης, η **αναστροφή του συστήματος συντεταγμένων** κατά την εισαγωγή μοντέλων είναι συχνή απαίτηση. Είτε μετατρέπετε πόρους από δεξιόχειρο σε αριστερόχειρο σύστημα, είτε χρειάζεται να ευθυγραμμίσετε τα μοντέλα με τις αξονικές συμβάσεις της μηχανής σας, το Aspose.3D for Java σας προσφέρει ακριβή έλεγχο. Αυτό το tutorial σας καθοδηγεί πώς να **προσαρμόσετε την εισαγωγή 3D** χρησιμοποιώντας το `LoadOptions` του Aspose.3D, καλύπτοντας τις πιο δημοφιλείς μορφές όπως 3DS, OBJ, STL, U3D, glTF, PLY, X και προαιρετικά FBX.
@@ -188,10 +184,3 @@ A5: Ναι, αποκτήστε προσωρινή άδεια [εδώ](https://pu
 **Last Updated:** 2026-02-25  
 **Tested With:** Aspose.3D for Java 24.11 (latest)  
 **Author:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

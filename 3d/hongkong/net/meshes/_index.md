@@ -7,10 +7,6 @@ weight: 26
 url: /zh-hant/net/meshes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 網格
 
 ## 介紹
@@ -29,20 +25,17 @@ Aspose.3D for .NET 為希望深入研究 3D 網格複雜性的開發人員開啟
 
 [閱讀教學：建立切線和副法線數據](./convert-polygons-to-triangles/)
 
- 
 ## 產生網格的紋理座標
 
 Aspose.3D 有助於產生網格的紋理座標，增強其視覺真實感以及與紋理映射渲染的兼容性。此功能可自動執行將 UV 座標指派給網格頂點的過程，確保精確的紋理映射並提高 3D 場景和模型的視覺保真度。
 
 [閱讀教學：生成紋理座標](./generate-uv-coordinates/)
 
-
 ## 將原始體轉換為網格體
 
 發現 Aspose.3D for .NET 的強大功能！了解如何輕鬆地將長方體/球體/圓柱體等基元轉換為多功能網格，從而提升您的 3D 圖形遊戲水平。我們的逐步指南可確保無縫整合流程。
 
 [閱讀教學：將基元轉換為網格](./convert-primitive-to-mesh/)
-
 
 ## 使用自訂記憶體佈局將球體網格轉換為三角形網格
 
@@ -75,9 +68,3 @@ Aspose.3D 有助於產生網格的紋理座標，增強其視覺真實感以及�
 [閱讀教學：依材質分割網格](./split-mesh-by-material/)
 
 總之，我們的 Aspose.3D for .NET 教學提供了掌握 3D 建模各個面向的全面指南。潛心投入、增強您的技能並提升您的 3D 開發遊戲水平！
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

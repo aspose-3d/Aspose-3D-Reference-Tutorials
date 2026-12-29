@@ -38,10 +38,6 @@ url: /zh/java/point-clouds/
 weight: 34
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何从网格创建点云并在 Java 中加载 PLY
 
 ## 介绍
@@ -151,8 +147,3 @@ A: Enable `LoadOptions.setStreaming(true)` and use `PointCloudBuilder` to batch�
 - [How to Export PLY - Point Clouds with Aspose.3D for Java](/3d/java/point-clouds/export-point-clouds-ply-java/)
 - [aspose 3d point cloud - Export 3D Scenes as Point Clouds with Aspose.3D for Java](/3d/java/point-clouds/export-3d-scenes-point-clouds-java/)
 - [Decode Meshes Efficiently with Aspose.3D – java 3d graphics library](/3d/java/point-clouds/decode-meshes-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

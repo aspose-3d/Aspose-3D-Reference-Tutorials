@@ -63,10 +63,6 @@ url: /hu/java/cylinders/creating-cylinders-with-sheared-bottom/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozzunk létre ferde hengeret Java-ban az Aspose.3D-vel
 
 ## Bevezetés
@@ -223,9 +219,3 @@ A: Vásárlási lehetőségek a [Aspose.3D purchase page](https://purchase.aspos
 - [3D jelenet létrehozása Java-val az Aspose 3D Java segítségével](/3d/java/3d-scenes-and-models/)
 - [java 3d grafika oktató – Mátrixok összefűzése Aspose.3D](/3d/java/geometry/transform-3d-nodes-with-matrices/)
 - [Java 3D grafika oktató - 3D kocka jelenet létrehozása az Aspose.3D-vel](/3d/java/geometry/create-3d-cube-scene/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

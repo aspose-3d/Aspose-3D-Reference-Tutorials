@@ -39,10 +39,6 @@ url: /el/java/polygon/convert-polygons-triangles/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Τριγωνοποιήσετε Δίκτυο – Μετατροπή Πολυγώνων σε Τρίγωνα σε Java 3D χρησιμοποιώντας το Aspose
 
 ## Εισαγωγή
@@ -161,11 +157,3 @@ A: Ναι, εξερευνήστε την επιλογή [temporary license](http
 - [Πώς να Υπολογίσετε Κανονικές Δικτύου και να Προσθέσετε Κανονικές σε 3D Δίκτυα σε Java (Χρησιμοποιώντας Aspose.3D)](/3d/java/3d-mesh-data/generate-mesh-data/)
 - [Πώς να Διαχωρίσετε Δίκτυο ανά Υλικό σε Java Χρησιμοποιώντας Aspose.3D](/3d/java/3d-mesh-data/split-meshes-by-material/)
 - [Πώς να Τριγωνοποιήσετε Δίκτυο και να Δημιουργήσετε Δεδομένα Εφαπτομένης και Διπλής Κανονικής για 3D Δίκτυα σε Java](/3d/java/transforming-3d-meshes/generate-tangent-binormal-data/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

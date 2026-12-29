@@ -65,10 +65,6 @@ url: /ja/java/cylinders/creating-cylinders-with-offset-top/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでAspose一時ライセンスを使用してオフセットシリンダーを作成する
 
 ## はじめに
@@ -229,10 +225,3 @@ A: はい、評価用に **aspose temporary license** を取得でき、**[一�
 - [Aspose.3D for Java でシリンダーモデルを作成する方法](/3d/java/cylinders/)
 - [Aspose.3D for Java を使用してシリンダーファン形状を作成する方法](/3d/java/cylinders/creating-fan-cylinders/)
 - [Aspose.3D で子ノードを作成し Java で FBX をエクスポートする方法](/3d/java/geometry/build-node-hierarchies/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

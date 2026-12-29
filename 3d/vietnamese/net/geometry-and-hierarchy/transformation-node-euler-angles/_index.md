@@ -7,10 +7,6 @@ weight: 19
 url: /vi/net/geometry-and-hierarchy/transformation-node-euler-angles/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi nút bằng góc Euler
 
 ## Giới thiệu
@@ -49,7 +45,6 @@ Scene scene = new Scene();
 ```
 
  Bắt đầu bằng cách tạo cảnh 3D mới bằng cách sử dụng`Scene` lớp học.
-
 
 ## Bước 2: Tạo lưới bằng hộp nguyên thủy
 
@@ -119,9 +114,3 @@ Câu trả lời 2: Có, bạn có thể kết hợp và áp dụng nhiều phé
 ### Câu 5: Cần hỗ trợ hoặc có câu hỏi cụ thể?
 
  A5: Tham quan[Diễn đàn Aspose.3D](https://forum.aspose.com/c/3d/18) để hỗ trợ cộng đồng.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

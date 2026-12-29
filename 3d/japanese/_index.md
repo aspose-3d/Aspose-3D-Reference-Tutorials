@@ -47,10 +47,6 @@ url: /ja/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.3Dで3Dアニメーションを作成する
 
 創造性と革新が出会う、没入型のAspose.3Dチュートリアルの世界へようこそ。  
@@ -94,9 +90,8 @@ Aspose.3D は **50 以上の入出力フォーマット**（OBJ、STL、FBX、GL
 - **AR/VR previews:** リアルタイムエンジンの負荷なしに AR 体験に供給するフレームを事前にレンダリングします。  
 - **Automated reporting:** 機械シミュレーションや建築ウォークスルーを示すアニメーション化されたビジュアルレポートを作成します。
 
-{{% alert color="primary" %}}
-Aspose.3D for .NET のチュートリアルで、3D デザインと開発の可能性を探求しましょう。これらのガイドは開発者を支援するように設計されており、.NET フレームワーク内で Aspose.3D の機能を活用するための洞察と実践的な専門知識を提供します。初心者から経験豊富なコーダーまで、学習曲線をスムーズにし、プロジェクトで Aspose.3D for .NET の完全な可能性を効率的に統合・活用できるようにします。使いやすいチュートリアルを通じて、創造性、革新、シームレスな 3D ソリューションの世界に飛び込み、Aspose.3D for .NET の熟練度を高めましょう。
-{{% /alert %}}
+> [!NOTE]
+> Aspose.3D for .NET のチュートリアルで、3D デザインと開発の可能性を探求しましょう。これらのガイドは開発者を支援するように設計されており、.NET フレームワーク内で Aspose.3D の機能を活用するための洞察と実践的な専門知識を提供します。初心者から経験豊富なコーダーまで、学習曲線をスムーズにし、プロジェクトで Aspose.3D for .NET の完全な可能性を効率的に統合・活用できるようにします。使いやすいチュートリアルを通じて、創造性、革新、シームレスな 3D ソリューションの世界に飛び込み、Aspose.3D for .NET の熟練度を高めましょう。
 
 以下は役立つリソースへのリンクです：
 
@@ -168,10 +163,3 @@ A: すべてのテクスチャファイルをソースモデルと同じフォ�
 **最終更新日:** 2026-11-04  
 **テスト環境:** Aspose.3D 24.11（最新安定版）  
 **作者:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 10
 url: /cs/net/rendering/apply-visual-effects/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Použití vizuálních efektů ve 3D výřezech
 
 ## Úvod
@@ -185,9 +181,3 @@ A4: Aspose.3D poskytuje řadu vestavěných efektů následného zpracování a 
 ### Q5: Mohu použít Aspose.3D pro komerční projekty?
 
  A5: Ano, můžete použít Aspose.3D pro komerční účely. Odkazovat na[nákupní stránku](https://purchase.aspose.com/buy) pro podrobnosti o licencích.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

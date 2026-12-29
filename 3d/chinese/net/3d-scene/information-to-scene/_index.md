@@ -8,10 +8,6 @@ url: /zh/net/3d-scene/information-to-scene/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.3D 添加供应商信息并保存 FBX 场景
 
 ## 介绍
@@ -128,10 +124,3 @@ Console.WriteLine("\nAsset information added successfully to Scene.\nFile saved 
 **最后更新：** 2026-03-26  
 **测试环境：** Aspose.3D 24.11 for .NET  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

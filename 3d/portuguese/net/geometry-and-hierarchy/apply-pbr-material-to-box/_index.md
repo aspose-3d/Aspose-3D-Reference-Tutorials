@@ -15,10 +15,6 @@ url: /pt/net/geometry-and-hierarchy/apply-pbr-material-to-box/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Aplicar Material PBR a uma Caixa
 
 ## Introdução
@@ -140,8 +136,3 @@ Adentrar os gráficos 3D com Aspose.3D for .NET abre portas para possibilidades 
 **Última Atualização:** 2026-04-12  
 **Testado com:** Aspose.3D 24.11 for .NET  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

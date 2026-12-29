@@ -7,10 +7,6 @@ weight: 15
 url: /hu/net/meshes/convert-sphere-mesh-triangle-memory-layout/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gömbháló átalakítása háromszöghálóvá egyéni memóriaelrendezéssel
 
 ## Bevezetés
@@ -80,9 +76,3 @@ V: Igen, az Aspose.3D for .NET kompatibilis a különböző .NET-keretrendszerek
  V: Fedezze fel az Aspose.3D for .NET dokumentációt és[GitHub adattár](https://github.com/aspose-3d/Aspose.3D-for-.NET) mintaprojektekhez.
 ### K: Van aktív közösség az Aspose.3D számára a .NET támogatáshoz?
  V: Igen, csatlakozz[Aspose.3D for .NET fórum](https://forum.aspose.com/c/3d/18) segítséget kérni a közösségtől.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

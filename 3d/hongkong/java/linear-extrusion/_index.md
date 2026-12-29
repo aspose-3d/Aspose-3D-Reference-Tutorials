@@ -56,10 +56,6 @@ url: /zh-hant/java/linear-extrusion/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何擠出形狀 – 使用 Java 進行線性擠出以建立 3D 模型
 
 如果您曾經好奇在 Java 應用程式中 **如何擠出形狀**，那麼您來對地方了。在本教學中，我們將逐步說明 Aspose.3D for Java 的線性擠出功能，展示如何將簡單的 2‑D 剖面轉換為完整的 3‑D 模型。無論您是構建類 CAD 的檢視器、遊戲資產管線，或僅僅在幾何上做實驗，掌握線性擠出都能讓您只需幾行程式碼就能建立複雜形狀。
@@ -164,9 +160,3 @@ A: 有，「Applying Twist」與「Using Twist Offset」教學示範了如何在
 **最後更新：** 2026-05-24  
 **測試環境：** Aspose.3D for Java 24.11  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

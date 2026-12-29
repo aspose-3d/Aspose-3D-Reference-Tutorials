@@ -9,10 +9,6 @@ url: /ko/net/3d-scene/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.3D를 사용하여 3D 씬에서 메시 저장하기
 
 ## 소개
@@ -92,10 +88,3 @@ A: Aspose는 영구 라이선스와 구독 라이선스를 제공하며, 평가�
 **Last Updated:** 2026-03-26  
 **Tested With:** Aspose.3D for .NET 24.11  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

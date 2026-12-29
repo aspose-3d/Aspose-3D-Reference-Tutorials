@@ -54,10 +54,6 @@ url: /id/java/geometry/apply-materials-to-3d-objects/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara mengekspor FBX dengan tekstur di Java menggunakan Aspose.3D
 
 ## Pendahuluan
@@ -277,11 +273,3 @@ Anda kini tahu cara **mengekspor FBX dengan tekstur** dalam aplikasi Java menggu
 - [Buat File FBX dengan Aspose.3D untuk Java – Tutorial Grafis 3D](/3d/java/load-and-save/create-empty-3d-document/)
 - [Buat Node Anak dan Ekspor FBX di Java dengan Aspose.3D](/3d/java/geometry/build-node-hierarchies/)
 - [Simpan Scene 3D di Java dengan Aspose.3D – Konversi File 3D Secara Efisien](/3d/java/load-and-save/save-3d-scenes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

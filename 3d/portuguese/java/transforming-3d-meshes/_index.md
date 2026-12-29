@@ -49,10 +49,6 @@ url: /pt/java/transforming-3d-meshes/
 weight: 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutorial de Gráficos 3D Java – Criando e Transformando Malhas 3D
 
 ## Introdução
@@ -91,8 +87,6 @@ Carregue uma malha existente, aplique escala, rotação ou translação via o m�
 ## Como Converter Box em Mesh?
 `Box` representa uma primitiva de prisma retangular, e `toMesh()` a converte em um objeto mesh.  
 Instancie uma primitiva `Box`, chame seu método `toMesh()` e então exporte a malha usando `Scene.save()`. Essa conversão transforma uma forma geométrica simples em uma malha completa que você pode editar, texturizar ou animar. O processo requer apenas algumas chamadas de API e funciona para todos os tipos de primitivas padrão.
-
-
 
 ## Mergulhe em Polígonos 
 [Criar Polígonos em Malhas 3D com Aspose.3D](./create-polygons-in-meshes/)
@@ -139,17 +133,8 @@ A: A documentação fornece exemplos específicos por plataforma para JavaFX, Sw
 **Testado com:** Aspose.3D 24.9 for Java  
 **Autor:** Aspose  
 
-
-
 ## Tutoriais Relacionados
 
 - [Criar Malha Aspose Java – Transformar Nós 3D com Ângulos de Euler](/3d/java/geometry/transform-3d-nodes-with-euler-angles/)
 - [Tutorial de Gráficos 3D Java – Concatenar Matrizes Aspose.3D](/3d/java/geometry/transform-3d-nodes-with-matrices/)
 - [Como Criar Polígonos em Malhas 3D – Tutorial Java com Aspose.3D](/3d/java/transforming-3d-meshes/create-polygons-in-meshes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

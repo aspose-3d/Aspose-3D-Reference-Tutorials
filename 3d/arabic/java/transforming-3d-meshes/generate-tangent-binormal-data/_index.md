@@ -10,10 +10,6 @@ url: /ar/java/transforming-3d-meshes/generate-tangent-binormal-data/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تقطيع Mesh وتوليد بيانات المماس والبينورمال للـ 3D Mesh في Java
 
 إنشاء رسومات ثلاثية الأبعاد واقعية غالبًا ما يعتمد على **how to triangulate mesh** ثم حساب المماس للـ mesh للحصول على إضاءة صحيحة. في هذا الدرس ستتعلم خطوة بخطوة كيفية تقطيع mesh إلى مثلثات، توليد بيانات المماس والبينورمال، وحفظ المشهد المحدث — كل ذلك باستخدام **Aspose.3D Java**. في النهاية ستحصل على سير عمل قوي وجاهز للإنتاج يمكنك دمجه في أي خط أنابيب ثلاثي الأبعاد مبني على Java.
@@ -61,7 +57,6 @@ MyDir = MyDir + "document.fbx";
 Scene scene = new Scene();
 scene.open(MyDir);
 ````
-
 
 > **Pro tip:** استبدل `"Your Document Directory"` بالمسار المطلق على جهازك، وتأكد من أن اسم الملف يطابق ملف FBX الفعلي الذي تنوي تحريره.
 
@@ -114,10 +109,3 @@ scene.save("BuildTangentAndBinormalData_out.fbx", FileFormat.FBX7400ASCII);
 **آخر تحديث:** 2026-03-18  
 **تم الاختبار مع:** Aspose.3D for Java 24.11  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

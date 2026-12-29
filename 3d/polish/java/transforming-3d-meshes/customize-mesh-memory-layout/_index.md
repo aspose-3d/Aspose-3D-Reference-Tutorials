@@ -48,10 +48,6 @@ url: /pl/java/transforming-3d-meshes/customize-mesh-memory-layout/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak przekonwertować siatkę na trójkąty i dostosować układ w Javie
 
 ## Wprowadzenie
@@ -179,9 +175,3 @@ A: Tak, tymczasową licencję można nabyć [temporary license purchase](https:/
 - [Naucz się triangulować siatki dla zoptymalizowanego renderowania w Javie przy użyciu Aspose.3D](/3d/java/geometry/triangulate-meshes-for-optimized-rendering/)
 - [Jak obliczyć normalne siatki i dodać normalne do 3D siatek w Javie (z użyciem Aspose.3D)](/3d/java/3d-mesh-data/generate-mesh-data/)
 - [Jak podzielić siatkę według materiału w Javie przy użyciu Aspose.3D](/3d/java/3d-mesh-data/split-meshes-by-material/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

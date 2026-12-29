@@ -39,10 +39,6 @@ url: /hu/java/cylinders/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hengerrel való munka az Aspose.3D for Java-ban
 
 ## Bevezetés
@@ -131,10 +127,3 @@ A: Hívja a `scene.save("myModel.obj", FileFormat.OBJ)`-t OBJ-hoz vagy a `scene.
 - [Hogyan modellezzünk 3D - Primitív modellek az Aspose.3D for Java-val](/3d/java/primitive-3d-models/)
 - [Textúra beágyazása FBX-be Java-ban – Anyagok alkalmazása 3D objektumokra az Aspose.3D-val](/3d/java/geometry/apply-materials-to-3d-objects/)
 - [Hogyan exportáljunk jelenetet FBX-be és nyerjünk ki 3D jelenet információkat Java-ban](/3d/java/3d-scenes-and-models/get-scene-information/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

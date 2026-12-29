@@ -35,10 +35,6 @@ url: /zh/java/load-and-save/read-existing-3d-scenes/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 读取 3D 场景 Java：使用 Aspose.3D 轻松加载现有 3D 场景
 
 ## 介绍
@@ -168,11 +164,3 @@ FileFormat.RVM_BINARY.loadAttributes(scene, dataDir + "att-test.att");
 - [convert 3d file java – 使用 Aspose.3D 保存 3D 场景](/3d/java/load-and-save/save-3d-scenes/)
 - [如何使用 Aspose.3D 在 Java 中读取 3D 文件](/3d/java/load-and-save/detect-3d-file-formats/)
 - [使用 Aspose.3D for Java 将渲染的 3D 场景保存为图像文件](/3d/java/rendering-3d-scenes/render-to-file/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

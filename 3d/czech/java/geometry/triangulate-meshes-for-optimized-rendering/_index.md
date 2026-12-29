@@ -40,10 +40,6 @@ url: /cs/java/geometry/triangulate-meshes-for-optimized-rendering/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak triangulovat síť pro optimalizované vykreslování v Javě s Aspose.3D
 
 Triangulace sítě je základní technikou pro převod složité polygonální geometrie na jednoduché trojúhelníky, které prohlížeče a renderovací enginy zpracovávají nejefektivněji. V tomto tutoriálu se naučíte **jak triangulovat síť** pomocí Aspose.3D pro Javu, krok, který přímo **zlepší výkon vykreslování** a umožní vám **uložit scénu jako FBX** pro následné pipeline.
@@ -157,10 +153,3 @@ Podle výše uvedených kroků nyní víte **jak triangulovat síť** v Javě s 
 **Poslední aktualizace:** 2026-05-24  
 **Testováno s:** Aspose.3D for Java 24.11  
 **Autor:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

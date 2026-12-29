@@ -7,10 +7,6 @@ weight: 18
 url: /ko/net/meshes/create-polygon-in-mesh/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 메시에 다각형 만들기
 
 ## 소개
@@ -65,9 +61,3 @@ A: Aspose.3D for .NET은 기본적으로 Windows 환경용으로 설계되었습
  A: 광범위한 탐색[선적 서류 비치](https://reference.aspose.com/3d/net/) 심층적인 통찰력을 얻을 수 있습니다.
 ### Q: .NET용 Aspose.3D를 어떻게 구입합니까?
  답: 다음을 방문하세요.[구매 페이지](https://purchase.aspose.com/buy) 라이센스를 취득하고 Aspose.3D의 잠재력을 최대한 활용하세요.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

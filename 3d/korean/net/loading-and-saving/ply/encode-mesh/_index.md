@@ -7,10 +7,6 @@ weight: 13
 url: /ko/net/loading-and-saving/ply/encode-mesh/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 메시를 PLY 형식으로 인코딩
 
 ## 소개
@@ -62,9 +58,3 @@ FileFormat.PLY.Encode(sphere, "sphere.ply");
  Aspose.3D 포럼을 방문하세요[여기](https://forum.aspose.com/c/3d/18) 지역사회와 연결하고 도움을 구합니다.
 ### 5. Aspose.3D에 대한 무료 평가판이 있습니까?
  틀림없이! 무료 평가판을 통해 Aspose.3D의 기능을 살펴보세요[여기](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

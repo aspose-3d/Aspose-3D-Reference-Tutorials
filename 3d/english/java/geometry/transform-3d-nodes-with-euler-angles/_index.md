@@ -39,10 +39,6 @@ schemas:
       call `scene.dispose()` when working with large scenes in long‑running applications.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Transform 3D Nodes with Euler Angles in Java using Aspose.3D
 
 ## Introduction
@@ -142,7 +138,6 @@ System.out.println("\nTransformation added successfully to node.\nFile saved at 
 
 `scene.save()` writes the entire scene, including all meshes, materials, and transforms, to a specified file format. By passing the output path and a `FileFormat` enum (e.g., `FileFormat.FBX7500ASCII`), you can export to FBX, OBJ, STL, or any other supported format. This method serializes the scene graph in a single operation, ensuring that all transformations are preserved in the exported file. Replace `"Your Document Directory"` with the actual folder path on your machine.
 
-
 ## Common Use Cases
 
 - **Real‑time data visualization:** Rotate a model based on live sensor input.  
@@ -178,15 +173,8 @@ A: The Java garbage collector handles most resources, but you can explicitly cal
 **Tested With:** Aspose.3D 23.12 for Java  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Related Tutorials
 
 - [Set Rotation Quaternion in Java using Aspose.3D](/3d/java/geometry/concatenate-quaternions-for-3d-rotations/)
 - [Create Node Aspose 3D in Java – Expose Transformations](/3d/java/geometry/expose-geometric-transformations/)
 - [Java 3D Graphics Tutorial - Create a 3D Cube Scene with Aspose.3D](/3d/java/geometry/create-3d-cube-scene/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -7,10 +7,6 @@ weight: 19
 url: /zh-hant/net/geometry-and-hierarchy/transformation-node-euler-angles/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 透過歐拉角變換節點
 
 ## 介紹
@@ -49,7 +45,6 @@ Scene scene = new Scene();
 ```
 
 首先使用建立一個新的 3D 場景`Scene`班級。
-
 
 ## 步驟 2： 使用原始 Box 建立網格
 
@@ -119,9 +114,3 @@ A2：是的，您可以組合併套用多種變換來實現複雜的效果。
 ### Q5：需要幫助或有具體問題嗎？
 
  A5：訪問[Aspose.3D 論壇](https://forum.aspose.com/c/3d/18)以獲得社區支持。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

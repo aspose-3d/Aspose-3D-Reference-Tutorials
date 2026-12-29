@@ -9,10 +9,6 @@ url: /ko/java/linear-extrusion/performing-linear-extrusion/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.3D와 함께 Java에서 3D 압출 생성
 
 ## 소개
@@ -138,10 +134,3 @@ A5: 예, 무료 체험판을 [여기](https://releases.aspose.com/)에서 이용
 **마지막 업데이트:** 2026-02-25  
 **테스트 환경:** Aspose.3D 24.12 for Java  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -39,10 +39,6 @@ url: /el/java/geometry/share-mesh-geometry-data/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή Πλέγματος σε FBX και Ορισμός Χρώματος Υλικού σε Java 3D
 
 ## Εισαγωγή
@@ -198,16 +194,8 @@ A: Ναι, μπορείτε να δημιουργήσετε ένα νέο `Scene
 **Δοκιμή Με:** Aspose.3D 24.11 for Java  
 **Συγγραφέας:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Σχετικά Μαθήματα
 
 - [Πώς να Διαχωρίσετε το Πλέγμα κατά Υλικό σε Java Χρησιμοποιώντας Aspose.3D](/3d/java/3d-mesh-data/split-meshes-by-material/)
 - [Ενσωμάτωση Υφής FBX σε Java – Εφαρμογή Υλικών σε 3D Αντικείμενα με Aspose.3D](/3d/java/geometry/apply-materials-to-3d-objects/)
 - [Πώς να Εξάγετε Σκηνή σε FBX και να Ανακτήσετε Πληροφορίες 3D Σκηνής σε Java](/3d/java/3d-scenes-and-models/get-scene-information/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

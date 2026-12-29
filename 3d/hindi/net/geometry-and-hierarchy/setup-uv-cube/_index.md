@@ -7,10 +7,6 @@ weight: 18
 url: /hi/net/geometry-and-hierarchy/setup-uv-cube/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # क्यूब पर यूवी की स्थापना
 
 ## परिचय
@@ -125,9 +121,3 @@ A1: .NET के लिए Aspose.3D, .NET अनुप्रयोगों म�
 ### Q5: क्या अस्थायी लाइसेंस उपलब्ध हैं?
 
  A5: हाँ, आप अस्थायी लाइसेंस प्राप्त कर सकते हैं[यहाँ](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

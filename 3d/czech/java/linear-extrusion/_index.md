@@ -57,10 +57,6 @@ url: /cs/java/linear-extrusion/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak extrudovat tvar – Vytváření 3D modelů lineární extruzí v Javě
 
 Pokud jste se někdy zamýšleli nad **jak extrudovat tvar** v Java aplikaci, jste na správném místě. V tomto tutoriálu projdeme funkce lineární extruze v Aspose.3D for Java a ukážeme vám, jak převést jednoduché 2‑D profily na plnohodnotné 3‑D modely. Ať už budujete CAD‑stylový prohlížeč, pipeline pro herní assety, nebo jen experimentujete s geometrií, zvládnutí lineární extruze vám dodá jistotu vytvářet složité tvary pomocí několika řádků kódu.
@@ -164,10 +160,3 @@ A: Ano, tutoriály „Applying Twist“ a „Using Twist Offset“ ukazují, jak
 **Poslední aktualizace:** 2026-05-24  
 **Testováno s:** Aspose.3D for Java 24.11  
 **Autor:** Aspose  
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

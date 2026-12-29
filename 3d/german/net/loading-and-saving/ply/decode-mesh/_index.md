@@ -7,10 +7,6 @@ weight: 11
 url: /de/net/loading-and-saving/ply/decode-mesh/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dekodierung eines Netzes aus dem PLY-Format
 
 ## Einführung
@@ -63,9 +59,3 @@ A: Tatsächlich! Mit Aspose.3D können Sie Ihr Netz optimieren und verbessern un
 A: Auf jeden Fall! Schnapp dir dein[Kostenlose Testphase](https://releases.aspose.com/) und erleben Sie die Magie von Aspose.3D aus erster Hand.
 ### F: Wie kann ich eine temporäre Lizenz für erweiterte Tests erhalten?
  Ein Besuch[dieser Link](https://purchase.aspose.com/temporary-license/) um eine temporäre Lizenz für ein umfassendes Testerlebnis zu sichern.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

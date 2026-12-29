@@ -68,14 +68,6 @@ url: /hi/java/geometry/build-node-hierarchies/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
-  
-  
-  
-
 # जावा में Aspose.3D के साथ पदानुक्रम बनाना और FBX निर्यात करना  
 
 ## परिचय  
@@ -228,11 +220,3 @@ Aspose.3D **30+ आयात और निर्यात फ़ॉर्मे�
 - [Java 3D ग्राफ़िक्स ट्यूटोरियल - Aspose.3D के साथ 3D क्यूब सीन बनाएं](/3d/java/geometry/create-3d-cube-scene/)
 - [Aspose.3D Java API का उपयोग करके नोड पर ज्यामितीय ट्रांसफ़ॉर्मेशन लागू करें](/3d/java/geometry/expose-geometric-transformations/)
 - [Aspose.3D के साथ जावा में 3D सीन सहेजें – 3D फ़ाइलें कुशलता से बदलें](/3d/java/load-and-save/save-3d-scenes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

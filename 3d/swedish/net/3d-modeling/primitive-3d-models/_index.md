@@ -9,10 +9,6 @@ url: /sv/net/3d-modeling/primitive-3d-models/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa 3D‑låda och cylinder‑modeller med Aspose.3D
 
 ## Introduktion
@@ -142,10 +138,3 @@ A5: Ja, utforska fler handledningar och exempel i [documentation](https://refere
 **Author:** Aspose  
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

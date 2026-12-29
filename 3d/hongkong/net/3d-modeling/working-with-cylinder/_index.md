@@ -8,10 +8,6 @@ url: /zh-hant/net/3d-modeling/working-with-cylinder/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Aspose.3D for .NET 中建立帶剪切底面的圓柱體
 
 ## 介紹
@@ -146,10 +142,3 @@ A: 此函式庫完全相容於 .NET Core、.NET 5+ 以及 .NET 6+。
 **最後更新：** 2026-03-26  
 **測試環境：** Aspose.3D for .NET（最新版本）  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

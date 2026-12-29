@@ -40,10 +40,6 @@ url: /ru/java/polygon/convert-polygons-triangles/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как триангулировать сетку – преобразовать полигоны в треугольники в Java 3D с помощью Aspose
 
 ## Введение
@@ -162,11 +158,3 @@ A: Да, изучите вариант [temporary license](https://purchase.aspo
 - [Как вычислить нормали сетки и добавить нормали к 3D сеткам в Java (используя Aspose.3D)](/3d/java/3d-mesh-data/generate-mesh-data/)
 - [Как разделить сетку по материалу в Java с использованием Aspose.3D](/3d/java/3d-mesh-data/split-meshes-by-material/)
 - [Как триангулировать сетку и сгенерировать данные тангенса и бинормали для 3D сеток в Java](/3d/java/transforming-3d-meshes/generate-tangent-binormal-data/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

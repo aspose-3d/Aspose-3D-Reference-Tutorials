@@ -7,10 +7,6 @@ weight: 16
 url: /cs/net/loading-and-saving/ply/export-to-ply-point-cloud/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Export do formátu PLY jako mrak bodů
 
 ## Úvod
@@ -65,9 +61,3 @@ Aspose.3D podporuje různé .NET frameworky, což zajišťuje kompatibilitu v ce
  Ano, prozkoumejte funkce pomocí a[zkušební verze zdarma](https://releases.aspose.com/) před přijetím závazku.
 ### 5. Jak získám dočasnou licenci?
  Pro dočasné licenční možnosti navštivte[tento odkaz](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

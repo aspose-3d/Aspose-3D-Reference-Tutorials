@@ -57,10 +57,6 @@ url: /de/java/linear-extrusion/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Formen extrudiert – 3D-Modelle mit linearer Extrusion in Java erstellen
 
 Wenn Sie sich jemals gefragt haben, **wie man Formen extrudiert** in einer Java-Anwendung, sind Sie hier genau richtig. In diesem Tutorial führen wir Sie durch die linearen Extrusionsfunktionen von Aspose.3D für Java und zeigen, wie Sie einfache 2‑D‑Profile in vollwertige 3‑D‑Modelle verwandeln. Egal, ob Sie einen CAD‑ähnlichen Viewer, eine Game‑Asset‑Pipeline bauen oder einfach mit Geometrie experimentieren, das Beherrschen der linearen Extrusion gibt Ihnen das Vertrauen, komplexe Formen mit nur wenigen Codezeilen zu erstellen.
@@ -163,9 +159,3 @@ A: Ja, die Tutorials „Applying Twist“ und „Using Twist Offset“ zeigen, w
 **Zuletzt aktualisiert:** 2026-05-24  
 **Getestet mit:** Aspose.3D for Java 24.11  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

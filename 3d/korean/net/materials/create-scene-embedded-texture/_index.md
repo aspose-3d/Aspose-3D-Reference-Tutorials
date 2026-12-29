@@ -7,10 +7,6 @@ weight: 10
 url: /ko/net/materials/create-scene-embedded-texture/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 임베디드 텍스처로 장면 만들기
 
 ## 소개
@@ -115,9 +111,3 @@ A: Aspose.3D는 애니메이션 기능을 제공합니다. 자세한 지침은 �
  답: 다음을 방문하세요.[Aspose.3D 포럼](https://forum.aspose.com/c/3d/18) 커뮤니티 지원 및 토론을 위해.
 ### Q: Aspose.3D를 상업용 프로젝트에 사용할 수 있나요?
  A: 예, 라이센스를 구매할 수 있습니다.[여기](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

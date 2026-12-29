@@ -39,10 +39,6 @@ url: /ar/java/geometry/share-mesh-geometry-data/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل الشبكة إلى FBX وتعيين لون المادة في Java 3D
 
 ## المقدمة
@@ -196,16 +192,8 @@ scene.save(MyDir, FileFormat.FBX7400ASCII);
 **تم الاختبار مع:** Aspose.3D 24.11 for Java  
 **المؤلف:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 
 - [كيفية تقسيم الشبكة حسب المادة في Java باستخدام Aspose.3D](/3d/java/3d-mesh-data/split-meshes-by-material/)
 - [دمج نسيج FBX في Java – تطبيق المواد على كائنات 3D باستخدام Aspose.3D](/3d/java/geometry/apply-materials-to-3d-objects/)
 - [كيفية تصدير المشهد إلى FBX واسترجاع معلومات المشهد ثلاثي الأبعاد في Java](/3d/java/3d-scenes-and-models/get-scene-information/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

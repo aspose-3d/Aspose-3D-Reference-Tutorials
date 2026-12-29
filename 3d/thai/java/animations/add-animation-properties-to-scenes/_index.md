@@ -53,10 +53,6 @@ url: /th/java/animations/add-animation-properties-to-scenes/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีทำแอนิเมชันฉาก 3D ใน Java ด้วย Aspose.3D
 
 ## บทนำ
@@ -234,9 +230,3 @@ A: Yes—explore the full [Aspose.3D documentation](https://reference.aspose.com
 - [สร้างไฟล์ FBX ด้วย Aspose.3D for Java – บทเรียนกราฟิก 3D](/3d/java/load-and-save/create-empty-3d-document/)
 - [บันทึกฉาก 3D ใน Java ด้วย Aspose.3D – แปลงไฟล์ 3D อย่างมีประสิทธิภาพ](/3d/java/load-and-save/save-3d-scenes/)
 - [ส่งออกโมเดลเป็น FBX ด้วย Quaternion ใน Java โดยใช้ Aspose.3D](/3d/java/geometry/transform-3d-nodes-with-quaternions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

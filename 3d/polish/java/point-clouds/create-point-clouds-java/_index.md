@@ -34,10 +34,6 @@ url: /pl/java/point-clouds/create-point-clouds-java/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konwertuj siatkę na chmurę punktów w Javie z Aspose 3D API
 
 W wielu projektach graficznych, symulacji i wizualizacji danych trzeba przekształcić siatkę 3D w **chmurę punktów**. Ten samouczek pokazuje **jak konwertować siatkę na chmurę punktów** przy użyciu **Aspose 3D API** dla Javy, a następnie zapisać wynik jako skompresowany plik DRACO. Po zakończeniu będziesz mieć gotowy plik **chmury punktów**, który możesz wprowadzić do silników renderujących, potoków AI lub aplikacji AR/VR przy użyciu kilku linii kodu.
@@ -134,15 +130,8 @@ A: Szczegółowa referencja API jest dostępna pod adresem [dokumentacja](http
 **Testowano z:** Aspose.3D Java 24.12  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Powiązane samouczki
 
 - [aspose 3d point cloud - Eksportuj sceny 3D jako chmury punktów z Aspose.3D dla Javy](/3d/java/point-clouds/export-3d-scenes-point-clouds-java/)
 - [Generuj chmurę punktów Aspose 3D z sfer w Javie](/3d/java/point-clouds/generate-point-clouds-spheres-java/)
 - [Importuj plik PLY w Javie – Ładuj chmury punktów PLY bezproblemowo](/3d/java/point-clouds/load-ply-point-clouds-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

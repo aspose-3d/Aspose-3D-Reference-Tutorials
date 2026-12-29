@@ -10,10 +10,6 @@ url: /tr/net/3d-modeling/working-with-cylinder/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Silindir Oluşturma ve Kesme Altı – Aspose.3D for .NET
 
 ## Giriş
@@ -148,10 +144,3 @@ C: Kütüphane .NET Core, .NET 5+ ve .NET 6+ ile tamamen uyumludur.
 **Son Güncelleme:** 2026-03-26  
 **Test Edilen Versiyon:** Aspose.3D for .NET (en son sürüm)  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

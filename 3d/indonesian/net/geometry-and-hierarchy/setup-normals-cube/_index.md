@@ -10,10 +10,6 @@ url: /id/net/geometry-and-hierarchy/setup-normals-cube/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menyiapkan Normal pada Kubus
 
 ## Pendahuluan
@@ -138,10 +134,3 @@ A5: Jelajahi [dokumentasi](https://reference.aspose.com/3d/net/) yang luas untuk
 **Terakhir Diperbarui:** 2026-01-22  
 **Diuji Dengan:** Aspose.3D for .NET (latest stable release)  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

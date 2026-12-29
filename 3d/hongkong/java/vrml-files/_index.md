@@ -48,10 +48,6 @@ url: /zh-hant/java/vrml-files/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中使用 Aspose.3D 轉換 VRML 為 OBJ
 
 ## 介紹
@@ -137,10 +133,3 @@ A: 上方連結的「在 Java 中開啟與操作 VRML 檔案」教學中包含�
 - [如何使用 Aspose.3D 在 Java 中建立 3D 場景 – VRML 探索](/3d/java/vrml-files/open-vrml-files-java/)
 - [在 Java 中使用 Aspose.3D 儲存 3D 場景 – 高效轉換 3D 檔案](/3d/java/load-and-save/save-3d-scenes/)
 - [在 Java 中建立 3D 文件 – 處理 3D 檔案（建立、載入、儲存與轉換）](/3d/java/load-and-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

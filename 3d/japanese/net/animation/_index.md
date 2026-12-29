@@ -9,10 +9,6 @@ url: /ja/net/animation/
 weight: 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.3D for .NET を使用した 3D シーンのアニメーション方法
 
 ## はじめに
@@ -111,10 +107,3 @@ Aspose.3D for .NET で 3D アニメーションの魔法を解き放ちます。
 **最終更新:** 2026-03-28  
 **テスト環境:** Aspose.3D 24.11 for .NET  
 **作者:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

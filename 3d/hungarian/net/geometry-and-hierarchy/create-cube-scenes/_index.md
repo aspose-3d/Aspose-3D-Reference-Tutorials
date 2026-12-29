@@ -16,10 +16,6 @@ url: /hu/net/geometry-and-hierarchy/create-cube-scenes/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozzunk létre kocka jeleneteket az Aspose.3D for .NET segítségével
 
 ## Bevezetés
@@ -168,10 +164,3 @@ Ebben az útmutatóban bemutattuk, hogyan **hozzunk létre kocka** jeleneteket l
 **Utoljára frissítve:** 2026-04-12  
 **Tesztelve:** Aspose.3D for .NET 24.11 (a legújabb a írás időpontjában)  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

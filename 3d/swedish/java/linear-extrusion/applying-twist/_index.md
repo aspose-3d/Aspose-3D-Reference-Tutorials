@@ -66,10 +66,6 @@ url: /sv/java/linear-extrusion/applying-twist/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose 3D Java: skapa 3D-scen med twistextrudering
 
 I den här **java 3d scene**‑handledningen kommer du att lära dig hur du **skapar en 3D-scen**, applicerar en *linjär extruderings‑twist*, och slutligen **exporterar OBJ Java**‑filer med **Aspose 3D Java**. Oavsett om du bygger en spelresurs, en CAD‑prototyp eller en visuell effekt, ger en twist under extrudering dina modeller ett dynamiskt, spiral‑likt utseende som är omöjligt med vanlig extrudering.
@@ -253,11 +249,3 @@ scene.save(MyDir + "TwistInLinearExtrusion.obj", FileFormat.WAVEFRONTOBJ);
 - [Hur man skapar 3d-scen med Twist Offset i Linjär Extrudering med Aspose.3D för Java](/3d/java/linear-extrusion/using-twist-offset/)
 - [Hur man anger riktning i Linjär Extrudering med Aspose.3D för Java](/3d/java/linear-extrusion/setting-direction/)
 - [Skapa 3D‑extrudering Java med Aspose.3D](/3d/java/linear-extrusion/performing-linear-extrusion/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

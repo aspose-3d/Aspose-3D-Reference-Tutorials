@@ -7,10 +7,6 @@ weight: 20
 url: /el/net/geometry-and-hierarchy/transformation-node-quaternion/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετασχηματισμός κόμβου κατά τεταρτοταγή
 
 ## Εισαγωγή
@@ -127,10 +123,3 @@ A1: Τα τεταρτημόρια είναι μαθηματικές οντότη
 ### Ε5: Πώς μπορώ να αποκτήσω μια προσωρινή άδεια για το Aspose.3D;
 
  A5: Πάρτε μια προσωρινή άδεια[εδώ](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

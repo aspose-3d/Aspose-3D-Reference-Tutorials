@@ -7,10 +7,6 @@ weight: 13
 url: /ja/java/rendering-3d-scenes/render-to-file/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.3D for Java を使用してレンダリングされた 3D シーンを画像ファイルに保存する
 
 ## 導入
@@ -97,9 +93,3 @@ scene.render(camera, output, new Dimension(1024, 1024), "png");
 ### Q5: 購入する前に、Aspose.3D for Java を試してみることはできますか?
 
  A5：確かに！無料試用版をダウンロードする[ここ](https://releases.aspose.com/)機能を直接体験してください。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

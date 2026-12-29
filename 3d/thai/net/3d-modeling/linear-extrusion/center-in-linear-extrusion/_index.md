@@ -7,10 +7,6 @@ weight: 10
 url: /th/net/3d-modeling/linear-extrusion/center-in-linear-extrusion/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ศูนย์กลางในการอัดขึ้นรูปเชิงเส้น
 
 ## การแนะนำ
@@ -115,10 +111,3 @@ A1: Aspose.3D รองรับภาษา .NET เป็นหลัก เ�
 ### คำถามที่ 5: ฉันจะซื้อใบอนุญาต Aspose.3D สำหรับ .NET ได้ที่ไหน
 
  A5: ซื้อใบอนุญาตของคุณ[ที่นี่](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

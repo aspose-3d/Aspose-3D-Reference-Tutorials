@@ -7,10 +7,6 @@ weight: 20
 url: /ru/net/meshes/generate-data-for-meshes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Генерация нормальных данных для сеток
 
 ## Введение
@@ -72,9 +68,3 @@ Console.WriteLine("\nNormal data generated successfully for all meshes.");
  Полная документация доступна[здесь](https://reference.aspose.com/3d/net/).
 ### Что делать, если мне нужно приобрести лицензию на Aspose.3D?
  Вы можете купить лицензию на сайте[страница покупки](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

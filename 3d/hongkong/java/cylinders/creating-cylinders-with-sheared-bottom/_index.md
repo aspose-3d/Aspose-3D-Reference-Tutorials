@@ -59,10 +59,6 @@ url: /zh-hant/java/cylinders/creating-cylinders-with-sheared-bottom/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中使用 Aspose.3D 建立斜切圓柱
 
 ## 簡介
@@ -222,9 +218,3 @@ A: 可於 [Aspose.3D purchase page](https://purchase.aspose.com/buy) 取得購�
 - [使用 Aspose 3D Java 建立 3D 場景](/3d/java/3d-scenes-and-models/)
 - [java 3d 圖形教學 – 連接矩陣 Aspose.3D](/3d/java/geometry/transform-3d-nodes-with-matrices/)
 - [Java 3D 圖形教學 - 使用 Aspose.3D 建立 3D 立方體場景](/3d/java/geometry/create-3d-cube-scene/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

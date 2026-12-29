@@ -7,10 +7,6 @@ weight: 17
 url: /ja/net/geometry-and-hierarchy/setup-normals-cube/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 立方体に法線を設定する
 
 ## 導入
@@ -106,9 +102,3 @@ A2: もちろんです！無料試用版はからダウンロードできます[
 ### Q5: Aspose.3D を学習するための追加リソースはありますか?
 
  A5: 広大な世界を探索してください[ドキュメンテーション](https://reference.aspose.com/3d/net/)さらに多くの機能やヒントを見つけるには、
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

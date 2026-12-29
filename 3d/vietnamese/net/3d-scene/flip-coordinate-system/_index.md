@@ -10,10 +10,6 @@ url: /vi/net/3d-scene/flip-coordinate-system/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Đảo ngược chiều trong cảnh 3D với Aspose.3D cho .NET
 
 ## Giới thiệu
@@ -130,10 +126,3 @@ Bây giờ bạn đã biết **cách đảo ngược tọa độ** trong một c
 **Cập nhật lần cuối:** 2026-03-26  
 **Đã kiểm tra với:** Aspose.3D cho .NET (phiên bản mới nhất)  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

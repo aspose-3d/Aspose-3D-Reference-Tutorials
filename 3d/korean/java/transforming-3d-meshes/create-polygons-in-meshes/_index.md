@@ -69,10 +69,6 @@ url: /ko/java/transforming-3d-meshes/create-polygons-in-meshes/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 다각형 만들기 – Aspose.3D를 사용한 3D 메쉬 튜토리얼
 
 ## 소개
@@ -184,15 +180,8 @@ A: 커뮤니티 도움을 위해 **[Aspose.3D forum](https://forum.aspose.com/c/
 **테스트 환경:** Aspose.3D for Java (latest release)  
 **작성자:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 
 - [Aspose.3D를 사용한 Java에서 최적화된 렌더링을 위한 메쉬 삼각분할 방법 배우기](/3d/java/geometry/triangulate-meshes-for-optimized-rendering/)
 - [Java에서 메쉬 노멀을 계산하고 3D 메쉬에 노멀 추가하기 (Aspose.3D 사용)](/3d/java/3d-mesh-data/generate-mesh-data/)
 - [Java에서 메쉬를 삼각분할하고 3D 메쉬를 위한 탄젠트 및 바이노멀 데이터 생성하기](/3d/java/transforming-3d-meshes/generate-tangent-binormal-data/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

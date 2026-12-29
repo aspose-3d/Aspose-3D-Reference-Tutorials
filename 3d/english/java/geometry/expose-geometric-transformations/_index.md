@@ -44,10 +44,6 @@ schemas:
     answer: 'Obtain a [temporary license](https://purchase.aspose.com/temporary-license/) for testing purposes.'
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Apply Geometric Transformations to a Node Using Aspose.3D Java API
 
 ## Introduction
@@ -159,8 +155,3 @@ A: Obtain a [temporary license](https://purchase.aspose.com/temporary-license/) 
 - [Embed Texture FBX in Java – Apply Materials to 3D Objects with Aspose.3D](/3d/java/geometry/apply-pbr-materials-to-objects/)
 
 By following these steps you can efficiently manipulate 3D objects, leverage the full power of the Aspose.3D Java API, and integrate transformations into your applications.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

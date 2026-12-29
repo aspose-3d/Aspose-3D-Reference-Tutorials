@@ -59,10 +59,6 @@ url: /hu/java/linear-extrusion/specifying-slices/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 3D Extrudálás létrehozása szeletekkel – Aspose.3D for Java
 
 ## Bevezetés
@@ -182,10 +178,3 @@ A: Igen, ideiglenes licencet szerezhetsz [itt](https://purchase.aspose.com/tempo
 **Legutóbb frissítve:** 2026-05-24  
 **Tesztelve a következővel:** Aspose.3D for Java 24.11 (legújabb a megírás időpontjában)  
 **Szerző:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

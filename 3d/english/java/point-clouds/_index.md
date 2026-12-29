@@ -38,10 +38,6 @@ schemas:
       box, or iterate through points to inspect coordinates.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Create Point Cloud from Mesh and Load PLY in Java
 
 ## Introduction
@@ -155,10 +151,3 @@ A: Enable `LoadOptions.setStreaming(true)` and use `PointCloudBuilder` to batchâ
 - [How to Export PLY - Point Clouds with Aspose.3D for Java](./export-point-clouds-ply-java/)
 - [Aspose 3D point cloud - Export 3D Scenes as Point Clouds with Aspose.3D for Java](./export-3d-scenes-point-clouds-java/)
 - [Decode Meshes Efficiently with Aspose.3D â€“ java 3d graphics library](./decode-meshes-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

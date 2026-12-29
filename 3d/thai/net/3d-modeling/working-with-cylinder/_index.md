@@ -9,10 +9,6 @@ url: /th/net/3d-modeling/working-with-cylinder/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างทรงกระบอกพร้อมฐานเชียร์ – Aspose.3D สำหรับ .NET
 
 ## บทนำ
@@ -147,10 +143,3 @@ A: ไลบรารีนี้เข้ากันได้อย่าง�
 **อัปเดตล่าสุด:** 2026-03-26  
 **ทดสอบด้วย:** Aspose.3D for .NET (รุ่นล่าสุด)  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

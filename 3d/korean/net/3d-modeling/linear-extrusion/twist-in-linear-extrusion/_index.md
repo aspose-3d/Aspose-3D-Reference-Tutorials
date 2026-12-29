@@ -9,10 +9,6 @@ url: /ko/net/3d-modeling/linear-extrusion/twist-in-linear-extrusion/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 선형 압출에 트위스트를 적용하는 방법
 
 ## 소개
@@ -146,10 +142,3 @@ A: 지원, 샘플, 토론을 위해 **[Aspose Forum](https://forum.aspose.com/c/
 **마지막 업데이트:** 2026-03-23  
 **테스트 환경:** Aspose.3D 24.11 for .NET  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -67,10 +67,6 @@ url: /zh-hant/java/3d-scenes-and-models/change-plane-orientation/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中匯出 OBJ 並變更平面方向
 
 ## 介紹
@@ -206,11 +202,3 @@ A: 當然可以。`Scene.save` 方法支援 FBX、STL 以及其他多種格式�
 - [使用 Aspose.3D 於 Java 以四元數匯出模型為 FBX](/3d/java/geometry/transform-3d-nodes-with-quaternions/)
 - [學習使用 Aspose.3D 在 Java 匯出 PLY 檔案 – 如何匯出 ply](/3d/java/point-clouds/ply-export-point-clouds-java/)
 - [使用 Aspose.3D 在 Java 儲存 3D 場景 – 高效轉換 3D 檔案](/3d/java/load-and-save/save-3d-scenes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

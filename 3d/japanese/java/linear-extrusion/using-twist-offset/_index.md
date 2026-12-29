@@ -69,10 +69,6 @@ url: /ja/java/linear-extrusion/using-twist-offset/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose 3D ライセンスを使用したツイストオフセット押し出し（Java）
 
 ## はじめに
@@ -203,15 +199,8 @@ A: はい、[documentation](https://reference.aspose.com/3d/java/) にさらに�
 **テスト環境:** Aspose.3D for Java 24.11 (latest)  
 **作者:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 関連チュートリアル
 
 - [Aspose.3D を使用した Java の 3D 押し出し作成](/3d/java/linear-extrusion/performing-linear-extrusion/)
 - [線形押し出しでツイスト付き 3D シーンの作成 – Aspose.3D for Java](/3d/java/linear-extrusion/applying-twist/)
 - [Aspose.3D for Java で線形押し出しの方向を設定する方法](/3d/java/linear-extrusion/setting-direction/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -9,10 +9,6 @@ url: /ja/java/load-and-save/customize-3d-file-loading/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 座標系の反転 – Aspose.3D for Javaで3Dファイルの読み込みをカスタマイズ
 
 3Dデザインと開発が常に進化する中で、モデルをインポートする際に **座標系を反転** することは一般的な要件です。右手系から左手系への変換や、エンジンの軸規約に合わせてモデルを整列させる必要がある場合でも、Aspose.3D for Java は細かな制御を提供します。このチュートリアルでは、Aspose.3D の `LoadOptions` を使用して **3Dインポートをカスタマイズ** する方法を解説し、3DS、OBJ、STL、U3D、glTF、PLY、X、オプションのFBX といった主要フォーマットを対象とします。
@@ -185,10 +181,3 @@ A5: はい、一時ライセンスは [here](https://purchase.aspose.com/tempora
 **最終更新日:** 2026-02-25  
 **テスト対象:** Aspose.3D for Java 24.11 (latest)  
 **作者:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

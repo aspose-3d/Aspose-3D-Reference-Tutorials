@@ -7,10 +7,6 @@ weight: 22
 url: /sv/net/geometry-and-hierarchy/triangulate-mesh/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Triangulerande nät
 
 ## Introduktion
@@ -108,10 +104,3 @@ A2: Absolut. Aspose.3D kan sömlöst integreras i både skrivbords- och webbappl
 ### F5: Kan jag prova Aspose.3D gratis innan jag köper?
 
  A5: Visst! Du kan ladda ner en gratis testversion[här](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -81,10 +81,6 @@ url: /ar/java/3d-mesh-data/split-meshes-by-material/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تقسيم الشبكة حسب المادة في Java باستخدام Aspose.3D
 
 ## المقدمة
@@ -252,10 +248,3 @@ System.out.println("\nSplitting a mesh by specifying the material successfully."
 - [كيفية حساب أعمدة الشبكة وإضافة الأعمدة إلى شبكات 3D في Java (باستخدام Aspose.3D)](/3d/java/3d-mesh-data/generate-mesh-data/)
 - [تعلم كيفية مثلثية الشبكات لتحسين العرض في Java باستخدام Aspose.3D](/3d/java/geometry/triangulate-meshes-for-optimized-rendering/)
 - [تقليل حجم نموذج 3D: إنشاء شبكة كرة في Java باستخدام Draco](/3d/java/3d-mesh-data/compress-meshes-google-draco/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

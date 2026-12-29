@@ -63,10 +63,6 @@ url: /zh-hant/java/linear-extrusion/applying-twist/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose 3D Java：建立帶扭轉擠出的 3D 場景
 
 在本 **java 3d scene** 教學中，您將學習如何 **建立 3D 場景**、套用 *線性擠出扭轉*，以及最終使用 **Aspose 3D Java** **匯出 OBJ Java** 檔案。無論您是製作遊戲資產、CAD 原型，或視覺特效，在擠出過程中加入扭轉可讓模型呈現動態的螺旋式外觀，這是純粹擠出無法達成的。
@@ -230,10 +226,3 @@ scene.save(MyDir + "TwistInLinearExtrusion.obj", FileFormat.WAVEFRONTOBJ);
 - [如何在 Aspose.3D for Java 中使用扭轉位移建立 3D 場景（線性擠出）](/3d/java/linear-extrusion/using-twist-offset/)
 - [如何在 Aspose.3D for Java 中設定線性擠出的方向](/3d/java/linear-extrusion/setting-direction/)
 - [使用 Aspose.3D 建立 3D 擠出（Java）](/3d/java/linear-extrusion/performing-linear-extrusion/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

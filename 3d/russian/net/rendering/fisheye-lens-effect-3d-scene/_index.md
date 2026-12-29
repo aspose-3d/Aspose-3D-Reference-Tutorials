@@ -7,10 +7,6 @@ weight: 12
 url: /ru/net/rendering/fisheye-lens-effect-3d-scene/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Применение эффекта линзы «рыбий глаз» с помощью Aspose.3D для .NET
 
 ## Введение
@@ -83,9 +79,3 @@ renderer.Execute(fisheye, final);
 Размер 3D-сцены в первую очередь ограничен системными ресурсами. Убедитесь, что ваше оборудование может справиться с размером вашей сцены.
 ### Могу ли я использовать другой выходной формат вместо PNG для получения эффекта «рыбий глаз»?
 Да, вы можете изменить код, чтобы сохранить выходные данные в разных форматах изображений в зависимости от ваших требований.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

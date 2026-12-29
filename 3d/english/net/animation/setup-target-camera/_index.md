@@ -14,10 +14,6 @@ url: /net/animation/setup-target-camera/
 date: 2026-04-08
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add Camera to Scene and Set Up Targets for 3D Animation
 
 ## Introduction
@@ -147,10 +143,3 @@ You’ve now learned how to **add camera to scene**, set its target, and export 
 **Last Updated:** 2026-04-08  
 **Tested With:** Aspose.3D 24.11 for .NET (latest at time of writing)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

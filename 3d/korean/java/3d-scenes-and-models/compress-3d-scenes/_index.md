@@ -70,10 +70,6 @@ url: /ko/java/3d-scenes-and-models/compress-3d-scenes/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.3D for Java를 사용하여 3D 모델을 축소하는 방법
 
 If you’re delivering 3D assets over the web, through email, or storing them in a cloud bucket, large file sizes can quickly become a bottleneck. In this tutorial you’ll learn **how to shrink 3D models aspose** by compressing 3D scenes using Aspose.3D for Java. We’ll walk through creating a scene, adding objects, tweaking transformations, and finally saving the scene with compression options that keep visual quality intact while shrinking the file dramatically. This step‑by‑step **Aspose 3D tutorial** shows exactly **how to compress 3d** assets for faster delivery and lower storage costs.
@@ -207,10 +203,3 @@ A: 저장 후 `new File(originalPath).length()`와 `new File(compressedPath).len
 - [Aspose.3D를 사용한 Java에서 3D 씬 읽기](/3d/java/load-and-save/read-existing-3d-scenes/)
 - [Aspose.3D를 사용한 Java에서 3D 씬 저장 – 3D 파일 효율적으로 변환](/3d/java/load-and-save/save-3d-scenes/)
 - [Aspose.3D for Java로 FBX 파일 만들기 – 3D 그래픽 튜토리얼](/3d/java/load-and-save/create-empty-3d-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

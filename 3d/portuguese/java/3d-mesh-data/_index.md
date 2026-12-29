@@ -72,10 +72,6 @@ url: /pt/java/3d-mesh-data/
 weight: 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Reduzir o tamanho de arquivos 3D e dividir a malha por material em Java
 
 ## Introdução
@@ -171,10 +167,3 @@ A: Sim. Uma avaliação gratuita permite explorar os recursos, mas uma licença 
 - [Reduzir Tamanho de Modelo 3D: Criar Malha de Esfera em Java com Draco](/3d/java/3d-mesh-data/compress-meshes-google-draco/)
 - [Como Calcular Normais de Malha e Adicionar Normais a Malhas 3D em Java (Usando Aspose.3D)](/3d/java/3d-mesh-data/generate-mesh-data/)
 - [Reduzir Tamanho de Arquivo 3D – Compactar Cenas com Aspose.3D para Java](/3d/java/3d-scenes-and-models/compress-3d-scenes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

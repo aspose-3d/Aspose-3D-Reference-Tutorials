@@ -7,10 +7,6 @@ weight: 19
 url: /ar/net/loading-and-saving/pdf/save-3d-in-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ 3D في PDF
 
 ## مقدمة
@@ -104,9 +100,3 @@ scene.Save("Your Output Directory" + "output_out.pdf", opt);
 ### س5: كيف يمكنني الحصول على ترخيص مؤقت لـ Aspose.3D لـ .NET؟
 
  ج5: للحصول على ترخيص مؤقت قم بزيارة[هذا الرابط](https://purchase.aspose.com/temporary-license/) واتبع التعليمات المقدمة.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

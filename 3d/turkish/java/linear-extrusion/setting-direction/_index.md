@@ -45,10 +45,6 @@ url: /tr/java/linear-extrusion/setting-direction/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 3D Modellerde Ekstrüzyon Yönünü Değiştirme – Aspose.3D Java
 
 ## Giriş
@@ -173,14 +169,8 @@ Artık lineer bir ekstrüzyonda **ekstrüzyon yönünü nasıl değiştireceğin
 **Test Edilen:** Aspose.3D for Java (latest release)  
 **Yazar:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## İlgili Öğreticiler
 
 - [Şekil Ekstrüzyonu Nasıl Yapılır - Java'da Lineer Ekstrüzyon ile 3D Modeller Oluşturma](/3d/java/linear-extrusion/)
 - [Aspose.3D ile Java'da 3D Ekstrüzyon Oluşturma](/3d/java/linear-extrusion/performing-linear-extrusion/)
 - [Java 3D Grafik Öğreticisi – Lineer Ekstrüzyonda Merkez](/3d/java/linear-extrusion/controlling-center/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

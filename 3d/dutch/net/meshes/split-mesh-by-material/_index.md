@@ -7,10 +7,6 @@ weight: 22
 url: /nl/net/meshes/split-mesh-by-material/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mesh splitsen op materiaal
 
 ## Invoering
@@ -77,9 +73,3 @@ Over het algemeen kan het CloneData-beleid iets betere prestaties leveren vanweg
 Ja, u kunt de resulterende submazen renderen en visualiseren met behulp van de Aspose.3D-renderingmogelijkheden.
 ### Vraag: Is Aspose.3D geschikt voor game-ontwikkeling?
 Hoewel Aspose.3D voornamelijk wordt gebruikt voor modellering en weergave, kan het voor specifieke taken worden geïntegreerd in game-ontwikkelingspijplijnen.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

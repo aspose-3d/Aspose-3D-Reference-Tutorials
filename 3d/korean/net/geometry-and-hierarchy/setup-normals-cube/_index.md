@@ -9,10 +9,6 @@ url: /ko/net/geometry-and-hierarchy/setup-normals-cube/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cube에서 노멀 설정하기
 
 ## 소개
@@ -129,10 +125,3 @@ A5: 풍부한 [문서](https://reference.aspose.com/3d/net/)를 탐색해 더 �
 **마지막 업데이트:** 2026-01-22  
 **테스트 환경:** Aspose.3D for .NET (최신 안정 버전)  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

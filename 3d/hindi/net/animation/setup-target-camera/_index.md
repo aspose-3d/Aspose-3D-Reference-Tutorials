@@ -16,10 +16,6 @@ url: /hi/net/animation/setup-target-camera/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # सीन में कैमरा जोड़ें और 3D एनीमेशन के लिए टार्गेट सेट करें
 
 ## परिचय
@@ -149,10 +145,3 @@ A: अस्थायी लाइसेंस [यहाँ](https://purchase.a
 **अंतिम अपडेट:** 2026-04-08  
 **परीक्षण किया गया:** Aspose.3D 24.11 for .NET (लेखन के समय नवीनतम)  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ url: /hi/java/polygon/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा के साथ 3D मॉडलों में बहुभुज हेरफेर
 
 ## परिचय
@@ -137,11 +133,3 @@ A: OBJ, FBX, glTF, और STL (विस्तारित STL फॉर्म�
 - [जावा 3D मॉडलों के लिए UV कोऑर्डिनेट्स कैसे बनाएं](/3d/java/polygon/generate-uv-coordinates/)
 - [UV कोऑर्डिनेट्स जनरेट करें – जावा में Aspose.3D के साथ 3D ऑब्जेक्ट्स पर UV लागू करें](/3d/java/geometry/apply-uv-coordinates-to-3d-objects/)
 - [Aspose का उपयोग कैसे करें – जावा 3D में बहुभुज को त्रिकोण में बदलें](/3d/java/polygon/convert-polygons-triangles/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

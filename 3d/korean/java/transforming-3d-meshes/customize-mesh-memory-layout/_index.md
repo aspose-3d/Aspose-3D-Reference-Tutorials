@@ -46,10 +46,6 @@ url: /ko/java/transforming-3d-meshes/customize-mesh-memory-layout/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 메쉬를 삼각형으로 변환하고 레이아웃을 사용자 정의하는 방법
 
 ## 소개
@@ -177,8 +173,3 @@ A: 예, 임시 라이선스는 [임시 라이선스 구매](https://purchase.asp
 - [Aspose.3D를 사용한 Java에서 최적화된 렌더링을 위한 메쉬 삼각분할 학습](/3d/java/geometry/triangulate-meshes-for-optimized-rendering/)
 - [Java에서 메쉬 노멀 계산 및 3D 메쉬에 노멀 추가 방법 (Aspose.3D 사용)](/3d/java/3d-mesh-data/generate-mesh-data/)
 - [Aspose.3D를 사용한 Java에서 재질별 메쉬 분할 방법](/3d/java/3d-mesh-data/split-meshes-by-material/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

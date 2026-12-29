@@ -51,10 +51,6 @@ url: /zh/java/3d-scenes-and-models/managing-3d-properties-scenes/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 场景中使用 Aspose 3D Java 设置漫反射颜色
 
 ## 介绍
@@ -185,10 +181,3 @@ System.out.println("Property value: " + pdiffuse.getValue());
 **最后更新：** 2026-12-13  
 **测试环境：** Aspose.3D for Java 24.11  
 **作者：** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

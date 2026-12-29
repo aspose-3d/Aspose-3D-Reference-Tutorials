@@ -57,10 +57,6 @@ url: /id/java/geometry/set-up-normals-on-3d-objects/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menyiapkan Normal Grafik 3D pada Objek di Java dengan Aspose.3D
 
 ## Pendahuluan
@@ -181,15 +177,9 @@ Anda kini telah menguasai **cara mengatur normal** pada mesh Java menggunakan As
 ```java
 System.out.println("\nNormals have been set up successfully on the cube.");
 ```
-{{< blocks/products/products-backtop-button >}}
 
 ## Tutorial Terkait
 
 - [Sematkan Tekstur FBX di Java – Terapkan Material ke Objek 3D dengan Aspose.3D](/3d/java/geometry/apply-materials-to-3d-objects/)
 - [Cara Membuat UV – Terapkan Koordinat UV ke Objek 3D di Java dengan Aspose.3D](/3d/java/geometry/apply-uv-coordinates-to-3d-objects/)
 - [Cara Mentrikulisasi Mesh untuk Rendering Teroptimasi di Java dengan Aspose.3D](/3d/java/geometry/triangulate-meshes-for-optimized-rendering/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

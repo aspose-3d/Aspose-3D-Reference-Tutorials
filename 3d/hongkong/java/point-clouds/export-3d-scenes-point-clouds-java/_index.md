@@ -41,10 +41,6 @@ url: /zh-hant/java/point-clouds/export-3d-scenes-point-clouds-java/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.3D for Java 匯出 3D 場景為點雲
 
 ## 介紹
@@ -169,15 +165,8 @@ A：目前僅支援 OBJ 作為點雲匯出格式；如需 PLY，可使用第三�
 **測試於：** Aspose.3D for Java 24.12  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相關教學
 
 - [如何在 Java 中使用 Aspose.3D 將 Mesh 轉換為點雲](/3d/java/point-clouds/create-point-clouds-java/)
 - [如何使用 Aspose.3D for Java 匯出 PLY 點雲](/3d/java/point-clouds/export-point-clouds-ply-java/)
 - [匯入 PLY 檔案 Java – 無縫載入 PLY 點雲](/3d/java/point-clouds/load-ply-point-clouds-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

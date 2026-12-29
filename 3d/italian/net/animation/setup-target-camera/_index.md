@@ -16,10 +16,6 @@ url: /it/net/animation/setup-target-camera/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiungi una fotocamera alla scena e imposta i target per l'animazione 3D
 
 ## Introduzione
@@ -149,10 +145,3 @@ Ora hai imparato come **add camera to scene**, impostare il suo target ed esport
 **Ultimo aggiornamento:** 2026-04-08  
 **Testato con:** Aspose.3D 24.11 per .NET (ultima versione al momento della stesura)  
 **Autore:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

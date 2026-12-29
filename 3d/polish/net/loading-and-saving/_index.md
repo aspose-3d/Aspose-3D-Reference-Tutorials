@@ -7,10 +7,6 @@ weight: 27
 url: /pl/net/loading-and-saving/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ładowanie i zapisywanie
 
 ## Wstęp
@@ -53,7 +49,6 @@ Odkryj nieograniczone możliwości rozwoju 3D dzięki Aspose.3D dla .NET. Ładuj
 ### Zapisywanie 3D w formacie PDF
  Poznaj Aspose.3D dla .NET. Twoja biblioteka do płynnego modelowania i renderowania 3D. Bez wysiłku zapisuj modele 3D w formacie PDF.[Czytaj więcej](./pdf/save-3d-in-pdf/)
 
-
 ## [Format trójkąta Stanforda – PLY](ply)
 ### Zakoduj siatkę bezpośrednio w formacie PLY
  Bezpośrednie kodowanie danych siatki do plików PLY, usprawniające proces zapisywania modeli 3D.[Czytaj więcej](ply/encode-mesh)
@@ -63,12 +58,10 @@ Odkryj nieograniczone możliwości rozwoju 3D dzięki Aspose.3D dla .NET. Ładuj
 ### Zakoduj scenę w Draco jako chmurę punktów
 Koduj siatki jako chmury punktów w formacie PLY, umożliwiając wydajną reprezentację danych 3D.[Czytaj więcej](ply/export-to-ply-point-cloud)
 
-
 ## [Obsługa RVM Aveva PDMS](rvm)
 
 ### Odczyt atrybutów RVM do sceny 3D
  Odczyt atrybutów z pliku zewnętrznego i płynna integracja ich ze sceną RVM.[Czytaj więcej](./rvm/read-existing-attributes/)
-
 
 ## [Wsparcie Google Draco](draco)
 ### Zakoduj siatkę bezpośrednio w formacie Draco
@@ -91,7 +84,6 @@ Eksportuj niestandardowe dane użytkownika do plików glTF, wzbogacając modele 
 ### Konwersja materiału innego niż PBR do PBR
  Konwersja materiałów innych niż PBR (renderowanie oparte na fizyce) na materiały PBR podczas eksportu glTF.[Czytaj więcej](./gltf/non-pbr-to-pbr-material-conversion)
 
-
 ## [Wsparcie Autodesk FBX](fbx)
 ### Osadzaj tekstury do pliku FBX
 Osadzaj tekstury bezpośrednio w plikach FBX. Ta funkcja usprawnia proces pakowania zasobów 3D, włączając dane tekstur do samego pliku FBX.
@@ -111,9 +103,3 @@ Eksportuj metadane, takie jak właściwości sceny, atrybuty obiektów i inne is
 ### Załaduj osadzone tekstury z USDZ do pamięci
 
 Dostęp do osadzonych danych tekstur w plikach USDZ.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

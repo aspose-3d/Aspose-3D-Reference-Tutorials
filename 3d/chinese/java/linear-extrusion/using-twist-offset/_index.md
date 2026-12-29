@@ -69,10 +69,6 @@ url: /zh/java/linear-extrusion/using-twist-offset/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose 3D 许可证进行 Java 中的扭转偏移挤压
 
 ## 介绍
@@ -202,15 +198,8 @@ A: 有，详见 [documentation](https://reference.aspose.com/3d/java/) 中的更
 **测试环境：** Aspose.3D for Java 24.11 (latest)  
 **作者：** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相关教程
 
 - [使用 Aspose.3D 创建 3D 挤压 Java](/3d/java/linear-extrusion/performing-linear-extrusion/)
 - [使用扭转的线性挤压创建 3D 场景 – Aspose.3D for Java](/3d/java/linear-extrusion/applying-twist/)
 - [如何在 Aspose.3D for Java 中设置线性挤压方向](/3d/java/linear-extrusion/setting-direction/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

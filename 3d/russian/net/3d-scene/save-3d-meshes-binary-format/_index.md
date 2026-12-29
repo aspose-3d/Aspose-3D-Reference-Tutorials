@@ -11,10 +11,6 @@ url: /ru/net/3d-scene/save-3d-meshes-binary-format/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Сохранить 3D‑модель в пользовательском бинарном формате с помощью Aspose.3D для .NET
 
 ## Введение
@@ -204,10 +200,3 @@ A5: Да, купить Aspose.3D можно на [странице покупк�
 **Последнее обновление:** 2026-03-28  
 **Тестировано с:** Aspose.3D 24.11 для .NET (последняя на момент написания)  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 11
 url: /vi/net/materials/dump-embedded-textures/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kết cấu nhúng
 
 ## Giới thiệu
@@ -77,9 +73,3 @@ Trả lời: Aspose.3D chủ yếu hỗ trợ các ngôn ngữ .NET, nhưng bạ
  A: Có, giấy phép tạm thời có sẵn[đây](https://purchase.aspose.com/temporary-license/).
 ### Câu hỏi: Tôi có thể tìm tài liệu toàn diện về Aspose.3D ở đâu?
  A: Tài liệu có thể truy cập được[đây](https://reference.aspose.com/3d/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

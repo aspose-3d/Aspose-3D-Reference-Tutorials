@@ -7,10 +7,6 @@ weight: 10
 url: /net/loading-and-saving/draco/decode-mesh/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Decoding Mesh
 
 ## Introduction
@@ -61,10 +57,3 @@ Seek guidance and assistance from the vibrant Aspose community at [Aspose.3D For
 Certainly! Grab your [free trial](https://releases.aspose.com/) to experience the prowess of Aspose.3D before making any commitments.
 ### Need a temporary license for a short-term project?
 Head to [Temporary License](https://purchase.aspose.com/temporary-license/) and acquire a temporary license tailored to your project's needs.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

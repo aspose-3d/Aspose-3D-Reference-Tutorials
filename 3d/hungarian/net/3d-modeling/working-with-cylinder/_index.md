@@ -10,10 +10,6 @@ url: /hu/net/3d-modeling/working-with-cylinder/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozzunk létre hengert ferde alappal – Aspose.3D for .NET
 
 ## Bevezetés
@@ -150,10 +146,3 @@ A: A könyvtár teljes mértékben kompatibilis a .NET Core‑dal, a .NET 5+�
 **Utoljára frissítve:** 2026-03-26  
 **Tesztelve a következővel:** Aspose.3D for .NET (legújabb kiadás)  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

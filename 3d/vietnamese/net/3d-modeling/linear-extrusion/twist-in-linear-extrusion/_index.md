@@ -9,10 +9,6 @@ url: /vi/net/3d-modeling/linear-extrusion/twist-in-linear-extrusion/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Tạo Extrusion Với Vòng Xoắn Trong Linear Extrusion
 
 ## Giới thiệu
@@ -146,10 +142,3 @@ Trong hướng dẫn này, chúng ta đã trình bày **cách tạo extrusion** 
 **Cập nhật lần cuối:** 2026-03-23  
 **Đã kiểm tra với:** Aspose.3D 24.11 for .NET  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

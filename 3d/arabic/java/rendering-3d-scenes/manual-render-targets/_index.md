@@ -49,10 +49,6 @@ url: /ar/java/rendering-3d-scenes/manual-render-targets/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # aspose 3d render texture – إنشاء Render Texture Java مع التحكم اليدوي في هدف العرض
 
 ## مقدمة
@@ -258,11 +254,3 @@ ImageIO.write(image, "png", new File(output));
 - [كيفية عرض المشاهد ثلاثية الأبعاد في Java – تقنيات العرض الأساسية](/3d/java/rendering-3d-scenes/basic-rendering/)
 - [دورة تعليمية Java 3D – إنشاء مشهد مكعب ثلاثي الأبعاد باستخدام Aspose.3D](/3d/java/geometry/create-3d-cube-scene/)
 - [كيفية تضمين قوامم في FBX باستخدام Java – تطبيق مواد على كائنات 3D باستخدام Aspose.3D](/3d/java/geometry/apply-materials-to-3d-objects/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

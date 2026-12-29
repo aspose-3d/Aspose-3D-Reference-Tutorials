@@ -9,10 +9,6 @@ url: /ja/net/3d-scene/save-3d-meshes-binary-format/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.3D for .NET を使用してカスタムバイナリ形式で 3D メッシュを保存する
 
 ## はじめに
@@ -191,10 +187,3 @@ A: 変換行列、頂点数、インデックス数を読み取り、`TriMesh.Fr
 **最終更新日:** 2026-03-28  
 **テスト環境:** Aspose.3D 24.11 for .NET (latest at time of writing)  
 **作者:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -69,10 +69,6 @@ url: /vi/java/primitive-3d-models/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi 3D sang FBX – Mô hình nguyên thủy với Aspose.3D cho Java  
 
 ## Giới thiệu  
@@ -167,10 +163,3 @@ A: Tài liệu chi tiết có sẵn trên trang web chính thức của Aspose t
 - [Tạo nút con và xuất FBX trong Java với Aspose.3D](/3d/java/geometry/build-node-hierarchies/)
 - [Chuyển đổi Mesh sang FBX và đặt màu vật liệu trong Java 3D](/3d/java/geometry/share-mesh-geometry-data/)
 - [Chuyển đổi 3D sang FBX và tối ưu lưu trong Java với Aspose.3D](/3d/java/load-and-save/optimize-3d-file-saving/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

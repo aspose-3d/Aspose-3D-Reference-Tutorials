@@ -7,10 +7,6 @@ weight: 16
 url: /hu/net/loading-and-saving/gltf/non-pbr-to-pbr-material-conversion/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nem PBR anyag átalakítás PBR-re
 
 ## Bevezetés
@@ -111,9 +107,3 @@ Gratulálunk! Sikeresen megtanulta, hogyan lehet nem PBR-t PBR anyagokká konver
 ### 5. kérdés: Van ingyenes próbaverzió?
 
  5. válasz: Igen, felfedezhet egy ingyenes próbaverziót[itt](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

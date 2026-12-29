@@ -48,10 +48,6 @@ url: /es/java/transforming-3d-meshes/customize-mesh-memory-layout/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo convertir malla a triángulo y personalizar el diseño en Java
 
 ## Introducción
@@ -181,8 +177,3 @@ Carga una primitiva (p. ej., `Box`) con `Box box = new Box();`, llama a `box.t
 - [Aprende cómo triangular mallas para renderizado optimizado en Java usando Aspose.3D](/3d/java/geometry/triangulate-meshes-for-optimized-rendering/)
 - [Cómo calcular normales de malla y añadir normales a mallas 3D en Java (Usando Aspose.3D)](/3d/java/3d-mesh-data/generate-mesh-data/)
 - [Cómo dividir una malla por material en Java usando Aspose.3D](/3d/java/3d-mesh-data/split-meshes-by-material/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

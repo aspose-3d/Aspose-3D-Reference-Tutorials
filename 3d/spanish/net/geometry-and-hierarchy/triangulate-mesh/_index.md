@@ -10,10 +10,6 @@ url: /es/net/geometry-and-hierarchy/triangulate-mesh/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo triangular una malla en Aspose.3D para .NET
 
 ## Introducción
@@ -154,10 +150,3 @@ R: Aspose.3D funciona con .NET Framework 4.5+, .NET Core 3.1+, y .NET 5/6/7.
 **Última actualización:** 2026-01-25  
 **Probado con:** Aspose.3D 24.11 for .NET  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

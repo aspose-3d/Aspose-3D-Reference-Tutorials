@@ -40,10 +40,6 @@ url: /es/java/point-clouds/
 weight: 34
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo crear nubes de puntos a partir de malla y cargar PLY en Java
 
 ## Introducción
@@ -153,8 +149,3 @@ A: Habilita `LoadOptions.setStreaming(true)` y usa `PointCloudBuilder` para proc
 - [Cómo exportar PLY - Nubes de puntos con Aspose.3D para Java](/3d/java/point-clouds/export-point-clouds-ply-java/)
 - [aspose 3d point cloud - Exportar escenas 3D como nubes de puntos con Aspose.3D para Java](/3d/java/point-clouds/export-3d-scenes-point-clouds-java/)
 - [Decodificar mallas de forma eficiente con Aspose.3D – biblioteca de gráficos 3d java](/3d/java/point-clouds/decode-meshes-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -7,10 +7,6 @@ weight: 15
 url: /hu/net/geometry-and-hierarchy/mesh-geometry-data/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Munka a háló geometriai adatokkal
 
 ## Bevezetés
@@ -132,9 +128,3 @@ Gratulálunk! Sikeresen megtanulta, hogyan kell hálógeometriai adatokkal dolgo
 ### 5. kérdés: Milyen fájlformátumok támogatottak a 3D-s jelenetek mentéséhez?
 
  5. válasz: Az Aspose.3D különféle fájlformátumokat támogat, beleértve az FBX-et, az STL-t és egyebeket. Utal[dokumentáció](https://reference.aspose.com/3d/net/) a teljes listáért.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

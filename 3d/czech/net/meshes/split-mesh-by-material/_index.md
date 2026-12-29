@@ -7,10 +7,6 @@ weight: 22
 url: /cs/net/meshes/split-mesh-by-material/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rozdělení pletiva podle materiálu
 
 ## Úvod
@@ -77,9 +73,3 @@ Obecně může mít zásada CloneData o něco lepší výkon díky sdíleným in
 Ano, můžete vykreslit a vizualizovat výsledné dílčí sítě pomocí funkcí vykreslování Aspose.3D.
 ### Otázka: Je Aspose.3D vhodný pro vývoj her?
 Zatímco se Aspose.3D primárně používá pro modelování a vykreslování, lze jej integrovat do kanálů vývoje her pro konkrétní úkoly.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

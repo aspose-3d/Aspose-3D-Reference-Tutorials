@@ -37,10 +37,6 @@ url: /zh/java/geometry/transform-3d-nodes-with-quaternions/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.3D 在 Java 中通过四元数将模型转换为 FBX
 
 ## 介绍
@@ -187,11 +183,3 @@ System.out.println("\nTransformation added successfully to node.\nFile saved at 
 - [如何在 Java 中导出场景为 FBX 并获取 3D 场景信息](/3d/java/3d-scenes-and-models/get-scene-information/)
 - [使用 Aspose.3D 在 Java 中将 3D 转换为 FBX 并优化保存](/3d/java/load-and-save/optimize-3d-file-saving/)
 - [Aspose Java 创建网格 – 使用欧拉角转换 3D 节点](/3d/java/geometry/transform-3d-nodes-with-euler-angles/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 19
 url: /ko/net/loading-and-saving/pdf/save-3d-in-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF로 3D 저장
 
 ## 소개
@@ -104,9 +100,3 @@ A2: 물론이죠! 튜토리얼에 표시된 대로 렌더링 모드, 조명 구�
 ### Q5: .NET용 Aspose.3D의 임시 라이선스를 어떻게 얻을 수 있나요?
 
  A5: 임시 면허를 받으려면 다음을 방문하세요.[이 링크](https://purchase.aspose.com/temporary-license/) 제공된 지침을 따르세요.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ url: /id/java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat animasi keyframe, kompres data mesh dengan Aspose.3D
 
 Jika Anda mencari **cara membuat animasi keyframe** di Java sambil menjaga scene Anda tetap ringan, Anda berada di tempat yang tepat. Pusat ini mengumpulkan tutorial Aspose.3D untuk Java yang paling lengkap, mulai dari dasar lisensi hingga kompresi mesh tingkat lanjut dan animasi key‑frame. Baik Anda membangun animasi 3D real‑time, showcase produk, atau simulasi ilmiah, panduan langkah‑demi‑langkah ini akan membantu Anda menghasilkan gerakan halus dan waktu muat yang cepat.
@@ -147,10 +143,3 @@ A: Terapkan penyederhanaan mesh, hapus vertex yang tidak terpakai, dan aktifkan 
 **Last Updated:** 2026-12-13  
 **Tested With:** Aspose.3D for Java 24.12 (latest release)  
 **Author:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

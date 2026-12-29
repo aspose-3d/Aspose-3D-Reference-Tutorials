@@ -7,10 +7,6 @@ weight: 18
 url: /ru/net/meshes/create-polygon-in-mesh/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание многоугольника в сетке
 
 ## Введение
@@ -65,9 +61,3 @@ mesh.CreatePolygon(0, 1, 2, 3);
  A: Исследуйте обширные[документация](https://reference.aspose.com/3d/net/) доступны для более глубокого понимания.
 ### Вопрос: Как мне приобрести Aspose.3D для .NET?
  А: Посетите[страница покупки](https://purchase.aspose.com/buy) чтобы получить лицензию и раскрыть весь потенциал Aspose.3D.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

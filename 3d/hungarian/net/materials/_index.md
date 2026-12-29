@@ -7,10 +7,6 @@ weight: 28
 url: /hu/net/materials/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Anyagok
 
 ## Bevezetés
@@ -37,9 +33,3 @@ Használja ki az Aspose.3D-ben rejlő lehetőségeket a .NET számára még ma. 
 Hozzon létre lenyűgöző 3D-s jeleneteket beágyazott textúrákkal az Aspose.3D for .NET segítségével. Kövesse lépésről lépésre útmutatónkat a lenyűgöző eredményekért.
 ### [Beágyazott textúrák dömpingje](./dump-embedded-textures/)
 Fedezze fel a beágyazott textúrák titkait a 3D modellekben az Aspose.3D for .NET segítségével. Merüljön el lépésről lépésre útmutatónkban a zökkenőmentes integráció érdekében. Töltse le ingyenes próbaverzióját most!
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

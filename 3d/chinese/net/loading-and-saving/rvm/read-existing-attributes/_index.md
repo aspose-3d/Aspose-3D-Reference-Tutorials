@@ -7,10 +7,6 @@ weight: 18
 url: /zh/net/loading-and-saving/rvm/read-existing-attributes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 带属性的阅读场景
 
 ## 介绍
@@ -40,15 +36,12 @@ using Aspose.ThreeD;
 
 这些命名空间将为我们的 3D 操作提供必要的构建块。
 
-
-
 ## 第1步：加载RVM文件
 ```csharp
 Scene scene = Scene.FromFile("att-test.rvm");
 ```
 
 Aspose.3D将加载外部属性文件`att-test.att` `att-test.attrib`或者`att-test.txt`如果它存在于同一目录中，则自动。
-
 
 ## 步骤2：手动加载属性文件
 
@@ -85,9 +78,3 @@ A4: You can acquire a temporary license [here](https://buy.aspose.com/temporary-
 ### Q5: Where can I purchase Aspose.3D for .NET?
 
 A5: Visit the [purchase page](https://buy.aspose.com/buy）获取完整版本的 Aspose.3D。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

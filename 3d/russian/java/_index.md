@@ -52,10 +52,6 @@ url: /ru/java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создать анимацию по ключевым кадрам, сжать данные сетки с помощью Aspose.3D
 
 Если вы ищете **как создать keyframe animation** в Java, одновременно делая сцены лёгкими, вы попали в нужное место. Этот центр собирает самые полные руководства Aspose.3D for Java, от основ лицензирования до продвинутой компрессии сеток и key‑frame animation. Независимо от того, создаёте ли вы real‑time 3D animation, демонстрацию продукта или научную симуляцию, эти пошаговые руководства помогут вам обеспечить плавное движение и быструю загрузку.
@@ -150,10 +146,3 @@ A: Примените упрощение сетки, удалите неиспо
 **Последнее обновление:** 2026-12-13  
 **Тестировано с:** Aspose.3D for Java 24.12 (latest release)  
 **Автор:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

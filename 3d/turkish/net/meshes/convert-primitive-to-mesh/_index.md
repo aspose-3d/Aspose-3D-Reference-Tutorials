@@ -7,10 +7,6 @@ weight: 12
 url: /tr/net/meshes/convert-primitive-to-mesh/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Parametrik Primitive'i Mesh'e Dönüştürme
 
 ## giriiş
@@ -26,7 +22,6 @@ Aspose.3D'nin ilkel şekilleri, prosedürel modelleme için yapı taşları gör
 İster 3D görselleştirmeler, simülasyonlar veya oyun varlıkları oluşturuyor olun, Aspose.3D'nin temel öğeleri prosedürel modelleme için sağlam bir temel sağlar. İlkelleri programlı olarak tanımlama ve değiştirme yeteneği sayesinde, 3B içerik oluşturma sürecinizi düzene sokabilir ve etkileyici 3B modelleri verimli bir şekilde oluşturabilirsiniz.
 
 Bu eğitimde, Aspose.3D'yi kullanarak kutular, küreler, silindirler ve piramitler gibi ilkel şekilleri 3D ağlara nasıl dönüştüreceğinizi öğrenerek programlı olarak karmaşık 3D modeller oluşturmanızı sağlayacaksınız.
-
 
 ## Önkoşullar
 Eğiticiye dalmadan önce aşağıdaki önkoşulların mevcut olduğundan emin olun:
@@ -79,9 +74,3 @@ Evet, Aspose.3D çok çeşitli .NET çerçevelerini destekleyerek çeşitli geli
  Evet, Aspose.3D'yi şununla keşfedin:[ücretsiz deneme](https://releases.aspose.com/) bir taahhütte bulunmadan önce yeteneklerini deneyimlemek.
 ### Test amaçlı geçici lisans alabilir miyim?
  Evet, güvenli bir[geçici lisans](https://purchase.aspose.com/temporary-license/) Aspose.3D'yi kapsamlı bir şekilde değerlendirmek için.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

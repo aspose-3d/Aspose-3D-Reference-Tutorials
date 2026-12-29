@@ -9,10 +9,6 @@ url: /es/net/license/
 weight: 36
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # License
 
 ## Introduction
@@ -82,13 +78,6 @@ R: Sí, cada dominio de aplicación debe cargar la licencia en tiempo de ejecuci
 
 **P: ¿Hay alguna forma de incrustar el archivo de licencia como recurso?**  
 R: Por supuesto – incrusta el archivo `.lic` como recurso incrustado y cárgalo mediante un stream.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ## Tutoriales de Licencia
 ### [Aplicar licencia a Aspose.3D para .NET](./apply-license/)

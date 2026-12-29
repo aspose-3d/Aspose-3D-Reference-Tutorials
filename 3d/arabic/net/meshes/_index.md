@@ -7,10 +7,6 @@ weight: 26
 url: /ar/net/meshes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تنسجم
 
 ## مقدمة
@@ -29,20 +25,17 @@ url: /ar/net/meshes/
 
 [اقرأ البرنامج التعليمي: بناء البيانات المماسية والثنائية](./convert-polygons-to-triangles/)
 
- 
 ## توليد تنسيق الملمس للشبكة
 
 يسهل Aspose.3D إنشاء إحداثيات النسيج للشبكات، مما يعزز الواقعية البصرية والتوافق مع العرض المعين للنسيج. تعمل هذه الميزة على أتمتة عملية تعيين إحداثيات الأشعة فوق البنفسجية لرؤوس الشبكة، مما يضمن رسم خرائط دقيقة للنسيج وتحسين الدقة البصرية في المشاهد والنماذج ثلاثية الأبعاد.
 
 [اقرأ البرنامج التعليمي: إنشاء تنسيق الملمس](./generate-uv-coordinates/)
 
-
 ## تحويل البدائية إلى شبكة
 
 اكتشف قوة Aspose.3D لـ .NET! تعرف على كيفية تحويل العناصر الأولية مثل Box/Sphere/Cylinder بسهولة إلى شبكة متعددة الاستخدامات، مما يؤدي إلى الارتقاء بلعبة الرسومات ثلاثية الأبعاد لديك. يضمن دليلنا خطوة بخطوة عملية تكامل سلسة.
 
 [اقرأ البرنامج التعليمي: تحويل البدائي إلى شبكة](./convert-primitive-to-mesh/)
-
 
 ## قم بتحويل Sphere Mesh إلى Triangle Mesh مع تخطيط ذاكرة مخصص
 
@@ -75,9 +68,3 @@ url: /ar/net/meshes/
 [اقرأ البرنامج التعليمي: تقسيم الشبكة حسب المادة](./split-mesh-by-material/)
 
 في الختام، تقدم دروس Aspose.3D for .NET الخاصة بنا دليلاً شاملاً لإتقان الجوانب المختلفة للنمذجة ثلاثية الأبعاد. انغمس في مهاراتك وعزز مهاراتك وارفع مستوى لعبة التطوير ثلاثية الأبعاد الخاصة بك!
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

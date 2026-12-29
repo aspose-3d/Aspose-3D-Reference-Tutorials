@@ -7,10 +7,6 @@ weight: 17
 url: /hu/net/loading-and-saving/pdf/open-scene-protected/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nyitójelenet védett PDF-ből
 
 ## Bevezetés
@@ -103,9 +99,3 @@ Kezdje el felfedezni az Aspose.3D for .NET által kínált végtelen lehetőség
 ### 5. kérdés: Szükségem van ideiglenes licencre a teszteléshez?
 
  V5: Igen, ha tesztelési célból ideiglenes licencre van szüksége, beszerezhet egyet[itt](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

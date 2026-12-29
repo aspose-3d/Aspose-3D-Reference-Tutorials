@@ -70,10 +70,6 @@ url: /ja/java/linear-extrusion/controlling-center/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 3Dメッシュ Java の作成 – 線形押出しの中心
 
 ## はじめに
@@ -237,10 +233,3 @@ A5: Aspose.3D for Java のドキュメントは [こちら](https://reference.as
 - [Aspose.3D を使用した Java の 3D 押出しの作成](/3d/java/linear-extrusion/performing-linear-extrusion/)
 - [Aspose.3D for Java で線形押出しの方向を設定する方法](/3d/java/linear-extrusion/setting-direction/)
 - [線形押出しでツイストを加えた 3D シーンの作成 – Aspose.3D for Java](/3d/java/linear-extrusion/applying-twist/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

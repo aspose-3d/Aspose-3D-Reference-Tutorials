@@ -11,10 +11,6 @@ url: /pl/java/transforming-3d-meshes/generate-tangent-binormal-data/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak triangulować siatkę i generować dane tangensów oraz binormali dla siatek 3D w Javie
 
 Tworzenie realistycznej grafiki 3‑D często zależy od **how to triangulate mesh** i następnie obliczania tangensów siatki dla prawidłowego cieniowania. W tym samouczku nauczysz się krok po kroku, jak triangulować siatkę, generować dane tangensów i binormali oraz zapisać zaktualizowaną scenę — wszystko przy użyciu **Aspose.3D Java**. Po zakończeniu będziesz mieć solidny, gotowy do produkcji przepływ pracy, który możesz wstawić do dowolnego pipeline’u 3‑D opartego na Javie.
@@ -62,7 +58,6 @@ MyDir = MyDir + "document.fbx";
 Scene scene = new Scene();
 scene.open(MyDir);
 ````
-
 
 > **Pro tip:** Zastąp `"Your Document Directory"` absolutną ścieżką na swoim komputerze i upewnij się, że nazwa pliku odpowiada rzeczywistemu plikowi FBX, który chcesz edytować.
 
@@ -115,10 +110,3 @@ A: Otwórz wyeksportowany plik w przeglądarce 3‑D wyświetlającej atrybuty w
 **Ostatnia aktualizacja:** 2026-03-18  
 **Testowano z:** Aspose.3D for Java 24.11  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

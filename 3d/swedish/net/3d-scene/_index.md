@@ -9,10 +9,6 @@ url: /sv/net/3d-scene/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man sparar mesh i 3D‑scener med Aspose.3D
 
 ## Introduktion
@@ -90,10 +86,3 @@ A: Aspose erbjuder eviga och prenumerationslicenser; en gratis utvecklar‑provv
 **Senast uppdaterad:** 2026-03-26  
 **Testat med:** Aspose.3D för .NET 24.11  
 **Författare:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

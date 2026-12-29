@@ -61,10 +61,6 @@ url: /pt/java/3d-objects-and-scenes/xpath-like-object-queries/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Selecionar objetos por nome em cena Java 3D – consultas estilo XPath com Aspose.3D
 
 ## Introdução  
@@ -231,13 +227,6 @@ Agora você sabe como **selecionar objetos por nome** em cenas Java 3D usando co
 **Testado com:** Aspose.3D for Java 24.11  
 **Autor:** Aspose  
 
-
-
-
-
-
-
-
 ```java
 import com.aspose.threed.*;
 
@@ -250,11 +239,3 @@ import java.util.List;
 - [Como usar XPath para modificar o raio da esfera em Java com Aspose.3D](/3d/java/3d-objects-and-scenes/)
 - [Ler cenas 3D em Java com Aspose.3D](/3d/java/load-and-save/read-existing-3d-scenes/)
 - [Aplicar transformações geométricas a um nó usando a API Java do Aspose.3D](/3d/java/geometry/expose-geometric-transformations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

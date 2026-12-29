@@ -7,10 +7,6 @@ weight: 10
 url: /el/net/meshes/build-tangent-binormal-data/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία εφαπτομενικών και δικανονικών δεδομένων
 
 ## Εισαγωγή
@@ -91,9 +87,3 @@ scene.Save("Your Output Directory"+"BuildTangentAndBinormalData_out.fbx", FileFo
  Το Aspose.3D διαθέτει μια ολοκληρωμένη πύλη τεκμηρίωσης στη διεύθυνση[εδώ](https://docs.aspose.com/3d/net/) Επιπλέον, το φόρουμ της κοινότητας Aspose στο[εδώ](https://forum.aspose.com/) είναι πάντα γεμάτος με χρήσιμους προγραμματιστές.
 ### Μπορώ να χρησιμοποιήσω το Aspose.3D για εμπορικά έργα; 
  Ναί! Το Aspose.3D προσφέρει διάφορες επιλογές αδειοδότησης που ταιριάζουν στις ανάγκες σας. Ρίξτε μια ματιά στη σελίδα τιμών τους στο[εδώ](https://purchase.aspose.com/buy)
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

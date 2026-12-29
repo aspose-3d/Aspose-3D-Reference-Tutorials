@@ -10,10 +10,6 @@ url: /id/net/animation/property-to-document/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menganimasikan Kubus dalam Adegan 3D dengan Aspose.3D untuk .NET
 
 ## Pendahuluan
@@ -202,10 +198,3 @@ Selamat! Anda baru saja menguasai **cara menganimasikan kubus** dalam adegan 3D 
 **Terakhir Diperbarui:** 2026-03-28  
 **Diuji Dengan:** Aspose.3D 24.11 untuk .NET  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -70,10 +70,6 @@ url: /vi/java/3d-scenes-and-models/save-custom-mesh-formats/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách chuyển đổi FBX thành mesh và ghi tệp nhị phân trong Java
 
 ## Giới thiệu
@@ -237,11 +233,3 @@ Bây giờ bạn đã có một mẫu vững chắc, sẵn sàng cho sản xuấ
 - [Lưu các cảnh 3D trong Java với Aspose.3D – Chuyển đổi tệp 3D hiệu quả](/3d/java/load-and-save/save-3d-scenes/)
 - [Tìm hiểu cách tam giác hoá mesh để tối ưu hoá render trong Java bằng Aspose.3D](/3d/java/geometry/triangulate-meshes-for-optimized-rendering/)
 - [Chuyển đổi Mesh sang FBX và đặt màu vật liệu trong Java 3D sử dụng Aspose.3D](/3d/java/geometry/share-mesh-geometry-data/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

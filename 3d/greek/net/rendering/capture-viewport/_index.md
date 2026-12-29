@@ -7,10 +7,6 @@ weight: 11
 url: /el/net/rendering/capture-viewport/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Λήψη θυρών προβολής σε σκηνές 3D
 
 ## Εισαγωγή
@@ -130,9 +126,3 @@ A2: Ενώ το Aspose.3D έχει σχεδιαστεί κυρίως για γρ
 ### Ε5: Πώς μπορώ να αναζητήσω βοήθεια ή να συμμετάσχω στην κοινότητα;
 
  A5: Εγγραφείτε στην κοινότητα Aspose.3D στο[φόρουμ υποστήριξης](https://forum.aspose.com/c/3d/18) για βοήθεια και συνεργασία.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

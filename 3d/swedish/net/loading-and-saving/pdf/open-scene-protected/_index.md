@@ -7,10 +7,6 @@ weight: 17
 url: /sv/net/loading-and-saving/pdf/open-scene-protected/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Öppna scen från skyddad PDF
 
 ## Introduktion
@@ -103,9 +99,3 @@ S1: Ja, Aspose.3D stöder ett brett utbud av 3D-filformat, vilket säkerställer
 ### F5: Behöver jag en tillfällig licens för att testa?
 
  S5: Ja, om du behöver en tillfällig licens för teständamål kan du få en[här](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

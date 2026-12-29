@@ -122,10 +122,6 @@ url: /es/java/licensing/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comenzando con Aspose.3D para Java
 
 ## Introducción
@@ -196,17 +192,8 @@ Desbloquee todo el potencial de Aspose.3D en aplicaciones Java siguiendo nuestra
 **Probado con:** Aspose.3D for Java 24.11 (última versión al momento de escribir)  
 **Autor:** Aspose
 
-
-
 ## Tutoriales relacionados
 
 - [Tutorial de gráficos 3D en Java - Crear una escena de cubo 3D con Aspose.3D](/3d/java/geometry/create-3d-cube-scene/)
 - [convertir archivo 3d java – Guardar escenas 3D con Aspose.3D](/3d/java/load-and-save/save-3d-scenes/)
 - [Reducir tamaño de archivo 3D – Comprimir escenas con Aspose.3D para Java](/3d/java/3d-scenes-and-models/compress-3d-scenes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

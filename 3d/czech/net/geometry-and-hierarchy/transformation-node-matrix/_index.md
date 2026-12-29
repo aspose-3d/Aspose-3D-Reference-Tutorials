@@ -7,10 +7,6 @@ weight: 21
 url: /cs/net/geometry-and-hierarchy/transformation-node-matrix/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Transformace uzlu pomocí transformační matice
 
 ## Úvod
@@ -118,9 +114,3 @@ Odpověď 2: Ano, můžete kombinovat více transformací vynásobením jejich p
 ### Otázka 5: Kde mohu vyhledat pomoc nebo se spojit s komunitou Aspose.3D?
 
  A5: Navštivte[Aspose.3D fórum](https://forum.aspose.com/c/3d/18) klást otázky, sdílet zkušenosti a spojit se s ostatními vývojáři pomocí Aspose.3D.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

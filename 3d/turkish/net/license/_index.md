@@ -7,10 +7,6 @@ weight: 36
 url: /tr/net/license/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lisans
 
 ## giriiş
@@ -28,9 +24,3 @@ Doğru lisanslama yoluyla Aspose.3D for .NET'in tüm potansiyelini ortaya çıka
 ## Lisans Eğitimleri
 ### [Aspose.3D for .NET'e Lisans Başvurusu](./apply-license/)
 Sorunsuz bir şekilde lisans uygulayarak Aspose.3D for .NET'in gücünün kilidini açın. Sorunsuz bir entegrasyon deneyimi için adım adım kılavuzumuzu izleyin.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

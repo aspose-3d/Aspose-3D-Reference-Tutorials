@@ -10,10 +10,6 @@ url: /vi/net/3d-scene/set-3d-properties/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Liệt kê các thuộc tính vật liệu trong cảnh 3D với Aspose.3D
 
 ## Giới thiệu
@@ -193,10 +189,3 @@ A: Có, thư viện hoàn toàn tương thích với .NET 6 và các phiên b�
 **Cập nhật lần cuối:** 2026-03-28  
 **Kiểm tra với:** Aspose.3D 24.11 for .NET  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

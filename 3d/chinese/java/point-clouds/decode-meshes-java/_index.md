@@ -65,10 +65,6 @@ url: /zh/java/point-clouds/decode-meshes-java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 点云转网格 – 使用 Aspose.3D Java 解码网格
 
 ## 介绍
@@ -198,10 +194,3 @@ Aspose.3D for Java 提供丰富的 3‑D 图形功能。请访问[文档](https:
 - [如何使用 Aspose.3D 在 Java 中将网格转换为点云](/3d/java/point-clouds/create-point-clouds-java/)
 - [如何在 3D 网格中创建多边形 – Java 教程（使用 Aspose.3D）](/3d/java/transforming-3d-meshes/create-polygons-in-meshes/)
 - [如何计算网格法线并将法线添加到 3D 网格中（使用 Aspose.3D）](/3d/java/3d-mesh-data/generate-mesh-data/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

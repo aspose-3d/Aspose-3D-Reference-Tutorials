@@ -82,10 +82,6 @@ url: /hu/java/3d-objects-and-scenes/modify-sphere-radius/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 3D gömb létrehozása és exportálása OBJ
 
 ## Bevezetés
@@ -220,9 +216,3 @@ A: Természetesen – csak cserélje a `FileFormat` enumot a `scene.save` hívá
 - [Hogyan állítsuk be a normálvektorokat 3D objektumokon Java-ban az Aspose.3D Java API használatával](/3d/java/geometry/set-up-normals-on-3d-objects/)
 - [Hogyan ágyazzunk be textúrát FBX-be Java-val – Anyagok alkalmazása 3D objektumokra az Aspose.3D segítségével](/3d/java/geometry/apply-materials-to-3d-objects/)
 - [Hogyan változtassuk meg a sík orientációját és exportáljunk OBJ-t Java-ban](/3d/java/3d-scenes-and-models/change-plane-orientation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

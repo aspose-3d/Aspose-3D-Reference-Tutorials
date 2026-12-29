@@ -12,10 +12,6 @@ keywords:
 - save scene as fbx
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Optimize 3D File Saving in Java with Aspose.3D SaveOptions
 
 ## Introduction
@@ -217,11 +213,3 @@ By following this guide you’ve learned how to **convert 3D to FBX**, **reduce 
 - [Step by Step License Guide for Aspose.3D Java](/3d/java/licensing/)
 - [How to Set Aspose License in Aspose.3D for Java](/3d/java/licensing/applying-license-in-aspose-3d/)
 - [Read 3D Scene Java - Load Existing 3D Scenes Effortlessly with Aspose.3D](/3d/java/load-and-save/read-existing-3d-scenes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -10,10 +10,6 @@ url: /hi/net/3d-scene/flip-coordinate-system/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.3D for .NET के साथ 3D दृश्यों में निर्देशांक कैसे उलटें
 
 ## परिचय
@@ -128,10 +124,3 @@ A: Aspose कम्युनिटी फोरम [here](https://forum.aspose.c
 **अंतिम अपडेट:** 2026-03-26  
 **परीक्षित संस्करण:** Aspose.3D for .NET (latest release)  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

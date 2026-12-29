@@ -10,10 +10,6 @@ url: /hu/net/3d-modeling/linear-extrusion/performing-linear-extrusion/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lineáris extrudálás végrehajtása
 
 ## Bevezetés:
@@ -133,10 +129,3 @@ A5: Természetesen! Töltse le az ingyenes próba verziót [here](https://releas
 **Utoljára frissítve:** 2026-03-23  
 **Tesztelve:** Aspose.3D for .NET (legújabb kiadás)  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 19
 url: /vi/net/loading-and-saving/draco/encode-mesh/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mã hóa lưới 3D ở định dạng Google Draco
 
 ## Giới thiệu
@@ -64,9 +60,3 @@ Aspose.3D được thiết kế chủ yếu cho .NET, nhưng Aspose cung cấp c
 Giấy phép tạm thời cho phép bạn đánh giá phiên bản đầy đủ của Aspose.3D trong một thời gian giới hạn.
 ### Tôi có thể tìm tài liệu chi tiết về Aspose.3D cho .NET ở đâu?
  Tham khảo đến[tài liệu](https://reference.aspose.com/3d/net/) để biết thông tin toàn diện.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

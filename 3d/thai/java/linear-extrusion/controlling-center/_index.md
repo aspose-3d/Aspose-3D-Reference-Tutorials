@@ -70,10 +70,6 @@ url: /th/java/linear-extrusion/controlling-center/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างเมช 3D Java – ศูนย์กลางใน Linear Extrusion
 
 ## บทนำ
@@ -238,10 +234,3 @@ A5: เอกสารสำหรับ Aspose.3D for Java มีให้ท�
 - [สร้าง 3D Extrusion Java ด้วย Aspose.3D](/3d/java/linear-extrusion/performing-linear-extrusion/)
 - [วิธีตั้งค่า Direction ใน Linear Extrusion ด้วย Aspose.3D for Java](/3d/java/linear-extrusion/setting-direction/)
 - [สร้าง 3D Scene พร้อม Twist ใน Linear Extrusion – Aspose.3D for Java](/3d/java/linear-extrusion/applying-twist/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

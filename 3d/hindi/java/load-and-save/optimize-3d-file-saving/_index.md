@@ -11,10 +11,6 @@ url: /hi/java/load-and-save/optimize-3d-file-saving/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में Aspose.3D SaveOptions के साथ 3D फ़ाइल सहेजने का अनुकूलन
 
 ## परिचय
@@ -175,10 +171,3 @@ A: प्रोडक्शन उपयोग के लिए एक पेड
 **अंतिम अपडेट:** 2026-02-25  
 **परीक्षित संस्करण:** Aspose.3D for Java 24.11 (latest)  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

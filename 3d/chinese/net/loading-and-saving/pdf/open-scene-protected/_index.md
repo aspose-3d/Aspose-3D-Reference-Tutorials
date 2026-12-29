@@ -7,10 +7,6 @@ weight: 17
 url: /zh/net/loading-and-saving/pdf/open-scene-protected/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 从受保护的 PDF 打开场景
 
 ## 介绍
@@ -103,9 +99,3 @@ A3：是的，您可以通过下载免费试用版来探索Aspose.3D的功能[�
 ### Q5：测试需要临时许可证吗？
 
 A5：是的，如果您需要临时许可证用于测试目的，您可以获得一个[这里](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

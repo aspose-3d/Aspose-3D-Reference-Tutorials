@@ -7,10 +7,6 @@ weight: 22
 url: /zh-hant/net/geometry-and-hierarchy/triangulate-mesh/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 三角網格
 
 ## 介紹
@@ -108,10 +104,3 @@ A2：當然。 Aspose.3D 可以無縫整合到桌面和 Web 應用程式中。
 ### Q5：購買前可以免費試用Aspose.3D嗎？
 
  A5：當然！您可以下載免費試用版[這裡](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

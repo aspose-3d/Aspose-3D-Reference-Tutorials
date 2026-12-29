@@ -45,10 +45,6 @@ url: /ru/java/linear-extrusion/setting-direction/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Изменение направления экструзии в 3D‑моделях – Aspose.3D Java
 
 ## Введение
@@ -177,15 +173,8 @@ scene.save(MyDir + "DirectionInLinearExtrusion.obj", FileFormat.WAVEFRONTOBJ);
 **Тестировано с:** Aspose.3D for Java (последний релиз)  
 **Автор:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Похожие руководства
 
 - [How to Extrude Shape - Creating 3D Models with Linear Extrusion in Java](/3d/java/linear-extrusion/)
 - [Create 3D Extrusion Java with Aspose.3D](/3d/java/linear-extrusion/performing-linear-extrusion/)
 - [Java 3D Graphics Tutorial – Center in Linear Extrusion](/3d/java/linear-extrusion/controlling-center/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

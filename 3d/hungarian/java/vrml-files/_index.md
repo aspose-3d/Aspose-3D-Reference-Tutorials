@@ -50,10 +50,6 @@ url: /hu/java/vrml-files/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # VRML konvertálása OBJ formátumba Java-ban az Aspose.3D-vel
 
 ## Bevezetés
@@ -137,10 +133,3 @@ Fedezd fel a 3D modellezés varázsát Java‑ban az Aspose.3D-vel. Nyisd meg é
 - [Hogyan hozzunk létre 3D jelenetet Java‑ban az Aspose.3D‑vel – VRML felfedezés](/3d/java/vrml-files/open-vrml-files-java/)
 - [3D jelenetek mentése Java‑ban az Aspose.3D‑vel – 3D fájlok hatékony konvertálása](/3d/java/load-and-save/save-3d-scenes/)
 - [3D dokumentum létrehozása Java‑ban – 3D fájlok kezelése (létrehozás, betöltés, mentés és konvertálás)](/3d/java/load-and-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

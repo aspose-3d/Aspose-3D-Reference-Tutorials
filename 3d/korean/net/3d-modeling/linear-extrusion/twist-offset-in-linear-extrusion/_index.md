@@ -9,10 +9,6 @@ url: /ko/net/3d-modeling/linear-extrusion/twist-offset-in-linear-extrusion/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.3D for .NET를 사용하여 선형 압출에 트위스트 추가하는 방법
 
 ## 소개
@@ -156,10 +152,3 @@ A7: 트위스트는 신장 길이에 따라 약력을 회전시키는 반면, �
 **마지막 업데이트:** 2026-03-23
 **테스트 환경:** Aspose.3D for .NET(최신 릴리스)
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

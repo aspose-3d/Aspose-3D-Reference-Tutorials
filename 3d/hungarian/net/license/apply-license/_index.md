@@ -7,10 +7,6 @@ weight: 10
 url: /hu/net/license/apply-license/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Licenc alkalmazása az Aspose.3D .NET-hez
 
 ## Bevezetés
@@ -124,9 +120,3 @@ Gratulálunk! Sikeresen megtanulta, hogyan kell licencet kérni az Aspose.3D for
 ### 5. kérdés: Hogyan vásárolhatok licencet?
 
  V5: Vásárolja meg a licencét[itt](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

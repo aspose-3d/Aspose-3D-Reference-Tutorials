@@ -7,10 +7,6 @@ weight: 11
 url: /tr/net/loading-and-saving/ply/decode-mesh/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PLY Formatından Mesh Kodunu Çözme
 
 ## giriiş
@@ -63,9 +59,3 @@ C: Gerçekten! Aspose.3D, ağınızı değiştirmenizi ve geliştirmenizi sağla
 C: Kesinlikle! Tutun[ücretsiz deneme](https://releases.aspose.com/) Aspose.3D'nin büyüsünü ilk elden deneyimleyin.
 ### S: Uzatılmış testler için nasıl geçici lisans alabilirim?
  Ziyaret[bu bağlantı](https://purchase.aspose.com/temporary-license/) Sürükleyici bir deneme deneyimi için geçici bir lisans almak.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

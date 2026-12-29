@@ -9,10 +9,6 @@ url: /th/net/3d-scene/save-3d-meshes-binary-format/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึกเมช 3D ในรูปแบบไบนารีแบบกำหนดเองโดยใช้ Aspose.3D สำหรับ .NET
 
 ## บทนำ
@@ -200,10 +196,3 @@ A5: ได้, คุณสามารถสั่งซื้อ Aspose.3D ไ
 **อัปเดตล่าสุด:** 2026-03-28  
 **ทดสอบกับ:** Aspose.3D 24.11 สำหรับ .NET (รุ่นล่าสุด ณ เวลาที่เขียน)  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -10,10 +10,6 @@ url: /fr/net/3d-scene/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment enregistrer un maillage dans des scènes 3D avec Aspose.3D
 
 ## Introduction
@@ -91,10 +87,3 @@ A : Aspose propose des licences perpétuelles et d’abonnement ; un essai d
 **Dernière mise à jour :** 2026-03-26  
 **Testé avec :** Aspose.3D pour .NET 24.11  
 **Auteur :** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

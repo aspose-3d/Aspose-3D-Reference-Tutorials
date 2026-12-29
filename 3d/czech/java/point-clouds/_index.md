@@ -40,10 +40,6 @@ url: /cs/java/point-clouds/
 weight: 34
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit bodový mrak z mesh a načíst PLY v Javě
 
 ## Úvod
@@ -153,9 +149,3 @@ Prozkoumejte zjednodušenou práci s point cloudy v Javě s Aspose.3D. Naučte s
 - [Jak exportovat PLY – Point Clouds s Aspose.3D pro Javu](/3d/java/point-clouds/export-point-clouds-ply-java/)
 - [aspose 3d point cloud – Exportovat 3D scény jako point cloudy s Aspose.3D pro Javu](/3d/java/point-clouds/export-3d-scenes-point-clouds-java/)
 - [Efektivně dekódovat meshe s Aspose.3D – java 3d graphics library](/3d/java/point-clouds/decode-meshes-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

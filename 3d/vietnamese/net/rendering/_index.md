@@ -7,10 +7,6 @@ weight: 30
 url: /vi/net/rendering/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kết xuất
 
 ## Giới thiệu
@@ -22,12 +18,10 @@ Bạn đã sẵn sàng tham gia vào một cuộc hành trình thú vị vào l�
 
 [Đọc hướng dẫn: Hướng dẫn truyền và nhận bóng](./cast-receive-shadows/)
 
-
 ## Chụp các khung nhìn trong cảnh 3D
 Trong hướng dẫn này, chúng tôi đã khám phá quá trình chụp các khung nhìn trong cảnh 3D bằng Aspose.3D cho .NET. Tận dụng các tính năng mạnh mẽ của nó, bạn có thể nâng các dự án đồ họa 3D của mình lên tầm cao mới, mang lại trải nghiệm hình ảnh quyến rũ.
 
 [Đọc hướng dẫn: Chụp khung nhìn trong cảnh 3D](./capture-viewport/)
-
 
 ## Hiển thị hình ảnh mô hình 3D từ máy ảnh
 ### [Hướng dẫn kết xuất hình ảnh mô hình 3D](./render-3d-model-image/)
@@ -61,9 +55,3 @@ Nâng cao cảnh 3D của bạn với Aspose.3D cho .NET! Tìm hiểu cách áp 
 Tìm hiểu cách tạo chế độ xem toàn cảnh 3D tuyệt đẹp bằng Aspose.3D cho .NET. Hãy làm theo hướng dẫn từng bước của chúng tôi để hiển thị cảnh sống động.
 ### [Hiển thị cảnh thành Cubemap với sáu mặt](./render-scene-cubemap/)
 Tạo các sơ đồ khối tuyệt đẹp với Aspose.3D cho .NET. Làm theo hướng dẫn từng bước của chúng tôi để hiển thị cảnh 3D thành sơ đồ khối sáu mặt quyến rũ.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

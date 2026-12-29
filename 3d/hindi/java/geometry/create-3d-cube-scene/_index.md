@@ -54,10 +54,6 @@ url: /hi/java/geometry/create-3d-cube-scene/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 3D ग्राफ़िक्स ट्यूटोरियल: Aspose.3D के साथ 3D क्यूब सीन बनाएं
 
 ## परिचय
@@ -195,10 +191,3 @@ System.out.println("\nCube Scene created successfully.\nFile saved at " + MyDir)
 - [Aspose.3D के साथ PBR मैटेरियल लागू करके 3D सीन बनाएं - Java](/3d/java/geometry/apply-pbr-materials-to-objects/)
 - [java 3d graphics tutorial – मैट्रिक्स को संयोजित करें Aspose.3D](/3d/java/geometry/transform-3d-nodes-with-matrices/)
 - [Java में एनीमेटेड 3D सीन बनाएं – Aspose.3D ट्यूटोरियल](/3d/java/animations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

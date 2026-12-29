@@ -67,10 +67,6 @@ url: /ru/java/cylinders/creating-cylinders-with-offset-top/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание цилиндров со смещением в Java с временной лицензией Aspose
 
 ## Введение
@@ -237,10 +233,3 @@ scene.save("Your Document Directory" + "CustomizedOffsetTopCylinder.obj", FileFo
 - [Как создать модели цилиндров с Aspose.3D для Java](/3d/java/cylinders/)
 - [Как создать форму вентиля цилиндра с использованием Aspose.3D для Java](/3d/java/cylinders/creating-fan-cylinders/)
 - [Создание дочерних узлов и экспорт FBX в Java с Aspose.3D](/3d/java/geometry/build-node-hierarchies/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

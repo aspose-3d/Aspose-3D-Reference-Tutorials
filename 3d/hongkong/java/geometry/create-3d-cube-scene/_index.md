@@ -53,10 +53,6 @@ url: /zh-hant/java/geometry/create-3d-cube-scene/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 3D 圖形教學：使用 Aspose.3D 建立 3D 立方體場景
 
 ## 介紹
@@ -192,11 +188,3 @@ A: 您可以在 [here](https://purchase.aspose.com/temporary-license/) 取得臨
 - [建立 3D 場景 Java - 使用 Aspose.3D 套用 PBR 材質](/3d/java/geometry/apply-pbr-materials-to-objects/)
 - [java 3d graphics tutorial – 連接矩陣 Aspose.3D](/3d/java/geometry/transform-3d-nodes-with-matrices/)
 - [在 Java 中建立動畫 3D 場景 – Aspose.3D 教學](/3d/java/animations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

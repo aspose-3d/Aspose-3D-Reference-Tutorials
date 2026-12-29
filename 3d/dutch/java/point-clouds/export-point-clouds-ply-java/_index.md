@@ -65,10 +65,6 @@ url: /nl/java/point-clouds/export-point-clouds-ply-java/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe point cloud om te zetten naar PLY met Aspose.3D voor Java
 
 ## Introductie
@@ -202,9 +198,3 @@ A5: Koop Aspose.3D voor Java [hier](https://purchase.aspose.com/buy).
 - [How to Convert Mesh to Point Cloud in Java with Aspose.3D](/3d/java/point-clouds/create-point-clouds-java/)
 - [Generate Aspose 3D Point Cloud from Spheres in Java](/3d/java/point-clouds/generate-point-clouds-spheres-java/)
 - [Import PLY File Java – Load PLY Point Clouds Seamlessly](/3d/java/point-clouds/load-ply-point-clouds-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

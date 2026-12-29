@@ -55,10 +55,6 @@ schemas:
       how to set both properties on the same extrusion object.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrude Shapes with Aspose.3D for Java – Linear Extrusion Tutorial
 
 If you’ve ever wondered **how to extrude shape** in a Java application, you’re in the right place. In this tutorial we’ll walk through Aspose.3D for Java’s linear extrusion features, showing you how to turn simple 2‑D profiles into fully fledged 3‑D models. Whether you’re building a CAD‑style viewer, a game asset pipeline, or just experimenting with geometry, mastering linear extrusion will give you the confidence to create complex shapes with just a few lines of code.
@@ -185,9 +181,3 @@ A: Yes, the “Applying Twist” and “Using Twist Offset” tutorials demonstr
 **Last Updated:** 2026-05-24  
 **Tested With:** Aspose.3D for Java 24.11  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

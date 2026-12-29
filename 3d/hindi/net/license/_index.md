@@ -9,10 +9,6 @@ url: /hi/net/license/
 weight: 36
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # License
 
 ## Introduction
@@ -70,13 +66,6 @@ A: हाँ, प्रत्येक एप्लिकेशन डोमे�
 A: बिल्कुल – `.lic` फ़ाइल को एम्बेडेड रिसोर्स के रूप में एम्बेड करें और इसे स्ट्रीम के माध्यम से लोड करें।
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ## License Tutorials
 ### [Applying License to Aspose.3D for .NET](./apply-license/)

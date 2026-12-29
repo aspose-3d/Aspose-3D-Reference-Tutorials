@@ -59,10 +59,6 @@ url: /cs/java/geometry/apply-uv-coordinates-to-3d-objects/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # UV mapování 3D modelů – Jak generovat UV souřadnice a aplikovat UV na 3D objekty v Javě s Aspose.3D
 
 ## Úvod
@@ -218,11 +214,3 @@ V tomto tutoriálu jsme pokryli **jak generovat UV souřadnice** a připojit je 
 - [Jak vložit texturu do FBX v Javě – Aplikovat materiály na 3D objekty pomocí Aspose.3D](/3d/java/geometry/apply-materials-to-3d-objects/)
 - [Nastavit normály 3D grafiky na objektech v Javě s Aspose.3D](/3d/java/geometry/set-up-normals-on-3d-objects/)
 - [Vytvořit UV mapování v Javě – Manipulace s polygonem v 3D modelech v Javě](/3d/java/polygon/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

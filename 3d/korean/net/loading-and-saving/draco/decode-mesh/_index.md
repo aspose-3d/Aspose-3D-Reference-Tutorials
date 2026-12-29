@@ -7,10 +7,6 @@ weight: 10
 url: /ko/net/loading-and-saving/draco/decode-mesh/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 디코딩 메시
 
 ## 소개
@@ -61,9 +57,3 @@ var pointCloud = (PointCloud)FileFormat.Draco.Decode("Your Document Directory" +
  틀림없이! 당신의[무료 시험판](https://releases.aspose.com/) 약속을 하기 전에 Aspose.3D의 우수성을 경험해 보세요.
 ### 단기 프로젝트를 위한 임시 라이센스가 필요합니까?
  향하다[임시면허](https://purchase.aspose.com/temporary-license/) 프로젝트 요구 사항에 맞는 임시 라이센스를 취득하세요.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

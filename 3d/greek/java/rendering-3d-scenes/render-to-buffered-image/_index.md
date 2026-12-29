@@ -7,10 +7,6 @@ weight: 12
 url: /el/java/rendering-3d-scenes/render-to-buffered-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποδώστε τρισδιάστατες σκηνές σε εικόνες προσωρινής αποθήκευσης για περαιτέρω επεξεργασία σε Java
 
 ## Εισαγωγή
@@ -112,9 +108,3 @@ ImageIO.write(image, "png", new File(output));
 ### Ε5: Υπάρχουν επιπλέον διαθέσιμες επιλογές απόδοσης;
 
  A5: Ναι, εξερευνήστε την τεκμηρίωση Aspose.3D[εδώ](https://reference.aspose.com/3d/java/) για ολοκληρωμένες πληροφορίες σχετικά με τις επιλογές απόδοσης.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -57,10 +57,6 @@ url: /pt/java/geometry/set-up-normals-on-3d-objects/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Configurar Normais Gráficas 3D em Objetos Java com Aspose.3D
 
 ## Introdução
@@ -180,15 +176,9 @@ Você agora domina **como definir normais** em uma malha Java usando Aspose.3D. 
 ```java
 System.out.println("\nNormals have been set up successfully on the cube.");
 ```
-{{< blocks/products/products-backtop-button >}}
 
 ## Tutoriais Relacionados
 
 - [Incorporar Textura FBX em Java – Aplicar Materiais a Objetos 3D com Aspose.3D](/3d/java/geometry/apply-materials-to-3d-objects/)
 - [Como Criar UVs – Aplicar Coordenadas UV a Objetos 3D em Java com Aspose.3D](/3d/java/geometry/apply-uv-coordinates-to-3d-objects/)
 - [Como Triangular Malha para Renderização Otimizada em Java com Aspose.3D](/3d/java/geometry/triangulate-meshes-for-optimized-rendering/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

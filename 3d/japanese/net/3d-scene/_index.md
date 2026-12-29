@@ -9,10 +9,6 @@ url: /ja/net/3d-scene/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.3D を使用した 3D シーンでのメッシュ保存方法
 
 ## はじめに
@@ -92,10 +88,3 @@ Aspose.3D for .NET の三次元プロパティ設定に関するチュートリ�
 **最終更新日:** 2026-03-26  
 **テスト環境:** Aspose.3D for .NET 24.11  
 **作者:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

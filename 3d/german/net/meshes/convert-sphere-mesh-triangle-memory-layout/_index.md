@@ -7,10 +7,6 @@ weight: 15
 url: /de/net/meshes/convert-sphere-mesh-triangle-memory-layout/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konvertieren eines Kugelnetzes in ein Dreiecksnetz mit benutzerdefiniertem Speicherlayout
 
 ## Einführung
@@ -80,9 +76,3 @@ A: Ja, Aspose.3D für .NET ist mit verschiedenen .NET-Frameworks kompatibel.
  A: Entdecken Sie die Aspose.3D für .NET-Dokumentation und[GitHub-Repository](https://github.com/aspose-3d/Aspose.3D-for-.NET) für Beispielprojekte.
 ### F: Gibt es eine aktive Community für Aspose.3D zur .NET-Unterstützung?
  A: Ja, treten Sie dem bei[Aspose.3D für .NET-Forum](https://forum.aspose.com/c/3d/18) um Hilfe von der Community zu erhalten.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

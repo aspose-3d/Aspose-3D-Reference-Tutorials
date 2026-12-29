@@ -36,10 +36,6 @@ url: /ar/java/load-and-save/read-existing-3d-scenes/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # قراءة مشهد 3D Java: تحميل المشاهد ثلاثية الأبعاد الموجودة بسهولة باستخدام Aspose.3D
 
 ## مقدمة
@@ -169,10 +165,3 @@ FileFormat.RVM_BINARY.loadAttributes(scene, dataDir + "att-test.att");
 - [تحويل ملف 3d java – حفظ المشاهد ثلاثية الأبعاد باستخدام Aspose.3D](/3d/java/load-and-save/save-3d-scenes/)
 - [كيفية قراءة ملفات 3D في Java باستخدام Aspose.3D](/3d/java/load-and-save/detect-3d-file-formats/)
 - [حفظ المشاهد ثلاثية الأبعاد المرسومة إلى ملفات صور باستخدام Aspose.3D for Java](/3d/java/rendering-3d-scenes/render-to-file/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

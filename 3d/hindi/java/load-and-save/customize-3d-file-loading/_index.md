@@ -11,10 +11,6 @@ url: /hi/java/load-and-save/customize-3d-file-loading/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Flip Coordinate System – जावा में Aspose.3D के साथ 3D फ़ाइल लोडिंग को कस्टमाइज़ करें
 
 3D डिज़ाइन और विकास के निरंतर विकसित होते परिदृश्य में, मॉडल आयात करते समय **flipping the coordinate system** एक सामान्य आवश्यकता है। चाहे आप एसेट्स को राइट‑हैंडेड से लेफ़्ट‑हैंडेड सिस्टम में बदल रहे हों या अपने इंजन की एक्सिस परम्पराओं के साथ मॉडल को संरेखित करने की आवश्यकता हो, Aspose.3D for Java आपको सूक्ष्म नियंत्रण प्रदान करता है। यह ट्यूटोरियल आपको Aspose.3D के `LoadOptions` का उपयोग करके **customize 3D import** करने की प्रक्रिया दिखाता है, जिसमें 3DS, OBJ, STL, U3D, glTF, PLY, X और वैकल्पिक FBX जैसे सबसे लोकप्रिय फॉर्मेट शामिल हैं।
@@ -186,10 +182,3 @@ A5: हाँ, अस्थायी लाइसेंस [यहाँ](https:
 **अंतिम अपडेट:** 2026-02-25  
 **परीक्षण किया गया:** Aspose.3D for Java 24.11 (latest)  
 **लेखक:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

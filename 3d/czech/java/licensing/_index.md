@@ -122,10 +122,6 @@ url: /cs/java/licensing/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Začínáme s Aspose.3D pro Java
 
 ## Úvod
@@ -198,17 +194,8 @@ A: Po zavolání `setLicense()` vyzkoušejte prémiovou operaci, jako je vysoce 
 **Tested With:** Aspose.3D for Java 24.11 (latest at time of writing)  
 **Author:** Aspose
 
-
-
 ## Související tutoriály
 
 - [Java 3D Graphics Tutorial - Vytvořte 3D scénu krychle s Aspose.3D](/3d/java/geometry/create-3d-cube-scene/)
 - [převod 3d souboru java – Uložení 3D scén s Aspose.3D](/3d/java/load-and-save/save-3d-scenes/)
 - [Zmenšení velikosti 3D souboru – Komprese scén s Aspose.3D pro Java](/3d/java/3d-scenes-and-models/compress-3d-scenes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

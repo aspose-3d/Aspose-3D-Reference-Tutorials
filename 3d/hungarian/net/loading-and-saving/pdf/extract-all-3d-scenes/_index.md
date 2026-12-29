@@ -7,10 +7,6 @@ weight: 13
 url: /hu/net/loading-and-saving/pdf/extract-all-3d-scenes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Az összes 3D jelenet kibontása
 
 ## Bevezetés
@@ -99,9 +95,3 @@ A2: Abszolút! Az Aspose.3D olyan fejlesztők számára készült, akik bármily
 ### 5. kérdés: Segítségre van szüksége, vagy szeretne kapcsolatba lépni az Aspose.3D közösséggel?
 
  5. válasz: Látogassa meg támogatási fórumunkat[itt](https://forum.aspose.com/c/3d/18).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

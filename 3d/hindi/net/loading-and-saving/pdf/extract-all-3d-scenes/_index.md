@@ -7,10 +7,6 @@ weight: 13
 url: /hi/net/loading-and-saving/pdf/extract-all-3d-scenes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # सभी 3डी दृश्य निकालना
 
 ## परिचय
@@ -99,9 +95,3 @@ A1: हाँ, Aspose.3D आपकी परियोजनाओं में �
 ### Q5: सहायता की आवश्यकता है या Aspose.3D समुदाय से जुड़ना चाहते हैं?
 
  A5: हमारे सहायता मंच पर जाएँ[यहाँ](https://forum.aspose.com/c/3d/18).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -9,10 +9,6 @@ url: /ru/net/3d-modeling/linear-extrusion/
 weight: 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Линейная экструзия
 
 ## Введение
@@ -90,10 +86,3 @@ weight: 31
 **Последнее обновление:** 21.03.2026
 **Протестировано с:** Aspose.3D для .NET (последняя версия)
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -55,10 +55,6 @@ url: /hu/java/geometry/expose-geometric-transformations/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozzunk létre csomópontot Java 3D-ben az Aspose.3D‑vel – Transzformációk
 
 ## Bevezetés
@@ -168,9 +164,3 @@ A: Szerezzen [temporary license](https://purchase.aspose.com/temporary-license/)
 - [Mesh létrehozása Aspose Java – 3D csomópontok transzformálása Euler-szögekkel](/3d/java/geometry/transform-3d-nodes-with-euler-angles/)
 - [3D jelenet létrehozása Java-val az Aspose 3D Java segítségével](/3d/java/3d-scenes-and-models/)
 - [FBX textúra beágyazása Java-ban – Anyagok alkalmazása 3D objektumokra az Aspose.3D‑vel](/3d/java/geometry/apply-pbr-materials-to-objects/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

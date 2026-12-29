@@ -9,10 +9,6 @@ url: /id/net/geometry-and-hierarchy/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Geometri dan Hirarki
 
 ## Pendahuluan
@@ -153,10 +149,3 @@ A: Lakukan batch transformasi bila memungkinkan dan gunakan kembali objek matrik
 **Last Updated:** 2026-03-31  
 **Tested With:** Aspose.3D for .NET (latest)  
 **Author:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

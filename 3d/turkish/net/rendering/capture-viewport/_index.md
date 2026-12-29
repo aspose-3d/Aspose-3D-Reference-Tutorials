@@ -7,10 +7,6 @@ weight: 11
 url: /tr/net/rendering/capture-viewport/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 3D Sahnelerde Görüntü Alanlarını Yakalama
 
 ## giriiş
@@ -130,9 +126,3 @@ Cevap2: Aspose.3D öncelikle grafik ve görselleştirme için tasarlanmış olsa
 ### S5: Nasıl yardım isteyebilirim veya topluluğa nasıl katılabilirim?
 
  Cevap5: Aspose.3D topluluğuna katılın[destek Forumu](https://forum.aspose.com/c/3d/18) yardım ve işbirliği için.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

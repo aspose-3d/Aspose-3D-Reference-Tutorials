@@ -51,10 +51,6 @@ url: /ru/java/polygon/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Манипуляция полигонами в 3D‑моделях с Java
 
 ## Введение
@@ -144,11 +140,3 @@ A: OBJ, FBX, glTF и STL (при использовании расширенно
 - [Как создать UV‑координаты для Java 3D‑моделей](/3d/java/polygon/generate-uv-coordinates/)
 - [Как генерировать UV‑координаты – Применить UV к 3D‑объектам в Java с Aspose.3D](/3d/java/geometry/apply-uv-coordinates-to-3d-objects/)
 - [Как использовать Aspose – Преобразовать полигоны в треугольники в Java 3D](/3d/java/polygon/convert-polygons-triangles/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -59,10 +59,6 @@ url: /nl/java/primitive-3d-models/building-primitive-3d-models/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exporteer scène als FBX en bouw cilinder met Aspose.3D Java
 
 ## Inleiding
@@ -191,9 +187,3 @@ Je hebt nu geleerd hoe je **exporteer scène als FBX**, en hoe je **een 3D cylin
 - [Hoe scène exporteren naar FBX en 3D scène‑informatie ophalen in Java](/3d/java/3d-scenes-and-models/get-scene-information/)
 - [Hoe FBX exporteren en node‑hiërarchieën bouwen in Java](/3d/java/geometry/build-node-hierarchies/)
 - [Hoe cilinder‑modellen maken met Aspose.3D voor Java](/3d/java/cylinders/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -7,10 +7,6 @@ weight: 13
 url: /th/net/loading-and-saving/pdf/extract-all-3d-scenes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การแยกฉาก 3D ทั้งหมด
 
 ## การแนะนำ
@@ -99,9 +95,3 @@ A2: แน่นอน! Aspose.3D เหมาะสำหรับนักพ�
 ### คำถามที่ 5: ต้องการความช่วยเหลือหรือต้องการเชื่อมต่อกับชุมชน Aspose.3D
 
  A5: เยี่ยมชมฟอรั่มการสนับสนุนของเรา[ที่นี่](https://forum.aspose.com/c/3d/18).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

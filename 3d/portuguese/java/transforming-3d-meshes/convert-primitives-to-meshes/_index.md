@@ -69,10 +69,6 @@ url: /pt/java/transforming-3d-meshes/convert-primitives-to-meshes/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutorial de Gráficos 3D em Java: Converter Primitivas em Malhas
 
 ## Introdução
@@ -200,9 +196,3 @@ A: Participe das discussões no **[fórum Aspose.3D](https://forum.aspose.com/c/
 - [Tutorial de Gráficos 3D em Java - Criar uma Cena de Cubo 3D com Aspose.3D](/3d/java/geometry/create-3d-cube-scene/)
 - [Como Criar Polígonos em Malhas 3D – Tutorial Java com Aspose.3D](/3d/java/transforming-3d-meshes/create-polygons-in-meshes/)
 - [Como Calcular Normais de Malha e Adicionar Normais a Malhas 3D em Java (Usando Aspose.3D)](/3d/java/3d-mesh-data/generate-mesh-data/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -51,10 +51,6 @@ url: /el/java/polygon/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Διαχείριση Πολυγώνων σε 3Δ Μοντέλα με Java
 
 ## Εισαγωγή
@@ -140,11 +136,3 @@ A: OBJ, FBX, glTF και STL (όταν χρησιμοποιείται η εκτ�
 - [Πώς να Δημιουργήσετε Συντεταγμένες UV για Μοντέλα Java 3D](/3d/java/polygon/generate-uv-coordinates/)
 - [Πώς να Δημιουργήσετε Συντεταγμένες UV – Εφαρμόστε UV σε 3D Αντικείμενα σε Java με Aspose.3D](/3d/java/geometry/apply-uv-coordinates-to-3d-objects/)
 - [Πώς να Χρησιμοποιήσετε το Aspose – Μετατροπή Πολυγώνων σε Τρίγωνα σε Java 3D](/3d/java/polygon/convert-polygons-triangles/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

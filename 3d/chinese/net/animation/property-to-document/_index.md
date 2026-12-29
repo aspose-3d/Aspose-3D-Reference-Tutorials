@@ -9,10 +9,6 @@ url: /zh/net/animation/property-to-document/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.3D for .NET 在 3D 场景中动画立方体
 
 ## 介绍
@@ -198,10 +194,3 @@ A: 为每个立方体创建独立的节点，获取各自的属性，并绑定�
 **最后更新：** 2026-03-28  
 **测试版本：** Aspose.3D 24.11 for .NET  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

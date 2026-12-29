@@ -49,10 +49,6 @@ url: /ru/java/cylinders/creating-fan-cylinders/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать форму цилиндра‑вентилятора с помощью Aspose.3D для Java
 
 ## Введение
@@ -199,11 +195,3 @@ scene.save("Your Document Directory" + "CreateFanCylinder.obj", FileFormat.WAVEF
 - [How to Create Cylinder Models with Aspose.3D for Java](/3d/java/cylinders/)
 - [Aspose Temporary License – Create Cylinder with Offset Top (Java)](/3d/java/cylinders/creating-cylinders-with-offset-top/)
 - [How to Change Plane Orientation and Export OBJ in Java](/3d/java/3d-scenes-and-models/change-plane-orientation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

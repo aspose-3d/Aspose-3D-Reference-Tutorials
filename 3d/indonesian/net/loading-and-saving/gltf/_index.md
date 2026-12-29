@@ -7,10 +7,6 @@ weight: 27
 url: /id/net/loading-and-saving/gltf
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dukungan Khronos glTF
 
 ## Perkenalan
@@ -29,7 +25,6 @@ Aspose.3D memberdayakan pengguna untuk mengekspor data pengguna khusus ke file g
 
 Aspose.3D memfasilitasi konversi material non-PBR (Physically Based Rendering) menjadi material PBR selama ekspor glTF. Fitur ini meningkatkan fidelitas visual dan realisme model 3D dengan mentransisikan material ke alur kerja PBR secara mulus, memastikan kompatibilitas dengan mesin dan aplikasi rendering modern.
 
-
 [Baca tutorialnya : Konversi Material Non PBR ke PBR](non-pbr-to-pbr-material-conversion)
 
 ## Siap Memulai?
@@ -37,9 +32,3 @@ Aspose.3D memfasilitasi konversi material non-PBR (Physically Based Rendering) m
 Mulailah perjalanan dengan kemungkinan tak terbatas dengan Aspose.3D untuk .NET. Baik Anda seorang pemula atau pengembang berpengalaman, tutorial kami melayani semua tingkat keahlian. Ubah pengalaman pemodelan 3D Anda - jelajahi, buat, dan berinovasi dengan Aspose.3D untuk .NET.
 
 Siap untuk meningkatkan keterampilan pemodelan 3D Anda? Mulailah menjelajahi tutorialnya. Keluarkan potensi penuh Aspose.3D untuk .NET dan ciptakan karya 3D Anda dengan mudah.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -55,10 +55,6 @@ url: /fr/java/geometry/expose-geometric-transformations/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment créer un nœud en Java 3D avec Aspose.3D – Transformations
 
 ## Introduction
@@ -168,9 +164,3 @@ A : Obtenez une [temporary license](https://purchase.aspose.com/temporary-lice
 - [Créer un maillage Aspose Java – Transformer les nœuds 3D avec des angles d’Euler](/3d/java/geometry/transform-3d-nodes-with-euler-angles/)
 - [Créer une scène 3D Java avec Aspose 3D Java](/3d/java/3d-scenes-and-models/)
 - [Intégrer une texture FBX en Java – Appliquer des matériaux aux objets 3D avec Aspose.3D](/3d/java/geometry/apply-pbr-materials-to-objects/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

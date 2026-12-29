@@ -71,10 +71,6 @@ url: /zh-hant/java/3d-mesh-data/generate-mesh-data/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 使用 Aspose.3D 計算網格法線並將其添加到 3D 網格
 
 ## 簡介  
@@ -219,11 +215,3 @@ A: 可以，Aspose.3D 提供 `PolygonModifier.generateTangentBinormal(mesh)`，�
 - [如何在 Java 使用 Aspose.3D Java API 為 3D 物件設定法線](/3d/java/geometry/set-up-normals-on-3d-objects/)
 - [如何在 Java 中三角化網格並產生切線與雙法線資料](/3d/java/transforming-3d-meshes/generate-tangent-binormal-data/)
 - [學習如何在 Java 中建立 UV 座標 – 使用 Aspose.3D 為 3D 模型產生 UV](/3d/java/polygon/generate-uv-coordinates/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

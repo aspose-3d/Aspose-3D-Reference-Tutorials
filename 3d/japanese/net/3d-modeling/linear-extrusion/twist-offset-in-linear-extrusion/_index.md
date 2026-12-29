@@ -8,10 +8,6 @@ url: /ja/net/3d-modeling/linear-extrusion/twist-offset-in-linear-extrusion/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.3D for .NET を使用した線形押し出しへのツイストの追加方法
 
 ## はじめに
@@ -155,10 +151,3 @@ A7: ツイストは押し出し長さに沿ってプロファイルを徐々に�
 **最終更新日:** 2026-03-23  
 **テスト環境:** Aspose.3D for .NET（最新リリース）  
 **作者:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

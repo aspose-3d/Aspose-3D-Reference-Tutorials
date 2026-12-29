@@ -7,10 +7,6 @@ weight: 19
 url: /sv/net/loading-and-saving/draco/encode-mesh/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kodning av 3D Mesh i Google Draco-format
 
 ## Introduktion
@@ -64,9 +60,3 @@ Aspose.3D är främst designad för .NET, men Aspose tillhandahåller liknande b
 En tillfällig licens låter dig utvärdera den fullständiga versionen av Aspose.3D under en begränsad tid.
 ### Var kan jag hitta detaljerad dokumentation för Aspose.3D för .NET?
  Referera till[dokumentation](https://reference.aspose.com/3d/net/) för omfattande information.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -10,10 +10,6 @@ url: /el/net/license/
 weight: 36
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Άδεια
 
 ## Εισαγωγή
@@ -66,13 +62,6 @@ weight: 36
 Α: Απόλυτα – ενσωματώστε το αρχείο `.lic` ως ενσωματωμένο πόρο και φορτώστε το μέσω ροής (stream).
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ## Μαθήματα Άδειας
 ### [Εφαρμογή Άδειας στο Aspose.3D για .NET](./apply-license/)

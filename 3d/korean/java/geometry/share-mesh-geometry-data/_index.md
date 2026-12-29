@@ -39,10 +39,6 @@ url: /ko/java/geometry/share-mesh-geometry-data/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mesh를 FBX로 변환하고 Java 3D에서 재질 색상 설정
 
 ## 소개
@@ -198,16 +194,8 @@ A: 네, 새로운 `Scene`을 만들고 원하는 노드만 추가한 뒤 해당 
 **테스트 환경:** Aspose.3D 24.11 for Java  
 **작성자:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 
 - [Java에서 Aspose.3D를 사용해 재질별 Mesh 분할 방법](/3d/java/3d-mesh-data/split-meshes-by-material/)
 - [Java에서 텍스처 FBX 삽입 – Aspose.3D로 3D 객체에 재질 적용](/3d/java/geometry/apply-materials-to-3d-objects/)
 - [Java에서 씬을 FBX로 내보내고 3D 씬 정보를 가져오는 방법](/3d/java/3d-scenes-and-models/get-scene-information/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

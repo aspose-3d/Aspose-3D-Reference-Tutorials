@@ -40,10 +40,6 @@ url: /ru/java/point-clouds/
 weight: 34
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать облако точек из сетки и загрузить PLY в Java
 
 ## Введение
@@ -165,8 +161,3 @@ A: Включите `LoadOptions.setStreaming(true)` и используйте `
 - [Как экспортировать PLY — облака точек с Aspose.3D для Java](/3d/java/point-clouds/export-point-clouds-ply-java/)
 - [aspose 3d point cloud — экспортировать 3D‑сцены как облака точек с Aspose.3D для Java](/3d/java/point-clouds/export-3d-scenes-point-clouds-java/)
 - [Эффективно декодировать сетки с Aspose.3D — библиотека 3D‑графики для Java](/3d/java/point-clouds/decode-meshes-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

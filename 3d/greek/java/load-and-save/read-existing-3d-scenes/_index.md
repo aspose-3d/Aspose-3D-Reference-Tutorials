@@ -37,10 +37,6 @@ url: /el/java/load-and-save/read-existing-3d-scenes/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Διαβάστε 3D Scene Java: Φορτώστε Υπάρχουσες 3D Σκηνές Απρόσκοπτα με το Aspose.3D
 
 ## Εισαγωγή
@@ -170,11 +166,3 @@ A: Η πλήρης τεκμηρίωση είναι διαθέσιμη **[εδώ]
 - [μετατροπή 3d αρχείου java – Αποθήκευση 3D Σκηνών με Aspose.3D](/3d/java/load-and-save/save-3d-scenes/)
 - [Πώς να Διαβάσετε 3D Αρχεία σε Java με Aspose.3D](/3d/java/load-and-save/detect-3d-file-formats/)
 - [Αποθήκευση Αποδομένων 3D Σκηνών σε Αρχεία Εικόνας με Aspose.3D για Java](/3d/java/rendering-3d-scenes/render-to-file/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -8,10 +8,6 @@ url: /net/geometry-and-hierarchy/mesh-geometry-data/
 date: 2026-01-20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Create Mesh – Working with Mesh Geometry Data
 
 ## Introduction
@@ -151,13 +147,6 @@ A: The official Aspose.3D documentation and sample repository contain extensive 
 ## Conclusion
 
 Congratulations! You've successfully learned **how to create mesh**, set colors, add material to mesh, and **save scene as FBX** using Aspose.3D for .NET. Experiment with different geometries, materials, and export formats to take your 3D graphics programming to new heights.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

@@ -7,10 +7,6 @@ weight: 19
 url: /es/net/geometry-and-hierarchy/transformation-node-euler-angles/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nodo transformador según los ángulos de Euler
 
 ## Introducción
@@ -49,7 +45,6 @@ Scene scene = new Scene();
 ```
 
  Comience creando una nueva escena 3D usando el`Scene` clase.
-
 
 ## Paso 2: crear malla usando un cuadro primitivo
 
@@ -119,9 +114,3 @@ R2: Sí, puedes combinar y aplicar múltiples transformaciones para lograr efect
 ### P5: ¿Necesita ayuda o tiene preguntas específicas?
 
  A5: Visita el[Foro Aspose.3D](https://forum.aspose.com/c/3d/18) para el apoyo de la comunidad.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

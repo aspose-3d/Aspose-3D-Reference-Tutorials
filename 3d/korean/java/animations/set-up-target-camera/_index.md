@@ -47,10 +47,6 @@ url: /ko/java/animations/set-up-target-camera/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 카메라 위치 지정 및 3D 씬 초기화 방법 | Aspose.3D 튜토리얼
 
 ## 소개
@@ -162,10 +158,3 @@ scene.save(MyDir, FileFormat.DISCREET3DS);
 ## 관련 튜토리얼
 - [Aspose 3D Java로 3D 씬 만들기](/3d/java/3d-scenes-and-models/)
 - [키프레임 애니메이션 튜토리얼 – Java에서 애니메이션 3D 씬](/3d/java/animations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

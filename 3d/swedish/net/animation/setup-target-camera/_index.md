@@ -16,10 +16,6 @@ url: /sv/net/animation/setup-target-camera/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till kamera i scenen och konfigurera mål för 3D‑animation
 
 ## Introduktion
@@ -149,10 +145,3 @@ Du har nu lärt dig hur man **lägger till kamera i scenen**, sätter dess mål 
 **Last Updated:** 2026-04-08  
 **Tested With:** Aspose.3D 24.11 for .NET (latest at time of writing)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

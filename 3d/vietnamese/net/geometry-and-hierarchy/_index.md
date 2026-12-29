@@ -9,10 +9,6 @@ url: /vi/net/geometry-and-hierarchy/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hình học và Cấu trúc
 
 ## Giới thiệu
@@ -153,10 +149,3 @@ A: Hãy batch các phép biến đổi khi có thể và tái sử dụng các �
 **Last Updated:** 2026-03-31  
 **Tested With:** Aspose.3D for .NET (latest)  
 **Author:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

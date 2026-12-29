@@ -7,10 +7,6 @@ weight: 16
 url: /pl/net/geometry-and-hierarchy/node-hierarchy/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zrozumienie hierarchii węzłów
 
 ## Wstęp
@@ -135,9 +131,3 @@ A4: Absolutnie! Aspose.3D jest wszechstronny i można go zintegrować z projekta
 ### P5: Jaka jest różnica pomiędzy licencją tymczasową a licencją pełną?
 
 Odpowiedź 5: Licencja tymczasowa zapewnia krótkotrwały dostęp do celów testowych, natomiast licencja pełna zapewnia nieograniczone użytkowanie.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

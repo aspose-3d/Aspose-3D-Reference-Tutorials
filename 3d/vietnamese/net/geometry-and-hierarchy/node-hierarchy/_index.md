@@ -9,10 +9,6 @@ url: /vi/net/geometry-and-hierarchy/node-hierarchy/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Thêm Các Node Con và Hiểu Cấu Trúc Cây Node
 
 ## Giới thiệu
@@ -156,10 +152,3 @@ Bạn đã học cách **thêm node con**, tạo một cây node mạnh mẽ, v�
 **Cập nhật lần cuối:** 2026-01-20  
 **Đã kiểm tra với:** Aspose.3D 24.11 cho .NET  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

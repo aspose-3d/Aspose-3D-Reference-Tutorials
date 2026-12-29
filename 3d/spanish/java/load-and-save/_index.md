@@ -35,10 +35,6 @@ url: /es/java/load-and-save/
 weight: 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trabajar con archivos 3D en Java - Crear, cargar, guardar y convertir
 
 ## Introducción
@@ -146,15 +142,8 @@ SaveOptions configura los ajustes de salida como formato, compresión e inclusi�
 **Probado con:** Aspose.3D for Java (latest stable release)  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriales relacionados
 
 - [Tutorial de gráficos 3D en Java - Crear documento 3D vacío](/3d/java/load-and-save/create-empty-3d-document/)
 - [Tutorial de gráficos 3D en Java - Crear una escena de cubo 3D con Aspose.3D](/3d/java/geometry/create-3d-cube-scene/)
 - [convert 3d file java – Guardar escenas 3D con Aspose.3D](/3d/java/load-and-save/save-3d-scenes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

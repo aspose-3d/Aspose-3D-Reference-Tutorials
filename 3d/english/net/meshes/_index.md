@@ -7,10 +7,6 @@ weight: 26
 url: /net/meshes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Meshes
 
 ## Introduction
@@ -29,20 +25,17 @@ Empowers users to triangulate all polygons within a scene, streamlining the mesh
 
 [Read the tutorial: Building Tangent and Binormal Data](./convert-polygons-to-triangles/)
 
- 
 ## Generate texture coordinate for mesh
 
 Aspose.3D facilitates the generation of texture coordinates for meshes, enhancing their visual realism and compatibility with texture-mapped rendering. This feature automates the process of assigning UV coordinates to mesh vertices, ensuring accurate texture mapping and improved visual fidelity in 3D scenes and models.
 
 [Read the tutorial: Generate texture coordinate](./generate-uv-coordinates/)
 
-
 ## Converting Primitive to Mesh
 
 Discover the power of Aspose.3D for .NET! Learn how to effortlessly convert primitives like Box/Sphere/Cylinder to versatile Mesh, elevating your 3D graphics game. Our step-by-step guide ensures a seamless integration process.
 
 [Read the tutorial: Converting Primitive to Mesh](./convert-primitive-to-mesh/)
-
 
 ## Convert Sphere Mesh to Triangle Mesh with custom memory layout
 
@@ -75,9 +68,3 @@ Master the art of splitting 3D meshes by material with Aspose.3D for .NET. Impro
 [Read the tutorial: Split Mesh by Material](./split-mesh-by-material/)
 
 In conclusion, our Aspose.3D for .NET tutorials offer a comprehensive guide to mastering various aspects of 3D modeling. Dive in, enhance your skills, and elevate your 3D development game!
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

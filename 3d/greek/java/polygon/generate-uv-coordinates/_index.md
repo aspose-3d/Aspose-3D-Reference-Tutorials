@@ -65,10 +65,6 @@ url: /el/java/polygon/generate-uv-coordinates/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε συντεταγμένες UV Java – Δημιουργία UV για 3D μοντέλα
 
 ## Εισαγωγή
@@ -222,9 +218,3 @@ A5: Ναι, μπορείτε να αποκτήσετε προσωρινή άδε
 - [Πώς να δημιουργήσετε UV – Εφαρμογή συντεταγμένων UV σε 3D αντικείμενα σε Java με Aspose.3D](/3d/java/geometry/apply-uv-coordinates-to-3d-objects/)
 - [Δημιουργία UV Mapping Java – Διαχείριση Πολυγώνων σε 3D μοντέλα με Java](/3d/java/polygon/)
 - [Πώς να εξάγετε OBJ - Τροποποίηση προσανατολισμού επιπέδου για ακριβή τοποθέτηση 3D σκηνής σε Java](/3d/java/3d-scenes-and-models/change-plane-orientation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

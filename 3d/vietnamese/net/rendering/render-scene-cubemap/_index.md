@@ -7,10 +7,6 @@ weight: 14
 url: /vi/net/rendering/render-scene-cubemap/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hiển thị cảnh thành Cubemap với sáu mặt
 
 ## Giới thiệu
@@ -92,9 +88,3 @@ Có, Aspose.3D hỗ trợ nhiều định dạng tệp 3D khác nhau, mang lại
 Tuyệt đối! Aspose.3D hỗ trợ hiển thị cảnh 3D hoạt hình.
 ### Hỏi: Tôi có thể tìm tài liệu chi tiết ở đâu?
  Tham khảo đến[Tài liệu Aspose.3D](https://reference.aspose.com/3d/net/) để biết thông tin chuyên sâu.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

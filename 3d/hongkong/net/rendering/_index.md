@@ -7,10 +7,6 @@ weight: 30
 url: /zh-hant/net/rendering/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 渲染
 
 ## 介紹
@@ -22,12 +18,10 @@ url: /zh-hant/net/rendering/
 
 [閱讀教學：投射與接收陰影教程](./cast-receive-shadows/)
 
-
 ## 捕捉 3D 場景中的視窗
 在本教程中，我們探索了使用 Aspose.3D for .NET 在 3D 場景中捕捉視窗的過程。利用其強大的功能，您可以將 3D 圖形項目提升到新的高度，提供迷人的視覺體驗。
 
 [閱讀教學：在 3D 場景中捕捉視窗](./capture-viewport/)
-
 
 ## 渲染來自相機的 3D 模型影像
 ### [渲染 3D 模型影像教學](./render-3d-model-image/)
@@ -61,9 +55,3 @@ url: /zh-hant/net/rendering/
 了解如何使用 Aspose.3D for .NET 建立令人驚嘆的 3D 全景視圖。請按照我們的沉浸式場景渲染逐步指南進行操作。
 ### [將場景渲染為具有六個面的立方體貼圖](./render-scene-cubemap/)
 使用 Aspose.3D for .NET 建立令人驚嘆的立方體貼圖。按照我們的分步指南將 3D 場景渲染為迷人的六面立方體貼圖。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
