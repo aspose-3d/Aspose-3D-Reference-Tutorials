@@ -145,19 +145,21 @@ A4: `ObjSaveOptions` クラスの `setFileSystem(new DummyFileSystem())` メソ�
 
 A5: はい、`ObjSaveOptions` クラスの `setFileSystem(new LocalFileSystem(MyDir))` メソッドを使用して依存関係をローカルに保存できます。
 
-## よくある質問
+### Q6: Aspose.3D は複数ファイルを FBX にバッチ変換することをサポートしていますか？
 
-**Q: Aspose.3D は複数ファイルを FBX にバッチ変換することをサポートしていますか？**  
-A: はい、`Scene` オブジェクトのコレクションをループし、各ファイルに対して `scene.save(..., new FbxSaveOptions())` を呼び出すことができます。
+A6: はい、`Scene` オブジェクトのコレクションをループし、各ファイルに対して `scene.save(..., new FbxSaveOptions())` を呼び出すことができます。
 
-**Q: アニメーションを含むシーンを FBX に変換できますか？**  
-A: もちろんです。`FbxSaveOptions` を使用すれば Aspose.3D はアニメーション データを保持します。ソースシーンにアニメーション ノードが含まれていることを確認してください。
+### Q7: アニメーションを含むシーンを FBX に変換できますか？
 
-**Q: ジオメトリの品質を損なわずに FBX ファイルサイズを削減する方法はありますか？**  
-A: `FbxSaveOptions.setCompressionLevel(int)` でメッシュ圧縮を有効にし、`DracoSaveOptions` で頂点位置を量子化することを検討してください。
+A7: もちろんです。`FbxSaveOptions` を使用すれば Aspose.3D はアニメーション データを保持します。ソースシーンにアニメーション ノードが含まれていることを確認してください。
 
-**Q: 商用展開に必要なライセンスモデルは何ですか？**  
-A: 本番環境での使用には有料の Aspose.3D ライセンスが必要です。開発・テスト用には無料の評価ライセンスが利用可能です。
+### Q8: ジオメトリの品質を損なわずに FBX ファイルサイズを削減する方法はありますか？
+
+A8: `FbxSaveOptions.setCompressionLevel(int)` でメッシュ圧縮を有効にし、`DracoSaveOptions` で頂点位置を量子化することを検討してください。
+
+### Q9: 商用展開に必要なライセンスモデルは何ですか？
+
+A9: 本番環境での使用には有料の Aspose.3D ライセンスが必要です。開発・テスト用には無料の評価ライセンスが利用可能です。
 
 ## 結論
 

@@ -156,8 +156,6 @@ A4: Truy cập diễn đàn cộng đồng Aspose.3D [here](https://forum.aspose
 **Câu hỏi 5: Muốn mua Aspose.3D cho Java?**  
 A5: Khám phá các tùy chọn mua hàng [here](https://purchase.aspose.com/buy).
 
-## Câu hỏi thường gặp
-
 **Câu hỏi: Tôi có thể sử dụng OBJ point cloud đã xuất trong Unity không?**  
 A: Có, trình nhập OBJ của Unity đọc dữ liệu đỉnh, vì vậy đám mây điểm sẽ xuất hiện như một tập hợp các điểm.
 

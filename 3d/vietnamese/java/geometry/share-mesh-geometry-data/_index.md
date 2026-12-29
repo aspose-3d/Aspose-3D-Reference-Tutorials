@@ -167,22 +167,20 @@ A4: Có, bạn có thể nhận bản dùng thử miễn phí [here](https://rel
 **Q5: Làm sao tôi có thể nhận giấy phép tạm thời cho Aspose.3D?**  
 A5: Bạn có thể nhận giấy phép tạm thời [here](https://purchase.aspose.com/temporary-license/).
 
-## Câu Hỏi Thường Gặp
+**Q6: Tôi có thể tái sử dụng cùng một mesh cho các nhân vật hoạt hình không?**  
+A6: Có, mesh được chia sẻ có thể được hoạt hình hoá qua rig xương hoặc morph target trong khi mỗi node vẫn giữ material riêng.
 
-**Q: Tôi có thể tái sử dụng cùng một mesh cho các nhân vật hoạt hình không?**  
-A: Có, mesh được chia sẻ có thể được hoạt hình hoá qua rig xương hoặc morph target trong khi mỗi node vẫn giữ material riêng.
+**Q7: Việc xuất FBX có giữ nguyên tọa độ UV không?**  
+A7: Chắc chắn, Aspose.3D ghi đầy đủ dữ liệu UV, vì vậy texture sẽ được ánh xạ đúng trong các công cụ downstream.
 
-**Q: Việc xuất FBX có giữ nguyên tọa độ UV không?**  
-A: Chắc chắn, Aspose.3D ghi đầy đủ dữ liệu UV, vì vậy texture sẽ được ánh xạ đúng trong các công cụ downstream.
+**Q8: Kích thước tệp tối đa mà Aspose.3D có thể xử lý là bao nhiêu?**  
+A8: Thư viện có thể stream các mesh vượt quá 2 GB mà không cần tải toàn bộ tệp vào bộ nhớ, phù hợp cho các cảnh lớn.
 
-**Q: Kích thước tệp tối đa mà Aspose.3D có thể xử lý là bao nhiêu?**  
-A: Thư viện có thể stream các mesh vượt quá 2 GB mà không cần tải toàn bộ tệp vào bộ nhớ, phù hợp cho các cảnh lớn.
+**Q9: Làm sao tôi thay đổi phiên bản FBX?**  
+A9: Truyền một giá trị enum `FileFormat` khác, chẳng hạn `FileFormat.FBX201400ASCII`, vào `scene.save`.
 
-**Q: Làm sao tôi thay đổi phiên bản FBX?**  
-A: Truyền một giá trị enum `FileFormat` khác, chẳng hạn `FileFormat.FBX201400ASCII`, vào `scene.save`.
-
-**Q: Có thể xuất chỉ một phần của các node không?**  
-A: Có, bạn có thể tạo một `Scene` mới, thêm các node mong muốn, và sau đó lưu cảnh đó thành FBX.
+**Q10: Có thể xuất chỉ một phần của các node không?**  
+A10: Có, bạn có thể tạo một `Scene` mới, thêm các node mong muốn, và sau đó lưu cảnh đó thành FBX.
 
 ## Kết luận
 

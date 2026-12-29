@@ -146,19 +146,21 @@ A4: Verwenden Sie die Methode `setFileSystem(new DummyFileSystem())` in der Klas
 
 A5: Ja, nutzen Sie die Methode `setFileSystem(new LocalFileSystem(MyDir))` in der Klasse `ObjSaveOptions`, um Abhängigkeiten lokal zu speichern.
 
-## Häufig gestellte Fragen
+### Q6: Unterstützt Aspose.3D die Batch‑Konvertierung mehrerer Dateien zu FBX?
 
-**Q: Unterstützt Aspose.3D die Batch‑Konvertierung mehrerer Dateien zu FBX?**  
-A: Ja, Sie können durch eine Sammlung von `Scene`‑Objekten iterieren und für jede Datei `scene.save(..., new FbxSaveOptions())` aufrufen.
+A6: Ja, Sie können durch eine Sammlung von `Scene`‑Objekten iterieren und für jede Datei `scene.save(..., new FbxSaveOptions())` aufrufen.
 
-**Q: Kann ich eine Szene, die Animationen enthält, zu FBX konvertieren?**  
-A: Absolut. Aspose.3D bewahrt Animationsdaten, wenn Sie `FbxSaveOptions` verwenden. Stellen Sie lediglich sicher, dass die Quellszene animierte Knoten enthält.
+### Q7: Kann ich eine Szene, die Animationen enthält, zu FBX konvertieren?
 
-**Q: Gibt es eine Möglichkeit, die FBX‑Dateigröße zu reduzieren, ohne die Geometrie‑Qualität zu verlieren?**  
-A: Aktivieren Sie die Mesh‑Kompression über `FbxSaveOptions.setCompressionLevel(int)` und erwägen Sie die Quantisierung von Vertex‑Positionen mit `DracoSaveOptions`.
+A7: Absolut. Aspose.3D bewahrt Animationsdaten, wenn Sie `FbxSaveOptions` verwenden. Stellen Sie lediglich sicher, dass die Quellszene animierte Knoten enthält.
 
-**Q: Welches Lizenzmodell ist für den kommerziellen Einsatz erforderlich?**  
-A: Für die Produktion ist eine kostenpflichtige Aspose.3D‑Lizenz erforderlich. Eine kostenlose Evaluationslizenz steht für Entwicklung und Tests zur Verfügung.
+### Q8: Gibt es eine Möglichkeit, die FBX‑Dateigröße zu reduzieren, ohne die Geometrie‑Qualität zu verlieren?
+
+A8: Aktivieren Sie die Mesh‑Kompression über `FbxSaveOptions.setCompressionLevel(int)` und erwägen Sie die Quantisierung von Vertex‑Positionen mit `DracoSaveOptions`.
+
+### Q9: Welches Lizenzmodell ist für den kommerziellen Einsatz erforderlich?
+
+A9: Für die Produktion ist eine kostenpflichtige Aspose.3D‑Lizenz erforderlich. Eine kostenlose Evaluationslizenz steht für Entwicklung und Tests zur Verfügung.
 
 ## Fazit
 

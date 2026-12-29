@@ -175,19 +175,21 @@ A4: Kunjungi [forum Aspose.3D](https://forum.aspose.com/c/3d/18) untuk dukungan.
 
 A5: Ya, Anda dapat memperoleh lisensi sementara [di sini](https://purchase.aspose.com/temporary-license/).
 
-## FAQ Tambahan (AI‑Optimized)
+### Q6: Bisakah saya menganimasikan properti lain seperti rotasi atau skala?
 
-**T: Bisakah saya menganimasikan properti lain seperti rotasi atau skala?**  
-J: Tentu saja. Gunakan `cube1.Transform.FindProperty("Rotation")` atau `"Scale"` dan ikat urutan keyframe dengan cara yang sama.
+A6: Tentu saja. Gunakan `cube1.Transform.FindProperty("Rotation")` atau `"Scale"` dan ikat urutan keyframe dengan cara yang sama.
 
-**T: Apakah Aspose.3D mendukung tipe interpolasi keyframe selain Bezier dan Linear?**  
-J: Ya, ia juga mendukung `Interpolation.Step` dan `Interpolation.Cubic` untuk kontrol lebih lanjut.
+### Q7: Apakah Aspose.3D mendukung tipe interpolasi keyframe selain Bezier dan Linear?
 
-**T: Bagaimana cara saya melihat pratinjau animasi sebelum mengekspor?**  
-J: Aspose.3D menyediakan viewer sederhana dalam API‑nya; alternatifnya, muat FBX yang diekspor ke viewer 3D seperti Autodesk FBX Review.
+A7: Ya, ia juga mendukung `Interpolation.Step` dan `Interpolation.Cubic` untuk kontrol lebih lanjut.
 
-**T: Apakah memungkinkan untuk menganimasikan beberapa kubus secara bersamaan?**  
-J: Buat node terpisah untuk setiap kubus, ambil properti masing‑masing, dan ikat urutan keyframe secara independen.
+### Q8: Bagaimana cara saya melihat pratinjau animasi sebelum mengekspor?
+
+A8: Aspose.3D menyediakan viewer sederhana dalam API‑nya; alternatifnya, muat FBX yang diekspor ke viewer 3D seperti Autodesk FBX Review.
+
+### Q9: Apakah memungkinkan untuk menganimasikan beberapa kubus secara bersamaan?
+
+A9: Buat node terpisah untuk setiap kubus, ambil properti masing‑masing, dan ikat urutan keyframe secara independen.
 
 ## Kesimpulan
 

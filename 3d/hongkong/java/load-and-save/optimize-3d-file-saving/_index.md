@@ -124,39 +124,41 @@ public static void html5SaveOption() throws IOException {
 
 ## 常見問答
 
-### Q1：如何在 glTF 檔案中嵌入資產？
+### Q1: 如何在 glTF 檔案中嵌入資產？
 
 要嵌入資產，請在 `GltfSaveOptions` 類別中使用 `setEmbedAssets(true)` 方法。
 
-### Q2：`DracoSaveOptions` 中的 `setPositionBits` 方法有何用途？
+### Q2: `DracoSaveOptions` 中的 `setPositionBits` 方法有何用途？
 
 `setPositionBits` 方法用於設定 Draco 壓縮演算法中位置的量化位元。
 
-### Q3：是否能在 U3D 檔案中匯出法線資料？
+### Q3: 是否能在 U3D 檔案中匯出法線資料？
 
 可以，透過在 `U3dSaveOptions` 類別中設定 `setExportNormals(true)` 即可匯出法線資料。
 
-### Q4：如何在 OBJ 匯出時捨棄儲存材質檔案？
+### Q4: 如何在 OBJ 匯出時捨棄儲存材質檔案？
 
 在 `ObjSaveOptions` 類別中使用 `setFileSystem(new DummyFileSystem())` 方法即可捨棄材質檔案。
 
-### Q5：是否有方法將依賴項儲存至 OBJ 檔案的本機目錄？
+### Q5: 是否有方法將依賴項儲存至 OBJ 檔案的本機目錄？
 
 可以，於 `ObjSaveOptions` 類別中使用 `setFileSystem(new LocalFileSystem(MyDir))` 方法將依賴項本機儲存。
 
-## 常見問題
+### Q6: Aspose.3D 是否支援將多個檔案批次轉換為 FBX？
 
-**Q：Aspose.3D 是否支援將多個檔案批次轉換為 FBX？**  
-A：可以，您可以遍歷 `Scene` 物件集合，對每個檔案呼叫 `scene.save(..., new FbxSaveOptions())`。
+可以，您可以遍歷 `Scene` 物件集合，對每個檔案呼叫 `scene.save(..., new FbxSaveOptions())`。
 
-**Q：能否將包含動畫的場景轉換為 FBX？**  
-A：當然可以。使用 `FbxSaveOptions` 時，Aspose.3D 會保留動畫資料。只需確保來源場景包含動畫節點。
+### Q7: 能否將包含動畫的場景轉換為 FBX？
 
-**Q：有沒有方法在不犧牲幾何品質的前提下減小 FBX 檔案大小？**  
-A：可透過 `FbxSaveOptions.setCompressionLevel(int)` 啟用網格壓縮，並考慮使用 `DracoSaveOptions` 量化頂點位置。
+當然可以。使用 `FbxSaveOptions` 時，Aspose.3D 會保留動畫資料。只需確保來源場景包含動畫節點。
 
-**Q：商業部署需要什麼授權模式？**  
-A：正式使用需購買 Aspose.3D 授權。開發與測試可使用免費評估授權。
+### Q8: 有沒有方法在不犧牲幾何品質的前提下減小 FBX 檔案大小？
+
+可透過 `FbxSaveOptions.setCompressionLevel(int)` 啟用網格壓縮，並考慮使用 `DracoSaveOptions` 量化頂點位置。
+
+### Q9: 商業部署需要什麼授權模式？
+
+正式使用需購買 Aspose.3D 授權。開發與測試可使用免費評估授權。
 
 ## 結論
 

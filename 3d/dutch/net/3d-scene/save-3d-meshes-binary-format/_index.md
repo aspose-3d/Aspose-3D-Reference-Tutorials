@@ -181,16 +181,17 @@ A4: Bezoek [this link](https://purchase.aspose.com/temporary-license/) om een ti
 
 A5: Ja, je kunt Aspose.3D kopen via de [purchase page](https://purchase.aspose.com/buy).
 
-## Veelgestelde vragen
+### Q6: Werkt deze aanpak met geanimeerde meshes?
 
-**Q: Werkt deze aanpak met geanimeerde meshes?**  
-A: Ja, je kunt de getransformeerde vertices van elk frame exporteren door over animatiesleutelframes te itereren voordat je de binaire gegevens schrijft.
+A6: Ja, je kunt de getransformeerde vertices van elk frame exporteren door over animatiesleutelframes te itereren voordat je de binaire gegevens schrijft.
 
-**Q: Kan ik aangepaste vertex‑attributen toevoegen, zoals botgewicht?**  
-A: Absoluut. Breid de `VertexDeclaration` uit met extra velden (bijv. `VertexFieldSemantic.BoneWeight`) en schrijf de extra gegevens na het standaard vertex‑blok.
+### Q7: Kan ik aangepaste vertex‑attributen toevoegen, zoals botgewicht?
 
-**Q: Wat is de beste manier om het aangepaste binaire bestand terug in een scene te lezen?**  
-A: Implementeer een bijpassende binaire lezer die de transformatiesmatrix, vertex‑aantal, index‑aantal leest, en vervolgens een `TriMesh` reconstrueert met `TriMesh.FromBinary`.
+A7: Absoluut. Breid de `VertexDeclaration` uit met extra velden (bijv. `VertexFieldSemantic.BoneWeight`) en schrijf de extra gegevens na het standaard vertex‑blok.
+
+### Q8: Wat is de beste manier om het aangepaste binaire bestand terug in een scene te lezen?
+
+A8: Implementeer een bijpassende binaire lezer die de transformatiesmatrix, vertex‑aantal, index‑aantal leest, en vervolgens een `TriMesh` reconstrueert met `TriMesh.FromBinary`.
 
 ---
 

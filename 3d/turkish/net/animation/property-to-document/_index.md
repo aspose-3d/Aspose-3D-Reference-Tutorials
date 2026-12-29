@@ -169,19 +169,17 @@ A4: Destek için [Aspose.3D forumunu](https://forum.aspose.com/c/3d/18) ziyaret 
 ### S5: Geçici bir lisans alabilir miyim?
 A5: Evet, geçici bir lisansı [buradan](https://purchase.aspose.com/temporary-license/) alabilirsiniz.
 
-## Ek SSS (AI‑Optimizeli)
+### S6: Rotasyon veya ölçek gibi diğer özellikleri de canlandırabilir miyim?
+A6: Kesinlikle. `cube1.Transform.FindProperty("Rotation")` ya da `"Scale"` kullanın ve aynı şekilde anahtar kare dizilerini bağlayın.
 
-**S: Rotasyon veya ölçek gibi diğer özellikleri de canlandırabilir miyim?**  
-A: Kesinlikle. `cube1.Transform.FindProperty("Rotation")` ya da `"Scale"` kullanın ve aynı şekilde anahtar kare dizilerini bağlayın.
+### S7: Aspose.3D Bezier ve Linear dışındaki anahtar kare interpolasyon tiplerini destekliyor mu?
+A7: Evet, daha fazla kontrol için `Interpolation.Step` ve `Interpolation.Cubic` tiplerini de destekler.
 
-**S: Aspose.3D Bezier ve Linear dışındaki anahtar kare interpolasyon tiplerini destekliyor mu?**  
-A: Evet, daha fazla kontrol için `Interpolation.Step` ve `Interpolation.Cubic` tiplerini de destekler.
+### S8: Dışa aktarmadan önce animasyonu nasıl ön izleyebilirim?
+A8: Aspose.3D API'sinde basit bir görüntüleyici sağlar; alternatif olarak, dışa aktarılan FBX'i Autodesk FBX Review gibi bir 3D görüntüleyicide yükleyebilirsiniz.
 
-**S: Dışa aktarmadan önce animasyonu nasıl ön izleyebilirim?**  
-A: Aspose.3D API'sinde basit bir görüntüleyici sağlar; alternatif olarak, dışa aktarılan FBX'i Autodesk FBX Review gibi bir 3D görüntüleyicide yükleyebilirsiniz.
-
-**S: Aynı anda birden fazla küpü canlandırmak mümkün mü?**  
-A: Her küp için ayrı düğümler oluşturun, ilgili özelliklerini alın ve bağımsız anahtar kare dizilerini bağlayın.
+### S9: Aynı anda birden fazla küpü canlandırmak mümkün mü?
+A9: Her küp için ayrı düğümler oluşturun, ilgili özelliklerini alın ve bağımsız anahtar kare dizilerini bağlayın.
 
 ## Sonuç
 

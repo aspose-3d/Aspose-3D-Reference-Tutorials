@@ -140,36 +140,32 @@ A4: Geçici lisansı [temporary license page](https://purchase.aspose.com/tempor
 ### S5: Aspose 3D for Java'yi nereden satın alabilirim?
 A5: Aspose 3D for Java'yi [buying page](https://purchase.aspose.com/buy) adresinden satın alabilirsiniz.
 
-## Ek FAQ (AI‑optimize edilmiş)
+### S6: Twist yönünü değiştirebilir miyim?
+A6: Evet – ters yönde döndürmek için `setTwist()`'a negatif bir açı verin.
 
-**S: Twist yönünü değiştirebilir miyim?**  
-C: Evet – ters yönde döndürmek için `setTwist()`'a negatif bir açı verin.
+### S7: Ekstrüzyon boyunca farklı twist değerleri uygulamak mümkün mü?
+A7: Aspose 3D Java tek tip bir twist uygular; değişken twist için birden fazla segmenti manuel olarak oluşturmanız gerekir.
 
-**S: Ekstrüzyon boyunca farklı twist değerleri uygulamak mümkün mü?**  
-C: Aspose 3D Java tek tip bir twist uygular; değişken twist için birden fazla segmenti manuel olarak oluşturmanız gerekir.
+### S8: Dışa aktarılan OBJ dosyasını nasıl görüntülerim?
+A8: Herhangi bir standart 3‑D görüntüleyici (ör. Blender, MeshLab) OBJ dosyalarını açabilir.
 
-**S: Dışa aktarılan OBJ dosyasını nasıl görüntülerim?**  
-C: Herhangi bir standart 3‑D görüntüleyici (ör. Blender, MeshLab) OBJ dosyalarını açabilir.
+### S9: Kütüphane, twisted ekstrüzyonlarda doku haritalamayı destekliyor mu?
+A9: Evet – ekstrüzyondan sonra düğümün ağına malzemeler veya UV koordinatları atayabilirsiniz.
 
-**S: Kütüphane, twisted ekstrüzyonlarda doku haritalamayı destekliyor mu?**  
-C: Evet – ekstrüzyondan sonra düğümün ağına malzemeler veya UV koordinatları atayabilirsiniz.
+### S10: Aspose 3D Java ile OBJ nasıl dışa aktarılır?
+A10: Sahneyi oluşturduktan sonra `scene.save("output.obj", FileFormat.WAVEFRONTOBJ);` çağrısını yapın.
 
-## Hızlı referans FAQ (yeni)
+### S11: Pürüzsüz twistler için önerilen dilim sayısı nedir?
+A11: Çoğu model için pürüzsüzlük ve performans arasında iyi bir denge sağlayan 100 dilim önerilir.
 
-**S: Aspose 3D Java ile OBJ nasıl dışa aktarılır?**  
-C: Sahneyi oluşturduktan sonra `scene.save("output.obj", FileFormat.WAVEFRONTOBJ);` çağrısını yapın.
+### S12: Bu kodu bir Maven projesinde kullanabilir miyim?
+A12: Evet – `pom.xml` dosyanıza Aspose 3D Java bağımlılığını ekleyin, aynı kod değişmeden çalışır.
 
-**S: Pürüzsüz twistler için önerilen dilim sayısı nedir?**  
-C: Çoğu model için pürüzsüzlük ve performans arasında iyi bir denge sağlayan 100 dilim önerilir.
+### S13: Geliştirme derlemeleri için lisansa ihtiyacım var mı?
+A13: Değerlendirme için geçici lisans yeterlidir; ticari dağıtım için tam lisans gerekir.
 
-**S: Bu kodu bir Maven projesinde kullanabilir miyim?**  
-C: Evet – `pom.xml` dosyanıza Aspose 3D Java bağımlılığını ekleyin, aynı kod değişmeden çalışır.
-
-**S: Geliştirme derlemeleri için lisansa ihtiyacım var mı?**  
-C: Değerlendirme için geçici lisans yeterlidir; ticari dağıtım için tam lisans gerekir.
-
-**S: Java 11 destekleniyor mu?**  
-C: Kesinlikle – Aspose 3D Java, Java 8'den Java 17'ye kadar uyumludur.
+### S14: Java 11 destekleniyor mu?
+A14: Kesinlikle – Aspose 3D Java, Java 8'den Java 17'ye kadar uyumludur.
 
 ## Sonuç
 

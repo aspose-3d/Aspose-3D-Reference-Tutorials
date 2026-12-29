@@ -149,36 +149,32 @@ A4: Dapatkan lisensi sementara dari [temporary license page](https://purchase.as
 ### Q5: Di mana saya dapat membeli Aspose 3D untuk Java?
 A5: Beli Aspose 3D untuk Java dari [buying page](https://purchase.aspose.com/buy).
 
-## FAQ tambahan (dioptimalkan AI)
+### Q6: Bisakah saya mengubah arah twist?
+A6: Ya – berikan sudut negatif ke `setTwist()` untuk memutar ke arah berlawanan.
 
-**Q: Bisakah saya mengubah arah twist?**  
-A: Ya – berikan sudut negatif ke `setTwist()` untuk memutar ke arah berlawanan.
+### Q7: Apakah memungkinkan menerapkan nilai twist berbeda sepanjang ekstrusi?
+A7: Aspose 3D Java menerapkan twist seragam; untuk twist variabel Anda harus menghasilkan beberapa segmen secara manual.
 
-**Q: Apakah memungkinkan menerapkan nilai twist berbeda sepanjang ekstrusi?**  
-A: Aspose 3D Java menerapkan twist seragam; untuk twist variabel Anda harus menghasilkan beberapa segmen secara manual.
+### Q8: Bagaimana cara melihat file OBJ yang diekspor?
+A8: Penampil 3‑D standar apa pun (misalnya Blender, MeshLab) dapat membuka file OBJ.
 
-**Q: Bagaimana cara melihat file OBJ yang diekspor?**  
-A: Penampil 3‑D standar apa pun (misalnya Blender, MeshLab) dapat membuka file OBJ.
+### Q9: Apakah perpustakaan mendukung pemetaan tekstur pada ekstrusi ber‑twist?
+A9: Ya – setelah ekstrusi Anda dapat menetapkan material atau koordinat UV ke mesh node.
 
-**Q: Apakah perpustakaan mendukung pemetaan tekstur pada ekstrusi ber‑twist?**  
-A: Ya – setelah ekstrusi Anda dapat menetapkan material atau koordinat UV ke mesh node.
+### Q10: Bagaimana cara mengekspor OBJ dengan Aspose 3D Java?
+A10: Panggil `scene.save("output.obj", FileFormat.WAVEFRONTOBJ);` setelah membangun adegan.
 
-## FAQ referensi cepat (baru)
+### Q11: Berapa jumlah slice yang direkomendasikan untuk twist halus?
+A11: 100 slices memberikan kompromi yang baik antara kelancaran dan kinerja untuk kebanyakan model.
 
-**Q: Bagaimana cara mengekspor OBJ dengan Aspose 3D Java?**  
-A: Panggil `scene.save("output.obj", FileFormat.WAVEFRONTOBJ);` setelah membangun adegan.
+### Q12: Bisakah saya menggunakan kode ini dalam proyek Maven?
+A12: Ya – tambahkan dependensi Aspose 3D Java ke `pom.xml` Anda dan kode yang sama akan berfungsi tanpa perubahan.
 
-**Q: Berapa jumlah slice yang direkomendasikan untuk twist halus?**  
-A: 100 slices memberikan kompromi yang baik antara kelancaran dan kinerja untuk kebanyakan model.
+### Q13: Apakah saya memerlukan lisensi untuk build pengembangan?
+A13: Lisensi sementara cukup untuk evaluasi; lisensi penuh diperlukan untuk penyebaran komersial.
 
-**Q: Bisakah saya menggunakan kode ini dalam proyek Maven?**  
-A: Ya – tambahkan dependensi Aspose 3D Java ke `pom.xml` Anda dan kode yang sama akan berfungsi tanpa perubahan.
-
-**Q: Apakah saya memerlukan lisensi untuk build pengembangan?**  
-A: Lisensi sementara cukup untuk evaluasi; lisensi penuh diperlukan untuk penyebaran komersial.
-
-**Q: Apakah Java 11 didukung?**  
-A: Tentu – Aspose 3D Java kompatibel dengan Java 8 hingga Java 17.
+### Q14: Apakah Java 11 didukung?
+A14: Tentu – Aspose 3D Java kompatibel dengan Java 8 hingga Java 17.
 
 ## Kesimpulan
 

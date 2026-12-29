@@ -160,36 +160,37 @@ triMesh.Write16bIndicesTo(writer.BaseStream);
 
 ## 常见问答
 
-### Q1：我可以在其他编程语言中使用 Aspose.3D for .NET 吗？
+### Q1: 我可以在其他编程语言中使用 Aspose.3D for .NET 吗？
 
-A1：Aspose.3D 主要支持 .NET 语言，但您可以探索与其他语言的兼容选项。
+A1: Aspose.3D 主要支持 .NET 语言，但您可以探索与其他语言的兼容选项。
 
-### Q2：在哪里可以找到更多示例和资源？
+### Q2: 在哪里可以找到更多示例和资源？
 
-A2：The [Aspose.3D forum](https://forum.aspose.com/c/3d/18) 是获取支持、示例并与社区交流的好地方。
+A2: The [Aspose.3D forum](https://forum.aspose.com/c/3d/18) 是获取支持、示例并与社区交流的好地方。
 
-### Q3：Aspose.3D 是否提供试用版？
+### Q3: Aspose.3D 是否提供试用版？
 
-A3：是的，您可以从 [此处](https://releases.aspose.com/) 获取免费试用。
+A3: 是的，您可以从 [此处](https://releases.aspose.com/) 获取免费试用。
 
-### Q4：如何获取 Aspose.3D 的临时许可证？
+### Q4: 如何获取 Aspose.3D 的临时许可证？
 
-A4：访问 [this link](https://purchase.aspose.com/temporary-license/) 以获取用于测试的临时许可证。
+A4: 访问 [this link](https://purchase.aspose.com/temporary-license/) 以获取用于测试的临时许可证。
 
-### Q5：我可以购买 Aspose.3D for .NET 吗？
+### Q5: 我可以购买 Aspose.3D for .NET 吗？
 
-A5：是的，您可以在 [purchase page](https://purchase.aspose.com/buy) 购买 Aspose.3D。
+A5: 是的，您可以在 [purchase page](https://purchase.aspose.com/buy) 购买 Aspose.3D。
 
-## 常见问题
+### Q6: 此方法适用于动画网格吗？
 
-**问：此方法适用于动画网格吗？**  
-答：是的，您可以在写入二进制数据之前遍历动画关键帧，导出每帧的变换顶点。
+A6: 是的，您可以在写入二进制数据之前遍历动画关键帧，导出每帧的变换顶点。
 
-**问：我可以添加自定义顶点属性，例如骨骼权重吗？**  
-答：完全可以。通过在 `VertexDeclaration` 中添加额外字段（例如 `VertexFieldSemantic.BoneWeight`），并在标准顶点块之后写入额外数据。
+### Q7: 我可以添加自定义顶点属性，例如骨骼权重吗？
 
-**问：将自定义二进制文件读取回场景的最佳方式是什么？**  
-答：实现匹配的二进制读取器，读取变换矩阵、顶点计数、索引计数，然后使用 `TriMesh.FromBinary` 重建 `TriMesh`。
+A7: 完全可以。通过在 `VertexDeclaration` 中添加额外字段（例如 `VertexFieldSemantic.BoneWeight`），并在标准顶点块之后写入额外数据。
+
+### Q8: 将自定义二进制文件读取回场景的最佳方式是什么？
+
+A8: 实现匹配的二进制读取器，读取变换矩阵、顶点计数、索引计数，然后使用 `TriMesh.FromBinary` 重建 `TriMesh`。
 
 ---
 

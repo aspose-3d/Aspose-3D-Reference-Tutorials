@@ -151,36 +151,32 @@ A4: Obtenha uma licença temporária na [página de licença temporária](https:
 ### Q5: Onde posso comprar Aspose 3D for Java?
 A5: Compre Aspose 3D for Java na [página de compra](https://purchase.aspose.com/buy).
 
-## FAQ adicional (otimizada por IA)
+### Q6: Posso mudar a direção da torção?
+A6: Sim – passe um ângulo negativo para `setTwist()` para girar na direção oposta.
 
-**Q: Posso mudar a direção da torção?**  
-**A:** Sim – passe um ângulo negativo para `setTwist()` para girar na direção oposta.
+### Q7: É possível aplicar valores de torção diferentes ao longo da extrusão?
+A7: O Aspose 3D Java aplica uma torção uniforme; para torção variável você precisaria gerar múltiplos segmentos manualmente.
 
-**Q: É possível aplicar valores de torção diferentes ao longo da extrusão?**  
-**A:** O Aspose 3D Java aplica uma torção uniforme; para torção variável você precisaria gerar múltiplos segmentos manualmente.
+### Q8: Como visualizo o arquivo OBJ exportado?
+A8: Qualquer visualizador 3‑D padrão (por exemplo, Blender, MeshLab) pode abrir arquivos OBJ.
 
-**Q: Como visualizo o arquivo OBJ exportado?**  
-**A:** Qualquer visualizador 3‑D padrão (por exemplo, Blender, MeshLab) pode abrir arquivos OBJ.
+### Q9: A biblioteca suporta mapeamento de textura em extrusões torcidas?
+A9: Sim – após a extrusão você pode atribuir materiais ou coordenadas UV à malha do nó.
 
-**Q: A biblioteca suporta mapeamento de textura em extrusões torcidas?**  
-**A:** Sim – após a extrusão você pode atribuir materiais ou coordenadas UV à malha do nó.
+### Q10: Como exporto OBJ com Aspose 3D Java?
+A10: Chame `scene.save("output.obj", FileFormat.WAVEFRONTOBJ);` após construir a cena.
 
-## FAQ de referência rápida (novo)
+### Q11: Qual é a contagem de slices recomendada para torções suaves?
+A11: 100 slices oferecem um bom equilíbrio entre suavidade e desempenho para a maioria dos modelos.
 
-**Q: Como exporto OBJ com Aspose 3D Java?**  
-**A:** Chame `scene.save("output.obj", FileFormat.WAVEFRONTOBJ);` após construir a cena.
+### Q12: Posso usar este código em um projeto Maven?
+A12: Sim – adicione a dependência Aspose 3D Java ao seu `pom.xml` e o mesmo código funciona sem alterações.
 
-**Q: Qual é a contagem de slices recomendada para torções suaves?**  
-**A:** 100 slices oferecem um bom equilíbrio entre suavidade e desempenho para a maioria dos modelos.
+### Q13: Preciso de licença para builds de desenvolvimento?
+A13: Uma licença temporária é suficiente para avaliação; uma licença completa é necessária para implantação comercial.
 
-**Q: Posso usar este código em um projeto Maven?**  
-**A:** Sim – adicione a dependência Aspose 3D Java ao seu `pom.xml` e o mesmo código funciona sem alterações.
-
-**Q: Preciso de licença para builds de desenvolvimento?**  
-**A:** Uma licença temporária é suficiente para avaliação; uma licença completa é necessária para implantação comercial.
-
-**Q: O Java 11 é suportado?**  
-**A:** Absolutamente – o Aspose 3D Java é compatível com Java 8 até Java 17.
+### Q14: O Java 11 é suportado?
+A14: Absolutamente – o Aspose 3D Java é compatível com Java 8 até Java 17.
 
 ## Conclusão
 

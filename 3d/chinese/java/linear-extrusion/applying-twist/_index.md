@@ -133,56 +133,61 @@ Aspose 3D Java 支持 **50+** 输入和输出格式——包括 OBJ、FBX、STL 
 
 ## 常见问题（原始）
 
-### Q1：我可以使用 Aspose 3D for Java 处理其他 3D 文件格式吗？
+### Q1: 我可以使用 Aspose 3D for Java 处理其他 3D 文件格式吗？
 
-A1：可以，Aspose 3D 支持多种 3D 文件格式，允许您导入、导出和操作各种文件类型。
+A1: 可以，Aspose 3D 支持多种 3D 文件格式，允许您导入、导出和操作各种文件类型。
 
-### Q2：在哪里可以找到 Aspose 3D for Java 的支持？
+### Q2: 在哪里可以找到 Aspose 3D for Java 的支持？
 
-A2：访问 [Aspose.3D 论坛](https://forum.aspose.com/c/3d/18) 获取社区支持和讨论。
+A2: 访问 [Aspose.3D 论坛](https://forum.aspose.com/c/3d/18) 获取社区支持和讨论。
 
-### Q3：Aspose 3D for Java 有免费试用版吗？
+### Q3: Aspose 3D for Java 有免费试用版吗？
 
-A3：有，您可以从 [此处](https://releases.aspose.com/) 获取免费试用版。
+A3: 有，您可以从 [此处](https://releases.aspose.com/) 获取免费试用版。
 
-### Q4：如何获取 Aspose 3D for Java 的临时许可证？
+### Q4: 如何获取 Aspose 3D for Java 的临时许可证？
 
-A4：请从 [临时许可证页面](https://purchase.aspose.com/temporary-license/) 获取临时许可证。
+A4: 请从 [临时许可证页面](https://purchase.aspose.com/temporary-license/) 获取临时许可证。
 
-### Q5：在哪里可以购买 Aspose 3D for Java？
+### Q5: 在哪里可以购买 Aspose 3D for Java？
 
-A5：请在 [购买页面](https://purchase.aspose.com/buy) 进行购买。
+A5: 请在 [购买页面](https://purchase.aspose.com/buy) 进行购买。
 
-## 附加常见问题（AI 优化）
+### Q6: 我可以改变扭转方向吗？
 
-**问：我可以改变扭转方向吗？**  
-答：可以 – 向 `setTwist()` 传入负角度即可实现相反方向的旋转。
+A6: 可以 – 向 `setTwist()` 传入负角度即可实现相反方向的旋转。
 
-**问：是否可以在挤出过程中沿长度应用不同的扭转值？**  
-答：Aspose 3D Java 只支持统一扭转；若需可变扭转，需要手动生成多个段。
+### Q7: 是否可以在挤出过程中沿长度应用不同的扭转值？
 
-**问：如何查看导出的 OBJ 文件？**  
-答：任何标准的 3‑D 查看器（如 Blender、MeshLab）都能打开 OBJ 文件。
+A7: Aspose 3D Java 只支持统一扭转；若需可变扭转，需要手动生成多个段。
 
-**问：库是否支持在扭转挤出上进行纹理映射？**  
-答：支持 – 挤出后您可以为节点的网格分配材质或 UV 坐标。
+### Q8: 如何查看导出的 OBJ 文件？
 
-## 快速参考常见问题（新）
+A8: 任何标准的 3‑D 查看器（如 Blender、MeshLab）都能打开 OBJ 文件。
 
-**问：如何使用 Aspose 3D Java 导出 OBJ？**  
-答：在构建完场景后调用 `scene.save("output.obj", FileFormat.WAVEFRONTOBJ);`。
+### Q9: 库是否支持在扭转挤出上进行纹理映射？
 
-**问：推荐的切片数量是多少，以获得平滑的扭转？**  
-答：100 切片在平滑度与性能之间提供了良好的折中，适用于大多数模型。
+A9: 支持 – 挤出后您可以为节点的网格分配材质或 UV 坐标。
 
-**问：我可以在 Maven 项目中使用这段代码吗？**  
-答：可以 – 将 Aspose 3D Java 依赖添加到 `pom.xml`，代码即可直接使用。
+### Q10: 如何使用 Aspose 3D Java 导出 OBJ？
 
-**问：开发构建是否需要许可证？**  
-答：评估阶段使用临时许可证即可；商业部署则需正式许可证。
+A10: 在构建完场景后调用 `scene.save("output.obj", FileFormat.WAVEFRONTOBJ);`。
 
-**问：是否支持 Java 11？**  
-答：完全支持 – Aspose 3D Java 兼容 Java 8 至 Java 17。
+### Q11: 推荐的切片数量是多少，以获得平滑的扭转？
+
+A11: 100 切片在平滑度与性能之间提供了良好的折中，适用于大多数模型。
+
+### Q12: 我可以在 Maven 项目中使用这段代码吗？
+
+A12: 可以 – 将 Aspose 3D Java 依赖添加到 `pom.xml`，代码即可直接使用。
+
+### Q13: 开发构建是否需要许可证？
+
+A13: 评估阶段使用临时许可证即可；商业部署则需正式许可证。
+
+### Q14: 是否支持 Java 11？
+
+A14: 完全支持 – Aspose 3D Java 兼容 Java 8 至 Java 17。
 
 ## 结论
 

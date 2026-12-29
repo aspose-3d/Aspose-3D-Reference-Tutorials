@@ -143,19 +143,21 @@ A4: `ObjSaveOptions` 클래스의 `setFileSystem(new DummyFileSystem())` 메서�
 
 A5: `ObjSaveOptions` 클래스의 `setFileSystem(new LocalFileSystem(MyDir))` 메서드를 사용해 종속성을 로컬에 저장합니다.
 
-## 자주 묻는 질문
+### Q6: Aspose.3D가 여러 파일을 한 번에 FBX로 변환하는 배치 변환을 지원하나요?
 
-**Q: Aspose.3D가 여러 파일을 한 번에 FBX로 변환하는 배치 변환을 지원하나요?**  
-A: 예, `Scene` 객체 컬렉션을 순회하면서 각각 `scene.save(..., new FbxSaveOptions())`를 호출하면 됩니다.
+A6: 예, `Scene` 객체 컬렉션을 순회하면서 각각 `scene.save(..., new FbxSaveOptions())`를 호출하면 됩니다.
 
-**Q: 애니메이션이 포함된 씬을 FBX로 변환할 수 있나요?**  
-A: 물론입니다. `FbxSaveOptions`를 사용하면 Aspose.3D가 애니메이션 데이터를 보존합니다. 단, 원본 씬에 애니메이션 노드가 포함되어 있어야 합니다.
+### Q7: 애니메이션이 포함된 씬을 FBX로 변환할 수 있나요?
 
-**Q: 기하학 품질을 유지하면서 FBX 파일 크기를 줄이는 방법이 있나요?**  
-A: `FbxSaveOptions.setCompressionLevel(int)`로 메쉬 압축을 활성화하고, `DracoSaveOptions`를 사용해 정점 위치를 양자화하면 파일 크기를 크게 감소시킬 수 있습니다.
+A7: 물론입니다. `FbxSaveOptions`를 사용하면 Aspose.3D가 애니메이션 데이터를 보존합니다. 단, 원본 씬에 애니메이션 노드가 포함되어 있어야 합니다.
 
-**Q: 상용 배포를 위해 필요한 라이선스 모델은 무엇인가요?**  
-A: 프로덕션 사용을 위해서는 유료 Aspose.3D 라이선스가 필요합니다. 개발 및 테스트용으로는 무료 평가 라이선스를 제공하고 있습니다.
+### Q8: 기하학 품질을 유지하면서 FBX 파일 크기를 줄이는 방법이 있나요?
+
+A8: `FbxSaveOptions.setCompressionLevel(int)`로 메쉬 압축을 활성화하고, `DracoSaveOptions`를 사용해 정점 위치를 양자화하면 파일 크기를 크게 감소시킬 수 있습니다.
+
+### Q9: 상용 배포를 위해 필요한 라이선스 모델은 무엇인가요?
+
+A9: 프로덕션 사용을 위해서는 유료 Aspose.3D 라이선스가 필요합니다. 개발 및 테스트용으로는 무료 평가 라이선스를 제공하고 있습니다.
 
 ## 결론
 

@@ -146,19 +146,21 @@ A4: Skorzystaj z metody `setFileSystem(new DummyFileSystem())` w klasie `ObjSave
 
 A5: Tak, użyj `setFileSystem(new LocalFileSystem(MyDir))` w klasie `ObjSaveOptions`, aby zapisać zależności lokalnie.
 
-## Najczęściej zadawane pytania
+### Q6: Czy Aspose.3D obsługuje konwersję wsadową wielu plików do FBX?
 
-**P: Czy Aspose.3D obsługuje konwersję wsadową wielu plików do FBX?**  
-O: Tak, możesz iterować po kolekcji obiektów `Scene` i wywoływać `scene.save(..., new FbxSaveOptions())` dla każdego pliku.
+A6: Tak, możesz iterować po kolekcji obiektów `Scene` i wywoływać `scene.save(..., new FbxSaveOptions())` dla każdego pliku.
 
-**P: Czy mogę konwertować scenę zawierającą animacje do FBX?**  
-O: Oczywiście. Aspose.3D zachowuje dane animacji przy użyciu `FbxSaveOptions`. Upewnij się, że źródłowa scena zawiera animowane węzły.
+### Q7: Czy mogę konwertować scenę zawierającą animacje do FBX?
 
-**P: Czy istnieje sposób na zmniejszenie rozmiaru pliku FBX bez utraty jakości geometrii?**  
-O: Włącz kompresję siatek za pomocą `FbxSaveOptions.setCompressionLevel(int)` i rozważ kwantyzację pozycji wierzchołków przy pomocy `DracoSaveOptions`.
+A7: Oczywiście. Aspose.3D zachowuje dane animacji przy użyciu `FbxSaveOptions`. Upewnij się, że źródłowa scena zawiera animowane węzły.
 
-**P: Jaki model licencjonowania jest wymagany przy wdrożeniu komercyjnym?**  
-O: Do użytku produkcyjnego wymagana jest płatna licencja Aspose.3D. Dostępna jest darmowa licencja ewaluacyjna do celów rozwojowych i testowych.
+### Q8: Czy istnieje sposób na zmniejszenie rozmiaru pliku FBX bez utraty jakości geometrii?
+
+A8: Włącz kompresję siatek za pomocą `FbxSaveOptions.setCompressionLevel(int)` i rozważ kwantyzację pozycji wierzchołków przy pomocy `DracoSaveOptions`.
+
+### Q9: Jaki model licencjonowania jest wymagany przy wdrożeniu komercyjnym?
+
+A9: Do użytku produkcyjnego wymagana jest płatna licencja Aspose.3D. Dostępna jest darmowa licencja ewaluacyjna do celów rozwojowych i testowych.
 
 ## Zakończenie
 

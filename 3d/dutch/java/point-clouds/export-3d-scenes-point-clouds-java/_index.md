@@ -155,16 +155,14 @@ A4: Bezoek het Aspose.3D‑communityforum [hier](https://forum.aspose.com/c/3d/1
 **Q5: Op zoek naar het aanschaffen van Aspose.3D voor Java?**  
 A5: Bekijk de aankoopopties [hier](https://purchase.aspose.com/buy).
 
-## Veelgestelde vragen
+**Q6: Kan ik de geëxporteerde OBJ‑puntwolk in Unity gebruiken?**  
+A6: Ja, de OBJ‑importeur van Unity leest vertex‑gegevens, dus de puntwolk verschijnt als een verzameling punten.
 
-**Q: Kan ik de geëxporteerde OBJ‑puntwolk in Unity gebruiken?**  
-A: Ja, de OBJ‑importeur van Unity leest vertex‑gegevens, dus de puntwolk verschijnt als een verzameling punten.
+**Q7: Is er een manier om de puntgrootte te regelen bij het visualiseren van het OBJ‑bestand?**  
+A7: Puntgrootte is een renderinstelling; je kunt deze aanpassen in je viewer of grafische engine na import.
 
-**Q: Is er een manier om de puntgrootte te regelen bij het visualiseren van het OBJ‑bestand?**  
-A: Puntgrootte is een renderinstelling; je kunt deze aanpassen in je viewer of grafische engine na import.
-
-**Q: Ondersteunt Aspose.3D andere puntwolk‑formaten zoals PLY?**  
-A: Momenteel wordt alleen OBJ ondersteund voor puntwolk‑export; je kunt OBJ naar PLY converteren met behulp van tools van derden indien nodig.
+**Q8: Ondersteunt Aspose.3D andere puntwolk‑formaten zoals PLY?**  
+A8: Momenteel wordt alleen OBJ ondersteund voor puntwolk‑export; je kunt OBJ naar PLY converteren met behulp van tools van derden indien nodig.
 
 ---
 

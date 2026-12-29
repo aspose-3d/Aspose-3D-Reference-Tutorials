@@ -182,16 +182,17 @@ A4: Odwiedź [ten link](https://purchase.aspose.com/temporary-license/), aby uzy
 
 A5: Tak, możesz kupić Aspose.3D na [stronie zakupu](https://purchase.aspose.com/buy).
 
-## Najczęściej zadawane pytania
+### Q6: Czy to podejście działa z animowanymi siatkami?
 
-**Q: Czy to podejście działa z animowanymi siatkami?**  
-A: Tak, możesz wyeksportować przetransformowane wierzchołki każdego klatki, iterując po klatkach kluczowych animacji przed zapisaniem danych binarnych.
+A6: Tak, możesz wyeksportować przetransformowane wierzchołki każdego klatki, iterując po klatkach kluczowych animacji przed zapisaniem danych binarnych.
 
-**Q: Czy mogę dodać niestandardowe atrybuty wierzchołków, takie jak wagi kości?**  
-A: Oczywiście. Rozszerz `VertexDeclaration` o dodatkowe pola (np. `VertexFieldSemantic.BoneWeight`) i zapisz dodatkowe dane po standardowym bloku wierzchołków.
+### Q7: Czy mogę dodać niestandardowe atrybuty wierzchołków, takie jak wagi kości?
 
-**Q: Jaki jest najlepszy sposób, aby odczytać niestandardowy plik binarny z powrotem do sceny?**  
-A: Zaimplementuj odpowiedni czytnik binarny, który odczyta macierz przekształcenia, liczbę wierzchołków, liczbę indeksów, a następnie odtworzy `TriMesh` przy użyciu `TriMesh.FromBinary`.
+A7: Oczywiście. Rozszerz `VertexDeclaration` o dodatkowe pola (np. `VertexFieldSemantic.BoneWeight`) i zapisz dodatkowe dane po standardowym bloku wierzchołków.
+
+### Q8: Jaki jest najlepszy sposób, aby odczytać niestandardowy plik binarny z powrotem do sceny?
+
+A8: Zaimplementuj odpowiedni czytnik binarny, który odczyta macierz przekształcenia, liczbę wierzchołków, liczbę indeksów, a następnie odtworzy `TriMesh` przy użyciu `TriMesh.FromBinary`.
 
 ---
 

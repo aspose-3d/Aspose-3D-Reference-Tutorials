@@ -140,31 +140,29 @@ Félicitations ! Vous avez exporté avec succès une scène 3D en nuage de poi
 
 ## FAQ
 
-**Q1 : Où puis‑je trouver la documentation Aspose.3D pour Java ?**  
-R1 : La documentation complète est disponible [here](https://reference.aspose.com/3d/java/).
+**Q1: Où puis‑je trouver la documentation Aspose.3D pour Java ?**  
+R1: La documentation complète est disponible [here](https://reference.aspose.com/3d/java/).
 
-**Q2 : Comment télécharger Aspose.3D pour Java ?**  
-R2 : Téléchargez la bibliothèque [here](https://releases.aspose.com/3d/java/).
+**Q2: Comment télécharger Aspose.3D pour Java ?**  
+R2: Téléchargez la bibliothèque [here](https://releases.aspose.com/3d/java/).
 
-**Q3 : Une version d’essai gratuite est‑elle disponible ?**  
-R3 : Oui, explorez la version d’essai gratuite [here](https://releases.aspose.com/).
+**Q3: Une version d’essai gratuite est‑elle disponible ?**  
+R3: Oui, explorez la version d’essai gratuite [here](https://releases.aspose.com/).
 
-**Q4 : Besoin d’assistance ou avez‑vous des questions ?**  
-R4 : Visitez le forum communautaire Aspose.3D [here](https://forum.aspose.com/c/3d/18).
+**Q4: Besoin d’assistance ou avez‑vous des questions ?**  
+R4: Visitez le forum communautaire Aspose.3D [here](https://forum.aspose.com/c/3d/18).
 
-**Q5 : Vous souhaitez acheter Aspose.3D pour Java ?**  
-R5 : Explorez les options d’achat [here](https://purchase.aspose.com/buy).
+**Q5: Vous souhaitez acheter Aspose.3D pour Java ?**  
+R5: Explorez les options d’achat [here](https://purchase.aspose.com/buy).
 
-## Questions fréquemment posées
+**Q6: Puis‑je utiliser le nuage de points OBJ exporté dans Unity ?**  
+R6: Oui, l’importateur OBJ d’Unity lit les données de sommets, ainsi le nuage de points apparaîtra comme une collection de points.
 
-**Q : Puis‑je utiliser le nuage de points OBJ exporté dans Unity ?**  
-R : Oui, l’importateur OBJ d’Unity lit les données de sommets, ainsi le nuage de points apparaîtra comme une collection de points.
+**Q7: Existe‑t‑il un moyen de contrôler la taille des points lors de la visualisation du fichier OBJ ?**  
+R7: La taille des points est un paramètre de rendu ; vous pouvez l’ajuster dans votre visualiseur ou moteur graphique après l’importation.
 
-**Q : Existe‑t‑il un moyen de contrôler la taille des points lors de la visualisation du fichier OBJ ?**  
-R : La taille des points est un paramètre de rendu ; vous pouvez l’ajuster dans votre visualiseur ou moteur graphique après l’importation.
-
-**Q : Aspose.3D prend‑il en charge d’autres formats de nuage de points comme le PLY ?**  
-R : Actuellement seul le format OBJ est supporté pour l’exportation de nuages de points ; vous pouvez convertir OBJ en PLY à l’aide d’outils tiers si nécessaire.
+**Q8: Aspose.3D prend‑il en charge d’autres formats de nuage de points comme le PLY ?**  
+R8: Actuellement seul le format OBJ est supporté pour l’exportation de nuages de points ; vous pouvez convertir OBJ en PLY à l’aide d’outils tiers si nécessaire.
 
 **Dernière mise à jour** : 2026-07-09  
 **Testé avec** : Aspose.3D pour Java 24.12  

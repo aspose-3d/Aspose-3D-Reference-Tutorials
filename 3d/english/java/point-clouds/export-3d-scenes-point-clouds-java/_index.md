@@ -156,16 +156,14 @@ A4: Visit the Aspose.3D community forum [here](https://forum.aspose.com/c/3d/18)
 **Q5: Looking to purchase Aspose.3D for Java?**  
 A5: Explore purchasing options [here](https://purchase.aspose.com/buy).
 
-## Frequently Asked Questions
+**Q6: Can I use the exported OBJ point cloud in Unity?**  
+A6: Yes, Unity’s OBJ importer reads vertex data, so the point cloud will appear as a collection of points.
 
-**Q: Can I use the exported OBJ point cloud in Unity?**  
-A: Yes, Unity’s OBJ importer reads vertex data, so the point cloud will appear as a collection of points.
+**Q7: Is there a way to control point size when visualizing the OBJ file?**  
+A7: Point size is a rendering setting; you can adjust it in your viewer or graphics engine after import.
 
-**Q: Is there a way to control point size when visualizing the OBJ file?**  
-A: Point size is a rendering setting; you can adjust it in your viewer or graphics engine after import.
-
-**Q: Does Aspose.3D support other point‑cloud formats like PLY?**  
-A: Currently only OBJ is supported for point‑cloud export; you can convert OBJ to PLY using third‑party tools if needed.
+**Q8: Does Aspose.3D support other point‑cloud formats like PLY?**  
+A8: Currently only OBJ is supported for point‑cloud export; you can convert OBJ to PLY using third‑party tools if needed.
 
 ---
 

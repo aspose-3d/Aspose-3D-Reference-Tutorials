@@ -167,22 +167,20 @@ A4: Sim, você pode obter um teste gratuito [aqui](https://releases.aspose.com/)
 **Q5: Como obtenho uma licença temporária para Aspose.3D?**  
 A5: Você pode obter uma licença temporária [aqui](https://purchase.aspose.com/temporary-license/).
 
-## Perguntas Frequentes
+**Q6: Posso reutilizar a mesma malha para personagens animados?**  
+A6: Sim, a malha compartilhada pode ser animada via rigs esqueléticos ou alvos de morph enquanto cada nó mantém seu próprio material.
 
-**Q: Posso reutilizar a mesma malha para personagens animados?**  
-A: Sim, a malha compartilhada pode ser animada via rigs esqueléticos ou alvos de morph enquanto cada nó mantém seu próprio material.
+**Q7: A exportação FBX preserva coordenadas UV?**  
+A7: Absolutamente, Aspose.3D grava dados UV completos, de modo que as texturas são mapeadas corretamente nas ferramentas subsequentes.
 
-**Q: A exportação FBX preserva coordenadas UV?**  
-A: Absolutamente, Aspose.3D grava dados UV completos, de modo que as texturas são mapeadas corretamente nas ferramentas subsequentes.
+**Q8: Qual é o tamanho máximo de arquivo que Aspose.3D pode manipular?**  
+A8: A biblioteca pode transmitir malhas superiores a 2 GB sem carregar o arquivo inteiro na memória, tornando‑a adequada para cenas grandes.
 
-**Q: Qual é o tamanho máximo de arquivo que Aspose.3D pode manipular?**  
-A: A biblioteca pode transmitir malhas superiores a 2 GB sem carregar o arquivo inteiro na memória, tornando‑a adequada para cenas grandes.
+**Q9: Como altero a versão do FBX?**  
+A9: Passe um valor diferente do enum `FileFormat`, como `FileFormat.FBX201400ASCII`, para `scene.save`.
 
-**Q: Como altero a versão do FBX?**  
-A: Passe um valor diferente do enum `FileFormat`, como `FileFormat.FBX201400ASCII`, para `scene.save`.
-
-**Q: É possível exportar apenas um subconjunto de nós?**  
-A: Sim, você pode criar uma nova `Scene`, adicionar os nós desejados e então salvar essa cena em FBX.
+**Q10: É possível exportar apenas um subconjunto de nós?**  
+A10: Sim, você pode criar uma nova `Scene`, adicionar os nós desejados e então salvar essa cena em FBX.
 
 ## Conclusão
 

@@ -144,19 +144,21 @@ A4: 在 `ObjSaveOptions` 类中使用 `setFileSystem(new DummyFileSystem())` 方
 
 A5: 有，使用 `ObjSaveOptions` 类中的 `setFileSystem(new LocalFileSystem(MyDir))` 方法将依赖本地保存。
 
-## 常见问题
+### Q6: Aspose.3D 是否支持将多个文件批量转换为 FBX？
 
-**Q: Aspose.3D 是否支持将多个文件批量转换为 FBX？**  
-A: 是的，您可以遍历 `Scene` 对象集合，并对每个文件调用 `scene.save(..., new FbxSaveOptions())`。
+A6: 是的，您可以遍历 `Scene` 对象集合，并对每个文件调用 `scene.save(..., new FbxSaveOptions())`。
 
-**Q: 能否将包含动画的场景转换为 FBX？**  
-A: 完全可以。使用 `FbxSaveOptions` 时，Aspose.3D 会保留动画数据。只需确保源场景包含动画节点。
+### Q7: 能否将包含动画的场景转换为 FBX？
 
-**Q: 有没有办法在不损失几何质量的情况下减小 FBX 文件大小？**  
-A: 通过 `FbxSaveOptions.setCompressionLevel(int)` 启用网格压缩，并考虑使用 `DracoSaveOptions` 对顶点位置进行量化。
+A7: 完全可以。使用 `FbxSaveOptions` 时，Aspose.3D 会保留动画数据。只需确保源场景包含动画节点。
 
-**Q: 商业部署需要哪种授权模式？**  
-A: 生产使用需要付费的 Aspose.3D 许可证。开发和测试可使用免费评估许可证。
+### Q8: 有没有办法在不损失几何质量的情况下减小 FBX 文件大小？
+
+A8: 通过 `FbxSaveOptions.setCompressionLevel(int)` 启用网格压缩，并考虑使用 `DracoSaveOptions` 对顶点位置进行量化。
+
+### Q9: 商业部署需要哪种授权模式？
+
+A9: 生产使用需要付费的 Aspose.3D 许可证。开发和测试可使用免费评估许可证。
 
 ## 结论
 

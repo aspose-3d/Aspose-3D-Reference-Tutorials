@@ -103,29 +103,31 @@ A1: 可以，Aspose.3D 支持多种 3D 文件格式，包括 FBX、STL、OBJ 等
 
 ### Q2: Aspose.3D 适用于桌面和 Web 应用吗Aspose.3D 可无选项？
 
-A3: 有，您可以在 [此处](https://purchase.aspose.com/buy) 查看并购买授权。
+A2: 有，您可以在 [此处](https://purchase.aspose.com/buy) 查看并购买授权。
 
-### Q4: 有没有 Aspose.3D 的社区论坛？
+### Q3: 有没有 Aspose.3D 的社区论坛？
 
-A4: 有，您可以在 [Aspose.3D 论坛](https://forum.aspose.com/c/3d/18) 获取社区支持并交流问题。
+A3: 有，您可以在 [Aspose.3D 论坛](https://forum.aspose.com/c/3d/18) 获取社区支持并交流问题。
 
-### Q5: 我可以在购买前免费试用 Aspose.3D 吗？
+### Q4: 我可以在购买前免费试用 Aspose.3D 吗？
 
-A5: 当然！您可以在 [此处](https://releases.aspose.com/) 下载免费试用版。
+A4: 当然！您可以在 [此处](https://releases.aspose.com/) 下载免费试用版。
 
-## 常见问答
+### Q5: 三角化会影响 UV 坐标吗？
 
-**问：三角化会影响 UV 坐标吗？**  
-答：`PolygonModifier.Triangulate` 方法会保留现有的 UV 映射，但复杂的 UV 接缝可能需要手动调整。
+A5: `PolygonModifier.Triangulate` 方法会保留现有的 UV 映射，但复杂的 UV 接缝可能需要手动调整。
 
-**问：我可以批量处理多个文件吗？**  
-答：可以，将代码放入遍历文件路径集合的循环中，对每个场景执行相同步骤。
+### Q6: 我可以批量处理多个文件吗？
 
-**问：有没有办法保留原始网格作为备份？**  
-答：在三角化前克隆网格 (`Mesh original = mesh.Clone();`) 并保存，以便需要时恢复。
+A6: 可以，将代码放入遍历文件路径集合的循环中，对每个场景执行相同步骤。
 
-**问：支持哪些 .NET 版本？**  
-答：Aspose.3D 支持 .NET Framework 4.5+、.NET Core 3.1+ 以及 .NET 5/6/7。
+### Q7: 有没有办法保留原始网格作为备份？
+
+A7: 在三角化前克隆网格 (`Mesh original = mesh.Clone();`) 并保存，以便需要时恢复。
+
+### Q8: 支持哪些 .NET 版本？
+
+A8: Aspose.3D 支持 .NET Framework 4.5+、.NET Core 3.1+ 以及 .NET 5/6/7。
 
 ## 结论
 

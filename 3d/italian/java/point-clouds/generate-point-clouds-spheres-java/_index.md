@@ -163,27 +163,20 @@ A: Assolutamente. three.js include un loader Draco che legge il file direttament
 **Q: Devo chiamare `opt.setCompressionLevel()` per ottenere risultati migliori?**  
 A: Il livello predefinito (5) funziona nella maggior parte dei casi. Se la dimensione del file è critica, sperimentate valori tra **0** (più veloce) e **10** (compressione massima) per bilanciare velocità e dimensione.
 
-## FAQ
+**Q: Posso usare Aspose.3D gratuitamente?**  
+A: Sì, potete esplorare Aspose.3D con una prova gratuita. Visitate [qui](https://releases.aspose.com/) per iniziare.
 
-### Q1: Posso usare Aspose.3D gratuitamente?
+**Q: Dove posso trovare supporto per Aspose.3D?**  
+A: Potete trovare supporto e connettervi con la community sul [forum Aspose.3D](https://forum.aspose.com/c/3d/18).
 
-A1: Sì, potete esplorare Aspose.3D con una prova gratuita. Visitate [qui](https://releases.aspose.com/) per iniziare.
+**Q: Come posso acquistare Aspose.3D?**  
+A: Visitate la [pagina di acquisto](https://purchase.aspose.com/buy) per comprare Aspose.3D e sbloccare il suo pieno potenziale.
 
-### Q2: Dove posso trovare supporto per Aspose.3D?
+**Q: È disponibile una licenza temporanea?**  
+A: Sì, potete ottenere una licenza temporanea [qui](https://purchase.aspose.com/temporary-license/) per le vostre esigenze di sviluppo.
 
-A2: Potete trovare supporto e connettervi con la community sul [forum Aspose.3D](https://forum.aspose.com/c/3d/18).
-
-### Q3: Come posso acquistare Aspose.3D?
-
-A3: Visitate la [pagina di acquisto](https://purchase.aspose.com/buy) per comprare Aspose.3D e sbloccare il suo pieno potenziale.
-
-### Q4: È disponibile una licenza temporanea?
-
-A4: Sì, potete ottenere una licenza temporanea [qui](https://purchase.aspose.com/temporary-license/) per le vostre esigenze di sviluppo.
-
-### Q5: Dove posso trovare la documentazione?
-
-A5: Consultate la dettagliata [documentazione Aspose.3D Java](https://reference.aspose.com/3d/java/) per informazioni complete.
+**Q: Dove posso trovare la documentazione?**  
+A: Consultate la dettagliata [documentazione Aspose.3D Java](https://reference.aspose.com/3d/java/) per informazioni complete.
 
 ## Conclusione
 

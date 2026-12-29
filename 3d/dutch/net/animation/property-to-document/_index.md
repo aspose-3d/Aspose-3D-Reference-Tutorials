@@ -174,18 +174,20 @@ Bezoek het [Aspose.3D‑forum](https://forum.aspose.com/c/3d/18) voor ondersteun
 
 Ja, je kunt een tijdelijke licentie krijgen [hier](https://purchase.aspose.com/temporary-license/).
 
-## Aanvullende FAQ (AI‑geoptimaliseerd)
+### Q6: Kan ik andere eigenschappen animeren, zoals rotatie of schaal?
 
-**V: Kan ik andere eigenschappen animeren, zoals rotatie of schaal?**  
 Zeker. Gebruik `cube1.Transform.FindProperty("Rotation")` of `"Scale"` en bind keyframe‑reeksen op dezelfde manier.
 
-**V: Ondersteunt Aspose.3D keyframe‑interpolatietypen anders dan Bezier en Linear?**  
+### Q7: Ondersteunt Aspose.3D keyframe‑interpolatietypen anders dan Bezier en Linear?
+
 Ja, het ondersteunt ook `Interpolation.Step` en `Interpolation.Cubic` voor meer controle.
 
-**V: Hoe kan ik de animatie bekijken voordat ik exporteer?**  
+### Q8: Hoe kan ik de animatie bekijken voordat ik exporteer?
+
 Aspose.3D biedt een eenvoudige viewer in de API; je kunt ook het geëxporteerde FBX‑bestand laden in een 3D‑viewer zoals Autodesk FBX Review.
 
-**V: Is het mogelijk om meerdere kubussen tegelijk te animeren?**  
+### Q9: Is het mogelijk om meerdere kubussen tegelijk te animeren?
+
 Maak aparte knooppunten voor elke kubus, haal hun respectieve eigenschappen op, en bind onafhankelijke keyframe‑reeksen.
 
 ## Conclusie

@@ -168,22 +168,20 @@ A4: Igen, ingyenes próbát [itt](https://releases.aspose.com/) kaphatsz.
 **Q5: Hogyan szerezhetek ideiglenes licencet az Aspose.3D‑hez?**  
 A5: Ideiglenes licencet [itt](https://purchase.aspose.com/temporary-license/) szerezhetsz.
 
-## Gyakran ismételt kérdések
+**Q6: Újra felhasználhatom ugyanazt a hálót animált karakterekhez?**  
+A6: Igen, a megosztott háló animálható csontvázak vagy morf célpontok segítségével, miközben minden csomópont megtartja saját anyagát.
 
-**Q: Újra felhasználhatom ugyanazt a hálót animált karakterekhez?**  
-A: Igen, a megosztott háló animálható csontvázak vagy morf célpontok segítségével, miközben minden csomópont megtartja saját anyagát.
+**Q7: Megőrzi az FBX export a UV koordinátákat?**  
+A7: Teljesen, az Aspose.3D teljes UV adatot ír, így a textúrák helyesen térképeződnek a további eszközökben.
 
-**Q: Megőrzi az FBX export a UV koordinátákat?**  
-A: Teljesen, az Aspose.3D teljes UV adatot ír, így a textúrák helyesen térképeződnek a további eszközökben.
+**Q8: Mi a maximális fájlméret, amelyet az Aspose.3D kezelni tud?**  
+A8: A könyvtár képes 2 GB-nál nagyobb hálókat streamelni anélkül, hogy az egész fájlt memóriába töltené, így nagy jelenetekhez is alkalmas.
 
-**Q: Mi a maximális fájlméret, amelyet az Aspose.3D kezelni tud?**  
-A: A könyvtár képes 2 GB-nál nagyobb hálókat streamelni anélkül, hogy az egész fájlt memóriába töltené, így nagy jelenetekhez is alkalmas.
+**Q9: Hogyan változtathatom meg az FBX verziót?**  
+A9: Adj át egy másik `FileFormat` enum értéket, például `FileFormat.FBX201400ASCII`, a `scene.save`‑nek.
 
-**Q: Hogyan változtathatom meg az FBX verziót?**  
-A: Adj át egy másik `FileFormat` enum értéket, például `FileFormat.FBX201400ASCII`, a `scene.save`‑nek.
-
-**Q: Lehetséges csak a csomópontok egy részhalmazát exportálni?**  
-A: Igen, létrehozhatsz egy új `Scene`‑t, hozzáadhatod a kívánt csomópontokat, majd elmentheted azt FBX‑ként.
+**Q10: Lehetséges csak a csomópontok egy részhalmazát exportálni?**  
+A10: Igen, létrehozhatsz egy új `Scene`‑t, hozzáadhatod a kívánt csomópontokat, majd elmentheted azt FBX‑ként.
 
 ## Következtetés
 

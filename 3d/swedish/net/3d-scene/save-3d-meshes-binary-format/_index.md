@@ -182,16 +182,17 @@ A4: Besök [den här länken](https://purchase.aspose.com/temporary-license/) f�
 
 A5: Ja, du kan köpa Aspose.3D på [köpsidan](https://purchase.aspose.com/buy).
 
-## Vanliga frågor (FAQ)
+### Q6: Fungerar detta tillvägagångssätt med animerade meshes?
 
-**Q: Fungerar detta tillvägagångssätt med animerade meshes?**  
-A: Ja, du kan exportera varje ram‑s transformerade vertexar genom att iterera över animations‑keyframes innan du skriver den binära datan.
+A6: Ja, du kan exportera varje ram‑s transformerade vertexar genom att iterera över animations‑keyframes innan du skriver den binära datan.
 
-**Q: Kan jag lägga till egna vertex‑attribut som benvikt?**  
-A: Absolut. Utöka `VertexDeclaration` med extra fält (t.ex. `VertexFieldSemantic.BoneWeight`) och skriv den extra datan efter standard‑vertex‑blocket.
+### Q7: Kan jag lägga till egna vertex‑attribut som benvikt?
 
-**Q: Vad är det bästa sättet att läsa in den anpassade binära filen tillbaka till en scen?**  
-A: Implementera en matchande binär läsare som läser transformmatrisen, vertex‑antal, index‑antal och sedan rekonstruerar en `TriMesh` med `TriMesh.FromBinary`.
+A7: Absolut. Utöka `VertexDeclaration` med extra fält (t.ex. `VertexFieldSemantic.BoneWeight`) och skriv den extra datan efter standard‑vertex‑blocket.
+
+### Q8: Vad är det bästa sättet att läsa in den anpassade binära filen tillbaka till en scen?
+
+A8: Implementera en matchande binär läsare som läser transformmatrisen, vertex‑antal, index‑antal och sedan rekonstruerar en `TriMesh` med `TriMesh.FromBinary`.
 
 ---
 

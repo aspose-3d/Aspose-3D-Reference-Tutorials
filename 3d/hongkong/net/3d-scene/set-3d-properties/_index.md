@@ -150,42 +150,45 @@ foreach (var pp in pdiffuse.Properties)
 
 ## 常見問答
 
-### Q1：我可以在 Aspose.3D for .NET 中使用其他 3D 檔案格式嗎？
+### Q1: 我可以在 Aspose.3D for .NET 中使用其他 3D 檔案格式嗎？
 
-A1：是的，Aspose.3D 支援多種 3D 檔案格式，包括 FBX、STL 等等。
+A1: 是的，Aspose.3D 支援多種 3D 檔案格式，包括 FBX、STL 等等。
 
-### Q2：我該如何取得 Aspose.3D for .NET 的臨時授權？
+### Q2: 我該如何取得 Aspose.3D for .NET 的臨時授權？
 
-A2：請前往 [here](https://purchase.aspose.com/temporary-license/) 取得臨時授權。
+A2: 請前往 [here](https://purchase.aspose.com/temporary-license/) 取得臨時授權。
 
-### Q3：是否有 Aspose.3D 使用者的社群論壇？
+### Q3: 是否有 Aspose.3D 使用者的社群論壇？
 
-A3：是的，你可以在 [Aspose.3D forum](https://forum.aspose.com/c/3d/18) 找到支援與討論。
+A3: 是的，你可以在 [Aspose.3D forum](https://forum.aspose.com/c/3d/18) 找到支援與討論。
 
-### Q4：在哪裡可以找到 Aspose.3D for .NET 的詳細文件？
+### Q4: 在哪裡可以找到 Aspose.3D for .NET 的詳細文件？
 
-A4：請參考 [documentation](https://reference.aspose.com/3d/net/) 以獲得完整指引。
+A4: 請參考 [documentation](https://reference.aspose.com/3d/net/) 以獲得完整指引。
 
-### Q5：我可以在購買前免費試用 Aspose.3D for .NET 嗎？
+### Q5: 我可以在購買前免費試用 Aspose.3D for .NET 嗎？
 
-A5：當然可以！下載 [free trial version](https://releases.aspose.com/) 以體驗其功能。
+A5: 當然可以！下載 [free trial version](https://releases.aspose.com/) 以體驗其功能。
 
-## 常見問題
+### Q6: `Vector3(1, 0, 1)` 代表什麼？
 
-**Q：`Vector3(1, 0, 1)` 代表什麼？**  
-A：它將漫反射顏色設定為洋紅色（紅 = 1，綠 = 0，藍 = 1），使用線性色彩空間。
+A6: 它將漫反射顏色設定為洋紅色（紅 = 1，綠 = 0，藍 = 1），使用線性色彩空間。
 
-**Q：變更屬性後需要呼叫 `scene.Save` 嗎？**  
-A：需要，將場景保存會把修改寫入磁碟；否則變更僅保留在記憶體中。
+### Q7: 變更屬性後需要呼叫 `scene.Save` 嗎？
 
-**Q：我可以列舉自訂的 FBX 屬性嗎？**  
-A：當然可以。`PropertyCollection` 會包含所有自訂屬性，你可以透過 `GetProperty("customName")` 取得。
+A7: 需要，將場景保存會把修改寫入磁碟；否則變更僅保留在記憶體中。
 
-**Q：有沒有方法批次更新多個材質？**  
-A：遍歷 `scene.RootNode.ChildNodes`，對每個材質重複屬性修改步驟即可。
+### Q8: 我可以列舉自訂的 FBX 屬性嗎？
 
-**Q：Aspose.3D 支援 .NET 6 嗎？**  
-A：支援，該函式庫完全相容於 .NET 6 及更高版本。
+A8: 當然可以。`PropertyCollection` 會包含所有自訂屬性，你可以透過 `GetProperty("customName")` 取得。
+
+### Q9: 有沒有方法批次更新多個材質？
+
+A9: 遍歷 `scene.RootNode.ChildNodes`，對每個材質重複屬性修改步驟即可。
+
+### Q10: Aspose.3D 支援 .NET 6 嗎？
+
+A10: 支援，該函式庫完全相容於 .NET 6 及更高版本。
 
 ---
 

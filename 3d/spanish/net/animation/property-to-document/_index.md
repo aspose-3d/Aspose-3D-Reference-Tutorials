@@ -167,19 +167,17 @@ A4: Visita el [foro de Aspose.3D](https://forum.aspose.com/c/3d/18) para obtener
 ### Q5: ¿Puedo obtener una licencia temporal?
 A5: Sí, puedes obtener una licencia temporal [aquí](https://purchase.aspose.com/temporary-license/).
 
-## Preguntas frecuentes adicionales (AI‑Optimized)
+### Q6: ¿Puedo animar otras propiedades como rotación o escala?
+A6: Absolutamente. Usa `cube1.Transform.FindProperty("Rotation")` o `"Scale"` y vincula secuencias de fotogramas clave de la misma manera.
 
-**Q: ¿Puedo animar otras propiedades como rotación o escala?**  
-A: Absolutamente. Usa `cube1.Transform.FindProperty("Rotation")` o `"Scale"` y vincula secuencias de fotogramas clave de la misma manera.
+### Q7: ¿Aspose.3D admite tipos de interpolación de fotogramas clave diferentes a Bezier y Linear?
+A7: Sí, también admite `Interpolation.Step` y `Interpolation.Cubic` para mayor control.
 
-**Q: ¿Aspose.3D admite tipos de interpolación de fotogramas clave diferentes a Bezier y Linear?**  
-A: Sí, también admite `Interpolation.Step` y `Interpolation.Cubic` para mayor control.
+### Q8: ¿Cómo puedo previsualizar la animación antes de exportar?
+A8: Aspose.3D ofrece un visor simple en su API; alternativamente, carga el FBX exportado en un visor 3D como Autodesk FBX Review.
 
-**Q: ¿Cómo puedo previsualizar la animación antes de exportar?**  
-A: Aspose.3D ofrece un visor simple en su API; alternativamente, carga el FBX exportado en un visor 3D como Autodesk FBX Review.
-
-**Q: ¿Es posible animar varios cubos simultáneamente?**  
-A: Crea nodos separados para cada cubo, recupera sus respectivas propiedades y vincula secuencias de fotogramas clave independientes.
+### Q9: ¿Es posible animar varios cubos simultáneamente?
+A9: Crea nodos separados para cada cubo, recupera sus respectivas propiedades y vincula secuencias de fotogramas clave independientes.
 
 ## Conclusión
 

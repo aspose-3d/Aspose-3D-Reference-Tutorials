@@ -165,8 +165,6 @@ A: Jakýkoli standardní 3‑D prohlížeč (např. Blender, MeshLab) může ote
 **Q: Podporuje knihovna mapování textur na twistované extruze?**  
 A: Ano – po extruzi můžete přiřadit materiály nebo UV souřadnice k meshi uzlu.
 
-## Rychlý referenční FAQ (nový)
-
 **Q: Jak exportovat OBJ pomocí Aspose 3D Java?**  
 A: Zavolejte `scene.save("output.obj", FileFormat.WAVEFRONTOBJ);` po vytvoření scény.
 

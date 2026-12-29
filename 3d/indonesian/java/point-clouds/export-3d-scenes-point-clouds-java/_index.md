@@ -155,16 +155,14 @@ A4: Kunjungi forum komunitas Aspose.3D [here](https://forum.aspose.com/c/3d/18).
 **Q5: Ingin membeli Aspose.3D untuk Java?**  
 A5: Jelajahi opsi pembelian [here](https://purchase.aspose.com/buy).
 
-## Pertanyaan yang Sering Diajukan
+**Q6: Bisakah saya menggunakan OBJ awan titik yang diekspor di Unity?**  
+A6: Ya, pengimpor OBJ Unity membaca data vertex, sehingga awan titik akan muncul sebagai kumpulan titik.
 
-**Q: Bisakah saya menggunakan OBJ awan titik yang diekspor di Unity?**  
-A: Ya, pengimpor OBJ Unity membaca data vertex, sehingga awan titik akan muncul sebagai kumpulan titik.
+**Q7: Apakah ada cara mengontrol ukuran titik saat memvisualisasikan file OBJ?**  
+A7: Ukuran titik adalah pengaturan render; Anda dapat menyesuaikannya di penampil atau mesin grafis setelah impor.
 
-**Q: Apakah ada cara mengontrol ukuran titik saat memvisualisasikan file OBJ?**  
-A: Ukuran titik adalah pengaturan render; Anda dapat menyesuaikannya di penampil atau mesin grafis setelah impor.
-
-**Q: Apakah Aspose.3D mendukung format awan titik lain seperti PLY?**  
-A: Saat ini hanya OBJ yang didukung untuk ekspor awan titik; Anda dapat mengonversi OBJ ke PLY menggunakan alat pihak ketiga jika diperlukan.
+**Q8: Apakah Aspose.3D mendukung format awan titik lain seperti PLY?**  
+A8: Saat ini hanya OBJ yang didukung untuk ekspor awan titik; Anda dapat mengonversi OBJ ke PLY menggunakan alat pihak ketiga jika diperlukan.
 
 ---
 

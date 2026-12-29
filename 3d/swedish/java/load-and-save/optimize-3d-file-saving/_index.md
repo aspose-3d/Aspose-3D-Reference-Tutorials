@@ -144,19 +144,21 @@ A4: Använd metoden `setFileSystem(new DummyFileSystem())` i klassen `ObjSaveOpt
 
 A5: Ja, använd metoden `setFileSystem(new LocalFileSystem(MyDir))` i klassen `ObjSaveOptions` för att spara beroenden lokalt.
 
-## Vanliga frågor
+### Q6: Stöder Aspose.3D batch‑konvertering av flera filer till FBX?
 
-**Q: Stöder Aspose.3D batch‑konvertering av flera filer till FBX?**  
-A: Ja, du kan loopa igenom en samling av `Scene`‑objekt och anropa `scene.save(..., new FbxSaveOptions())` för varje fil.
+A6: Ja, du kan loopa igenom en samling av `Scene`‑objekt och anropa `scene.save(..., new FbxSaveOptions())` för varje fil.
 
-**Q: Kan jag konvertera en scen som innehåller animationer till FBX?**  
-A: Absolut. Aspose.3D bevarar animationsdata när du använder `FbxSaveOptions`. Se bara till att källscenen innehåller animerade noder.
+### Q7: Kan jag konvertera en scen som innehåller animationer till FBX?
 
-**Q: Finns det ett sätt att minska FBX‑filens storlek utan att förlora geometrikvalitet?**  
-A: Aktivera mesh‑komprimering via `FbxSaveOptions.setCompressionLevel(int)` och överväg att kvantisera vertex‑positioner med `DracoSaveOptions`.
+A7: Absolut. Aspose.3D bevarar animationsdata när du använder `FbxSaveOptions`. Se bara till att källscenen innehåller animerade noder.
 
-**Q: Vilken licensmodell krävs för kommersiell distribution?**  
-A: En betald Aspose.3D‑licens krävs för produktionsanvändning. En gratis utvärderingslicens finns tillgänglig för utveckling och testning.
+### Q8: Finns det ett sätt att minska FBX‑filens storlek utan att förlora geometrikvalitet?
+
+A8: Aktivera mesh‑komprimering via `FbxSaveOptions.setCompressionLevel(int)` och överväg att kvantisera vertex‑positioner med `DracoSaveOptions`.
+
+### Q9: Vilken licensmodell krävs för kommersiell distribution?
+
+A9: En betald Aspose.3D‑licens krävs för produktionsanvändning. En gratis utvärderingslicens finns tillgänglig för utveckling och testning.
 
 ## Slutsats
 

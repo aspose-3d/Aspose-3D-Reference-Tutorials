@@ -167,22 +167,20 @@ A4: Ja, je kunt een gratis proefversie krijgen [hier](https://releases.aspose.co
 **Q5: Hoe verkrijg ik een tijdelijke licentie voor Aspose.3D?**  
 A5: Je kunt een tijdelijke licentie krijgen [hier](https://purchase.aspose.com/temporary-license/).
 
-## Veelgestelde vragen
+**Q6: Kan ik dezelfde mesh hergebruiken voor geanimeerde karakters?**  
+A6: Ja, de gedeelde mesh kan geanimeerd worden via skeletale rigs of morph‑targets, terwijl elk knooppunt zijn eigen materiaal behoudt.
 
-**Q: Kan ik dezelfde mesh hergebruiken voor geanimeerde karakters?**  
-A: Ja, de gedeelde mesh kan geanimeerd worden via skeletale rigs of morph‑targets, terwijl elk knooppunt zijn eigen materiaal behoudt.
+**Q7: Behoudt de FBX‑export UV‑coördinaten?**  
+A7: Absoluut, Aspose.3D schrijft volledige UV‑gegevens, zodat texturen correct worden gemapt in downstream‑tools.
 
-**Q: Behoudt de FBX‑export UV‑coördinaten?**  
-A: Absoluut, Aspose.3D schrijft volledige UV‑gegevens, zodat texturen correct worden gemapt in downstream‑tools.
+**Q8: Wat is de maximale bestandsgrootte die Aspose.3D aankan?**  
+A8: De bibliotheek kan meshes van meer dan 2 GB streamen zonder het volledige bestand in het geheugen te laden, waardoor het geschikt is voor grote scenes.
 
-**Q: Wat is de maximale bestandsgrootte die Aspose.3D aankan?**  
-A: De bibliotheek kan meshes van meer dan 2 GB streamen zonder het volledige bestand in het geheugen te laden, waardoor het geschikt is voor grote scenes.
+**Q9: Hoe wijzig ik de FBX‑versie?**  
+A9: Geef een andere `FileFormat`‑enumwaarde door, zoals `FileFormat.FBX201400ASCII`, aan `scene.save`.
 
-**Q: Hoe wijzig ik de FBX‑versie?**  
-A: Geef een andere `FileFormat`‑enumwaarde door, zoals `FileFormat.FBX201400ASCII`, aan `scene.save`.
-
-**Q: Is het mogelijk om alleen een subset van knooppunten te exporteren?**  
-A: Ja, je kunt een nieuwe `Scene` maken, de gewenste knooppunten toevoegen, en vervolgens die scene opslaan als FBX.
+**Q10: Is het mogelijk om alleen een subset van knooppunten te exporteren?**  
+A10: Ja, je kunt een nieuwe `Scene` maken, de gewenste knooppunten toevoegen, en vervolgens die scene opslaan als FBX.
 
 ## Conclusie
 

@@ -168,19 +168,17 @@ A4: Besuchen Sie das [Aspose.3D‑Forum](https://forum.aspose.com/c/3d/18) für 
 ### Q5: Kann ich eine temporäre Lizenz erhalten?
 A5: Ja, Sie können eine temporäre Lizenz [hier](https://purchase.aspose.com/temporary-license/) erhalten.
 
-## Zusätzliche FAQ (KI‑optimiert)
+### Q6: Kann ich andere Eigenschaften wie Rotation oder Skalierung animieren?
+A6: Absolut. Verwenden Sie `cube1.Transform.FindProperty("Rotation")` oder `"Scale"` und binden Sie Keyframe‑Sequenzen auf dieselbe Weise.
 
-**Q: Kann ich andere Eigenschaften wie Rotation oder Skalierung animieren?**  
-A: Absolut. Verwenden Sie `cube1.Transform.FindProperty("Rotation")` oder `"Scale"` und binden Sie Keyframe‑Sequenzen auf dieselbe Weise.
+### Q7: Unterstützt Aspose.3D Interpolations‑Typen für Keyframes außer Bezier und Linear?
+A7: Ja, es unterstützt auch `Interpolation.Step` und `Interpolation.Cubic` für mehr Kontrolle.
 
-**Q: Unterstützt Aspose.3D Interpolations‑Typen für Keyframes außer Bezier und Linear?**  
-A: Ja, es unterstützt auch `Interpolation.Step` und `Interpolation.Cubic` für mehr Kontrolle.
+### Q8: Wie kann ich die Animation vor dem Exportieren ansehen?
+A8: Aspose.3D bietet einen einfachen Viewer in seiner API; alternativ können Sie das exportierte FBX in einem 3D‑Viewer wie Autodesk FBX Review laden.
 
-**Q: Wie kann ich die Animation vor dem Exportieren ansehen?**  
-A: Aspose.3D bietet einen einfachen Viewer in seiner API; alternativ können Sie das exportierte FBX in einem 3D‑Viewer wie Autodesk FBX Review laden.
-
-**Q: Ist es möglich, mehrere Würfel gleichzeitig zu animieren?**  
-A: Erstellen Sie separate Knoten für jeden Würfel, rufen Sie deren jeweiligen Eigenschaften ab und binden Sie unabhängige Keyframe‑Sequenzen.
+### Q9: Ist es möglich, mehrere Würfel gleichzeitig zu animieren?
+A9: Erstellen Sie separate Knoten für jeden Würfel, rufen Sie deren jeweiligen Eigenschaften ab und binden Sie unabhängige Keyframe‑Sequenzen.
 
 ## Fazit
 

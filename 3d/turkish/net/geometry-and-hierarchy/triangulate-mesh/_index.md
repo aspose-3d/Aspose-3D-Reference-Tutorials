@@ -120,19 +120,21 @@ A4: Evet, topluluk desteği alabilir ve sorularınızı [Aspose.3D forumunda](ht
 
 A5: Elbette! Ücretsiz deneme sürümünü [buradan](https://releases.aspose.com/) indirebilirsiniz.
 
-## Sıkça Sorulan Sorular
+### Q6: Üçgenleştirme UV koordinatlarını etkiler mi?
 
-**S: Üçgenleştirme UV koordinatlarını etkiler mi?**  
-C: `PolygonModifier.Triangulate` metodu mevcut UV eşlemelerini korur, ancak karmaşık UV dikişleri manuel ayarlama gerektirebilir.
+A6: `PolygonModifier.Triangulate` metodu mevcut UV eşlemelerini korur, ancak karmaşık UV dikişleri manuel ayarlama gerektirebilir.
 
-**S: Birden fazla dosyayı toplu olarak işleyebilir miyim?**  
-C: Evet, bir dosya yolu koleksiyonunu döngü içinde gezerek aynı adımları her sahneye uygulayabilirsiniz.
+### Q7: Birden fazla dosyayı toplu olarak işleyebilir miyim?
 
-**S: Orijinal mesh'i yedek olarak tutmanın bir yolu var mı?**  
-C: Üçgenleştirmeden önce mesh'i klonlayın (`Mesh original = mesh.Clone();`) ve geri dönmeniz gerektiğinde saklayın.
+A7: Evet, bir dosya yolu koleksiyonunu döngü içinde gezerek aynı adımları her sahneye uygulayabilirsiniz.
 
-**S: Hangi .NET sürümleri destekleniyor?**  
-C: Aspose.3D .NET Framework 4.5+, .NET Core 3.1+ ve .NET 5/6/7 ile çalışır.
+### Q8: Orijinal mesh'i yedek olarak tutmanın bir yolu var mı?
+
+A8: Üçgenleştirmeden önce mesh'i klonlayın (`Mesh original = mesh.Clone();`) ve geri dönmeniz gerektiğinde saklayın.
+
+### Q9: Hangi .NET sürümleri destekleniyor?
+
+A9: Aspose.3D .NET Framework 4.5+, .NET Core 3.1+ ve .NET 5/6/7 ile çalışır.
 
 ## Sonuç
 

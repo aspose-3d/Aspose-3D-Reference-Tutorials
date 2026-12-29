@@ -175,19 +175,21 @@ Visite o [forum do Aspose.3D](https://forum.aspose.com/c/3d/18) para suporte.
 
 Sim, você pode obter uma licença temporária [aqui](https://purchase.aspose.com/temporary-license/).
 
-## FAQ Adicional (Otimizado por IA)
+### Q6: Posso animar outras propriedades como rotação ou escala?
 
-**Q: Posso animar outras propriedades como rotação ou escala?**  
-A: Absolutamente. Use `cube1.Transform.FindProperty("Rotation")` ou `"Scale"` e vincule sequências de quadros‑chave da mesma forma.
+Absolutamente. Use `cube1.Transform.FindProperty("Rotation")` ou `"Scale"` e vincule sequências de quadros‑chave da mesma forma.
 
-**Q: O Aspose.3D suporta tipos de interpolação de quadros‑chave além de Bezier e Linear?**  
-A: Sim, ele também suporta `Interpolation.Step` e `Interpolation.Cubic` para maior controle.
+### Q7: O Aspose.3D suporta tipos de interpolação de quadros‑chave além de Bezier e Linear?
 
-**Q: Como posso visualizar a animação antes de exportar?**  
-A: O Aspose.3D fornece um visualizador simples em sua API; alternativamente, carregue o FBX exportado em um visualizador 3D como o Autodesk FBX Review.
+Sim, ele também suporta `Interpolation.Step` e `Interpolation.Cubic` para maior controle.
 
-**Q: É possível animar vários cubos simultaneamente?**  
-A: Crie nós separados para cada cubo, recupere suas respectivas propriedades e vincule sequências de quadros‑chave independentes.
+### Q8: Como posso visualizar a animação antes de exportar?
+
+O Aspose.3D fornece um visualizador simples em sua API; alternativamente, carregue o FBX exportado em um visualizador 3D como o Autodesk FBX Review.
+
+### Q9: É possível animar vários cubos simultaneamente?
+
+Crie nós separados para cada cubo, recupere suas respectivas propriedades e vincule sequências de quadros‑chave independentes.
 
 ## Conclusão
 

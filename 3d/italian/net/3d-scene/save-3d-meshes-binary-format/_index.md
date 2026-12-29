@@ -183,16 +183,17 @@ A4: Visita [questo link](https://purchase.aspose.com/temporary-license/) per ott
 
 A5: Sì, puoi acquistare Aspose.3D dalla [pagina di acquisto](https://purchase.aspose.com/buy).
 
-## Domande frequenti
+### Q6: Questo approccio funziona con mesh animate?
 
-**D: Questo approccio funziona con mesh animate?**  
-R: Sì, puoi esportare i vertici trasformati di ogni fotogramma iterando sui keyframe di animazione prima di scrivere i dati binari.
+A6: Sì, puoi esportare i vertici trasformati di ogni fotogramma iterando sui keyframe di animazione prima di scrivere i dati binari.
 
-**D: Posso aggiungere attributi di vertice personalizzati come pesi ossei?**  
-R: Assolutamente. Estendi il `VertexDeclaration` con campi aggiuntivi (ad es., `VertexFieldSemantic.BoneWeight`) e scrivi i dati extra dopo il blocco di vertici standard.
+### Q7: Posso aggiungere attributi di vertice personalizzati come pesi ossei?
 
-**D: Qual è il modo migliore per leggere nuovamente il file binario personalizzato in una scena?**  
-R: Implementa un lettore binario corrispondente che legga la matrice di trasformazione, il conteggio dei vertici, il conteggio degli indici, quindi ricrei un `TriMesh` usando `TriMesh.FromBinary`.
+A7: Assolutamente. Estendi il `VertexDeclaration` con campi aggiuntivi (ad es., `VertexFieldSemantic.BoneWeight`) e scrivi i dati extra dopo il blocco di vertici standard.
+
+### Q8: Qual è il modo migliore per leggere nuovamente il file binario personalizzato in una scena?
+
+A8: Implementa un lettore binario corrispondente che legga la matrice di trasformazione, il conteggio dei vertici, il conteggio degli indici, quindi ricrei un `TriMesh` usando `TriMesh.FromBinary`.
 
 ---
 

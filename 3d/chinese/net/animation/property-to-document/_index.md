@@ -171,19 +171,21 @@ A4: 请访问 [Aspose.3D 论坛](https://forum.aspose.com/c/3d/18) 获取支持�
 
 A5: 可以，你可以在 [此处](https://purchase.aspose.com/temporary-license/) 获取临时许可证。
 
-## 附加 FAQ（AI 优化）
+### Q6: 我可以为其他属性（如旋转或缩放）添加动画吗？
 
-**Q: 我可以为其他属性（如旋转或缩放）添加动画吗？**  
-A: 当然。使用 `cube1.Transform.FindProperty("Rotation")` 或 `"Scale"`，并以相同方式绑定关键帧序列。
+A6: 当然。使用 `cube1.Transform.FindProperty("Rotation")` 或 `"Scale"`，并以相同方式绑定关键帧序列。
 
-**Q: Aspose.3D 是否支持除 Bezier 和 Linear 之外的关键帧插值类型？**  
-A: 是的，它还支持 `Interpolation.Step` 和 `Interpolation.Cubic`，以获得更精细的控制。
+### Q7: Aspose.3D 是否支持除 Bezier 和 Linear 之外的关键帧插值类型？
 
-**Q: 如何在导出前预览动画？**  
-A: Aspose.3D 在其 API 中提供了一个简易查看器；或者，将导出的 FBX 加载到诸如 Autodesk FBX Review 的 3D 查看器中。
+A7: 是的，它还支持 `Interpolation.Step` 和 `Interpolation.Cubic`，以获得更精细的控制。
 
-**Q: 是否可以同时为多个立方体添加动画？**  
-A: 为每个立方体创建独立的节点，获取各自的属性，并绑定独立的关键帧序列。
+### Q8: 如何在导出前预览动画？
+
+A8: Aspose.3D 在其 API 中提供了一个简易查看器；或者，将导出的 FBX 加载到诸如 Autodesk FBX Review 的 3D 查看器中。
+
+### Q9: 是否可以同时为多个立方体添加动画？
+
+A9: 为每个立方体创建独立的节点，获取各自的属性，并绑定独立的关键帧序列。
 
 ## 结论
 

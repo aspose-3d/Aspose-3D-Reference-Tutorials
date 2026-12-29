@@ -167,21 +167,19 @@ Sí, puedes obtener una prueba gratuita [here](https://releases.aspose.com/).
 **P5: ¿Cómo obtengo una licencia temporal para Aspose.3D?**  
 Puedes obtener una licencia temporal [here](https://purchase.aspose.com/temporary-license/).
 
-## Preguntas frecuentes
-
-**P: ¿Puedo reutilizar la misma malla para personajes animados?**  
+**P6: ¿Puedo reutilizar la misma malla para personajes animados?**  
 Sí, la malla compartida puede animarse mediante rigs esqueléticos o morph targets mientras cada nodo conserva su propio material.
 
-**P: ¿La exportación FBX conserva las coordenadas UV?**  
+**P7: ¿La exportación FBX conserva las coordenadas UV?**  
 Absolutamente, Aspose.3D escribe datos UV completos, por lo que las texturas se mapean correctamente en las herramientas posteriores.
 
-**P: ¿Cuál es el tamaño máximo de archivo que Aspose.3D puede manejar?**  
+**P8: ¿Cuál es el tamaño máximo de archivo que Aspose.3D puede manejar?**  
 La biblioteca puede transmitir mallas que superen los 2 GB sin cargar todo el archivo en memoria, lo que la hace adecuada para escenas grandes.
 
-**P: ¿Cómo cambio la versión de FBX?**  
+**P9: ¿Cómo cambio la versión de FBX?**  
 Pasa un valor diferente del enum `FileFormat`, como `FileFormat.FBX201400ASCII`, a `scene.save`.
 
-**P: ¿Es posible exportar solo un subconjunto de nodos?**  
+**P10: ¿Es posible exportar solo un subconjunto de nodos?**  
 Sí, puedes crear una nueva `Scene`, añadir los nodos deseados y luego guardar esa escena a FBX.
 
 ## Conclusión

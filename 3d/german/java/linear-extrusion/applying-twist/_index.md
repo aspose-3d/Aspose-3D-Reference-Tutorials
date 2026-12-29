@@ -156,36 +156,41 @@ A4: Holen Sie sich eine temporäre Lizenz von der [temporary license page](https
 
 A5: Kaufen Sie Aspose 3D für Java über die [buying page](https://purchase.aspose.com/buy).
 
-## Zusätzliche FAQ (KI‑optimiert)
+### F6: Kann ich die Drehrichtung des Twists ändern?
 
-**Q: Kann ich die Drehrichtung des Twists ändern?**  
-A: Ja – übergeben Sie einen negativen Winkel an `setTwist()`, um in die entgegengesetzte Richtung zu drehen.
+A6: Ja – übergeben Sie einen negativen Winkel an `setTwist()`, um in die entgegengesetzte Richtung zu drehen.
 
-**Q: Ist es möglich, unterschiedliche Twist‑Werte entlang der Extrusion anzuwenden?**  
-A: Aspose 3D Java wendet einen einheitlichen Twist an; für variable Twists müssten Sie mehrere Segmente manuell erzeugen.
+### F7: Ist es möglich, unterschiedliche Twist‑Werte entlang der Extrusion anzuwenden?
 
-**Q: Wie kann ich die exportierte OBJ‑Datei ansehen?**  
-A: Jeder gängige 3‑D‑Viewer (z. B. Blender, MeshLab) kann OBJ‑Dateien öffnen.
+A7: Aspose 3D Java wendet einen einheitlichen Twist an; für variable Twists müssten Sie mehrere Segmente manuell erzeugen.
 
-**Q: Unterstützt die Bibliothek Textur‑Mapping bei verdrehten Extrusionen?**  
-A: Ja – nach der Extrusion können Sie dem Mesh des Knotens Materialien oder UV‑Koordinaten zuweisen.
+### F8: Wie kann ich die exportierte OBJ‑Datei ansehen?
 
-## Schnellreferenz‑FAQ (neu)
+A8: Jeder gängige 3‑D‑Viewer (z. B. Blender, MeshLab) kann OBJ‑Dateien öffnen.
 
-**Q: Wie exportiere ich OBJ mit Aspose 3D Java?**  
-A: Rufen Sie `scene.save("output.obj", FileFormat.WAVEFRONTOBJ);` nach dem Aufbau der Szene auf.
+### F9: Unterstützt die Bibliothek Textur‑Mapping bei verdrehten Extrusionen?
 
-**Q: Wie viele Slices werden für glatte Twists empfohlen?**  
-A: 100 Slices bieten einen guten Kompromiss zwischen Glätte und Leistung für die meisten Modelle.
+A9: Ja – nach der Extrusion können Sie dem Mesh des Knotens Materialien oder UV‑Koordinaten zuweisen.
 
-**Q: Kann ich diesen Code in einem Maven‑Projekt verwenden?**  
-A: Ja – fügen Sie die Aspose 3D Java‑Abhängigkeit zu Ihrer `pom.xml` hinzu und derselbe Code funktioniert unverändert.
+### F10: Wie exportiere ich OBJ mit Aspose 3D Java?
 
-**Q: Benötige ich eine Lizenz für Entwicklungs‑Builds?**  
-A: Eine temporäre Lizenz reicht für die Evaluierung aus; für den kommerziellen Einsatz ist eine Voll‑Lizenz erforderlich.
+A10: Rufen Sie `scene.save("output.obj", FileFormat.WAVEFRONTOBJ);` nach dem Aufbau der Szene auf.
 
-**Q: Wird Java 11 unterstützt?**  
-A: Auf jeden Fall – Aspose 3D Java ist kompatibel mit Java 8 bis Java 17.
+### F11: Wie viele Slices werden für glatte Twists empfohlen?
+
+A11: 100 Slices bieten einen guten Kompromiss zwischen Glätte und Leistung für die meisten Modelle.
+
+### F12: Kann ich diesen Code in einem Maven‑Projekt verwenden?
+
+A12: Ja – fügen Sie die Aspose 3D Java‑Abhängigkeit zu Ihrer `pom.xml` hinzu und derselbe Code funktioniert unverändert.
+
+### F13: Benötige ich eine Lizenz für Entwicklungs‑Builds?
+
+A13: Eine temporäre Lizenz reicht für die Evaluierung aus; für den kommerziellen Einsatz ist eine Voll‑Lizenz erforderlich.
+
+### F14: Wird Java 11 unterstützt?
+
+A14: Auf jeden Fall – Aspose 3D Java ist kompatibel mit Java 8 bis Java 17.
 
 ## Fazit
 

@@ -175,16 +175,14 @@ R4: Visita [this link](https://purchase.aspose.com/temporary-license/) para obte
 ### P5: ¿Puedo comprar Aspose.3D para .NET?
 R5: Sí, puedes comprar Aspose.3D desde la [purchase page](https://purchase.aspose.com/buy).
 
-## Preguntas frecuentes
+### P6: ¿Este enfoque funciona con mallas animadas?
+R6: Sí, puedes exportar los vértices transformados de cada fotograma iterando sobre los fotogramas clave de animación antes de escribir los datos binarios.
 
-**Q: ¿Este enfoque funciona con mallas animadas?**  
-A: Sí, puedes exportar los vértices transformados de cada fotograma iterando sobre los fotogramas clave de animación antes de escribir los datos binarios.
+### P7: ¿Puedo añadir atributos de vértice personalizados como pesos óseos?
+R7: Absolutamente. Extiende el `VertexDeclaration` con campos adicionales (p.ej., `VertexFieldSemantic.BoneWeight`) y escribe los datos extra después del bloque de vértices estándar.
 
-**Q: ¿Puedo añadir atributos de vértice personalizados como pesos óseos?**  
-A: Absolutamente. Extiende el `VertexDeclaration` con campos adicionales (p.ej., `VertexFieldSemantic.BoneWeight`) y escribe los datos extra después del bloque de vértices estándar.
-
-**Q: ¿Cuál es la mejor manera de leer el archivo binario personalizado de nuevo en una escena?**  
-A: Implementa un lector binario correspondiente que lea la matriz de transformación, el recuento de vértices, el recuento de índices, y luego reconstruya un `TriMesh` usando `TriMesh.FromBinary`.
+### P8: ¿Cuál es la mejor manera de leer el archivo binario personalizado de nuevo en una escena?
+R8: Implementa un lector binario correspondiente que lea la matriz de transformación, el recuento de vértices, el recuento de índices, y luego reconstruya un `TriMesh` usando `TriMesh.FromBinary`.
 
 ---
 

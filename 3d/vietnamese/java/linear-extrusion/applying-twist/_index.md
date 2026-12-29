@@ -151,36 +151,32 @@ A4: Nhận giấy phép tạm thời từ [temporary license page](https://purch
 ### Q5: Tôi có thể mua Aspose 3D cho Java ở đâu?
 A5: Mua Aspose 3D cho Java từ [buying page](https://purchase.aspose.com/buy).
 
-## FAQ bổ sung (tối ưu AI)
+### Q6: Tôi có thể thay đổi hướng xoắn không?
+A6: Có – truyền một góc âm vào `setTwist()` để quay theo hướng ngược lại.
 
-**Q: Tôi có thể thay đổi hướng xoắn không?**  
-A: Có – truyền một góc âm vào `setTwist()` để quay theo hướng ngược lại.
+### Q7: Có thể áp dụng các giá trị twist khác nhau dọc theo extrusion không?
+A7: Aspose 3D Java áp dụng twist đồng nhất; để có twist biến đổi bạn cần tạo nhiều đoạn thủ công.
 
-**Q: Có thể áp dụng các giá trị twist khác nhau dọc theo extrusion không?**  
-A: Aspose 3D Java áp dụng twist đồng nhất; để có twist biến đổi bạn cần tạo nhiều đoạn thủ công.
+### Q8: Làm sao để xem file OBJ đã xuất?
+A8: Bất kỳ trình xem 3‑D tiêu chuẩn nào (ví dụ, Blender, MeshLab) đều có thể mở file OBJ.
 
-**Q: Làm sao để xem file OBJ đã xuất?**  
-A: Bất kỳ trình xem 3‑D tiêu chuẩn nào (ví dụ, Blender, MeshLab) đều có thể mở file OBJ.
+### Q9: Thư viện có hỗ trợ texture mapping trên các extrusion có twist không?
+A9: Có – sau khi extrusion bạn có thể gán vật liệu hoặc tọa độ UV cho mesh của node.
 
-**Q: Thư viện có hỗ trợ texture mapping trên các extrusion có twist không?**  
-A: Có – sau khi extrusion bạn có thể gán vật liệu hoặc tọa độ UV cho mesh của node.
+### Q10: Làm sao để xuất OBJ với Aspose 3D Java?
+A10: Gọi `scene.save("output.obj", FileFormat.WAVEFRONTOBJ);` sau khi xây dựng scene.
 
-## FAQ tham khảo nhanh (mới)
+### Q11: Số slice đề xuất cho twist mượt là bao nhiêu?
+A11: 100 slices cung cấp sự cân bằng tốt giữa độ mượt và hiệu năng cho hầu hết các mô hình.
 
-**Q: Làm sao để xuất OBJ với Aspose 3D Java?**  
-A: Gọi `scene.save("output.obj", FileFormat.WAVEFRONTOBJ);` sau khi xây dựng scene.
+### Q12: Tôi có thể dùng đoạn code này trong dự án Maven không?
+A12: Có – thêm dependency Aspose 3D Java vào `pom.xml` và đoạn code sẽ hoạt động mà không thay đổi.
 
-**Q: Số slice đề xuất cho twist mượt là bao nhiêu?**  
-A: 100 slices cung cấp sự cân bằng tốt giữa độ mượt và hiệu năng cho hầu hết các mô hình.
+### Q13: Tôi có cần giấy phép cho các bản build phát triển không?
+A13: Giấy phép tạm thời đủ cho việc đánh giá; giấy phép đầy đủ cần cho triển khai thương mại.
 
-**Q: Tôi có thể dùng đoạn code này trong dự án Maven không?**  
-A: Có – thêm dependency Aspose 3D Java vào `pom.xml` và đoạn code sẽ hoạt động mà không thay đổi.
-
-**Q: Tôi có cần giấy phép cho các bản build phát triển không?**  
-A: Giấy phép tạm thời đủ cho việc đánh giá; giấy phép đầy đủ cần cho triển khai thương mại.
-
-**Q: Java 11 có được hỗ trợ không?**  
-A: Hoàn toàn – Aspose 3D Java tương thích với Java 8 tới Java 17.
+### Q14: Java 11 có được hỗ trợ không?
+A14: Hoàn toàn – Aspose 3D Java tương thích với Java 8 tới Java 17.
 
 ## Kết luận
 

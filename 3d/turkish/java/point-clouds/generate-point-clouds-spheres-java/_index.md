@@ -162,27 +162,20 @@ C: Kesinlikle. three.js, dosyayı doğrudan okuyarak gerçek zamanlı renderleme
 **S: Daha iyi sonuçlar için `opt.setCompressionLevel()` çağırmam gerekiyor mu?**  
 C: Varsayılan seviye (5) çoğu durumda yeterlidir. Dosya boyutu kritikse, **0** (en hızlı) ile **10** (en yüksek sıkıştırma) arasında değerler deneyerek hız ve boyut dengesini ayarlayın.
 
-## SSS
+**S: Aspose.3D'yi ücretsiz kullanabilir miyim?**  
+C: Evet, Aspose.3D'yi ücretsiz deneme sürümüyle keşfedebilirsiniz. Başlamak için [burayı](https://releases.aspose.com/) ziyaret edin.
 
-### S1: Aspose.3D'yi ücretsiz kullanabilir miyim?
+**S: Aspose.3D için destek nereden bulunur?**  
+C: Destek ve toplulukla iletişime geçmek için [Aspose.3D forumunu](https://forum.aspose.com/c/3d/18) kullanabilirsiniz.
 
-C1: Evet, Aspose.3D'yi ücretsiz deneme sürümüyle keşfedebilirsiniz. Başlamak için [burayı](https://releases.aspose.com/) ziyaret edin.
+**S: Aspose.3D'yi nasıl satın alabilirim?**  
+C: Aspose.3D'yi satın almak ve tam potansiyelini açmak için [satın alma sayfasını](https://purchase.aspose.com/buy) ziyaret edin.
 
-### S2: Aspose.3D için destek nereden bulunur?
+**S: Geçici bir lisans mevcut mu?**  
+C: Evet, geliştirme ihtiyaçlarınız için [buradan](https://purchase.aspose.com/temporary-license/) geçici bir lisans alabilirsiniz.
 
-C2: Destek ve toplulukla iletişime geçmek için [Aspose.3D forumunu](https://forum.aspose.com/c/3d/18) kullanabilirsiniz.
-
-### S3: Aspose.3D'yi nasıl satın alabilirim?
-
-C3: Aspose.3D'yi satın almak ve tam potansiyelini açmak için [satın alma sayfasını](https://purchase.aspose.com/buy) ziyaret edin.
-
-### S4: Geçici bir lisans mevcut mu?
-
-C4: Evet, geliştirme ihtiyaçlarınız için [buradan](https://purchase.aspose.com/temporary-license/) geçici bir lisans alabilirsiniz.
-
-### S5: Belgeleri nereden bulabilirim?
-
-C5: Ayrıntılı bilgi için [Aspose.3D Java belgelerine](https://reference.aspose.com/3d/java/) göz atın.
+**S: Belgeleri nereden bulabilirim?**  
+C: Ayrıntılı bilgi için [Aspose.3D Java belgelerine](https://reference.aspose.com/3d/java/) göz atın.
 
 ## Sonuç
 

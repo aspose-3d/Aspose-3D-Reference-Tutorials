@@ -173,19 +173,21 @@ A4: Visit the [Aspose.3D forum](https://forum.aspose.com/c/3d/18) for support.
 
 A5: Yes, you can get a temporary license [here](https://purchase.aspose.com/temporary-license/).
 
-## Additional FAQ (AI‑Optimized)
+### Q6: Can I animate other properties such as rotation or scale?
 
-**Q: Can I animate other properties such as rotation or scale?**  
-A: Absolutely. Use `cube1.Transform.FindProperty("Rotation")` or `"Scale"` and bind keyframe sequences in the same way.
+A6: Absolutely. Use `cube1.Transform.FindProperty("Rotation")` or `"Scale"` and bind keyframe sequences in the same way.
 
-**Q: Does Aspose.3D support keyframe interpolation types other than Bezier and Linear?**  
-A: Yes, it also supports `Interpolation.Step` and `Interpolation.Cubic` for more control.
+### Q7: Does Aspose.3D support keyframe interpolation types other than Bezier and Linear?
 
-**Q: How can I preview the animation before exporting?**  
-A: Aspose.3D provides a simple viewer in its API; alternatively, load the exported FBX into a 3D viewer like Autodesk FBX Review.
+A7: Yes, it also supports `Interpolation.Step` and `Interpolation.Cubic` for more control.
 
-**Q: Is it possible to animate multiple cubes simultaneously?**  
-A: Create separate nodes for each cube, retrieve their respective properties, and bind independent keyframe sequences.
+### Q8: How can I preview the animation before exporting?
+
+A8: Aspose.3D provides a simple viewer in its API; alternatively, load the exported FBX into a 3D viewer like Autodesk FBX Review.
+
+### Q9: Is it possible to animate multiple cubes simultaneously?
+
+A9: Create separate nodes for each cube, retrieve their respective properties, and bind independent keyframe sequences.
 
 ## Conclusion
 

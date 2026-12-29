@@ -155,16 +155,14 @@ A4: Aspose.3D topluluk forumunu [burada](https://forum.aspose.com/c/3d/18) ziyar
 **S5: Aspose.3D for Java satın almayı mı düşünüyorsunuz?**  
 A5: Satın alma seçeneklerini [burada](https://purchase.aspose.com/buy) inceleyin.
 
-## Sıkça Sorulan Sorular
+**S6: Dışa aktarılan OBJ nokta bulutunu Unity'de kullanabilir miyim?**  
+A6: Evet, Unity'nin OBJ içe aktarıcısı köşe verilerini okur, bu yüzden nokta bulutu bir dizi nokta olarak görünecektir.
 
-**S: Dışa aktarılan OBJ nokta bulutunu Unity'de kullanabilir miyim?**  
-Evet, Unity'nin OBJ içe aktarıcısı köşe verilerini okur, bu yüzden nokta bulutu bir dizi nokta olarak görünecektir.
+**S7: OBJ dosyasını görselleştirirken nokta boyutunu kontrol etmenin bir yolu var mı?**  
+A7: Nokta boyutu bir render ayarıdır; içe aktardıktan sonra görüntüleyicinizde veya grafik motorunuzda ayarlayabilirsiniz.
 
-**S: OBJ dosyasını görselleştirirken nokta boyutunu kontrol etmenin bir yolu var mı?**  
-Nokta boyutu bir render ayarıdır; içe aktardıktan sonra görüntüleyicinizde veya grafik motorunuzda ayarlayabilirsiniz.
-
-**S: Aspose.3D, PLY gibi diğer nokta‑bulut formatlarını destekliyor mu?**  
-Şu anda nokta‑bulutu dışa aktarımı için yalnızca OBJ desteklenmektedir; gerekirse OBJ'yi üçüncü‑taraf araçlarla PLY'ye dönüştürebilirsiniz.
+**S8: Aspose.3D, PLY gibi diğer nokta‑bulut formatlarını destekliyor mu?**  
+A8: Şu anda nokta‑bulutu dışa aktarımı için yalnızca OBJ desteklenmektedir; gerekirse OBJ'yi üçüncü‑taraf araçlarla PLY'ye dönüştürebilirsiniz.
 
 ---
 

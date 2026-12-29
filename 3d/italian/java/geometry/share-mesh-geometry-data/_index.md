@@ -167,22 +167,20 @@ R4: Sì, puoi ottenere una prova gratuita [qui](https://releases.aspose.com/).
 **D5: Come ottengo una licenza temporanea per Aspose.3D?**  
 R5: Puoi ottenere una licenza temporanea [qui](https://purchase.aspose.com/temporary-license/).
 
-## Domande frequenti
+**D6: Posso riutilizzare la stessa mesh per personaggi animati?**  
+R6: Sì, la mesh condivisa può essere animata tramite scheletri o morph target mentre ogni nodo mantiene il proprio materiale.
 
-**D: Posso riutilizzare la stessa mesh per personaggi animati?**  
-R: Sì, la mesh condivisa può essere animata tramite scheletri o morph target mentre ogni nodo mantiene il proprio materiale.
+**D7: L'esportazione FBX preserva le coordinate UV?**  
+R7: Assolutamente sì, Aspose.3D scrive tutti i dati UV, così le texture si mappano correttamente negli strumenti successivi.
 
-**D: L'esportazione FBX preserva le coordinate UV?**  
-R: Assolutamente sì, Aspose.3D scrive tutti i dati UV, così le texture si mappano correttamente negli strumenti successivi.
+**D8: Qual è la dimensione massima del file che Aspose.3D può gestire?**  
+R8: La libreria può streammare mesh superiori a 2 GB senza caricare l'intero file in memoria, rendendola adatta a scene di grandi dimensioni.
 
-**D: Qual è la dimensione massima del file che Aspose.3D può gestire?**  
-R: La libreria può streammare mesh superiori a 2 GB senza caricare l'intero file in memoria, rendendola adatta a scene di grandi dimensioni.
+**D9: Come cambio la versione FBX?**  
+R9: Passa un valore diverso dell'enum `FileFormat`, ad esempio `FileFormat.FBX201400ASCII`, a `scene.save`.
 
-**D: Come cambio la versione FBX?**  
-R: Passa un valore diverso dell'enum `FileFormat`, ad esempio `FileFormat.FBX201400ASCII`, a `scene.save`.
-
-**D: È possibile esportare solo un sottoinsieme di nodi?**  
-R: Sì, puoi creare una nuova `Scene`, aggiungere i nodi desiderati e poi salvare quella scena in FBX.
+**D10: È possibile esportare solo un sottoinsieme di nodi?**  
+R10: Sì, puoi creare una nuova `Scene`, aggiungere i nodi desiderati e poi salvare quella scena in FBX.
 
 ## Conclusione
 

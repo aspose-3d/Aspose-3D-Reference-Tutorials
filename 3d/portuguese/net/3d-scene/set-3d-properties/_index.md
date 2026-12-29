@@ -163,22 +163,20 @@ A4: Consulte a [documentação](https://reference.aspose.com/3d/net/) para orien
 ### Q5: Posso experimentar o Aspose.3D for .NET gratuitamente antes de comprar?
 A5: Claro! Baixe a [versão de avaliação gratuita](https://releases.aspose.com/) para explorar seus recursos.
 
-## Perguntas Frequentes
+### Q6: O que representa o `Vector3(1, 0, 1)`?
+A6: Define a cor difusa como magenta (vermelho = 1, verde = 0, azul = 1) no espaço de cor linear.
 
-**Q: O que representa o `Vector3(1, 0, 1)`?**  
-**A:** Define a cor difusa como magenta (vermelho = 1, verde = 0, azul = 1) no espaço de cor linear.
+### Q7: Preciso chamar `scene.Save` após mudar propriedades?
+A7: Sim, persistir a cena grava suas modificações no disco; caso contrário, as alterações permanecem apenas na memória.
 
-**Q: Preciso chamar `scene.Save` após mudar propriedades?**  
-**A:** Sim, persistir a cena grava suas modificações no disco; caso contrário, as alterações permanecem apenas na memória.
+### Q8: Posso enumerar atributos FBX personalizados?
+A8: Absolutamente. O `PropertyCollection` incluirá quaisquer atributos personalizados, que podem ser acessados via `GetProperty("customName")`.
 
-**Q: Posso enumerar atributos FBX personalizados?**  
-**A:** Absolutamente. O `PropertyCollection` incluirá quaisquer atributos personalizados, que podem ser acessados via `GetProperty("customName")`.
+### Q9: Existe uma maneira de atualizar em lote vários materiais?
+A9: Percorra `scene.RootNode.ChildNodes` e repita as etapas de modificação de propriedade para cada material.
 
-**Q: Existe uma maneira de atualizar em lote vários materiais?**  
-**A:** Percorra `scene.RootNode.ChildNodes` e repita as etapas de modificação de propriedade para cada material.
-
-**Q: O Aspose.3D suporta .NET 6?**  
-**A:** Sim, a biblioteca é totalmente compatível com .NET 6 e versões posteriores.
+### Q10: O Aspose.3D suporta .NET 6?
+A10: Sim, a biblioteca é totalmente compatível com .NET 6 e versões posteriores.
 
 **Última atualização:** 2026-03-28  
 **Testado com:** Aspose.3D 24.11 for .NET  

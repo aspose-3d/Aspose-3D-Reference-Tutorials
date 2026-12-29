@@ -146,19 +146,21 @@ A4: Utilizza il metodo `setFileSystem(new DummyFileSystem())` nella classe `ObjS
 
 A5: Sì, usa il metodo `setFileSystem(new LocalFileSystem(MyDir))` nella classe `ObjSaveOptions` per salvare le dipendenze localmente.
 
-## Domande frequenti
+### Q6: Aspose.3D supporta la conversione batch di più file in FBX?
 
-**D: Aspose.3D supporta la conversione batch di più file in FBX?**  
-R: Sì, puoi iterare su una collezione di oggetti `Scene` e chiamare `scene.save(..., new FbxSaveOptions())` per ciascun file.
+A6: Sì, puoi iterare su una collezione di oggetti `Scene` e chiamare `scene.save(..., new FbxSaveOptions())` per ciascun file.
 
-**D: Posso convertire una scena che contiene animazioni in FBX?**  
-R: Assolutamente. Aspose.3D preserva i dati di animazione quando utilizzi `FbxSaveOptions`. Assicurati solo che la scena di origine includa nodi animati.
+### Q7: Posso convertire una scena che contiene animazioni in FBX?
 
-**D: Esiste un modo per ridurre la dimensione del file FBX senza perdere la qualità della geometria?**  
-R: Abilita la compressione mesh tramite `FbxSaveOptions.setCompressionLevel(int)` e considera la quantizzazione delle posizioni dei vertici con `DracoSaveOptions`.
+A7: Assolutamente. Aspose.3D preserva i dati di animazione quando utilizzi `FbxSaveOptions`. Assicurati solo che la scena di origine includa nodi animati.
 
-**D: Quale modello di licenza è richiesto per il deployment commerciale?**  
-R: È necessaria una licenza a pagamento di Aspose.3D per l'uso in produzione. È disponibile una licenza di valutazione gratuita per sviluppo e test.
+### Q8: Esiste un modo per ridurre la dimensione del file FBX senza perdere la qualità della geometria?
+
+A8: Abilita la compressione mesh tramite `FbxSaveOptions.setCompressionLevel(int)` e considera la quantizzazione delle posizioni dei vertici con `DracoSaveOptions`.
+
+### Q9: Quale modello di licenza è richiesto per il deployment commerciale?
+
+A9: È necessaria una licenza a pagamento di Aspose.3D per l'uso in produzione. È disponibile una licenza di valutazione gratuita per sviluppo e test.
 
 ## Conclusione
 

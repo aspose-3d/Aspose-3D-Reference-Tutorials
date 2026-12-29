@@ -161,27 +161,20 @@ A: 完全相容。three.js 內建 Draco 載入器，可直接讀取該檔案進�
 **Q: 我需要呼叫 `opt.setCompressionLevel()` 以獲得更好結果嗎？**  
 A: 預設等級（5）適用於大多數情況。若檔案大小關鍵，可在 **0**（最快）至 **10**（最高壓縮）之間測試，以平衡速度與大小。
 
-## 常見問答
+**Q: 我可以免費使用 Aspose.3D 嗎？**  
+A: 可以，您可以透過免費試用來探索 Aspose.3D。前往 [here](https://releases.aspose.com/) 開始使用。
 
-### Q1：我可以免費使用 Aspose.3D 嗎？
+**Q: 我可以在哪裡取得 Aspose.3D 的支援？**  
+A: 您可在 [Aspose.3D forum](https://forum.aspose.com/c/3d/18) 上取得支援並與社群互動。
 
-A1：可以，您可以透過免費試用來探索 Aspose.3D。前往 [here](https://releases.aspose.com/) 開始使用。
+**Q: 我要如何購買 Aspose.3D？**  
+A: 前往 [purchase page](https://purchase.aspose.com/buy) 購買 Aspose.3D，解鎖全部功能。
 
-### Q2：我可以在哪裡取得 Aspose.3D 的支援？
+**Q: 是否提供臨時授權？**  
+A: 可以，您可於 [here](https://purchase.aspose.com/temporary-license/) 取得臨時授權，以滿足開發需求。
 
-A2：您可在 [Aspose.3D forum](https://forum.aspose.com/c/3d/18) 上取得支援並與社群互動。
-
-### Q3：我要如何購買 Aspose.3D？
-
-A3：前往 [purchase page](https://purchase.aspose.com/buy) 購買 Aspose.3D，解鎖全部功能。
-
-### Q4：是否提供臨時授權？
-
-A4：可以，您可於 [here](https://purchase.aspose.com/temporary-license/) 取得臨時授權，以滿足開發需求。
-
-### Q5：我可以在哪裡找到文件？
-
-A5：請參考詳細的 [Aspose.3D Java documentation](https://reference.aspose.com/3d/java/) 取得完整資訊。
+**Q: 我可以在哪裡找到文件？**  
+A: 請參考詳細的 [Aspose.3D Java documentation](https://reference.aspose.com/3d/java/) 取得完整資訊。
 
 ## 結論
 

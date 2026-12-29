@@ -168,22 +168,20 @@ A: Zdecydowanie. three.js zawiera ładowarkę Draco, która odczytuje plik bezpo
 **Q: Czy muszę wywołać `opt.setCompressionLevel()` dla lepszych rezultatów?**  
 A: Domyślny poziom (5) działa w większości przypadków. Jeśli rozmiar pliku jest krytyczny, eksperymentuj z wartościami od **0** (najszybszy) do **10** (maksymalna kompresja), aby zrównoważyć szybkość i rozmiar.
 
-## FAQ
+**Q: Czy mogę używać Aspose.3D za darmo?**  
+A: Tak, możesz eksplorować Aspose.3D w wersji próbnej. Odwiedź [tutaj](https://releases.aspose.com/), aby rozpocząć.
 
-### Q1: Czy mogę używać Aspose.3D za darmo?
-A1: Tak, możesz eksplorować Aspose.3D w wersji próbnej. Odwiedź [tutaj](https://releases.aspose.com/), aby rozpocząć.
+**Q: Gdzie mogę znaleźć wsparcie dla Aspose.3D?**  
+A: Wsparcie i kontakt ze społecznością znajdziesz na [forum Aspose.3D](https://forum.aspose.com/c/3d/18).
 
-### Q2: Gdzie mogę znaleźć wsparcie dla Aspose.3D?
-A2: Wsparcie i kontakt ze społecznością znajdziesz na [forum Aspose.3D](https://forum.aspose.com/c/3d/18).
+**Q: Jak mogę zakupić Aspose.3D?**  
+A: Odwiedź [stronę zakupu](https://purchase.aspose.com/buy), aby kupić Aspose.3D i odblokować jego pełny potencjał.
 
-### Q3: Jak mogę zakupić Aspose.3D?
-A3: Odwiedź [stronę zakupu](https://purchase.aspose.com/buy), aby kupić Aspose.3D i odblokować jego pełny potencjał.
+**Q: Czy dostępna jest tymczasowa licencja?**  
+A: Tak, tymczasową licencję możesz uzyskać [tutaj](https://purchase.aspose.com/temporary-license/) na potrzeby rozwoju.
 
-### Q4: Czy dostępna jest tymczasowa licencja?
-A4: Tak, tymczasową licencję możesz uzyskać [tutaj](https://purchase.aspose.com/temporary-license/) na potrzeby rozwoju.
-
-### Q5: Gdzie mogę znaleźć dokumentację?
-A5: Zapoznaj się ze szczegółową [dokumentacją Aspose.3D Java](https://reference.aspose.com/3d/java/), aby uzyskać pełne informacje.
+**Q: Gdzie mogę znaleźć dokumentację?**  
+A: Zapoznaj się ze szczegółową [dokumentacją Aspose.3D Java](https://reference.aspose.com/3d/java/), aby uzyskać pełne informacje.
 
 ## Zakończenie
 

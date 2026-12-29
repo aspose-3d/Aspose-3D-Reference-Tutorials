@@ -167,22 +167,20 @@ A4: Evet, ücretsiz denemeyi [here](https://releases.aspose.com/) adresinden ala
 **Q5: Aspose.3D için geçici bir lisans nasıl elde ederim?**  
 A5: Geçici lisansı [here](https://purchase.aspose.com/temporary-license/) adresinden alabilirsiniz.
 
-## Sık Sorulan Sorular
+**Q6: Aynı mesh'i animasyonlu karakterler için yeniden kullanabilir miyim?**  
+A6: Evet, paylaşılan mesh iskelet rig'leri veya morf hedefleriyle animasyonlandırılabilir ve her düğüm kendi malzemesini korur.
 
-**Q: Aynı mesh'i animasyonlu karakterler için yeniden kullanabilir miyim?**  
-A: Evet, paylaşılan mesh iskelet rig'leri veya morf hedefleriyle animasyonlandırılabilir ve her düğüm kendi malzemesini korur.
+**Q7: FBX dışa aktarımı UV koordinatlarını korur mu?**  
+A7: Kesinlikle, Aspose.3D tam UV verisini yazar, böylece dokular sonraki araçlarda doğru şekilde haritalanır.
 
-**Q: FBX dışa aktarımı UV koordinatlarını korur mu?**  
-A: Kesinlikle, Aspose.3D tam UV verisini yazar, böylece dokular sonraki araçlarda doğru şekilde haritalanır.
+**Q8: Aspose.3D'nin işleyebileceği maksimum dosya boyutu nedir?**  
+A8: Kütüphane, tüm dosyayı belleğe yüklemeden 2 GB'yi aşan mesh'leri akış olarak işleyebilir, bu da büyük sahneler için uygundur.
 
-**Q: Aspose.3D'nin işleyebileceği maksimum dosya boyutu nedir?**  
-A: Kütüphane, tüm dosyayı belleğe yüklemeden 2 GB'yi aşan mesh'leri akış olarak işleyebilir, bu da büyük sahneler için uygundur.
+**Q9: FBX sürümünü nasıl değiştiririm?**  
+A9: `scene.save`'e `FileFormat.FBX201400ASCII` gibi farklı bir `FileFormat` enum değeri geçirerek.
 
-**Q: FBX sürümünü nasıl değiştiririm?**  
-A: `scene.save`'e `FileFormat.FBX201400ASCII` gibi farklı bir `FileFormat` enum değeri geçirerek.
-
-**Q: Sadece bir düğüm alt kümesini dışa aktarmak mümkün mü?**  
-A: Evet, yeni bir `Scene` oluşturup istediğiniz düğümleri ekleyebilir ve ardından o sahneyi FBX olarak kaydedebilirsiniz.
+**Q10: Sadece bir düğüm alt kümesini dışa aktarmak mümkün mü?**  
+A10: Evet, yeni bir `Scene` oluşturup istediğiniz düğümleri ekleyebilir ve ardından o sahneyi FBX olarak kaydedebilirsiniz.
 
 ## Sonuç
 

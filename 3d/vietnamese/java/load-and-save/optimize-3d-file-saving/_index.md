@@ -146,19 +146,21 @@ A4: Sử dụng phương thức `setFileSystem(new DummyFileSystem())` trong l�
 
 A5: Có, sử dụng phương thức `setFileSystem(new LocalFileSystem(MyDir))` trong lớp `ObjSaveOptions` để lưu các phụ thuộc cục bộ.
 
-## Các câu hỏi thường gặp
+### Q6: Aspose.3D có hỗ trợ chuyển đổi hàng loạt nhiều tệp sang FBX không?
 
-**Q: Aspose.3D có hỗ trợ chuyển đổi hàng loạt nhiều tệp sang FBX không?**  
-A: Có, bạn có thể lặp qua một collection của các đối tượng `Scene` và gọi `scene.save(..., new FbxSaveOptions())` cho mỗi tệp.
+A6: Có, bạn có thể lặp qua một collection của các đối tượng `Scene` và gọi `scene.save(..., new FbxSaveOptions())` cho mỗi tệp.
 
-**Q: Tôi có thể chuyển đổi một cảnh có chứa animation sang FBX không?**  
-A: Chắc chắn. Aspose.3D giữ lại dữ liệu animation khi bạn sử dụng `FbxSaveOptions`. Chỉ cần đảm bảo rằng cảnh nguồn bao gồm các node có animation.
+### Q7: Tôi có thể chuyển đổi một cảnh có chứa animation sang FBX không?
 
-**Q: Có cách nào giảm kích thước tệp FBX mà không mất chất lượng geometry không?**  
-A: Bật nén lưới qua `FbxSaveOptions.setCompressionLevel(int)` và cân nhắc lượng tử vị trí đỉnh bằng `DracoSaveOptions`.
+A7: Chắc chắn. Aspose.3D giữ lại dữ liệu animation khi bạn sử dụng `FbxSaveOptions`. Chỉ cần đảm bảo rằng cảnh nguồn bao gồm các node có animation.
 
-**Q: Mô hình giấy phép nào được yêu cầu cho triển khai thương mại?**  
-A: Cần một giấy phép Aspose.3D trả phí cho việc sử dụng trong môi trường production. Một giấy phép đánh giá miễn phí có sẵn cho phát triển và thử nghiệm.
+### Q8: Có cách nào giảm kích thước tệp FBX mà không mất chất lượng geometry không?
+
+A8: Bật nén lưới qua `FbxSaveOptions.setCompressionLevel(int)` và cân nhắc lượng tử vị trí đỉnh bằng `DracoSaveOptions`.
+
+### Q9: Mô hình giấy phép nào được yêu cầu cho triển khai thương mại?
+
+A9: Cần một giấy phép Aspose.3D trả phí cho việc sử dụng trong môi trường production. Một giấy phép đánh giá miễn phí có sẵn cho phát triển và thử nghiệm.
 
 ## Kết luận
 

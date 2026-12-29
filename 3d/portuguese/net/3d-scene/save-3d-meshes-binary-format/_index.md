@@ -181,16 +181,17 @@ R4: Visite [este link](https://purchase.aspose.com/temporary-license/) para obte
 
 R5: Sim, você pode comprar o Aspose.3D na [página de compra](https://purchase.aspose.com/buy).
 
-## Perguntas Frequentes
+### Q6: Essa abordagem funciona com malhas animadas?
 
-**Q: Essa abordagem funciona com malhas animadas?**  
-A: Sim, você pode exportar os vértices transformados de cada quadro iterando sobre os keyframes de animação antes de gravar os dados binários.
+R6: Sim, você pode exportar os vértices transformados de cada quadro iterando sobre os keyframes de animação antes de gravar os dados binários.
 
-**Q: Posso adicionar atributos de vértice personalizados, como pesos de ossos?**  
-A: Absolutamente. Expanda o `VertexDeclaration` com campos adicionais (por exemplo, `VertexFieldSemantic.BoneWeight`) e grave os dados extras após o bloco padrão de vértices.
+### Q7: Posso adicionar atributos de vértice personalizados, como pesos de ossos?
 
-**Q: Qual é a melhor maneira de ler o arquivo binário personalizado de volta para uma cena?**  
-A: Implemente um leitor binário correspondente que leia a matriz de transformação, a contagem de vértices, a contagem de índices e, então, reconstrua um `TriMesh` usando `TriMesh.FromBinary`.
+R7: Absolutamente. Expanda o `VertexDeclaration` com campos adicionais (por exemplo, `VertexFieldSemantic.BoneWeight`) e grave os dados extras após o bloco padrão de vértices.
+
+### Q8: Qual é a melhor maneira de ler o arquivo binário personalizado de volta para uma cena?
+
+R8: Implemente um leitor binário correspondente que leia a matriz de transformação, a contagem de vértices, a contagem de índices e, então, reconstrua um `TriMesh` usando `TriMesh.FromBinary`.
 
 ---
 

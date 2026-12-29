@@ -177,19 +177,21 @@ A4: Odwiedź [forum Aspose.3D](https://forum.aspose.com/c/3d/18) w celu uzyskani
 
 A5: Tak, możesz uzyskać tymczasową licencję [tutaj](https://purchase.aspose.com/temporary-license/).
 
-## Dodatkowe FAQ (optymalizowane AI)
+### Q6: Czy mogę animować inne właściwości, takie jak rotacja lub skalowanie?
 
-**Q: Czy mogę animować inne właściwości, takie jak rotacja lub skalowanie?**  
-A: Oczywiście. Użyj `cube1.Transform.FindProperty("Rotation")` lub `"Scale"` i wiąż sekwencje klatek kluczowych w ten sam sposób.
+A6: Oczywiście. Użyj `cube1.Transform.FindProperty("Rotation")` lub `"Scale"` i wiąż sekwencje klatek kluczowych w ten sam sposób.
 
-**Q: Czy Aspose.3D obsługuje typy interpolacji klatek kluczowych inne niż Bezier i Linear?**  
-A: Tak, obsługuje także `Interpolation.Step` i `Interpolation.Cubic` dla większej kontroli.
+### Q7: Czy Aspose.3D obsługuje typy interpolacji klatek kluczowych inne niż Bezier i Linear?
 
-**Q: Jak mogę podglądnąć animację przed eksportem?**  
-A: Aspose.3D udostępnia prosty podgląd w swoim API; alternatywnie, załaduj wyeksportowany FBX do przeglądarki 3D, takiej jak Autodesk FBX Review.
+A7: Tak, obsługuje także `Interpolation.Step` i `Interpolation.Cubic` dla większej kontroli.
 
-**Q: Czy można animować wiele sześcianów jednocześnie?**  
-A: Utwórz osobne węzły dla każdego sześcianu, pobierz ich odpowiednie właściwości i wiąż niezależne sekwencje klatek kluczowych.
+### Q8: Jak mogę podglądnąć animację przed eksportem?
+
+A8: Aspose.3D udostępnia prosty podgląd w swoim API; alternatywnie, załaduj wyeksportowany FBX do przeglądarki 3D, takiej jak Autodesk FBX Review.
+
+### Q9: Czy można animować wiele sześcianów jednocześnie?
+
+A9: Utwórz osobne węzły dla każdego sześcianu, pobierz ich odpowiednie właściwości i wiąż niezależne sekwencje klatek kluczowych.
 
 ## Podsumowanie
 

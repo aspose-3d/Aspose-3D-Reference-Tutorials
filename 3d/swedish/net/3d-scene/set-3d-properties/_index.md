@@ -162,22 +162,20 @@ A4: Se [dokumentationen](https://reference.aspose.com/3d/net/) för omfattande v
 ### Q5: Kan jag prova Aspose.3D för .NET gratis innan jag köper?
 A5: Självklart! Ladda ner [gratis provversion](https://releases.aspose.com/) för att utforska dess funktioner.
 
-## Vanliga frågor
+### Q6: Vad representerar `Vector3(1, 0, 1)`?
+A6: Det sätter den diffusa färgen till magenta (röd = 1, grön = 0, blå = 1) i linjärt färgrymd.
 
-**Q: Vad representerar `Vector3(1, 0, 1)`?**  
-A: Det sätter den diffusa färgen till magenta (röd = 1, grön = 0, blå = 1) i linjärt färgrymd.
+### Q7: Måste jag anropa `scene.Save` efter att ha ändrat egenskaper?
+A7: Ja, att spara scenen skriver dina ändringar till disk; annars förblir förändringarna bara i minnet.
 
-**Q: Måste jag anropa `scene.Save` efter att ha ändrat egenskaper?**  
-A: Ja, att spara scenen skriver dina ändringar till disk; annars förblir förändringarna bara i minnet.
+### Q8: Kan jag enumerera anpassade FBX‑attribut?
+A8: Absolut. `PropertyCollection` kommer att inkludera alla anpassade attribut, som du kan komma åt via `GetProperty("customName")`.
 
-**Q: Kan jag enumerera anpassade FBX‑attribut?**  
-A: Absolut. `PropertyCollection` kommer att inkludera alla anpassade attribut, som du kan komma åt via `GetProperty("customName")`.
+### Q9: Finns det ett sätt att batch‑uppdatera flera material?
+A9: Loop igenom `scene.RootNode.ChildNodes` och upprepa stegen för egenskapsmodifiering för varje material.
 
-**Q: Finns det ett sätt att batch‑uppdatera flera material?**  
-A: Loop igenom `scene.RootNode.ChildNodes` och upprepa stegen för egenskapsmodifiering för varje material.
-
-**Q: Stöder Aspose.3D .NET 6?**  
-A: Ja, biblioteket är fullt kompatibelt med .NET 6 och senare.
+### Q10: Stöder Aspose.3D .NET 6?
+A10: Ja, biblioteket är fullt kompatibelt med .NET 6 och senare.
 
 ---
 

@@ -162,22 +162,20 @@ A4: Consulta la [documentazione](https://reference.aspose.com/3d/net/) per una g
 ### Q5: Posso provare Aspose.3D per .NET gratuitamente prima di acquistare?
 A5: Certamente! Scarica la [versione di prova gratuita](https://releases.aspose.com/) per esplorare le sue funzionalità.
 
-## Domande frequenti
+### Q6: Cosa rappresenta `Vector3(1, 0, 1)`?
+A6: Imposta il colore diffuso a magenta (rosso = 1, verde = 0, blu = 1) nello spazio colore lineare.
 
-**D: Cosa rappresenta `Vector3(1, 0, 1)`?**  
-R: Imposta il colore diffuso a magenta (rosso = 1, verde = 0, blu = 1) nello spazio colore lineare.
+### Q7: Devo chiamare `scene.Save` dopo aver modificato le proprietà?
+A7: Sì, persistere la scena scrive le modifiche su disco; altrimenti le modifiche rimangono solo in memoria.
 
-**D: Devo chiamare `scene.Save` dopo aver modificato le proprietà?**  
-R: Sì, persistere la scena scrive le modifiche su disco; altrimenti le modifiche rimangono solo in memoria.
+### Q8: Posso enumerare attributi FBX personalizzati?
+A8: Assolutamente. `PropertyCollection` includerà tutti gli attributi personalizzati, che puoi accedere tramite `GetProperty("customName")`.
 
-**D: Posso enumerare attributi FBX personalizzati?**  
-R: Assolutamente. `PropertyCollection` includerà tutti gli attributi personalizzati, che puoi accedere tramite `GetProperty("customName")`.
+### Q9: Esiste un modo per aggiornare in batch più materiali?
+A9: Scorri `scene.RootNode.ChildNodes` e ripeti i passaggi di modifica delle proprietà per ogni materiale.
 
-**D: Esiste un modo per aggiornare in batch più materiali?**  
-R: Scorri `scene.RootNode.ChildNodes` e ripeti i passaggi di modifica delle proprietà per ogni materiale.
-
-**D: Aspose.3D supporta .NET 6?**  
-R: Sì, la libreria è pienamente compatibile con .NET 6 e versioni successive.
+### Q10: Aspose.3D supporta .NET 6?
+A10: Sì, la libreria è pienamente compatibile con .NET 6 e versioni successive.
 
 ---
 

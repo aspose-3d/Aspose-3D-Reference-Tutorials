@@ -207,17 +207,19 @@ System.out.println("\nTransformation added successfully to node.\nFile saved at 
 ## Frequently Asked Questions
 
 **Q: Can I apply multiple transformations to a single 3D node?**  
-A: Yes. Create separate matrices for each transformation (translation, rotation, scaling) and **concatenate transformation matrices** using multiplication before assigning the final matrix.
+Yes. Create separate matrices for each transformation (translation, rotation, scaling) and **concatenate transformation matrices** using multiplication before assigning the final matrix.
 
-**Q: How can I rotate a 3D object in Aspose.3D?**  **Q: How can I rotate a 3D object in Aspose.3D?**  \nA: Build a rotation matrix (e.g., around the Y-axis) by creating a `Matrix4` with the appropriate values, and concatenate it with any existing matrix.
+**Q: How can I rotate a 3D object in Aspose.3D?**  
+How can I rotate a 3D object in Aspose.3D?**  \nA: Build a rotation matrix (e.g., around the Y-axis) by creating a `Matrix4` with the appropriate values, and concatenate it with any existing matrix.
+
 **Q: Is there a limit to the size of the 3D scenes I can create?**  
-A: The practical limit is dictated by your system’s memory and CPU. Aspose.3D is designed to handle large scenes efficiently, but monitor resource usage for extremely complex models.
+The practical limit is dictated by your system’s memory and CPU. Aspose.3D is designed to handle large scenes efficiently, but monitor resource usage for extremely complex models.
 
 **Q: Where can I find additional examples and documentation?**  
-A: Visit the [Aspose.3D documentation](https://reference.aspose.com/3d/java/) for a full list of APIs, code samples, and best‑practice guides.
+Visit the [Aspose.3D documentation](https://reference.aspose.com/3d/java/) for a full list of APIs, code samples, and best‑practice guides.
 
 **Q: How do I obtain a temporary license for Aspose.3D?**  
-A: You can get a temporary license [here](https://purchase.aspose.com/temporary-license/).
+You can get a temporary license [here](https://purchase.aspose.com/temporary-license/).
 
 ## Conclusion
 

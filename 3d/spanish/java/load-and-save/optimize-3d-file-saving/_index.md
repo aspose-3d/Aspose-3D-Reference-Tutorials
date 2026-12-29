@@ -146,19 +146,21 @@ R4: Utilice el método `setFileSystem(new DummyFileSystem())` en la clase `ObjSa
 
 R5: Sí, use el método `setFileSystem(new LocalFileSystem(MyDir))` en la clase `ObjSaveOptions` para guardar las dependencias localmente.
 
-## Preguntas frecuentes
+### P6: ¿Aspose.3D admite la conversión por lotes de varios archivos a FBX?
 
-**P: ¿Aspose.3D admite la conversión por lotes de varios archivos a FBX?**  
-R: Sí, puede iterar sobre una colección de objetos `Scene` y llamar a `scene.save(..., new FbxSaveOptions())` para cada archivo.
+R6: Sí, puede iterar sobre una colección de objetos `Scene` y llamar a `scene.save(..., new FbxSaveOptions())` para cada archivo.
 
-**P: ¿Puedo convertir una escena que contiene animaciones a FBX?**  
-R: Absolutamente. Aspose.3D conserva los datos de animación cuando usa `FbxSaveOptions`. Solo asegúrese de que la escena de origen incluya nodos animados.
+### P7: ¿Puedo convertir una escena que contiene animaciones a FBX?
 
-**P: ¿Hay una forma de reducir el tamaño del archivo FBX sin perder la calidad de la geometría?**  
-R: Active la compresión de malla mediante `FbxSaveOptions.setCompressionLevel(int)` y considere cuantizar las posiciones de los vértices con `DracoSaveOptions`.
+R7: Absolutamente. Aspose.3D conserva los datos de animación cuando usa `FbxSaveOptions`. Solo asegúrese de que la escena de origen incluya nodos animados.
 
-**P: ¿Qué modelo de licencia se requiere para el despliegue comercial?**  
-R: Se requiere una licencia paga de Aspose.3D para uso en producción. Una licencia de evaluación gratuita está disponible para desarrollo y pruebas.
+### P8: ¿Hay una forma de reducir el tamaño del archivo FBX sin perder la calidad de la geometría?
+
+R8: Active la compresión de malla mediante `FbxSaveOptions.setCompressionLevel(int)` y considere cuantizar las posiciones de los vértices con `DracoSaveOptions`.
+
+### P9: ¿Qué modelo de licencia se requiere para el despliegue comercial?
+
+R9: Se requiere una licencia paga de Aspose.3D para uso en producción. Una licencia de evaluación gratuita está disponible para desarrollo y pruebas.
 
 ## Conclusión
 

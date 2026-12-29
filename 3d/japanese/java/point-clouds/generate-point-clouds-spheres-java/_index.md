@@ -161,27 +161,20 @@ A: 完全に互換性があります。three.js には Draco ローダーが組�
 **Q: より良い結果を得るために `opt.setCompressionLevel()` を呼び出す必要がありますか？**  
 A: デフォルトレベル（5）はほとんどのケースで十分です。ファイルサイズが重要な場合は、**0**（最速）から **10**（最大圧縮）までの値を試して、速度とサイズのバランスを調整してください。
 
-## FAQ
+**Q: Aspose.3Dは無料で使用できますか？**  
+A: はい、無料トライアルで Aspose.3D を試すことができます。開始するには [here](https://releases.aspose.com/) をご覧ください。
 
-### Q1: Aspose.3Dは無料で使用できますか？
+**Q: Aspose.3Dのサポートはどこで見つけられますか？**  
+A: サポートは [Aspose.3D フォーラム](https://forum.aspose.com/c/3d/18) で見つけ、コミュニティと交流できます。
 
-A1: はい、無料トライアルで Aspose.3D を試すことができます。開始するには [here](https://releases.aspose.com/) をご覧ください。
+**Q: Aspose.3Dを購入するには？**  
+A: Aspose.3D を購入し、すべての機能を利用するには [購入ページ](https://purchase.aspose.com/buy) をご覧ください。
 
-### Q2: Aspose.3Dのサポートはどこで見つけられますか？
+**Q: 一時ライセンスはありますか？**  
+A: はい、開発用に一時ライセンスを [here](https://purchase.aspose.com/temporary-license/) から取得できます。
 
-A2: サポートは [Aspose.3D フォーラム](https://forum.aspose.com/c/3d/18) で見つけ、コミュニティと交流できます。
-
-### Q3: Aspose.3Dを購入するには？
-
-A3: Aspose.3D を購入し、すべての機能を利用するには [購入ページ](https://purchase.aspose.com/buy) をご覧ください。
-
-### Q4: 一時ライセンスはありますか？
-
-A4: はい、開発用に一時ライセンスを [here](https://purchase.aspose.com/temporary-license/) から取得できます。
-
-### Q5: ドキュメントはどこにありますか？
-
-A5: 詳細は [Aspose.3D Java ドキュメント](https://reference.aspose.com/3d/java/) を参照してください。
+**Q: ドキュメントはどこにありますか？**  
+A: 詳細は [Aspose.3D Java ドキュメント](https://reference.aspose.com/3d/java/) を参照してください。
 
 ## 結論
 

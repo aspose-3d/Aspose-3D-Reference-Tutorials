@@ -155,16 +155,14 @@ A4: Visita il forum della community Aspose.3D [qui](https://forum.aspose.com/c/3
 **D5: Vuoi acquistare Aspose.3D per Java?**  
 A5: Esplora le opzioni di acquisto [qui](https://purchase.aspose.com/buy).
 
-## Domande Frequenti
+**D6: Posso usare la nuvola di punti OBJ esportata in Unity?**  
+A6: Sì, l'importatore OBJ di Unity legge i dati dei vertici, quindi la nuvola di punti apparirà come una raccolta di punti.
 
-**D: Posso usare la nuvola di punti OBJ esportata in Unity?**  
-A: Sì, l'importatore OBJ di Unity legge i dati dei vertici, quindi la nuvola di punti apparirà come una raccolta di punti.
+**D7: C'è un modo per controllare la dimensione dei punti durante la visualizzazione del file OBJ?**  
+A7: La dimensione dei punti è un'impostazione di rendering; puoi regolarla nel tuo visualizzatore o motore grafico dopo l'importazione.
 
-**D: C'è un modo per controllare la dimensione dei punti durante la visualizzazione del file OBJ?**  
-A: La dimensione dei punti è un'impostazione di rendering; puoi regolarla nel tuo visualizzatore o motore grafico dopo l'importazione.
-
-**D: Aspose.3D supporta altri formati di nuvole di punti come PLY?**  
-A: Attualmente solo OBJ è supportato per l'esportazione di nuvole di punti; puoi convertire OBJ in PLY usando strumenti di terze parti se necessario.
+**D8: Aspose.3D supporta altri formati di nuvole di punti come PLY?**  
+A8: Attualmente solo OBJ è supportato per l'esportazione di nuvole di punti; puoi convertire OBJ in PLY usando strumenti di terze parti se necessario.
 
 ---
 

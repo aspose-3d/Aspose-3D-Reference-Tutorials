@@ -135,31 +135,29 @@ scene.save("Your Document Directory" + "export3DSceneAsPointCloud.obj", opt);
 
 ## 常見問答
 
-**Q1：在哪裡可以找到 Aspose.3D for Java 的文件說明？**  
-A1：完整的文件說明可於 [此處](https://reference.aspose.com/3d/java/) 取得。
+**Q1: 在哪裡可以找到 Aspose.3D for Java 的文件說明？**  
+A1: 完整的文件說明可於 [此處](https://reference.aspose.com/3d/java/) 取得。
 
-**Q2：如何下載 Aspose.3D for Java？**  
-A2：可從 [此處](https://releases.aspose.com/3d/java/) 下載函式庫。
+**Q2: 如何下載 Aspose.3D for Java？**  
+A2: 可從 [此處](https://releases.aspose.com/3d/java/) 下載函式庫。
 
-**Q3：是否提供免費試用？**  
-A3：有，請於 [此處](https://releases.aspose.com/) 體驗免費試用。
+**Q3: 是否提供免費試用？**  
+A3: 有，請於 [此處](https://releases.aspose.com/) 體驗免費試用。
 
-**Q4：需要協助或有任何問題？**  
-A4：請前往 Aspose.3D 社群論壇 [此處](https://forum.aspose.com/c/3d/18)。
+**Q4: 需要協助或有任何問題？**  
+A4: 請前往 Aspose.3D 社群論壇 [此處](https://forum.aspose.com/c/3d/18)。
 
-**Q5：想購買 Aspose.3D for Java？**  
-A5：可於 [此處](https://purchase.aspose.com/buy) 了解購買方案。
+**Q5: 想購買 Aspose.3D for Java？**  
+A5: 可於 [此處](https://purchase.aspose.com/buy) 了解購買方案。
 
-## 常見問題
+**Q6: 我可以在 Unity 中使用匯出的 OBJ 點雲嗎？**  
+A6: 可以，Unity 的 OBJ 匯入器會讀取頂點資料，點雲會以點集合的形式顯示。
 
-**Q：我可以在 Unity 中使用匯出的 OBJ 點雲嗎？**  
-A：可以，Unity 的 OBJ 匯入器會讀取頂點資料，點雲會以點集合的形式顯示。
+**Q7: 在可視化 OBJ 檔案時，有辦法控制點的大小嗎？**  
+A7: 點的大小屬於渲染設定，您可在檢視器或圖形引擎中於匯入後調整。
 
-**Q：在可視化 OBJ 檔案時，有辦法控制點的大小嗎？**  
-A：點的大小屬於渲染設定，您可在檢視器或圖形引擎中於匯入後調整。
-
-**Q：Aspose.3D 是否支援其他點雲格式，例如 PLY？**  
-A：目前僅支援 OBJ 作為點雲匯出格式；如需 PLY，可使用第三方工具將 OBJ 轉換為 PLY。
+**Q8: Aspose.3D 是否支援其他點雲格式，例如 PLY？**  
+A8: 目前僅支援 OBJ 作為點雲匯出格式；如需 PLY，可使用第三方工具將 OBJ 轉換為 PLY。
 
 **最後更新：** 2026-07-09  
 **測試於：** Aspose.3D for Java 24.12  

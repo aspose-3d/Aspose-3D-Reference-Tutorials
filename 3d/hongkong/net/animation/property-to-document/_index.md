@@ -151,39 +151,41 @@ Console.WriteLine("\nAnimation property added successfully to document.\nFile sa
 
 ## 常見問答
 
-### Q1：在哪裡可以找到 Aspose.3D 文件？
+### Q1: 在哪裡可以找到 Aspose.3D 文件？
 
-A1：文件可於 [此處](https://reference.aspose.com/3d/net/) 取得。
+A1: 文件可於 [此處](https://reference.aspose.com/3d/net/) 取得。
 
-### Q2：如何下載 Aspose.3D for .NET？
+### Q2: 如何下載 Aspose.3D for .NET？
 
-A2：可從 [發行頁面](https://releases.aspose.com/3d/net/) 下載。
+A2: 可從 [發行頁面](https://releases.aspose.com/3d/net/) 下載。
 
-### Q3：是否提供免費試用？
+### Q3: 是否提供免費試用？
 
-A3：是的，你可在 [此處](https://releases.aspose.com/) 取得免費試用。
+A3: 是的，你可在 [此處](https://releases.aspose.com/) 取得免費試用。
 
-### Q4：在哪裡可以取得 Aspose.3D 支援？
+### Q4: 在哪裡可以取得 Aspose.3D 支援？
 
-A4：請前往 [Aspose.3D 論壇](https://forum.aspose.com/c/3d/18) 取得支援。
+A4: 請前往 [Aspose.3D 論壇](https://forum.aspose.com/c/3d/18) 取得支援。
 
-### Q5：我可以取得臨時授權嗎？
+### Q5: 我可以取得臨時授權嗎？
 
-A5：是的，你可在 [此處](https://purchase.aspose.com/temporary-license/) 取得臨時授權。
+A5: 是的，你可在 [此處](https://purchase.aspose.com/temporary-license/) 取得臨時授權。
 
-## 其他常見問答（AI 優化）
+### Q6: 我可以動畫化其他屬性，例如旋轉或縮放嗎？
 
-**Q：我可以動畫化其他屬性，例如旋轉或縮放嗎？**  
-**A：** 當然可以。使用 `cube1.Transform.FindProperty("Rotation")` 或 `"Scale"`，並以相同方式綁定關鍵影格序列。
+A6: 當然可以。使用 `cube1.Transform.FindProperty("Rotation")` 或 `"Scale"`，並以相同方式綁定關鍵影格序列。
 
-**Q：Aspose.3D 是否支援除 Bezier 與 Linear 之外的關鍵影格插值類型？**  
-**A：** 是的，它亦支援 `Interpolation.Step` 與 `Interpolation.Cubic` 以提供更多控制。
+### Q7: Aspose.3D 是否支援除 Bezier 與 Linear 之外的關鍵影格插值類型？
 
-**Q：我該如何在匯出前預覽動畫？**  
-**A：** Aspose.3D 在 API 中提供簡易檢視器；或者將匯出的 FBX 載入如 Autodesk FBX Review 等 3D 檢視器。
+A7: 是的，它亦支援 `Interpolation.Step` 與 `Interpolation.Cubic` 以提供更多控制。
 
-**Q：是否能同時動畫化多個立方體？**  
-**A：** 為每個立方體建立獨立節點，取得各自的屬性，並綁定獨立的關鍵影格序列。
+### Q8: 我該如何在匯出前預覽動畫？
+
+A8: Aspose.3D 在 API 中提供簡易檢視器；或者將匯出的 FBX 載入如 Autodesk FBX Review 等 3D 檢視器。
+
+### Q9: 是否能同時動畫化多個立方體？
+
+A9: 為每個立方體建立獨立節點，取得各自的屬性，並綁定獨立的關鍵影格序列。
 
 ## 結論
 

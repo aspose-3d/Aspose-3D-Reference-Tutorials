@@ -155,16 +155,14 @@ A4: Besuchen Sie das Aspose.3D‑Community‑Forum [hier](https://forum.aspose.c
 **Q5: Möchten Sie Aspose.3D für Java erwerben?**  
 A5: Erkunden Sie die Kaufoptionen [hier](https://purchase.aspose.com/buy).
 
-## Häufig gestellte Fragen
+**Q6: Kann ich die exportierte OBJ‑Punktwolke in Unity verwenden?**  
+A6: Ja, Unitys OBJ‑Importer liest Scheitelpunktdaten, sodass die Punktwolke als Sammlung von Punkten erscheint.
 
-**Q: Kann ich die exportierte OBJ‑Punktwolke in Unity verwenden?**  
-A: Ja, Unitys OBJ‑Importer liest Scheitelpunktdaten, sodass die Punktwolke als Sammlung von Punkten erscheint.
+**Q7: Gibt es eine Möglichkeit, die Punktgröße beim Visualisieren der OBJ‑Datei zu steuern?**  
+A7: Die Punktgröße ist eine Rendering‑Einstellung; Sie können sie in Ihrem Viewer oder Ihrer Grafik‑Engine nach dem Import anpassen.
 
-**Q: Gibt es eine Möglichkeit, die Punktgröße beim Visualisieren der OBJ‑Datei zu steuern?**  
-A: Die Punktgröße ist eine Rendering‑Einstellung; Sie können sie in Ihrem Viewer oder Ihrer Grafik‑Engine nach dem Import anpassen.
-
-**Q: Unterstützt Aspose.3D andere Punktwolken‑Formate wie PLY?**  
-A: Derzeit wird nur OBJ für den Punktwolken‑Export unterstützt; Sie können OBJ bei Bedarf mit Drittanbieter‑Tools in PLY konvertieren.
+**Q8: Unterstützt Aspose.3D andere Punktwolken‑Formate wie PLY?**  
+A8: Derzeit wird nur OBJ für den Punktwolken‑Export unterstützt; Sie können OBJ bei Bedarf mit Drittanbieter‑Tools in PLY konvertieren.
 
 ---
 
