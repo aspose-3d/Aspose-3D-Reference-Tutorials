@@ -115,7 +115,9 @@ import com.aspose.threed.*;
 
 import java.io.*;
 import java.util.List;
-```## 1. lépés: 3D modell betöltése (convert fbx to mesh)
+```
+
+## 1. lépés: 3D modell betöltése (convert fbx to mesh)
 
 ```java
 Scene scene = new Scene();
@@ -147,7 +149,9 @@ import java.io.*;
 import java.util.List;
 import com.aspose.threed.*;
 
-````java
+```
+
+```java
 try (DataOutputStream writer = new DataOutputStream(new BufferedOutputStream(new FileOutputStream("Your Document Directory" + "Save3DMeshesInCustomBinaryFormat_out")))) {    scene.getRootNode().accept(new NodeVisitor() {
         @Override
         public boolean call(Node node) {

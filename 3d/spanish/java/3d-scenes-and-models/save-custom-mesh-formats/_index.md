@@ -117,7 +117,9 @@ import com.aspose.threed.*;
 
 import java.io.*;
 import java.util.List;
-```## Paso 1: cargar el modelo 3D (convertir fbx a malla)
+```
+
+## Paso 1: cargar el modelo 3D (convertir fbx a malla)
 
 ```java
 Scene scene = new Scene();
@@ -149,7 +151,9 @@ import java.io.*;
 import java.util.List;
 import com.aspose.threed.*;
 
-````java
+```
+
+```java
 try (DataOutputStream writer = new DataOutputStream(new BufferedOutputStream(new FileOutputStream("Your Document Directory" + "Save3DMeshesInCustomBinaryFormat_out")))) {    scene.getRootNode().accept(new NodeVisitor() {
         @Override
         public boolean call(Node node) {
