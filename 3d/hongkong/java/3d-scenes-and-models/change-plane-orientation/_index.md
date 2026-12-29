@@ -1,28 +1,31 @@
 ---
-date: 2026-10-24
-description: 了解如何使用 Aspose.3D 在 Java 中匯出 OBJ 檔案並變更平面方向。本分步指南示範如何建立斜坡平面並匯出 3D 模型 OBJ。
+date: 2026-12-29
+description: 了解如何在 Java 中使用 Aspose.3D 建立斜面並匯出 OBJ 檔案。本指南將一步步說明如何調整平面方向以及有效匯出 3D 模型。
+images:
+- /java/3d-scenes-and-models/change-plane-orientation/og-image.png
 keywords:
-- how to export obj
-- create sloped plane
+- create sloped plane java
 - export 3d model obj
+- export obj from java
 - adjust plane orientation
-lastmod: 2026-10-24
-linktitle: 如何在 Java 中匯出 OBJ 並變更平面方向
-og_description: 了解如何使用 Aspose.3D 在 Java 中匯出 OBJ 並變更平面方向。遵循本指南即可有效建立斜坡平面並匯出 3D 模型 OBJ。
+- Aspose.3D Java
+lastmod: 2026-12-29
+linktitle: 如何在 Java 中建立斜面並匯出 OBJ 檔案
+og_description: 了解如何在 Java 中建立斜面並使用 Aspose.3D 匯出 OBJ。依循步驟說明調整平面方向並儲存 3D 模型。
 og_image_alt: 'Tutorial: export OBJ and adjust plane orientation in Java with Aspose.3D'
-og_title: 如何在 Java 中匯出 OBJ 並變更平面方向
+og_title: 如何在 Java 中建立斜面並匯出 OBJ 檔案
 schemas:
 - author: Aspose
-  dateModified: '2026-10-24'
-  description: Learn how to export OBJ files and change plane orientation in Java
-    using Aspose.3D. This step‑by‑step guide shows creating a sloped plane and exporting
+  dateModified: '2026-12-29'
+  description: Learn how to create a sloped plane in Java and export an OBJ file using
+    Aspose.3D. This step‑by‑step guide shows adjusting plane orientation and exporting
     a 3D model OBJ.
-  headline: How to export OBJ and change plane orientation in Java
+  headline: How to create sloped plane in Java and export OBJ file
   type: TechArticle
-- description: Learn how to export OBJ files and change plane orientation in Java
-    using Aspose.3D. This step‑by‑step guide shows creating a sloped plane and exporting
+- description: Learn how to create a sloped plane in Java and export an OBJ file using
+    Aspose.3D. This step‑by‑step guide shows adjusting plane orientation and exporting
     a 3D model OBJ.
-  name: How to export OBJ and change plane orientation in Java
+  name: How to create sloped plane in Java and export OBJ file
   steps:
   - name: set document directory path
     text: Define where the exported OBJ file will be saved. ` Replace `"Your Document
@@ -46,13 +49,14 @@ schemas:
       offering the same feature set.
     question: Can I use Aspose.3D for Java with other programming languages?
   - answer: Certainly! You can explore the features of Aspose.3D by accessing the
-      free trial [here](https://releases.aspose.com/).
+      free trial [free trial page](https://releases.aspose.com/).
     question: Is a free trial available for Aspose.3D?
   - answer: For any queries or assistance, visit our [support forum](https://forum.aspose.com/c/3d/18).
     question: Where can I find support for Aspose.3D?
   - answer: To purchase Aspose.3D, visit our [buy page](https://purchase.aspose.com/buy).
     question: How can I purchase Aspose.3D?
-  - answer: Yes, if you need a temporary license, you can obtain one [here](https://purchase.aspose.com/temporary-license/).
+  - answer: Yes, if you need a temporary license, you can obtain one [temporary license
+      page](https://purchase.aspose.com/temporary-license/).
     question: Is there a temporary license option?
   type: FAQPage
 second_title: Aspose.3D Java API
@@ -62,7 +66,7 @@ tags:
 - Java 3D
 - plane orientation
 - 3D modeling
-title: 如何在 Java 中匯出 OBJ 並變更平面方向
+title: 如何在 Java 中建立斜面並匯出 OBJ 檔案
 url: /zh-hant/java/3d-scenes-and-models/change-plane-orientation/
 weight: 10
 ---
@@ -71,36 +75,37 @@ weight: 10
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# 如何在 Java 中匯出 OBJ 並變更平面方向
+# 如何在 Java 中建立斜面並匯出 OBJ 檔案
 
-## 介紹
+## 簡介
 
-在本教學中，您將學習 **如何匯出 OBJ** 以及在 Java 中使用 Aspose.3D API 變更平面方向。調整平面的上向量 (up‑vector) 可讓您在 **建立 3D 場景** 工作流程中對物件放置進行精細控制——非常適合遊戲、模擬和建築可視化等需要精確定位的情境。Aspose.3D Java API 可從 Aspose 的主要下載頁面 [here](https://releases.aspose.com/) 取得。
+在本教學中，您將學習 **how to export OBJ** 以及 **create sloped plane java**，使用 Aspose.3D API。調整平面的 up‑vector 可讓您在 **create 3D scene** 工作流程中對物件放置進行精細控制——非常適合對精確定位有要求的遊戲、模擬和建築可視化。Aspose.3D Java API 可從 Aspose 的主要下載頁面 [Aspose 下載頁面](https://releases.aspose.com/) 取得。
 
 ## 快速解答
-- **「匯出 OBJ」是什麼意思？** 它是指將 3‑D 場景轉換為 Wavefront OBJ 格式，一種被廣泛支援的網格檔案類型。  
-- **為什麼要調整平面方向？** 改變平面的上向量可讓您在場景中精確對齊幾何體。  
-- **執行程式碼是否需要授權？** 免費試用可用於開發；商業授權則需於正式環境使用。  
-- **支援哪個 Java 版本？** Aspose.3D 支援 Java 8 及以上版本。  
-- **我可以匯出其他格式嗎？** 可以——API 亦支援 FBX、STL 等多種格式。
 
-## 什麼是「變更平面方向」？
+- **What does “export OBJ” mean?** 它表示將 3‑D 場景轉換為 Wavefront OBJ 格式，這是一種通用支援的網格檔案類型。  
+- **Why adjust plane orientation?** 更改平面的 up‑vector 可讓您在場景中將幾何體精確對齊至所需位置。  
+- **Do I need a license to run the code?** 免費試用可用於開發；商業授權則需於正式環境使用。  
+- **Which Java version is supported?** Aspose.3D 支援 Java 8 及更新版本。  
+- **Can I export other formats?** 可以——API 亦支援 FBX、STL 等多種格式。  
 
-變更平面方向是指調整平面的上向量，使平面相對於預設的 XY 平面傾斜，從而能夠建立斜坡、屋頂或自訂參考平面等傾斜表面。此操作會直接影響幾何體在 **匯出 OBJ** 前的定位方式。
+## 什麼是「change plane orientation」？
 
-## 為什麼要修改平面方向？
+變更平面方向是指調整平面的 up‑vector，使平面相對於預設的 XY‑plane 傾斜，從而能建立斜坡、屋頂或自訂參考平面等斜面。此操作會直接影響幾何體在 **export OBJ** 前的定位方式。
 
-修改平面方向可讓您以自訂軸線對齊物件、模擬傾斜表面，並確保匯出的 OBJ 網格忠實呈現設計的視覺意圖。使用自訂上向量能提升放置精度，並大幅減少開發者在匯出後的編輯時間。
+## 為何要修改 plane orientation？
 
-## 前置條件
+修改 plane orientation 可讓您以自訂軸線對齊物件、模擬傾斜表面，並確保匯出的 OBJ 網格忠實呈現設計的視覺意圖。使用自訂的 up‑vector 能顯著提升放置精度，並大幅減少開發者在匯出後的編輯時間。
+
+## 先決條件
 
 - 具備 Java 程式設計的基本概念。  
-- 已安裝 Aspose.3D for Java —— 下載請點擊 [here](https://releases.aspose.com/3d/java/)。  
-- 已備妥 Java IDE 或建置工具（例如 IntelliJ IDEA、Maven 或 Gradle）以進行程式編寫。
+- 已安裝 Aspose.3D for Java —— 下載請前往 [下載 Aspose.3D for Java](https://releases.aspose.com/3d/java/)。  
+- 已備妥 Java IDE 或建置工具（例如 IntelliJ IDEA、Maven 或 Gradle），可直接開始編寫程式。
 
 ## 匯入套件
 
-以下的匯入語句可讓您使用 Aspose.3D 的核心類別。
+以下匯入可讓您使用 Aspose.3D 的核心類別。
 
 ```java
 import com.aspose.threed.FileFormat;
@@ -116,36 +121,40 @@ import java.io.IOException;
 `Scene` 類別是容納模型中所有 3D 物件、光源與相機的容器。  
 `FileFormat` 列舉指定儲存場景時的輸出檔案格式。
 
-## 步驟說明
+## 逐步指南
 
 ### 步驟 1：設定文件目錄路徑  
+
 定義匯出 OBJ 檔案的儲存位置。
 
-````java
+```java
 String MyDir = "Your Document Directory";
-````
+```
 
 將 `"Your Document Directory"` 替換為您機器上的絕對路徑（例如 `C:/3DOutputs/`）。
 
 ### 步驟 2：初始化場景 – 建立 3D 場景  
+
 建立一個全新的 `Scene` 物件，用於容納所有幾何體。
 
-````java
+```java
 Scene scene = new Scene();
-````
+```
 
-### 步驟 3：初始化平面 – 如何修改平面  
-實例化一個 `Plane` 物件，我們稍後會對其進行定向。
+### 步驟 3：初始化平面 – 如何修改 plane  
 
-````java
+實例化一個稍後將會定向的 `Plane` 物件。
+
+```java
 Plane plane = new Plane();
-````
+```
 
-### 步驟 4：設定向量 – 如何設定平面上向量  
-為平面定義自訂的上向量。這即是 **變更平面方向** 的核心。  
-向量 `(1, 1, 3)` 使平面相對於預設的 XY 平面傾斜，產生可於稍後 **匯出 OBJ** 的斜面。
+### 步驟 4：設定向量 – 如何設定 plane up  
 
-### 步驟 5：完成平面方向並匯出  
+為平面定義自訂的 up‑vector。這即是 **change plane orientation** 的核心。  
+向量 `(1, 1, 3)` 使平面相對於預設的 XY‑plane 傾斜，產生可供之後 **export OBJ** 的斜面。
+
+### 步驟 5：完成 plane orientation 並匯出  
 
 ```java
 // ExStart:ChangePlaneOrientation
@@ -161,52 +170,51 @@ try {
 // ExEnd:ChangePlaneOrientation
 ```
 
-執行此呼叫後，您會在先前指定的目錄中找到 `ChangePlaneOrientation.obj`，即可用於任何 **Aspose.3D 匯出 OBJ** 工作流程。Aspose.3D 支援超過 30 種輸出格式——包括 OBJ、FBX、STL 等——只需更改一次列舉即可切換格式。
+呼叫此方法後，您會在先前指定的目錄中找到 `ChangePlaneOrientation.obj`，即可用於任何 **Aspose.3D export OBJ** 工作流程。Aspose.3D 支援超過 30 種輸出格式——包括 OBJ、FBX、STL 等，您只需更改一次 enum 即可切換格式。
 
 ## 常見問題與解決方案
 
 | 問題 | 發生原因 | 解決方法 |
 |-------|----------------|-----|
-| **找不到檔案** 錯誤（儲存時） | `MyDir` 不存在或沒有寫入權限 | 請事先建立資料夾，或使用具備適當權限的絕對路徑。 |
-| 平面在檢視器中顯示為平坦 | 向量與預設上向量共線 | 選擇非平行的向量（例如 `(1, 0, 1)`）即可看到可見的傾斜。 |
-| OBJ 檔載入時缺少紋理 | 場景中未加入紋理 | 如有需要，請在匯出前將材質/紋理附加至幾何體。 |
+| **File not found** 錯誤（儲存時） | `MyDir` 不存在或缺乏寫入權限 | 事先建立資料夾，或使用具備適當權限的絕對路徑。 |
+| 在檢視器中平面顯示為平坦 | 向量與預設的 up‑vector 共線 | 選擇非平行的向量（例如 `(1, 0, 1)`），即可看到可見的傾斜。 |
+| OBJ 檔載入時缺少紋理 | 紋理從未加入場景 | 如有需要，請在匯出前將材質/紋理附加至幾何體。 |
 
 ## 常見問答
 
 **Q: 我可以將 Aspose.3D for Java 與其他程式語言一起使用嗎？**  
-A: 可以，Aspose.3D 提供 Java、.NET 以及其他平台的 API，功能集相同。
+A: 可以，Aspose.3D 為 Java、.NET 以及其他平台提供相同功能的 API。
 
-**Q: Aspose.3D 有提供免費試用嗎？**  
-A: 當然！您可透過免費試用 [here](https://releases.aspose.com/) 來探索 Aspose.3D 的功能。
+**Q: Aspose.3D 是否提供免費試用？**  
+A: 當然！您可透過前往免費試用 [免費試用頁面](https://releases.aspose.com/) 來探索 Aspose.3D 的功能。
 
 **Q: 我可以在哪裡取得 Aspose.3D 的支援？**  
-A: 如有任何問題或需要協助，請前往我們的 [support forum](https://forum.aspose.com/c/3d/18)。
+A: 如有任何問題或需要協助，請造訪我們的 [支援論壇](https://forum.aspose.com/c/3d/18)。
 
 **Q: 我要如何購買 Aspose.3D？**  
-A: 請前往我們的 [buy page](https://purchase.aspose.com/buy) 進行購買。
+A: 請前往我們的 [購買頁面](https://purchase.aspose.com/buy) 進行購買。
 
-**Q: 有臨時授權的選項嗎？**  
-A: 有，若您需要臨時授權，可於 [here](https://purchase.aspose.com/temporary-license/) 取得。
+**Q: 是否提供臨時授權選項？**  
+A: 有，若您需要臨時授權，可在 [臨時授權頁面](https://purchase.aspose.com/temporary-license/) 取得。
 
-**Q: 我可以將場景匯出為除 OBJ 之外的其他格式嗎？**  
+**Q: 我可以將場景匯出為 OBJ 以外的格式嗎？**  
 A: 當然可以。`Scene.save` 方法支援 FBX、STL 以及其他多種格式——只需更改 `FileFormat` 列舉即可。
 
 ## 結論
 
-透過設定自訂上向量，您可以變更平面方向以建立斜面幾何，並僅以少量程式碼將結果匯出為 OBJ 檔案。此方法確保您的 3D 模型保留預期的傾斜角度，並可直接用於遊戲引擎、CAD 工具或網頁視覺化等後續流程。
+透過設定自訂的 up‑vector，您即可 **create sloped plane java**，並僅以少量程式碼將結果匯出為 OBJ 檔案。此方法可確保您的 3D 模型保留預期的傾斜角度，並可直接用於遊戲引擎、CAD 工具或 Web 可視化等後續流程。
 
 ---
 
-**最後更新：** 2026-10-24  
+**最後更新：** 2026-12-29  
 **測試環境：** Aspose.3D for Java 24.11  
 **作者：** Aspose
 
 ## 相關教學
 
-- [使用 Aspose.3D 於 Java 以四元數匯出模型為 FBX](/3d/java/geometry/transform-3d-nodes-with-quaternions/)
-- [學習使用 Aspose.3D 在 Java 匯出 PLY 檔案 – 如何匯出 ply](/3d/java/point-clouds/ply-export-point-clouds-java/)
-- [使用 Aspose.3D 在 Java 儲存 3D 場景 – 高效轉換 3D 檔案](/3d/java/load-and-save/save-3d-scenes/)
-
+- [使用 Aspose.3D 在 Java 中以四元數匯出模型至 FBX](/3d/java/geometry/transform-3d-nodes-with-quaternions/)
+- [學習使用 Aspose.3D 在 Java 中匯出 PLY 檔案 – how to export ply](/3d/java/point-clouds/ply-export-point-clouds-java/)
+- [使用 Aspose.3D 在 Java 中儲存 3D 場景 – Convert 3D Files Efficiently](/3d/java/load-and-save/save-3d-scenes/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 
