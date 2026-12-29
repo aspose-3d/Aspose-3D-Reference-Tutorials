@@ -133,8 +133,6 @@ System.out.println("\nTransformation added successfully to node.\nFile saved at 
 
 `scene.save()` writes the entire scene, including all meshes, materials, and transforms, to a specified file format. By passing the output path and a `FileFormat` enum (e.g., `FileFormat.FBX7500ASCII`), you can export to FBX, OBJ, STL, or any other supported format. This method serializes the scene graph in a single operation, ensuring that all transformations are preserved in the exported file. Replace `"Your Document Directory"` with the actual folder path on your machine.
 
-CODE_BLOCK_PLACEHOLDER_6_END
-
 ## Common Use Cases
 
 - **Real‑time data visualization:** Rotate a model based on live sensor input.  

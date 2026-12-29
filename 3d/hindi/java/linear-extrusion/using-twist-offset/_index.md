@@ -45,7 +45,7 @@ schemas:
   - name: Save the 3D Scene (Export 3d scene)
     text: '`save(String, FileFormat)` writes the scene to a file in the specified
       format. Finally, export the assembled scene to an OBJ file so you can view it
-      in any standard 3D viewer or import it into other pipelines. CODE_BLOCK_PLACEHOLDER_6_END
+      in any standard 3D viewer or import it into other pipelines.
       When the code runs successfully, you’ll find `TwistOffsetInLi'
   type: HowTo
 - questions:
@@ -164,8 +164,6 @@ scene.save(MyDir + "TwistOffsetInLinearExtrusion.obj", FileFormat.WAVEFRONTOBJ);
 
 ### चरण 6: 3D सीन सहेजें (3D सीन निर्यात करें)
 `save(String, FileFormat)` निर्दिष्ट फ़ॉर्मेट में सीन को फ़ाइल में लिखता है। अंत में, असेंबल्ड सीन को OBJ फ़ाइल में निर्यात करें ताकि आप इसे किसी भी मानक 3D व्यूअर में देख सकें या अन्य पाइपलाइन में इम्पोर्ट कर सकें।
-
-CODE_BLOCK_PLACEHOLDER_6_END
 
 जब कोड सफलतापूर्वक चल जाता है, तो आप निर्दिष्ट डायरेक्टरी में `TwistOffsetInLinearExtrusion.obj` पाएँगे, जिसे आप Blender, MeshLab, या किसी भी CAD सॉफ़्टवेयर जैसे टूल्स में खोल सकते हैं।
 

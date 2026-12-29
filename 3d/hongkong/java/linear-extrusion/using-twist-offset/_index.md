@@ -43,7 +43,7 @@ schemas:
   - name: Save the 3D Scene (Export 3d scene)
     text: '`save(String, FileFormat)` writes the scene to a file in the specified
       format. Finally, export the assembled scene to an OBJ file so you can view it
-      in any standard 3D viewer or import it into other pipelines. CODE_BLOCK_PLACEHOLDER_6_END
+      in any standard 3D viewer or import it into other pipelines.
       When the code runs successfully, you’ll find `TwistOffsetInLi'
   type: HowTo
 - questions:
@@ -162,8 +162,6 @@ scene.save(MyDir + "TwistOffsetInLinearExtrusion.obj", FileFormat.WAVEFRONTOBJ);
 
 ### 步驟 6：儲存 3D 場景（匯出 3D 場景）
 `save(String, FileFormat)` 會將場景寫入指定格式的檔案。最後，將組合好的場景匯出為 OBJ 檔，以便於任何標準 3D 檢視器檢視或匯入其他工作流程。
-
-CODE_BLOCK_PLACEHOLDER_6_END
 
 程式執行成功後，您會在指定目錄中找到 `TwistOffsetInLinearExtrusion.obj`，可直接於 Blender、MeshLab 或任何 CAD 軟體中開啟。
 
