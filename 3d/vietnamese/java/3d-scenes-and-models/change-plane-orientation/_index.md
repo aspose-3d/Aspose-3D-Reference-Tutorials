@@ -1,32 +1,35 @@
 ---
-date: 2026-10-24
-description: Tìm hiểu cách xuất tệp OBJ và thay đổi hướng mặt phẳng trong Java bằng
-  Aspose.3D. Hướng dẫn chi tiết này trình bày cách tạo một mặt phẳng nghiêng và xuất
-  mô hình 3D OBJ.
+date: 2026-12-29
+description: Tìm hiểu cách tạo mặt phẳng nghiêng trong Java và xuất tệp OBJ bằng Aspose.3D.
+  Hướng dẫn này sẽ chỉ cho bạn cách điều chỉnh hướng mặt phẳng và xuất mô hình 3D
+  một cách hiệu quả.
+images:
+- /java/3d-scenes-and-models/change-plane-orientation/og-image.png
 keywords:
-- how to export obj
-- create sloped plane
+- create sloped plane java
 - export 3d model obj
+- export obj from java
 - adjust plane orientation
-lastmod: 2026-10-24
-linktitle: Cách xuất OBJ và thay đổi hướng mặt phẳng trong Java
-og_description: Tìm hiểu cách xuất OBJ và thay đổi hướng mặt phẳng trong Java với
-  Aspose.3D. Thực hiện theo hướng dẫn này để tạo một mặt phẳng nghiêng và xuất mô
-  hình 3D OBJ một cách hiệu quả.
+- Aspose.3D Java
+lastmod: 2026-12-29
+linktitle: Cách tạo mặt phẳng nghiêng trong Java và xuất tệp OBJ
+og_description: Tìm hiểu cách tạo mặt phẳng nghiêng trong Java và xuất OBJ bằng Aspose.3D.
+  Thực hiện theo hướng dẫn từng bước để điều chỉnh hướng mặt phẳng và lưu mô hình
+  3D.
 og_image_alt: 'Tutorial: export OBJ and adjust plane orientation in Java with Aspose.3D'
-og_title: Cách xuất OBJ và thay đổi hướng mặt phẳng trong Java
+og_title: Cách tạo mặt phẳng nghiêng trong Java và xuất tệp OBJ
 schemas:
 - author: Aspose
-  dateModified: '2026-10-24'
-  description: Learn how to export OBJ files and change plane orientation in Java
-    using Aspose.3D. This step‑by‑step guide shows creating a sloped plane and exporting
+  dateModified: '2026-12-29'
+  description: Learn how to create a sloped plane in Java and export an OBJ file using
+    Aspose.3D. This step‑by‑step guide shows adjusting plane orientation and exporting
     a 3D model OBJ.
-  headline: How to export OBJ and change plane orientation in Java
+  headline: How to create sloped plane in Java and export OBJ file
   type: TechArticle
-- description: Learn how to export OBJ files and change plane orientation in Java
-    using Aspose.3D. This step‑by‑step guide shows creating a sloped plane and exporting
+- description: Learn how to create a sloped plane in Java and export an OBJ file using
+    Aspose.3D. This step‑by‑step guide shows adjusting plane orientation and exporting
     a 3D model OBJ.
-  name: How to export OBJ and change plane orientation in Java
+  name: How to create sloped plane in Java and export OBJ file
   steps:
   - name: set document directory path
     text: Define where the exported OBJ file will be saved. ` Replace `"Your Document
@@ -50,13 +53,14 @@ schemas:
       offering the same feature set.
     question: Can I use Aspose.3D for Java with other programming languages?
   - answer: Certainly! You can explore the features of Aspose.3D by accessing the
-      free trial [here](https://releases.aspose.com/).
+      free trial [free trial page](https://releases.aspose.com/).
     question: Is a free trial available for Aspose.3D?
   - answer: For any queries or assistance, visit our [support forum](https://forum.aspose.com/c/3d/18).
     question: Where can I find support for Aspose.3D?
   - answer: To purchase Aspose.3D, visit our [buy page](https://purchase.aspose.com/buy).
     question: How can I purchase Aspose.3D?
-  - answer: Yes, if you need a temporary license, you can obtain one [here](https://purchase.aspose.com/temporary-license/).
+  - answer: Yes, if you need a temporary license, you can obtain one [temporary license
+      page](https://purchase.aspose.com/temporary-license/).
     question: Is there a temporary license option?
   type: FAQPage
 second_title: Aspose.3D Java API
@@ -66,44 +70,41 @@ tags:
 - Java 3D
 - plane orientation
 - 3D modeling
-title: Cách xuất OBJ và thay đổi hướng mặt phẳng trong Java
+title: Cách tạo mặt phẳng nghiêng trong Java và xuất tệp OBJ
 url: /vi/java/3d-scenes-and-models/change-plane-orientation/
 weight: 10
 ---
 
-# Cách xuất OBJ và thay đổi hướng mặt phẳng trong Java
+# Cách tạo mặt phẳng nghiêng trong Java và xuất tệp OBJ
 
 ## Giới thiệu
 
-Trong hướng dẫn này, bạn sẽ học **cách xuất OBJ** và thay đổi hướng mặt phẳng trong Java bằng cách sử dụng API Aspose.3D. Điều chỉnh up‑vector của mặt phẳng cho phép bạn kiểm soát chi tiết vị trí đối tượng trong quy trình **tạo cảnh 3D** — hoàn hảo cho trò chơi, mô phỏng và trực quan kiến trúc nơi vị trí chính xác rất quan trọng. API Aspose.3D cho Java có sẵn trên trang tải xuống chính của Aspose [here](https://releases.aspose.com/).
+Trong hướng dẫn này, bạn sẽ học **cách xuất OBJ** và **tạo mặt phẳng nghiêng java** bằng cách sử dụng API Aspose.3D. Điều chỉnh up‑vector của mặt phẳng cho phép bạn kiểm soát chi tiết vị trí đối tượng trong quy trình **tạo cảnh 3D**, rất phù hợp cho trò chơi, mô phỏng và trực quan hoá kiến trúc nơi vị trí chính xác rất quan trọng. API Aspose.3D cho Java có sẵn trên trang tải xuống chính của Aspose [Aspose download page](https://releases.aspose.com/).
 
 ## Câu trả lời nhanh
-
-- **Câu hỏi “xuất OBJ” có nghĩa là gì?** Nó có nghĩa là chuyển đổi một cảnh 3‑D sang định dạng Wavefront OBJ, một loại tệp lưới được hỗ trợ rộng rãi.  
-- **Tại sao cần điều chỉnh hướng mặt phẳng?** Việc thay đổi up‑vector của mặt phẳng cho phép bạn căn chỉnh hình học chính xác tại vị trí bạn cần trong cảnh.  
-- **Tôi có cần giấy phép để chạy mã không?** Bản dùng thử miễn phí hoạt động cho việc phát triển; giấy phép thương mại cần thiết cho môi trường sản xuất.  
+- **Export OBJ** có nghĩa là gì? Nó có nghĩa là chuyển đổi một cảnh 3‑D sang định dạng Wavefront OBJ, một loại tệp lưới được hỗ trợ rộng rãi.  
+- **Tại sao cần điều chỉnh hướng mặt phẳng?** Thay đổi up‑vector của mặt phẳng cho phép bạn căn chỉnh hình học chính xác nơi bạn cần trong cảnh.  
+- **Bạn có cần giấy phép để chạy mã không?** Bản dùng thử miễn phí hoạt động cho phát triển; giấy phép thương mại cần thiết cho môi trường sản xuất.  
 - **Phiên bản Java nào được hỗ trợ?** Aspose.3D hoạt động với Java 8 và các phiên bản mới hơn.  
-- **Tôi có thể xuất sang các định dạng khác không?** Có – API cũng hỗ trợ FBX, STL và các định dạng khác.
+- **Tôi có thể xuất các định dạng khác không?** Có – API cũng hỗ trợ FBX, STL và nhiều định dạng khác.
 
 ## “Thay đổi hướng mặt phẳng” là gì?
 
-Thay đổi hướng mặt phẳng có nghĩa là điều chỉnh up‑vector của mặt phẳng sao cho mặt phẳng nghiêng ra khỏi XY‑plane mặc định, cho phép bạn tạo các bề mặt dốc như dốc lên, mái nhà, hoặc các mặt phẳng tham chiếu tùy chỉnh. Thao tác này ảnh hưởng trực tiếp đến cách đặt hình học trước khi bạn **xuất OBJ**.
+Thay đổi hướng mặt phẳng có nghĩa là điều chỉnh up‑vector của mặt phẳng sao cho mặt phẳng nghiêng khỏi XY‑plane mặc định, cho phép bạn tạo các bề mặt nghiêng như dốc, mái nhà hoặc các mặt phẳng tham chiếu tùy chỉnh. Thao tác này ảnh hưởng trực tiếp đến cách đặt hình học trước khi bạn **export OBJ**.
 
-## Tại sao cần sửa đổi hướng mặt phẳng?
+## Tại sao phải sửa đổi hướng mặt phẳng?
 
-Việc sửa đổi hướng mặt phẳng cho phép bạn căn chỉnh các đối tượng với các trục tùy chỉnh, mô phỏng các bề mặt nghiêng, và đảm bảo rằng lưới OBJ đã xuất phản ánh đúng ý định trực quan của thiết kế. Sử dụng up‑vector tùy chỉnh cải thiện độ chính xác của việc đặt vị trí và giảm đáng kể thời gian chỉnh sửa sau khi xuất cho các nhà phát triển.
+Sửa đổi hướng mặt phẳng cho phép bạn căn chỉnh đối tượng với các trục tùy chỉnh, mô phỏng bề mặt nghiêng, và đảm bảo rằng lưới OBJ được xuất phản ánh đúng ý định thiết kế của bạn. Sử dụng up‑vector tùy chỉnh cải thiện độ chính xác vị trí và giảm đáng kể thời gian chỉnh sửa sau khi xuất cho các nhà phát triển.
 
 ## Yêu cầu trước
 
-Trước khi bắt đầu, hãy chắc chắn rằng bạn có:
-
-- Kiến thức cơ bản về lập trình Java.  
-- Aspose.3D cho Java đã được cài đặt – tải xuống [here](https://releases.aspose.com/3d/java/).  
+- Hiểu biết cơ bản về lập trình Java.  
+- Aspose.3D cho Java đã được cài đặt – tải về tại [download Aspose.3D for Java](https://releases.aspose.com/3d/java/).  
 - Một IDE Java hoặc công cụ xây dựng (ví dụ: IntelliJ IDEA, Maven, hoặc Gradle) sẵn sàng để lập trình.
 
 ## Nhập các gói
 
-Các lệnh import sau cung cấp cho bạn quyền truy cập vào các lớp cốt lõi của Aspose.3D.
+Các lệnh import sau cung cấp quyền truy cập vào các lớp cốt lõi của Aspose.3D.
 
 ```java
 import com.aspose.threed.FileFormat;
@@ -114,41 +115,46 @@ import com.aspose.threed.Vector3;
 import java.io.IOException;
 ```
 
-Lớp `Plane` đại diện cho một mặt phẳng hình học có thể được đặt vị trí và định hướng trong không gian 3D.  
-Lớp `Vector3` định nghĩa một vector ba chiều dùng cho hướng và vị trí.  
-Lớp `Scene` là một container chứa tất cả các đối tượng 3D, ánh sáng và camera trong một mô hình.  
-Enum `FileFormat` chỉ định định dạng tệp đầu ra khi lưu một cảnh.
+`Plane` là lớp đại diện cho một mặt phẳng hình học có thể được đặt vị trí và định hướng trong không gian 3D.  
+`Vector3` là lớp định nghĩa một vector ba chiều dùng cho hướng và vị trí.  
+`Scene` là lớp chứa tất cả các đối tượng 3D, ánh sáng và camera trong một mô hình.  
+`FileFormat` là enum chỉ định định dạng tệp đầu ra khi lưu cảnh.
 
 ## Hướng dẫn từng bước
 
-### Bước 1: đặt đường dẫn thư mục tài liệu  
-Xác định nơi tệp OBJ sẽ được lưu.
+### Bước 1: đặt đường dẫn thư mục tài liệu
 
-````java
+Xác định nơi tệp OBJ xuất ra sẽ được lưu.
+
+```java
 String MyDir = "Your Document Directory";
-````
+```
 
-Thay thế `"Your Document Directory"` bằng đường dẫn tuyệt đối trên máy của bạn (ví dụ: `C:/3DOutputs/`).
+Thay thế `"Your Document Directory"` bằng đường dẫn tuyệt đối trên máy của bạn (ví dụ, `C:/3DOutputs/`).
 
-### Bước 2: khởi tạo cảnh – tạo cảnh 3D  
+### Bước 2: khởi tạo cảnh – tạo cảnh 3D
+
 Tạo một đối tượng `Scene` mới sẽ chứa tất cả hình học.
 
-````java
+```java
 Scene scene = new Scene();
-````
+```
 
-### Bước 3: khởi tạo mặt phẳng – cách sửa đổi mặt phẳng  
+### Bước 3: khởi tạo mặt phẳng – cách sửa đổi mặt phẳng
+
 Khởi tạo một đối tượng `Plane` mà chúng ta sẽ định hướng sau.
 
-````java
+```java
 Plane plane = new Plane();
-````
+```
 
-### Bước 4: đặt vector – cách đặt up cho mặt phẳng  
-Xác định một up‑vector tùy chỉnh cho mặt phẳng. Đây là cốt lõi của **thay đổi hướng mặt phẳng**.  
-Vector `(1, 1, 3)` làm mặt phẳng nghiêng ra khỏi XY‑plane mặc định, cung cấp cho bạn một bề mặt dốc mà sau này bạn có thể **xuất OBJ**.
+### Bước 4: đặt vector – cách đặt up cho mặt phẳng
 
-### Bước 5: hoàn thiện hướng mặt phẳng và xuất  
+Xác định một up‑vector tùy chỉnh cho mặt phẳng. Đây là cốt lõi của **change plane orientation**.  
+Vector `(1, 1, 3)` làm mặt phẳng nghiêng khỏi XY‑plane mặc định, cung cấp cho bạn một bề mặt nghiêng mà sau này bạn có thể **export OBJ**.
+
+### Bước 5: hoàn thiện hướng mặt phẳng và xuất
+
 ```java
 // ExStart:ChangePlaneOrientation
 try {
@@ -167,43 +173,43 @@ Sau lệnh này, bạn sẽ thấy tệp `ChangePlaneOrientation.obj` trong thư
 
 ## Các vấn đề thường gặp và giải pháp
 
-| Vấn đề | Nguyên nhân | Giải pháp |
-|-------|----------------|-----|
-| **File not found** lỗi khi lưu | `MyDir` không tồn tại hoặc thiếu quyền ghi | Tạo thư mục trước hoặc sử dụng đường dẫn tuyệt đối có quyền phù hợp. |
-| Mặt phẳng hiển thị phẳng trong trình xem | Vector đồng tuyến với up‑vector mặc định | Chọn một vector không song song (ví dụ: `(1, 0, 1)`) để thấy độ nghiêng rõ ràng. |
+| Vấn đề | Nguyên nhân | Cách khắc phục |
+|-------|-------------|----------------|
+| **Lỗi File not found** khi lưu | `MyDir` không tồn tại hoặc thiếu quyền ghi | Tạo thư mục trước hoặc sử dụng đường dẫn tuyệt đối với quyền phù hợp. |
+| Mặt phẳng hiển thị phẳng trong trình xem | Vector đồng hướng với up‑vector mặc định | Chọn một vector không song song (ví dụ, `(1, 0, 1)`) để thấy độ nghiêng rõ ràng. |
 | Tệp OBJ tải lên thiếu texture | Texture chưa được thêm vào cảnh | Gắn vật liệu/texture vào hình học trước khi xuất nếu cần. |
 
 ## Câu hỏi thường gặp
 
 **H: Tôi có thể sử dụng Aspose.3D cho Java với các ngôn ngữ lập trình khác không?**  
-Có, Aspose.3D cung cấp API cho Java, .NET và các nền tảng khác, mỗi nền tảng đều cung cấp cùng một bộ tính năng.
+Đ: Có, Aspose.3D cung cấp API cho Java, .NET và các nền tảng khác, mỗi nền tảng đều có cùng bộ tính năng.
 
 **H: Có bản dùng thử miễn phí cho Aspose.3D không?**  
-Chắc chắn! Bạn có thể khám phá các tính năng của Aspose.3D bằng cách truy cập bản dùng thử miễn phí [here](https://releases.aspose.com/).
+Đ: Chắc chắn! Bạn có thể khám phá các tính năng của Aspose.3D bằng cách truy cập bản dùng thử miễn phí [free trial page](https://releases.aspose.com/).
 
 **H: Tôi có thể tìm hỗ trợ cho Aspose.3D ở đâu?**  
-Đối với bất kỳ câu hỏi hoặc hỗ trợ nào, hãy truy cập [support forum](https://forum.aspose.com/c/3d/18).
+Đ: Đối với bất kỳ câu hỏi nào, hãy truy cập [support forum](https://forum.aspose.com/c/3d/18).
 
 **H: Làm thế nào để mua Aspose.3D?**  
-Để mua Aspose.3D, hãy truy cập [buy page](https://purchase.aspose.com/buy).
+Đ: Để mua Aspose.3D, hãy truy cập [buy page](https://purchase.aspose.com/buy).
 
 **H: Có tùy chọn giấy phép tạm thời không?**  
-Có, nếu bạn cần giấy phép tạm thời, bạn có thể nhận một giấy phép [here](https://purchase.aspose.com/temporary-license/).
+Đ: Có, nếu bạn cần giấy phép tạm thời, bạn có thể lấy tại [temporary license page](https://purchase.aspose.com/temporary-license/).
 
 **H: Tôi có thể xuất cảnh sang các định dạng khác ngoài OBJ không?**  
-Chắc chắn. Phương thức `Scene.save` hỗ trợ FBX, STL và một số định dạng khác – chỉ cần thay đổi enum `FileFormat`.
+Đ: Chắc chắn. Phương thức `Scene.save` hỗ trợ FBX, STL và một số định dạng khác – chỉ cần thay đổi enum `FileFormat`.
 
 ## Kết luận
 
-Thông qua việc đặt up‑vector tùy chỉnh, bạn có thể thay đổi hướng mặt phẳng để tạo hình học dốc và sau đó xuất kết quả dưới dạng tệp OBJ chỉ với vài dòng mã. Cách tiếp cận này đảm bảo mô hình 3D của bạn giữ được độ nghiêng mong muốn và sẵn sàng cho các pipeline downstream như engine trò chơi, công cụ CAD, hoặc trình hiển thị web.
+Bằng cách đặt một up‑vector tùy chỉnh, bạn có thể **tạo mặt phẳng nghiêng java** và sau đó xuất kết quả dưới dạng tệp OBJ chỉ với vài dòng mã. Cách tiếp cận này đảm bảo mô hình 3D của bạn giữ được độ nghiêng mong muốn và sẵn sàng cho các quy trình downstream như engine trò chơi, công cụ CAD hoặc trình hiển thị web.
 
 ---
 
-**Cập nhật lần cuối:** 2026-10-24  
+**Cập nhật lần cuối:** 2026-12-29  
 **Kiểm tra với:** Aspose.3D for Java 24.11  
 **Tác giả:** Aspose
 
-## Hướng dẫn liên quan
+## Các hướng dẫn liên quan
 
 - [Xuất mô hình sang FBX với Quaternion trong Java bằng Aspose.3D](/3d/java/geometry/transform-3d-nodes-with-quaternions/)
 - [Học cách xuất tệp PLY trong Java với Aspose.3D – cách xuất ply](/3d/java/point-clouds/ply-export-point-clouds-java/)

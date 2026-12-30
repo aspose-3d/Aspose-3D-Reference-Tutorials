@@ -1,32 +1,35 @@
 ---
-date: 2026-10-24
-description: Aspose.3D kullanarak Java'da OBJ dosyalarını dışa aktarma ve düzlem yönünü
-  değiştirme yöntemini öğrenin. Bu adım adım kılavuz, eğimli bir düzlem oluşturmayı
-  ve bir 3D model OBJ'yi dışa aktarmayı gösterir.
+date: 2026-12-29
+description: Aspose.3D kullanarak Java'da eğimli bir düzlem oluşturmayı ve bir OBJ
+  dosyasını dışa aktarmayı öğrenin. Bu rehber, düzlem yönlendirmesini ayarlamayı ve
+  bir 3D modeli verimli bir şekilde dışa aktarmayı adım adım gösterir.
+images:
+- /java/3d-scenes-and-models/change-plane-orientation/og-image.png
 keywords:
-- how to export obj
-- create sloped plane
+- create sloped plane java
 - export 3d model obj
+- export obj from java
 - adjust plane orientation
-lastmod: 2026-10-24
-linktitle: Java'da OBJ dosyalarını dışa aktarma ve düzlem yönünü değiştirme
-og_description: Aspose.3D ile Java'da OBJ dosyalarını dışa aktarma ve düzlem yönünü
-  değiştirme yöntemini öğrenin. Bu kılavuzu izleyerek eğimli bir düzlem oluşturabilir
-  ve bir 3D model OBJ'yi verimli bir şekilde dışa aktarabilirsiniz.
+- Aspose.3D Java
+lastmod: 2026-12-29
+linktitle: Java'da eğimli bir düzlem oluşturma ve OBJ dosyasını dışa aktarma
+og_description: Aspose.3D kullanarak Java'da eğimli bir düzlem oluşturmayı ve OBJ'yi
+  dışa aktarmayı öğrenin. Düzlem yönlendirmesini ayarlamak ve bir 3D modeli kaydetmek
+  için adım adım rehberi izleyin.
 og_image_alt: 'Tutorial: export OBJ and adjust plane orientation in Java with Aspose.3D'
-og_title: Java'da OBJ dosyalarını dışa aktarma ve düzlem yönünü değiştirme
+og_title: Java'da eğimli bir düzlem oluşturma ve OBJ dosyasını dışa aktarma
 schemas:
 - author: Aspose
-  dateModified: '2026-10-24'
-  description: Learn how to export OBJ files and change plane orientation in Java
-    using Aspose.3D. This step‑by‑step guide shows creating a sloped plane and exporting
+  dateModified: '2026-12-29'
+  description: Learn how to create a sloped plane in Java and export an OBJ file using
+    Aspose.3D. This step‑by‑step guide shows adjusting plane orientation and exporting
     a 3D model OBJ.
-  headline: How to export OBJ and change plane orientation in Java
+  headline: How to create sloped plane in Java and export OBJ file
   type: TechArticle
-- description: Learn how to export OBJ files and change plane orientation in Java
-    using Aspose.3D. This step‑by‑step guide shows creating a sloped plane and exporting
+- description: Learn how to create a sloped plane in Java and export an OBJ file using
+    Aspose.3D. This step‑by‑step guide shows adjusting plane orientation and exporting
     a 3D model OBJ.
-  name: How to export OBJ and change plane orientation in Java
+  name: How to create sloped plane in Java and export OBJ file
   steps:
   - name: set document directory path
     text: Define where the exported OBJ file will be saved. ` Replace `"Your Document
@@ -50,13 +53,14 @@ schemas:
       offering the same feature set.
     question: Can I use Aspose.3D for Java with other programming languages?
   - answer: Certainly! You can explore the features of Aspose.3D by accessing the
-      free trial [here](https://releases.aspose.com/).
+      free trial [free trial page](https://releases.aspose.com/).
     question: Is a free trial available for Aspose.3D?
   - answer: For any queries or assistance, visit our [support forum](https://forum.aspose.com/c/3d/18).
     question: Where can I find support for Aspose.3D?
   - answer: To purchase Aspose.3D, visit our [buy page](https://purchase.aspose.com/buy).
     question: How can I purchase Aspose.3D?
-  - answer: Yes, if you need a temporary license, you can obtain one [here](https://purchase.aspose.com/temporary-license/).
+  - answer: Yes, if you need a temporary license, you can obtain one [temporary license
+      page](https://purchase.aspose.com/temporary-license/).
     question: Is there a temporary license option?
   type: FAQPage
 second_title: Aspose.3D Java API
@@ -66,38 +70,41 @@ tags:
 - Java 3D
 - plane orientation
 - 3D modeling
-title: Java'da OBJ dosyalarını dışa aktarma ve düzlem yönünü değiştirme
+title: Java'da eğimli bir düzlem oluşturma ve OBJ dosyasını dışa aktarma
 url: /tr/java/3d-scenes-and-models/change-plane-orientation/
 weight: 10
 ---
 
-# OBJ'yi dışa aktarma ve Java'da düzlem yönelimini değiştirme
+# Java'da eğimli düzlem oluşturma ve OBJ dosyası dışa aktarma
 
 ## Giriş
 
-Bu öğreticide **OBJ'yi nasıl dışa aktaracağınızı** ve Aspose.3D API'sını kullanarak Java'da düzlem yönelimini nasıl değiştireceğinizi öğreneceksiniz. Bir düzlemin up‑vektörünü ayarlamak, **3D sahne oluşturma** iş akışı içinde nesne yerleştirme üzerinde ayrıntılı kontrol sağlar—tam olarak oyunlar, simülasyonlar ve kesin konumlandırmanın önemli olduğu mimari görselleştirmeler için idealdir. Aspose.3D Java API, Aspose'un ana indirme sayfasından [burada](https://releases.aspose.com/) temin edilebilir.
+Bu öğreticide **OBJ dışa aktarma** ve **Java'da eğimli düzlem oluşturma** işlemlerini Aspose.3D API'sını kullanarak öğreneceksiniz. Bir düzlemin up‑vektörünü ayarlamak, **3D sahne oluşturma** iş akışı içinde nesne yerleştirme üzerinde ince ayar kontrolü sağlar—tam olarak konumlamanın önemli olduğu oyunlar, simülasyonlar ve mimari görselleştirmeler için mükemmeldir. Aspose.3D Java API, Aspose'ın ana indirme sayfası olan [Aspose download page](https://releases.aspose.com/) üzerinden temin edilebilir.
 
-## Hızlı Yanıtlar
-- **“export OBJ” ne anlama geliyor?** 3‑D sahneyi Wavefront OBJ formatına dönüştürmek demektir, evrensel olarak desteklenen bir mesh dosya türüdür.  
-- **Neden düzlem yönelimini ayarlamalıyım?** Düzlemin up‑vektörünü değiştirmek, geometrinin sahnedeki tam olarak ihtiyaç duyduğunuz yere hizalanmasını sağlar.  
+## Hızlı cevaplar
+
+- **“export OBJ” ne anlama geliyor?** 3‑D sahneyi Wavefront OBJ formatına dönüştürmek anlamına gelir; bu, evrensel olarak desteklenen bir mesh dosya türüdür.  
+- **Neden düzlem yönlendirmesini ayarlamalıyım?** Düzlemin up‑vektörünü değiştirmek, geometrinin sahnedeki tam olarak ihtiyaç duyduğunuz konuma hizalanmasını sağlar.  
 - **Kodu çalıştırmak için lisansa ihtiyacım var mı?** Geliştirme için ücretsiz deneme sürümü yeterlidir; üretim için ticari lisans gereklidir.  
 - **Hangi Java sürümü destekleniyor?** Aspose.3D, Java 8 ve üzeri sürümlerle çalışır.  
-- **Başka formatları dışa aktarabilir miyim?** Evet – API ayrıca FBX, STL ve daha fazlasını destekler.
+- **Başka formatlar dışa aktarabilir miyim?** Evet – API ayrıca FBX, STL ve daha fazlasını destekler.
 
-## “Düzlem yönelimini değiştirme” nedir?
-Düzlem yönelimini değiştirmek, bir düzlemin up‑vektörünü ayarlayarak düzlemin varsayılan XY‑düzleminden sapmasını sağlamak ve rampalar, çatıların veya özel referans düzlemlerinin gibi eğimli yüzeyler oluşturmanıza imkan tanımaktır. Bu işlem, **OBJ'yi dışa aktarmadan** önce geometrinin nasıl konumlandırıldığını doğrudan etkiler.
+## “Düzlem yönlendirmesini değiştirme” nedir?
 
-## Neden düzlem yönelimini değiştirmelisiniz?
-Düzlem yönelimini değiştirmek, nesneleri özel eksenlerle hizalamanıza, eğimli yüzeyleri simüle etmenize ve dışa aktarılan OBJ mesh'inin tasarımınızın görsel amacını yansıtmasını sağlar. Özel bir up‑vektör kullanmak, yerleştirme doğruluğunu artırır ve geliştiriciler için dışa aktarma sonrası düzenleme süresini önemli ölçüde azaltır.
+Düzlem yönlendirmesini değiştirmek, bir düzlemin up‑vektörünü ayarlayarak düzlemin varsayılan XY‑düzleminden sapmasını sağlamak ve rampalar, çatıların veya özel referans düzlemler gibi eğimli yüzeyler oluşturmanıza imkan tanımak anlamına gelir. Bu işlem, **OBJ dışa aktarma** işleminden önce geometrinin nasıl konumlandırıldığını doğrudan etkiler.
+
+## Neden düzlem yönlendirmesini değiştirmelisiniz?
+
+Düzlem yönlendirmesini değiştirmek, nesneleri özel eksenlerle hizalamanıza, eğimli yüzeyleri simüle etmenize ve dışa aktarılan OBJ mesh'inin tasarımınızın görsel amacını yansıtmasını sağlar. Özel bir up‑vektör kullanmak, yerleştirme doğruluğunu artırır ve geliştiriciler için dışa aktarma sonrası düzenleme süresini önemli ölçüde azaltır.
 
 ## Önkoşullar
-Başlamadan önce şunların olduğundan emin olun:
 
 - Java programlamaya temel bir anlayış.  
-- Aspose.3D for Java yüklü – [buradan](https://releases.aspose.com/3d/java/) indirin.  
-- Kodlama için hazır bir Java IDE veya derleme aracı (ör. IntelliJ IDEA, Maven veya Gradle).
+- Aspose.3D for Java yüklü – indirmek için [download Aspose.3D for Java](https://releases.aspose.com/3d/java/).  
+- Kodlamaya hazır bir Java IDE'si veya derleme aracı (ör. IntelliJ IDEA, Maven veya Gradle).
 
 ## Paketleri içe aktar
+
 Aşağıdaki içe aktarmalar, temel Aspose.3D sınıflarına erişim sağlar.
 
 ```java
@@ -109,41 +116,46 @@ import com.aspose.threed.Vector3;
 import java.io.IOException;
 ```
 
-- `Plane` sınıfı, 3D uzayda konumlandırılabilen ve yönlendirilebilen geometrik bir düzlemi temsil eder.  
-- `Vector3` sınıfı, yönler ve konumlar için kullanılan üç boyutlu bir vektörü tanımlar.  
-- `Scene` sınıfı, bir modeldeki tüm 3D nesneleri, ışıkları ve kameraları tutan bir kapsayıcıdır.  
-- `FileFormat` enumu, bir sahneyi kaydederken kullanılacak çıktı dosya formatını belirtir.
+`Plane` sınıfı, 3D uzayda konumlandırılabilen ve yönlendirilebilen geometrik bir düzlemi temsil eder.  
+`Vector3` sınıfı, yönler ve konumlar için kullanılan üç boyutlu bir vektörü tanımlar.  
+`Scene` sınıfı, bir modeldeki tüm 3D nesneleri, ışıkları ve kameraları tutan bir kapsayıcıdır.  
+`FileFormat` enum'ı, bir sahneyi kaydederken çıkış dosya formatını belirtir.
 
 ## Adım adım kılavuz
 
 ### Adım 1: belge dizini yolunu ayarla  
-Dışa aktarılan OBJ dosyasının kaydedileceği yeri tanımlayın.
 
-````java
+Dışa aktarılan OBJ dosyasının nereye kaydedileceğini tanımlayın.
+
+```java
 String MyDir = "Your Document Directory";
-````
+```
 
 `"Your Document Directory"` ifadesini, makinenizdeki mutlak yol ile değiştirin (ör. `C:/3DOutputs/`).
 
 ### Adım 2: sahneyi başlat – 3D sahne oluştur  
+
 Tüm geometrileri tutacak yeni bir `Scene` nesnesi oluşturun.
 
-````java
+```java
 Scene scene = new Scene();
-````
+```
 
-### Adım 3: düzlemi başlat – düzlemi nasıl değiştireceksiniz  
+### Adım 3: düzlemi başlat – düzlemi nasıl değiştirebilirsiniz  
+
 Daha sonra yönlendireceğimiz bir `Plane` nesnesi örnekleyin.
 
-````java
+```java
 Plane plane = new Plane();
-````
+```
 
 ### Adım 4: vektörü ayarla – düzlemin up‑vektörünü nasıl ayarlarsınız  
-Düzlem için özel bir up‑vektör tanımlayın. Bu, **düzlem yönelimini değiştirme** işleminin özüdür.  
-`(1, 1, 3)` vektörü, düzlemi varsayılan XY‑düzleminden saptırarak daha sonra **OBJ'yi dışa aktarabileceğiniz** eğimli bir yüzey oluşturur.
 
-### Adım 5: düzlem yönelimini tamamlayın ve dışa aktar  
+Düzlem için özel bir up‑vektör tanımlayın. Bu, **düzlem yönlendirmesini değiştirme** işleminin temelidir.  
+`(1, 1, 3)` vektörü, düzlemi varsayılan XY‑düzleminden saptırarak daha sonra **OBJ dışa aktar**abileceğiniz eğimli bir yüzey oluşturur.
+
+### Adım 5: düzlem yönlendirmesini tamamla ve dışa aktar  
+
 ```java
 // ExStart:ChangePlaneOrientation
 try {
@@ -158,7 +170,7 @@ try {
 // ExEnd:ChangePlaneOrientation
 ```
 
-Bu çağrıdan sonra, belirttiğiniz dizinde `ChangePlaneOrientation.obj` dosyasını bulacaksınız; bu, herhangi bir **Aspose.3D OBJ dışa aktarım** iş akışı için hazırdır. Aspose.3D, OBJ, FBX, STL ve daha fazlasını içeren 30'dan fazla çıktı formatını destekler—bu sayede tek bir enum değişikliğiyle formatları değiştirebilirsiniz.
+Bu çağrıdan sonra, belirttiğiniz dizinde `ChangePlaneOrientation.obj` dosyasını bulacaksınız; bu, herhangi bir **Aspose.3D OBJ dışa aktarma** iş akışı için hazırdır. Aspose.3D, OBJ, FBX, STL ve daha fazlasını içeren 30'dan fazla çıkış formatını destekler—bu sayede tek bir enum değişikliğiyle formatları değiştirebilirsiniz.
 
 ## Yaygın sorunlar ve çözümler
 
@@ -166,39 +178,40 @@ Bu çağrıdan sonra, belirttiğiniz dizinde `ChangePlaneOrientation.obj` dosyas
 |-------|----------------|-----|
 | **File not found** kaydetme hatası | `MyDir` mevcut değil veya yazma izni yok | Klasörü önceden oluşturun veya uygun izinlere sahip mutlak bir yol kullanın. |
 | Düzlem görüntüleyicide düz görünüyor | Vektör varsayılan up‑vektörle aynı doğrultuda | Görünür bir eğim görmek için paralel olmayan bir vektör seçin (ör. `(1, 0, 1)`). |
-| OBJ dosyası eksik dokularla yüklüyor | Dokular sahneye hiç eklenmemişti | Gerekirse dışa aktarmadan önce geometrik nesneye malzeme/dokuyu ekleyin. |
+| OBJ dosyası eksik dokularla yüklendi | Dokular sahneye hiç eklenmedi | Gerekirse dışa aktarmadan önce geometriye malzeme/dokuyu ekleyin. |
 
-## Sıkça Sorulan Sorular
+## Sıkça sorulan sorular
 
-**S: Aspose.3D for Java'ı diğer programlama dilleriyle kullanabilir miyim?**  
-C: Evet, Aspose.3D, Java, .NET ve diğer platformlar için API'ler sunar; hepsi aynı özellik setini sağlar.
+**Q: Aspose.3D for Java'ı diğer programlama dilleriyle kullanabilir miyim?**  
+A: Evet, Aspose.3D Java, .NET ve diğer platformlar için API'ler sağlar; her biri aynı özellik setini sunar.
 
-**S: Aspose.3D için ücretsiz deneme mevcut mu?**  
-C: Elbette! Aspose.3D'nin özelliklerini ücretsiz deneme sürümüne [buradan](https://releases.aspose.com/) erişerek keşfedebilirsiniz.
+**Q: Aspose.3D için ücretsiz deneme mevcut mu?**  
+A: Elbette! Aspose.3D'nin özelliklerini ücretsiz deneme [free trial page](https://releases.aspose.com/) sayfasına erişerek keşfedebilirsiniz.
 
-**S: Aspose.3D için desteği nereden bulabilirim?**  
-C: Herhangi bir sorunuz veya yardıma ihtiyacınız olduğunda, [destek forumumuzu](https://forum.aspose.com/c/3d/18) ziyaret edin.
+**Q: Aspose.3D için desteği nereden bulabilirim?**  
+A: Herhangi bir sorunuz veya yardıma ihtiyacınız olduğunda, [support forum](https://forum.aspose.com/c/3d/18) sayfamızı ziyaret edin.
 
-**S: Aspose.3D'yi nasıl satın alabilirim?**  
-C: Aspose.3D'yi satın almak için [satın alma sayfamızı](https://purchase.aspose.com/buy) ziyaret edin.
+**Q: Aspose.3D'yi nasıl satın alabilirim?**  
+A: Aspose.3D'yi satın almak için [buy page](https://purchase.aspose.com/buy) sayfamızı ziyaret edin.
 
-**S: Geçici lisans seçeneği var mı?**  
-C: Evet, geçici bir lisansa ihtiyacınız varsa, birini [buradan](https://purchase.aspose.com/temporary-license/) alabilirsiniz.
+**Q: Geçici lisans seçeneği var mı?**  
+A: Evet, geçici bir lisansa ihtiyacınız varsa, [temporary license page](https://purchase.aspose.com/temporary-license/) sayfasından temin edebilirsiniz.
 
-**S: Sahneyi OBJ dışındaki formatlara dışa aktarabilir miyim?**  
-C: Kesinlikle. `Scene.save` yöntemi FBX, STL ve birkaç başka formatı destekler – sadece `FileFormat` enumunu değiştirmeniz yeterlidir.
+**Q: Sahneyi OBJ dışındaki formatlara dışa aktarabilir miyim?**  
+A: Kesinlikle. `Scene.save` yöntemi FBX, STL ve birkaç diğer formatı destekler – sadece `FileFormat` enum'ını değiştirin.
 
 ## Sonuç
-Özel bir up‑vektör ayarlayarak, düzlem yönelimini değiştirip eğimli geometri oluşturabilir ve ardından sonucu sadece birkaç kod satırıyla OBJ dosyası olarak dışa aktarabilirsiniz. Bu yaklaşım, 3D modellerinizin istenen eğimi korumasını sağlar ve oyun motorları, CAD araçları veya web görselleştiricileri gibi sonraki aşama boru hatları için hazır hale getirir.
+
+Özel bir up‑vektör ayarlayarak **Java'da eğimli düzlem oluşturabilir** ve ardından sonucu sadece birkaç kod satırıyla OBJ dosyası olarak dışa aktarabilirsiniz. Bu yaklaşım, 3D modellerinizin istenen eğimi korumasını ve oyun motorları, CAD araçları veya web görselleştiricileri gibi sonraki aşama boru hatları için hazır olmasını sağlar.
 
 ---
 
-**Son Güncelleme:** 2026-10-24  
+**Son Güncelleme:** 2026-12-29  
 **Test Edilen Versiyon:** Aspose.3D for Java 24.11  
 **Yazar:** Aspose
 
-## İlgili Öğreticiler
+## İlgili öğreticiler
 
-- [Aspose.3D kullanarak Java'da Kuaterniyonlarla FBX Modeli Dışa Aktarma](/3d/java/geometry/transform-3d-nodes-with-quaternions/)
-- [Aspose.3D ile Java'da PLY Dosyalarını Dışa Aktarmayı Öğrenin – nasıl ply dışa aktarılır](/3d/java/point-clouds/ply-export-point-clouds-java/)
-- [Aspose.3D ile Java'da 3D Sahneleri Kaydet – 3D Dosyalarını Verimli Dönüştür](/3d/java/load-and-save/save-3d-scenes/)
+- [Java'da Aspose.3D ile Kuateryonlar Kullanarak Modeli FBX'e Dışa Aktarma](/3d/java/geometry/transform-3d-nodes-with-quaternions/)
+- [Java'da Aspose.3D ile PLY Dosyalarını Dışa Aktarmayı Öğrenin – nasıl ply dışa aktarılır](/3d/java/point-clouds/ply-export-point-clouds-java/)
+- [Java'da Aspose.3D ile 3D Sahneleri Kaydet – 3D Dosyalarını Verimli Bir Şekilde Dönüştür](/3d/java/load-and-save/save-3d-scenes/)
