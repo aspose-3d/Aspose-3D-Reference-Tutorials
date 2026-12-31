@@ -100,11 +100,11 @@ Aspose.3D provides a pure‑Java API that eliminates native dependencies, suppor
 
 We create a `Scene` object, add a camera, and configure basic lighting. The `Camera` class defines the eye position, target, and projection parameters for rendering.
 
-` ```java
+```java
 // Add a light source
 Node lightNode = scene.getRootNode().createChildNode("light", new Light());
 lightNode.getTransform().setTranslation(10, 10, 10);
-` ```
+```
 ### Import Packages
 
 First, import the Aspose.3D classes and the standard `java.awt` package for color handling.
@@ -134,30 +134,30 @@ protected static Camera setupScene(Scene scene) {
 
 A simple plane gives us a ground reference. We also set material properties on the node to apply color.
 
-` ```java
+```java
 Node plane = scene.getRootNode().createChildNode("plane", new Plane().toMesh());
 plane.setProperty("Color", new Vector3(1.0, 0.55, 0.0));
 plane.getTransform().setTranslation(0, 0, 0);
 ((Mesh)plane.getEntity()).setReceiveShadows(true);
-` ```### Step 3: Adding a Torus (how to add torus)
+```### Step 3: Adding a Torus (how to add torus)
 
 A torus demonstrates how to work with more complex geometry and transparent materials. The `Torus` primitive is generated with inner and outer radii, then a semi-transparent material is applied.
 
-` ```java
+```java
 Mesh torusMesh = (new Torus("", 1, 0.4, 50, 50, Math.PI*2)).toMesh();
 Node torus = scene.getRootNode().createChildNode("torus", torusMesh);
 torus.setProperty("Color", new Vector3(0.2, 0.047, 0.576));
 torus.setProperty("Transparency", 0.3);
 torus.getTransform().setTranslation(2, 1, 1);
-` ```### Step 4: Incorporating Cylinders (additional shapes)
+```### Step 4: Incorporating Cylinders (additional shapes)
 
 Here we add a few cylinders with different rotations and materials to enrich the scene.
 
-` ```java
+```java
 Node cylinder = scene.getRootNode().createChildNode("cylinder", new Cylinder().toMesh());
 cylinder.getTransform().setTranslation(0, 1, 0);
 cylinder.setProperty("Color", new Vector3(0.1, 0.5, 0.9));
-` ```
+```
 ### Step 5: Configuring the Camera (final view)
 
 The camera determines the viewpoint from which the scene is rendered. By adjusting its position, look‑at target, and field of view you control the final composition.

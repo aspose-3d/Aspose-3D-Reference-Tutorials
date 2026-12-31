@@ -147,9 +147,9 @@ Node cubeNode = new Node("cube");
 
 The `Box` class provides a quick way to generate a mesh. Use `toMesh()` to convert the primitive to a mesh.
 
-` ```java
+```java
 Mesh mesh = new Box().toMesh();
-` ```
+```
 ### Step 4: Attach Mesh to the Node
 
 Link the geometry to the node so the scene knows what to render. The `Node`’s `setMesh` method attaches the previously created mesh.

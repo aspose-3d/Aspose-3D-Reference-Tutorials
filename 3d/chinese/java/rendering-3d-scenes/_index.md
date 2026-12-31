@@ -95,13 +95,13 @@ Add the Aspose.3D Maven dependency to your `pom.xml` (or the equivalent Gradle s
 ### Step 2: Create a scene and add geometry
 Instantiate `Scene`, then use `createChildNode(name, entity)` to insert a cube.
 
-` ```java
+```java
 Scene scene = new Scene();
 scene.getRootNode().createChildNode("cube", new Box());
-` ```### Step 3: Configure a camera and light source
+```### Step 3: Configure a camera and light source
 Add a perspective camera and a directional light so the cube is visible.
 
-` ```java
+```java
 Node lightNode = scene.getRootNode().createChildNode("light", new Light());
 lightNode.getTransform().setTranslation(10, 10, 10);
 
@@ -110,12 +110,12 @@ scene.getRootNode().createChildNode(camera);
 camera.setNearPlane(0.1);
 camera.getParentNode().getTransform().setTranslation(0, 5, 10);
 camera.setLookAt(Vector3.getZero());
-` ```### Step 4: Render to an image buffer
+```### Step 4: Render to an image buffer
 Use the `render` method to render the scene from the camera's perspective and save to an image file.
 
-` ```java
+```java
 scene.render(camera, "cube.png", new Vector2(800, 600), "png");
-` ```
+```
 When you run the program, `cube.png` will contain a fully shaded cube rendered from the defined camera perspective.
 
 ## Manually Control Render Targets for Customized Rendering in Java 3D

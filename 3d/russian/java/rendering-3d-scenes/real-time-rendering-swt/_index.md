@@ -121,7 +121,7 @@ Aspose.3D provides a `Renderer` that draws the scene to a native window. We also
 
 `Renderer` is the core component that converts 3-D objects into 2-D pixels, and `Scene` acts as a container for all visual elements such as meshes, lights, and cameras.
 
-` ```java
+```java
 // Initialize renderer and scene
 Renderer renderer = Renderer.createRenderer();
 IRenderWindow window = renderer.getRenderFactory().createRenderWindow(new RenderParameters(), WindowHandle.fromWin32(shell.handle));
@@ -140,7 +140,7 @@ camera.setLookAt(Vector3.getZero());
 
 Viewport vp = window.createViewport(camera);
 vp.setBackgroundColor(new Vector3(1.0, 0.75, 0.8));
-` ```
+```
 
 > **Pro tip:** The `setupScene` method should return the configured `Camera` instance.
 ### Step 3: Wire Up UI Events
@@ -170,7 +170,7 @@ The SWT event loop keeps the UI responsive. Inside the loop we update the light'
 
 The animation logic runs on the UI thread, guaranteeing smooth frame updates without additional threading complexity.
 
-` ```java
+```java
 // Event loop
 shell.open();
 while(!shell.isDisposed()) {
@@ -187,7 +187,7 @@ while(!shell.isDisposed()) {
 // Shut down
 renderer.close();
 display.dispose();
-` ```
+```
 ## Why Use Real‑Time 3D Rendering with Aspose.3D?
 
 Aspose.3D delivers high‑performance real‑time rendering by leveraging native GPU acceleration and an optimized pipeline, allowing developers to achieve smooth frame rates even with complex geometry. Its cross‑platform engine abstracts low‑level graphics APIs, so you can focus on scene creation while ensuring consistent visual quality across Windows, Linux, and macOS.
