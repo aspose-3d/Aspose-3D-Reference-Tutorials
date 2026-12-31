@@ -75,10 +75,6 @@ url: /tr/java/3d-scenes-and-models/change-plane-orientation/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java'da eğimli düzlem oluşturma ve OBJ dosyası dışa aktarma
 
 ## Giriş
@@ -219,10 +215,3 @@ A: Kesinlikle. `Scene.save` yöntemi FBX, STL ve birkaç diğer formatı destekl
 - [Java'da Aspose.3D ile Kuateryonlar Kullanarak Modeli FBX'e Dışa Aktarma](/3d/java/geometry/transform-3d-nodes-with-quaternions/)
 - [Java'da Aspose.3D ile PLY Dosyalarını Dışa Aktarmayı Öğrenin – nasıl ply dışa aktarılır](/3d/java/point-clouds/ply-export-point-clouds-java/)
 - [Java'da Aspose.3D ile 3D Sahneleri Kaydet – 3D Dosyalarını Verimli Bir Şekilde Dönüştür](/3d/java/load-and-save/save-3d-scenes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

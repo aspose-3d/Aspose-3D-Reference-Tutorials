@@ -67,10 +67,6 @@ url: /pt/java/cylinders/creating-cylinders-with-offset-top/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar cilindros com deslocamento em Java com uma licença temporária Aspose
 
 ## Introdução
@@ -237,10 +233,3 @@ A: Sim, uma **aspose temporary license** pode ser obtida para avaliação **[pá
 - [Como criar modelos de cilindro com Aspose.3D para Java](/3d/java/cylinders/)
 - [Como criar forma de ventilador cilíndrico usando Aspose.3D para Java](/3d/java/cylinders/creating-fan-cylinders/)
 - [Criar nós filhos e exportar FBX em Java com Aspose.3D](/3d/java/geometry/build-node-hierarchies/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

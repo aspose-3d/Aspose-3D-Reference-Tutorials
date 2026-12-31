@@ -59,10 +59,6 @@ url: /id/java/linear-extrusion/specifying-slices/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Ekstrusi 3D dengan Irisan – Aspose.3D untuk Java
 
 ## Pendahuluan
@@ -182,10 +178,3 @@ A: Ya, lisensi sementara dapat diperoleh [here](https://purchase.aspose.com/temp
 **Terakhir Diperbarui:** 2026-05-24  
 **Diuji Dengan:** Aspose.3D for Java 24.11 (terbaru pada saat penulisan)  
 **Penulis:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

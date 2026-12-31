@@ -57,10 +57,6 @@ url: /vi/java/geometry/set-up-normals-on-3d-objects/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thiết Lập Vector Pháp Tuy Đồ Họa 3D trên Các Đối Tượng trong Java với Aspose.3D
 
 ## Giới thiệu
@@ -182,15 +178,9 @@ Bạn đã thành thạo **cách thiết lập vector pháp tuy** trên một me
 ```java
 System.out.println("\nNormals have been set up successfully on the cube.");
 ```
-{{< blocks/products/products-backtop-button >}}
 
 ## Hướng dẫn liên quan
 
 - [Nhúng Texture FBX trong Java – Áp dụng Vật liệu cho Đối tượng 3D với Aspose.3D](/3d/java/geometry/apply-materials-to-3d-objects/)
 - [Cách Tạo UV – Áp dụng Tọa độ UV cho Đối tượng 3D trong Java với Aspose.3D](/3d/java/geometry/apply-uv-coordinates-to-3d-objects/)
 - [Cách Tam giác Hóa Mesh để Tối ưu Hóa Render trong Java với Aspose.3D](/3d/java/geometry/triangulate-meshes-for-optimized-rendering/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

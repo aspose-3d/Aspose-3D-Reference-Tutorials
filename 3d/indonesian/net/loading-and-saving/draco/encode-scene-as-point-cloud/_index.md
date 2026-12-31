@@ -7,10 +7,6 @@ weight: 14
 url: /id/net/loading-and-saving/draco/encode-scene-as-point-cloud/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pengkodean adegan sebagai Point Cloud
 
 ## Perkenalan
@@ -66,9 +62,3 @@ Ya, Anda dapat menjelajahi Aspose.3D dengan uji coba gratis. Unduh itu[Di Sini](
  Kunjungi forum Aspose.3D[Di Sini](https://forum.aspose.com/c/3d/18) untuk dukungan dan diskusi komunitas.
 ### Apakah saya memerlukan lisensi sementara untuk pengujian?
  Ya, jika Anda menguji perpustakaan, Anda bisa mendapatkan lisensi sementara[Di Sini](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

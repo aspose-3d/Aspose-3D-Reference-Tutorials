@@ -7,10 +7,6 @@ weight: 10
 url: /nl/net/loading-and-saving/draco/decode-mesh/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mesh decoderen
 
 ## Invoering
@@ -61,9 +57,3 @@ Absoluut! Aspose.3D ondersteunt een breed scala aan mesh-formaten, waardoor comp
  Zeker! Grijp uw[gratis proefperiode](https://releases.aspose.com/) om de bekwaamheid van Aspose.3D te ervaren voordat u enige toezeggingen doet.
 ### Tijdelijke licentie nodig voor een kortlopend project?
  Ga naar[Tijdelijke licentie](https://purchase.aspose.com/temporary-license/) en verkrijg een tijdelijke licentie die is afgestemd op de behoeften van uw project.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

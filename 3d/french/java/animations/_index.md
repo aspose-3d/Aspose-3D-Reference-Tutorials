@@ -55,10 +55,6 @@ url: /fr/java/animations/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment animer des objets 3D avec un chemin de caméra en Java
 
 ## Introduction
@@ -163,10 +159,3 @@ R : Gardez le nombre d'images clés raisonnable, réutilisez les pistes d'anim
 - [Comment positionner la caméra et initialiser la scène 3D en Java | Tutoriel Aspose.3D](/3d/java/animations/set-up-target-camera/)
 - [Interpolation linéaire 3D - Comment animer des scènes 3D en Java – Ajouter des propriétés d'animation avec Aspose.3D](/3d/java/animations/add-animation-properties-to-scenes/)
 - [Comment exporter une scène en FBX et récupérer les informations de scène 3D en Java](/3d/java/3d-scenes-and-models/get-scene-information/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 13
 url: /cs/net/geometry-and-hierarchy/expose-geometric-transformation/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Odhalení geometrické transformace
 
 ## Úvod
@@ -104,9 +100,3 @@ Odpověď 1: Aspose.3D je kompatibilní s celou řadou .NET frameworků, což za
 ### Q5: Jak koupím Aspose.3D pro .NET?
 
  A5: Chcete-li zakoupit Aspose.3D pro .NET, navštivte[nákupní stránku](https://purchase.aspose.com/buy) na webu Aspose.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

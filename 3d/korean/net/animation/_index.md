@@ -9,10 +9,6 @@ url: /ko/net/animation/
 weight: 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.3D for .NET으로 3D 장면 애니메이션하는 방법
 
 ## 소개
@@ -97,15 +93,8 @@ Aspose.3D for .NET와 함께 3D 애니메이션의 마법을 열어보세요. �
 
 ---
 
-**Last Updated:** 2026-03-28  
-**Tested With:** Aspose.3D 24.11 for .NET  
-**Author:** Aspose  
+**마지막 업데이트:** 2026-03-28  
+**테스트 환경:** Aspose.3D 24.11 for .NET  
+**작성자:** Aspose  
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

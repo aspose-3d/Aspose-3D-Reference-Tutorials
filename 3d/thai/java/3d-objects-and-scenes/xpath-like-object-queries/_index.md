@@ -59,10 +59,6 @@ url: /th/java/3d-objects-and-scenes/xpath-like-object-queries/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เลือกวัตถุตามชื่อในฉาก Java 3D – คำค้นแบบ XPath‑like ด้วย Aspose.3D
 
 ## บทนำ  
@@ -227,13 +223,6 @@ A: แน่นอน – คำค้นทำงานบนลำดับช
 **ทดสอบด้วย:** Aspose.3D for Java 24.11  
 **ผู้เขียน:** Aspose  
 
-
-
-
-
-
-
-
 ```java
 import com.aspose.threed.*;
 
@@ -246,11 +235,3 @@ import java.util.List;
 - [วิธีใช้ XPath เพื่อแก้ไขรัศมีของทรงกลมใน Java ด้วย Aspose.3D](/3d/java/3d-objects-and-scenes/)
 - [อ่านฉาก 3D ใน Java ด้วย Aspose.3D](/3d/java/load-and-save/read-existing-3d-scenes/)
 - [ใช้การแปลงเชิงเรขาคณิตกับโหนดโดยใช้ Aspose.3D Java API](/3d/java/geometry/expose-geometric-transformations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

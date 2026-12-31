@@ -52,10 +52,6 @@ url: /cs/java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořte klíčovou snímkovou animaci, komprimujte data sítě pomocí Aspose.3D
 
 Pokud hledáte **jak vytvořit klíčovou snímkovou animaci** v Javě a zároveň udržet své scény lehké, jste na správném místě. Tento hub shromažďuje nejkompletnější tutoriály Aspose.3D pro Java, od základů licencování po pokročilou kompresi sítí a klíčové snímkové animace. Ať už vytváříte real‑time 3D animaci, prezentaci produktu nebo vědeckou simulaci, tyto krok‑za‑krokem průvodce vám pomohou zajistit plynulý pohyb a rychlé načítání.
@@ -150,10 +146,3 @@ A: Použijte zjednodušení sítě, odstraňte nepoužívané vrcholy a povolte 
 **Poslední aktualizace:** 2026-12-13  
 **Testováno s:** Aspose.3D for Java 24.12 (nejnovější verze)  
 **Autor:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

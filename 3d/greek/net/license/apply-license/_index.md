@@ -7,10 +7,6 @@ weight: 10
 url: /el/net/license/apply-license/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εφαρμογή άδειας χρήσης στο Aspose.3D για .NET
 
 ## Εισαγωγή
@@ -124,9 +120,3 @@ metered.SetMeteredKey("your-public-key", "your-private-key");
 ### Ε5: Πώς μπορώ να αγοράσω άδεια χρήσης;
 
  A5: Αγοράστε την άδειά σας[εδώ](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

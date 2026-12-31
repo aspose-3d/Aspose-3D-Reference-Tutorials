@@ -11,10 +11,6 @@ url: /hu/net/3d-scene/flip-coordinate-system/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan fordítsuk meg a koordinátákat 3D jelenetekben az Aspose.3D for .NET segítségével
 
 ## Bevezetés
@@ -129,10 +125,3 @@ Most már tudja, **hogyan kell megfordítani a koordinátákat** egy 3D jelenetb
 **Utoljára frissítve:** 2026-03-26  
 **Tesztelve a következővel:** Aspose.3D for .NET (legújabb kiadás)  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

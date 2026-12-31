@@ -7,10 +7,6 @@ weight: 10
 url: /el/net/loading-and-saving/draco/decode-mesh/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πλέγμα αποκωδικοποίησης
 
 ## Εισαγωγή
@@ -61,9 +57,3 @@ Voila! Αποκωδικοποιήσατε επιτυχώς ένα πλέγμα �
  Σίγουρα! Πιάσε το δικό σου[δωρεάν δοκιμή](https://releases.aspose.com/) να βιώσετε την ανδρεία του Aspose.3D πριν αναλάβετε δεσμεύσεις.
 ### Χρειάζεστε μια προσωρινή άδεια για ένα βραχυπρόθεσμο έργο;
  Κατευθύνομαι προς[Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/) και αποκτήστε μια προσωρινή άδεια προσαρμοσμένη στις ανάγκες του έργου σας.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

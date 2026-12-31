@@ -43,10 +43,6 @@ url: /ja/java/linear-extrusion/setting-direction/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 3Dモデルの押し出し方向を変更する – Aspose.3D Java
 
 ## はじめに
@@ -173,15 +169,8 @@ scene.save(MyDir + "DirectionInLinearExtrusion.obj", FileFormat.WAVEFRONTOBJ);
 **テスト環境:** Aspose.3D for Java (latest release)  
 **作者:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 関連チュートリアル
 
 - [形状の押し出し方法 - Java で線形押し出しによる 3D モデル作成](/3d/java/linear-extrusion/)
 - [Aspose.3D を使用した Java の 3D 押し出し作成](/3d/java/linear-extrusion/performing-linear-extrusion/)
 - [Java 3D グラフィックスチュートリアル – 線形押し出しの中心制御](/3d/java/linear-extrusion/controlling-center/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

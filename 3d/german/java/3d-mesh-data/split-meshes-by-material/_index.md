@@ -81,10 +81,6 @@ url: /de/java/3d-mesh-data/split-meshes-by-material/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Mesh nach Material in Java mit Aspose.3D aufteilt
 
 ## Einleitung
@@ -245,10 +241,3 @@ Sie haben nun eine vollständige, produktionsreife Methode zum **Aufteilen von M
 - [Wie man Mesh-Normalen berechnet und Normalen zu 3D-Meshes in Java hinzufügt (mit Aspose.3D)](/3d/java/3d-mesh-data/generate-mesh-data/)
 - [Erfahren Sie, wie man Meshes für optimiertes Rendering in Java mit Aspose.3D trianguliert](/3d/java/geometry/triangulate-meshes-for-optimized-rendering/)
 - [3D-Modellgröße reduzieren: Kugel‑Mesh in Java mit Draco erstellen](/3d/java/3d-mesh-data/compress-meshes-google-draco/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

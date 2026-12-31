@@ -45,7 +45,7 @@ schemas:
   - name: Save the 3D Scene (Export 3d scene)
     text: '`save(String, FileFormat)` writes the scene to a file in the specified
       format. Finally, export the assembled scene to an OBJ file so you can view it
-      in any standard 3D viewer or import it into other pipelines. CODE_BLOCK_PLACEHOLDER_6_END
+      in any standard 3D viewer or import it into other pipelines.
       When the code runs successfully, you’ll find `TwistOffsetInLi'
   type: HowTo
 - questions:
@@ -69,10 +69,6 @@ title: Aspose 3D licenc használata twist offset extrudáláshoz Java-ban
 url: /hu/java/linear-extrusion/using-twist-offset/
 weight: 15
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Aspose 3D licenc használata csavarkésés eltolású extrúzióhoz Java-ban
 
@@ -169,8 +165,6 @@ scene.save(MyDir + "TwistOffsetInLinearExtrusion.obj", FileFormat.WAVEFRONTOBJ);
 ### 6. lépés: 3D jelenet mentése (Export 3d scene)
 `save(String, FileFormat)` a jelenetet a megadott formátumban egy fájlba írja. Végül exportáld az összeállított jelenetet egy OBJ fájlba, hogy bármely szabványos 3D megjelenítőben megtekinthesd vagy más csővezetékekbe importálhasd.
 
-CODE_BLOCK_PLACEHOLDER_6_END
-
 Ha a kód sikeresen fut, megtalálod a `TwistOffsetInLinearExtrusion.obj` fájlt a megadott könyvtárban, készen arra, hogy megnyisd olyan eszközökben, mint a Blender, a MeshLab vagy bármely CAD szoftver.
 
 ## Gyakori problémák és megoldások
@@ -203,15 +197,8 @@ A: Igen, nézd meg a [dokumentációt](https://reference.aspose.com/3d/java/) to
 **Tesztelve a következővel:** Aspose.3D for Java 24.11 (latest)  
 **Szerző:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó oktatóanyagok
 
 - [3D extrúzió létrehozása Java-val az Aspose.3D használatával](/3d/java/linear-extrusion/performing-linear-extrusion/)
 - [3D jelenet létrehozása csavarral lineáris extrúzióban – Aspose.3D for Java](/3d/java/linear-extrusion/applying-twist/)
 - [Hogyan állítsuk be az irányt lineáris extrúzióban az Aspose.3D for Java-val](/3d/java/linear-extrusion/setting-direction/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

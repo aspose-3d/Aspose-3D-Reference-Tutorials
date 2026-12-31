@@ -42,10 +42,6 @@ url: /ko/java/point-clouds/export-3d-scenes-point-clouds-java/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.3D for Java를 사용하여 3D 씬을 포인트 클라우드로 내보내기
 
 ## 소개
@@ -157,16 +153,14 @@ A4: Aspose.3D 커뮤니티 포럼은 [here](https://forum.aspose.com/c/3d/18)에
 **Q5: Aspose.3D for Java를 구매하려면?**  
 A5: 구매 옵션은 [here](https://purchase.aspose.com/buy)에서 확인하십시오.
 
-## 자주 묻는 질문
+**Q6: 내보낸 OBJ 포인트 클라우드를 Unity에서 사용할 수 있나요?**  
+A6: 예, Unity의 OBJ 임포터는 정점 데이터를 읽으므로 포인트 클라우드가 점들의 컬렉션으로 나타납니다.
 
-**Q: 내보낸 OBJ 포인트 클라우드를 Unity에서 사용할 수 있나요?**  
-A: 예, Unity의 OBJ 임포터는 정점 데이터를 읽으므로 포인트 클라우드가 점들의 컬렉션으로 나타납니다.
+**Q7: OBJ 파일을 시각화할 때 포인트 크기를 제어할 방법이 있나요?**  
+A7: 포인트 크기는 렌더링 설정이며, 가져온 후 뷰어나 그래픽 엔진에서 조정할 수 있습니다.
 
-**Q: OBJ 파일을 시각화할 때 포인트 크기를 제어할 방법이 있나요?**  
-A: 포인트 크기는 렌더링 설정이며, 가져온 후 뷰어나 그래픽 엔진에서 조정할 수 있습니다.
-
-**Q: Aspose.3D가 PLY와 같은 다른 포인트 클라우드 형식을 지원하나요?**  
-A: 현재 포인트 클라우드 내보내기는 OBJ만 지원합니다; 필요하다면 서드파티 도구를 사용해 OBJ를 PLY로 변환할 수 있습니다.
+**Q8: Aspose.3D가 PLY와 같은 다른 포인트 클라우드 형식을 지원하나요?**  
+A8: 현재 포인트 클라우드 내보내기는 OBJ만 지원합니다; 필요하다면 서드파티 도구를 사용해 OBJ를 PLY로 변환할 수 있습니다.
 
 ---
 
@@ -174,15 +168,8 @@ A: 현재 포인트 클라우드 내보내기는 OBJ만 지원합니다; 필요�
 **테스트 환경:** Aspose.3D for Java 24.12  
 **작성자:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 
 - [Java에서 Aspose.3D를 사용하여 메쉬를 포인트 클라우드로 변환하는 방법](/3d/java/point-clouds/create-point-clouds-java/)
 - [Aspose.3D for Java를 사용하여 PLY - 포인트 클라우드 내보내기](/3d/java/point-clouds/export-point-clouds-ply-java/)
 - [Java에서 PLY 파일 가져오기 – PLY 포인트 클라우드 원활히 로드](/3d/java/point-clouds/load-ply-point-clouds-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

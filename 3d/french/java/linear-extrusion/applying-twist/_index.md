@@ -67,10 +67,6 @@ url: /fr/java/linear-extrusion/applying-twist/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose 3D Java : créer une scène 3D avec extrusion en torsion
 
 Dans ce tutoriel **java 3d scene**, vous apprendrez comment **créer une scène 3D**, appliquer une *torsion d'extrusion linéaire*, et enfin **exporter des fichiers OBJ Java** en utilisant **Aspose 3D Java**. Que vous créiez un asset de jeu, un prototype CAD ou un effet visuel, ajouter une torsion lors de l'extrusion donne à vos modèles une apparence dynamique, en forme de spirale, impossible avec une extrusion simple.
@@ -130,51 +126,47 @@ Enfin, écrivez la scène dans un fichier OBJ afin de pouvoir la visualiser dans
 
 ## Questions fréquemment posées (original)
 
-### Q1 : Puis‑je utiliser Aspose 3D pour Java afin de travailler avec d’autres formats de fichiers 3D ?
-A1 : Oui, Aspose 3D prend en charge divers formats de fichiers 3D, vous permettant d’importer, d’exporter et de manipuler différents types de fichiers.
+### Q1: Puis‑je utiliser Aspose 3D pour Java afin de travailler avec d’autres formats de fichiers 3D ?
+A1: Oui, Aspose 3D prend en charge divers formats de fichiers 3D, vous permettant d’importer, d’exporter et de manipuler différents types de fichiers.
 
-### Q2 : Où puis‑je trouver du support pour Aspose 3D pour Java ?
-A2 : Consultez le [forum Aspose.3D](https://forum.aspose.com/c/3d/18) pour le support communautaire et les discussions.
+### Q2: Où puis‑je trouver du support pour Aspose 3D pour Java ?
+A2: Consultez le [forum Aspose.3D](https://forum.aspose.com/c/3d/18) pour le support communautaire et les discussions.
 
-### Q3 : Une version d’essai gratuite est‑elle disponible pour Aspose 3D pour Java ?
-A3 : Oui, vous pouvez accéder à la version d’essai gratuite depuis [ici](https://releases.aspose.com/).
+### Q3: Une version d’essai gratuite est‑elle disponible pour Aspose 3D pour Java ?
+A3: Oui, vous pouvez accéder à la version d’essai gratuite depuis [ici](https://releases.aspose.com/).
 
-### Q4 : Comment obtenir une licence temporaire pour Aspose 3D pour Java ?
-A4 : Obtenez une licence temporaire depuis la [page de licence temporaire](https://purchase.aspose.com/temporary-license/).
+### Q4: Comment obtenir une licence temporaire pour Aspose 3D pour Java ?
+A4: Obtenez une licence temporaire depuis la [page de licence temporaire](https://purchase.aspose.com/temporary-license/).
 
-### Q5 : Où puis‑je acheter Aspose 3D pour Java ?
-A5 : Achetez Aspose 3D pour Java depuis la [page d’achat](https://purchase.aspose.com/buy).
+### Q5: Où puis‑je acheter Aspose 3D pour Java ?
+A5: Achetez Aspose 3D pour Java depuis la [page d’achat](https://purchase.aspose.com/buy).
 
-## FAQ supplémentaire (optimisée par IA)
+### Q6: Puis‑je changer la direction de la torsion ?
+A6: Oui – passez un angle négatif à `setTwist()` pour tourner dans la direction opposée.
 
-**Q : Puis‑je changer la direction de la torsion ?**  
-A : Oui – passez un angle négatif à `setTwist()` pour tourner dans la direction opposée.
+### Q7: Est‑il possible d’appliquer différentes valeurs de torsion le long de l’extrusion ?
+A7: Aspose 3D Java applique une torsion uniforme ; pour une torsion variable, vous devrez générer plusieurs segments manuellement.
 
-**Q : Est‑il possible d’appliquer différentes valeurs de torsion le long de l’extrusion ?**  
-A : Aspose 3D Java applique une torsion uniforme ; pour une torsion variable, vous devrez générer plusieurs segments manuellement.
+### Q8: Comment visualiser le fichier OBJ exporté ?
+A8: Tout visualiseur 3‑D standard (par ex., Blender, MeshLab) peut ouvrir les fichiers OBJ.
 
-**Q : Comment visualiser le fichier OBJ exporté ?**  
-A : Tout visualiseur 3‑D standard (par ex., Blender, MeshLab) peut ouvrir les fichiers OBJ.
+### Q9: La bibliothèque prend‑elle en charge le mapping de textures sur les extrusions tordues ?
+A9: Oui – après l’extrusion, vous pouvez assigner des matériaux ou des coordonnées UV au maillage du nœud.
 
-**Q : La bibliothèque prend‑elle en charge le mapping de textures sur les extrusions tordues ?**  
-A : Oui – après l’extrusion, vous pouvez assigner des matériaux ou des coordonnées UV au maillage du nœud.
+### Q10: Comment exporter OBJ avec Aspose 3D Java ?
+A10: Appelez `scene.save("output.obj", FileFormat.WAVEFRONTOBJ);` après avoir construit la scène.
 
-## FAQ de référence rapide (nouveau)
+### Q11: Quel est le nombre de tranches recommandé pour des torsions lisses ?
+A11: 100 slices offrent un bon compromis entre fluidité et performances pour la plupart des modèles.
 
-**Q : Comment exporter OBJ avec Aspose 3D Java ?**  
-A : Appelez `scene.save("output.obj", FileFormat.WAVEFRONTOBJ);` après avoir construit la scène.
+### Q12: Puis‑je utiliser ce code dans un projet Maven ?
+A12: Oui – ajoutez la dépendance Aspose 3D Java à votre `pom.xml` et le même code fonctionnera tel quel.
 
-**Q : Quel est le nombre de tranches recommandé pour des torsions lisses ?**  
-A : 100 slices offrent un bon compromis entre fluidité et performances pour la plupart des modèles.
+### Q13: Ai‑je besoin d’une licence pour les builds de développement ?
+A13: Une licence temporaire suffit pour l’évaluation ; une licence complète est requise pour le déploiement commercial.
 
-**Q : Puis‑je utiliser ce code dans un projet Maven ?**  
-A : Oui – ajoutez la dépendance Aspose 3D Java à votre `pom.xml` et le même code fonctionnera tel quel.
-
-**Q : Ai‑je besoin d’une licence pour les builds de développement ?**  
-A : Une licence temporaire suffit pour l’évaluation ; une licence complète est requise pour le déploiement commercial.
-
-**Q : Java 11 est‑il supporté ?**  
-A : Absolument – Aspose 3D Java est compatible avec Java 8 à Java 17.
+### Q14: Java 11 est‑il supporté ?
+A14: Absolument – Aspose 3D Java est compatible avec Java 8 à Java 17.
 
 ## Conclusion
 Vous avez maintenant **créé une scène 3D**, appliqué une **torsion d’extrusion linéaire**, et **exporté le résultat sous forme de fichier OBJ** en utilisant **Aspose 3D Java**. Expérimentez avec différents profils, angles de torsion et nombres de tranches pour créer des géométries uniques pour les jeux, les simulations ou l’impression 3‑D. Lorsque vous serez prêt à aller au‑delà d’OBJ, explorez le support de la bibliothèque pour FBX, STL et glTF afin d’intégrer vos modèles dans n’importe quel pipeline.
@@ -237,11 +229,3 @@ scene.save(MyDir + "TwistInLinearExtrusion.obj", FileFormat.WAVEFRONTOBJ);
 - [Comment créer une scène 3d avec décalage de torsion dans l'extrusion linéaire en utilisant Aspose.3D pour Java](/3d/java/linear-extrusion/using-twist-offset/)
 - [Comment définir la direction dans l'extrusion linéaire avec Aspose.3D pour Java](/3d/java/linear-extrusion/setting-direction/)
 - [Créer une extrusion 3D Java avec Aspose.3D](/3d/java/linear-extrusion/performing-linear-extrusion/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

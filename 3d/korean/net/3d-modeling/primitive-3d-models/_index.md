@@ -8,10 +8,6 @@ url: /ko/net/3d-modeling/primitive-3d-models/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.3D로 3D 박스 및 실린더 모델 만들기
 
 ## 소개
@@ -141,10 +137,3 @@ A5: 더 많은 튜토리얼과 예제는 [문서](https://reference.aspose.com/3
 **저자:** Aspose  
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

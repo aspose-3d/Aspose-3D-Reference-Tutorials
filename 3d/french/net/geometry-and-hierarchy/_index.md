@@ -10,10 +10,6 @@ url: /fr/net/geometry-and-hierarchy/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Géométrie et hiérarchie
 
 ## Introduction
@@ -154,10 +150,3 @@ A : Batch transformations where possible and reuse matrix objects to reduce al
 **Dernière mise à jour :** 2026-03-31  
 **Testé avec :** Aspose.3D for .NET (latest)  
 **Auteur :** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 19
 url: /th/net/loading-and-saving/draco/encode-mesh/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การเข้ารหัส 3D Mesh ในรูปแบบ Google Draco
 
 ## การแนะนำ
@@ -64,9 +60,3 @@ Aspose.3D ได้รับการออกแบบมาเพื่อ .NE
 ใบอนุญาตชั่วคราวช่วยให้คุณสามารถประเมิน Aspose.3D เวอร์ชันเต็มได้ในระยะเวลาที่จำกัด
 ### ฉันจะหาเอกสารโดยละเอียดสำหรับ Aspose.3D สำหรับ .NET ได้ที่ไหน
  อ้างถึง[เอกสารประกอบ](https://reference.aspose.com/3d/net/) เพื่อข้อมูลที่ครบถ้วน
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

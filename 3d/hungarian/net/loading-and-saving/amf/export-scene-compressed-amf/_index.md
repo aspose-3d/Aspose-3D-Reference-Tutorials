@@ -7,10 +7,6 @@ weight: 11
 url: /hu/net/loading-and-saving/amf/export-scene-compressed-amf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 3D jelenet exportálása tömörített AMF formátumba
 
 ## Bevezetés
@@ -104,9 +100,3 @@ A4: Az Aspose.3D változó bonyolultságú jelenetek kezelésére készült, és
 ### 5. kérdés: Hol találhatok további támogatást és közösségi megbeszéléseket?
 
  A5: Látogassa meg a[Aspose.3D fórum](https://forum.aspose.com/c/3d/18) támogatásért és megbeszélésekért.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

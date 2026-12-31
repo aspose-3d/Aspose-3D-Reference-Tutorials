@@ -39,10 +39,6 @@ url: /tr/java/cylinders/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.3D for Java'da Silindirlerle Çalışma
 
 ## Giriş
@@ -131,9 +127,3 @@ A: OBJ için `scene.save("myModel.obj", FileFormat.OBJ)`, FBX için `scene.save(
 - [3D Modelleme - Aspose.3D for Java ile Primitive Modeller](/3d/java/primitive-3d-models/)
 - [Java'da FBX Doku Göm – Aspose.3D ile 3D Nesnelere Malzeme Uygulama](/3d/java/geometry/apply-materials-to-3d-objects/)
 - [Sahneyi FBX'e Dışa Aktarma ve Java'da 3D Sahne Bilgilerini Alma](/3d/java/3d-scenes-and-models/get-scene-information/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

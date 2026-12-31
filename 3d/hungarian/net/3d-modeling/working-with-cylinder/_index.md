@@ -10,10 +10,6 @@ url: /hu/net/3d-modeling/working-with-cylinder/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozzunk létre hengert ferde alappal – Aspose.3D for .NET
 
 ## Bevezetés
@@ -134,26 +130,17 @@ Látogasd meg az **[Aspose.3D fórumot](https://forum.aspose.com/c/3d/18) ** kö
 ### Hogyan szerezhetek ideiglenes licencet?
 Az ideiglenes licencet **[itt](https://purchase.aspose.com/temporary-license/) ** kaphatod meg.
 
-**További Q&A**
+### Hogyan exportáljam a modellt más formátumba, például STL‑be?
+Cseréld le a `FileFormat.WavefrontOBJ`‑t `FileFormat.STL`‑re a `scene.Save` hívásban.
 
-**Q: Hogyan exportáljam a modellt más formátumba, például STL‑be?**  
-A: Cseréld le a `FileFormat.WavefrontOBJ`‑t `FileFormat.STL`‑re a `scene.Save` hívásban.
+### Animálhatom a hengereket a létrehozás után?
+Igen, kulcskocka‑animációkat adhatsz a node transzformációkhoz az Aspose.3D által biztosított `Animation` osztályokkal.
 
-**Q: Animálhatom a hengereket a létrehozás után?**  
-A: Igen, kulcskocka‑animációkat adhatsz a node transzformációkhoz az Aspose.3D által biztosított `Animation` osztályokkal.
-
-**Q: Támogatja-e az API a .NET Core‑t?**  
-A: A könyvtár teljes mértékben kompatibilis a .NET Core‑dal, a .NET 5+‑tel és a .NET 6+‑tel.
+### Támogatja-e az API a .NET Core‑t?
+A könyvtár teljes mértékben kompatibilis a .NET Core‑dal, a .NET 5+‑tel és a .NET 6+‑tel.
 
 ---
 
 **Utoljára frissítve:** 2026-03-26  
 **Tesztelve a következővel:** Aspose.3D for .NET (legújabb kiadás)  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

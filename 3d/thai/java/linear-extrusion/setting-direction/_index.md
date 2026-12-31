@@ -43,10 +43,6 @@ url: /th/java/linear-extrusion/setting-direction/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เปลี่ยนทิศทางการดันออกในโมเดล 3 มิติ – Aspose.3D Java
 
 ## บทนำ
@@ -170,18 +166,12 @@ scene.save(MyDir + "DirectionInLinearExtrusion.obj", FileFormat.WAVEFRONTOBJ);
 
 ---
 
-**Last Updated:** 2026-08-02  
-**Tested With:** Aspose.3D for Java (latest release)  
-**Author:** Aspose
-
-{{< blocks/products/products-backtop-button >}}
+**อัปเดตล่าสุด:** 2026-08-02  
+**ทดสอบด้วย:** Aspose.3D for Java (latest release)  
+**ผู้เขียน:** Aspose
 
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [วิธีดันออกรูปทรง - สร้างโมเดล 3D ด้วย Linear Extrusion ใน Java](/3d/java/linear-extrusion/)
 - [สร้าง 3D Extrusion ด้วย Java และ Aspose.3D](/3d/java/linear-extrusion/performing-linear-extrusion/)
 - [บทแนะนำกราฟิก 3D Java – จัดตำแหน่งศูนย์ใน Linear Extrusion](/3d/java/linear-extrusion/controlling-center/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

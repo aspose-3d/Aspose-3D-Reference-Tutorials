@@ -9,10 +9,6 @@ url: /hu/net/3d-modeling/primitive-3d-models/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 3D-s Doboz és Henger Modellek létrehozása az Aspose.3D segítségével
 
 ## Bevezetés
@@ -142,10 +138,3 @@ A5: Igen, további oktatóanyagokat és példákat talál a [dokumentációban](
 **Szerző:** Aspose  
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

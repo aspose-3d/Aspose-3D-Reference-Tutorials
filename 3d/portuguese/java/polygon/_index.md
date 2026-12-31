@@ -51,10 +51,6 @@ url: /pt/java/polygon/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipulação de Polígonos em Modelos 3D com Java
 
 ## Introdução
@@ -142,11 +138,3 @@ Aprenda a gerar coordenadas UV para modelos Java 3D usando Aspose.3D. Aprimore o
 - [Como Criar Coordenadas UV para Modelos Java 3D](/3d/java/polygon/generate-uv-coordinates/)
 - [Como Gerar Coordenadas UV – Aplicar UVs a Objetos 3D em Java com Aspose.3D](/3d/java/geometry/apply-uv-coordinates-to-3d-objects/)
 - [Como Usar Aspose – Converter Polígonos em Triângulos em Java 3D](/3d/java/polygon/convert-polygons-triangles/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

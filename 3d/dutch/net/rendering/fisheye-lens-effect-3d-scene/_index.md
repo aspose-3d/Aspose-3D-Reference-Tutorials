@@ -7,10 +7,6 @@ weight: 12
 url: /nl/net/rendering/fisheye-lens-effect-3d-scene/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Fisheye-lenseffect toepassen met Aspose.3D voor .NET
 
 ## Invoering
@@ -83,9 +79,3 @@ Je kunt de eigenschappen van de lampen, zoals positie, type en kleur, aanpassen 
 De grootte van de 3D-scène wordt voornamelijk beperkt door systeembronnen. Zorg ervoor dat uw hardware de grootte van uw scène aankan.
 ### Kan ik een ander uitvoerformaat gebruiken in plaats van PNG voor het resultaat van het fisheye-effect?
 Ja, u kunt de code wijzigen om de uitvoer in verschillende afbeeldingsformaten op te slaan, afhankelijk van uw vereisten.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

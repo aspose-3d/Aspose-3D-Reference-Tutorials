@@ -53,10 +53,6 @@ url: /ko/java/animations/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 카메라 경로로 3D 객체 애니메이션하기
 
 ## 소개
@@ -154,19 +150,12 @@ A: 키프레임 수를 적절히 유지하고, 가능한 경우 공유 애니메
 
 ---
 
-**Last Updated:** 2026-10-29  
-**Tested With:** Aspose.3D for Java 24.11  
-**Author:** Aspose
+**마지막 업데이트:** 2026-10-29  
+**테스트 환경:** Aspose.3D for Java 24.11  
+**작성자:** Aspose
 
 ## 관련 튜토리얼
 
 - [Java에서 카메라 위치 지정 및 3D 씬 초기화 | Aspose.3D 튜토리얼](/3d/java/animations/set-up-target-camera/)
 - [선형 보간 3D - Java에서 3D 씬 애니메이션하기 – Aspose.3D로 애니메이션 속성 추가](/3d/java/animations/add-animation-properties-to-scenes/)
 - [Java에서 씬을 FBX로 내보내고 3D 씬 정보를 가져오는 방법](/3d/java/3d-scenes-and-models/get-scene-information/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

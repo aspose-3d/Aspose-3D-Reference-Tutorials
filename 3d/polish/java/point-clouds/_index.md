@@ -40,10 +40,6 @@ url: /pl/java/point-clouds/
 weight: 34
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak utworzyć chmurę punktów z siatki i wczytać PLY w Javie
 
 ## Wprowadzenie
@@ -144,18 +140,12 @@ A: Włącz `LoadOptions.setStreaming(true)` i użyj `PointCloudBuilder` do przet
 
 ---
 
-**Last Updated:** 2026-07-04  
-**Tested With:** Aspose.3D for Java 24.11  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-07-04  
+**Testowano z:** Aspose.3D for Java 24.11  
+**Autor:** Aspose
 
 ## Powiązane samouczki
 
 - [Jak eksportować PLY - chmury punktów z Aspose.3D dla Javy](/3d/java/point-clouds/export-point-clouds-ply-java/)
 - [aspose 3d point cloud - Eksport scen 3D jako chmury punktów z Aspose.3D dla Javy](/3d/java/point-clouds/export-3d-scenes-point-clouds-java/)
 - [Efektywne dekodowanie siatek z Aspose.3D – biblioteka grafiki 3D java](/3d/java/point-clouds/decode-meshes-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

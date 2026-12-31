@@ -7,10 +7,6 @@ weight: 11
 url: /cs/net/loading-and-saving/ply/decode-mesh/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dekódovací síť z formátu PLY
 
 ## Úvod
@@ -63,9 +59,3 @@ A: Opravdu! Aspose.3D vám umožňuje vylepšit a vylepšit vaši síť, což v�
 A: Určitě! Chyťte se[zkušební verze zdarma](https://releases.aspose.com/) a zažijte kouzlo Aspose.3D na vlastní kůži.
 ### Otázka: Jak mohu získat dočasnou licenci pro rozšířené testování?
  Návštěva[tento odkaz](https://purchase.aspose.com/temporary-license/) zajistit dočasnou licenci pro pohlcující zkušební zážitek.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

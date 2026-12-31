@@ -63,10 +63,6 @@ url: /el/java/cylinders/creating-cylinders-with-sheared-bottom/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε παραμορφωμένο κύλινδρο σε Java με Aspose.3D
 
 ## Εισαγωγή
@@ -227,9 +223,3 @@ scene.save("Your Document Directory" + "CustomizedShearBottomCylinder.obj", File
 - [Create 3D Scene Java with Aspose 3D Java](/3d/java/3d-scenes-and-models/)
 - [java 3d graphics tutorial – Concatenate Matrices Aspose.3D](/3d/java/geometry/transform-3d-nodes-with-matrices/)
 - [Java 3D Graphics Tutorial - Create a 3D Cube Scene with Aspose.3D](/3d/java/geometry/create-3d-cube-scene/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

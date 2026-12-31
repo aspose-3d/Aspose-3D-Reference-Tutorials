@@ -75,10 +75,6 @@ url: /ru/java/3d-scenes-and-models/change-plane-orientation/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать наклонную плоскость в Java и экспортировать файл OBJ
 
 ## Введение
@@ -217,10 +213,3 @@ A: Абсолютно. Метод `Scene.save` поддерживает FBX, STL
 - [Экспорт модели в FBX с кватернионами в Java с использованием Aspose.3D](/3d/java/geometry/transform-3d-nodes-with-quaternions/)
 - [Научитесь экспортировать файлы PLY в Java с Aspose.3D – как экспортировать ply](/3d/java/point-clouds/ply-export-point-clouds-java/)
 - [Сохранение 3D‑сцен в Java с Aspose.3D – эффективное преобразование 3D‑файлов](/3d/java/load-and-save/save-3d-scenes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

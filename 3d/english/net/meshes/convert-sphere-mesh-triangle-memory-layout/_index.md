@@ -7,10 +7,6 @@ weight: 15
 url: /net/meshes/convert-sphere-mesh-triangle-memory-layout/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converting Sphere Mesh to Triangle Mesh with Custom Memory Layout
 
 ## Introduction
@@ -80,10 +76,3 @@ A: Visit [this link](https://purchase.aspose.com/temporary-license/) to obtain a
 A: Explore the Aspose.3D for .NET documentation and [GitHub repository](https://github.com/aspose-3d/Aspose.3D-for-.NET) for sample projects.
 ### Q: Is there an active community for Aspose.3D for .NET support?
 A: Yes, join the [Aspose.3D for .NET forum](https://forum.aspose.com/c/3d/18) to get assistance from the community.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

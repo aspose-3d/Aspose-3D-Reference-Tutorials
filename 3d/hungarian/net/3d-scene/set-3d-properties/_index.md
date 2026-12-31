@@ -10,10 +10,6 @@ url: /hu/net/3d-scene/set-3d-properties/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 3D jelenetek anyagtulajdonságainak listázása az Aspose.3D-val
 
 ## Bevezetés
@@ -167,30 +163,21 @@ A4: Tekintsd meg a [dokumentációt](https://reference.aspose.com/3d/net/) a tel
 ### K5: Próbálhatom-e ingyenesen az Aspose.3D for .NET-et vásárlás előtt?
 A5: Természetesen! Töltsd le a [ingyenes próbaverziót](https://releases.aspose.com/), hogy felfedezd a funkciókat.
 
-## Gyakran Ismételt Kérdések
+### K6: Mit jelent a `Vector3(1, 0, 1)`?
+A6: A diffúz színt magentára állítja (vörös = 1, zöld = 0, kék = 1) lineáris színtérben.
 
-**Q: Mit jelent a `Vector3(1, 0, 1)`?**  
-A: A diffúz színt magentára állítja (vörös = 1, zöld = 0, kék = 1) lineáris színtérben.
+### K7: Hívnom kell a `scene.Save`‑t a tulajdonságok módosítása után?
+A7: Igen, a jelenet mentése a módosításokat lemezre írja; különben a változások csak memóriában maradnak.
 
-**Q: Hívnom kell a `scene.Save`‑t a tulajdonságok módosítása után?**  
-A: Igen, a jelenet mentése a módosításokat lemezre írja; különben a változások csak memóriában maradnak.
+### K8: Listázhatok-e egyedi FBX attribútumokat?
+A8: Természetesen. A `PropertyCollection` tartalmazni fog minden egyedi attribútumot, amelyhez a `GetProperty("customName")`‑val férhetsz hozzá.
 
-**Q: Listázhatok-e egyedi FBX attribútumokat?**  
-A: Természetesen. A `PropertyCollection` tartalmazni fog minden egyedi attribútumot, amelyhez a `GetProperty("customName")`‑val férhetsz hozzá.
+### K9: Van‑e mód a több anyag kötegelt frissítésére?
+A9: Iterálj a `scene.RootNode.ChildNodes`‑on, és ismételd meg a tulajdonság‑módosítási lépéseket minden anyagra.
 
-**Q: Van‑e mód a több anyag kötegelt frissítésére?**  
-A: Iterálj a `scene.RootNode.ChildNodes`‑on, és ismételd meg a tulajdonság‑módosítási lépéseket minden anyagra.
+### K10: Támogatja-e az Aspose.3D a .NET 6‑ot?
+A10: Igen, a könyvtár teljes mértékben kompatibilis a .NET 6‑tal és újabb verziókkal.
 
-**Q: Támogatja-e az Aspose.3D a .NET 6‑ot?**  
-A: Igen, a könyvtár teljes mértékben kompatibilis a .NET 6‑tal és újabb verziókkal.
-
-**Last Updated:** 2026-03-28  
-**Tested With:** Aspose.3D 24.11 for .NET  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Utolsó frissítés:** 2026-03-28  
+**Tesztelve:** Aspose.3D 24.11 for .NET  
+**Szerző:** Aspose  

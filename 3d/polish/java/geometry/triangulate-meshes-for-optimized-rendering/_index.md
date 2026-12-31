@@ -41,10 +41,6 @@ url: /pl/java/geometry/triangulate-meshes-for-optimized-rendering/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak triangulować siatkę w celu zoptymalizowanego renderowania w Javie z Aspose.3D
 
 Triangulacja siatki jest podstawową techniką konwertowania złożonej geometrii wielokątnej na proste trójkąty, które przeglądarki i silniki renderujące obsługują najefektywniej. W tym samouczku dowiesz się **jak triangulować siatkę** przy użyciu Aspose.3D dla Javy, kroku, który bezpośrednio **poprawia wydajność renderowania** i pozwala **zapisać scenę jako FBX** dla dalszych etapów.
@@ -158,10 +154,3 @@ Postępując zgodnie z powyższymi krokami, teraz wiesz **jak triangulować siat
 **Ostatnia aktualizacja:** 2026-05-24  
 **Testowano z:** Aspose.3D for Java 24.11  
 **Autor:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

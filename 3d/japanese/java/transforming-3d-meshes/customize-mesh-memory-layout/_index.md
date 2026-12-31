@@ -45,10 +45,6 @@ url: /ja/java/transforming-3d-meshes/customize-mesh-memory-layout/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaでメッシュを三角形に変換し、レイアウトをカスタマイズする方法
 
 ## はじめに
@@ -176,8 +172,3 @@ A: はい、一時ライセンスは [temporary license purchase](https://purcha
 - [Aspose.3D を使用した Java での最適化レンダリングのためのメッシュ三角形化の学び方](/3d/java/geometry/triangulate-meshes-for-optimized-rendering/)
 - [Aspose.3D を使用した Java でのメッシュ法線計算と法線の追加方法](/3d/java/3d-mesh-data/generate-mesh-data/)
 - [Aspose.3D を使用した Java でのマテリアル別メッシュ分割方法](/3d/java/3d-mesh-data/split-meshes-by-material/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -65,10 +65,6 @@ url: /hu/java/vrml-files/open-vrml-files-java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # VRML fájl megnyitása Java-ban az Aspose.3D segítségével – 3D jelenet létrehozása
 
 ## Bevezetés
@@ -194,11 +190,3 @@ Fedezze fel a teljes API dokumentációt a fejlettebb forgatókönyvekhez: [docu
 - [3D jelenet létrehozása Java-val az Aspose 3D Java segítségével](/3d/java/3d-scenes-and-models/)
 - [Hogyan exportáljuk a jelenetet FBX‑be és nyerjünk ki 3D jelenet információkat Java-ban](/3d/java/3d-scenes-and-models/get-scene-information/)
 - [3D fájlméret csökkentése – Jelenetek tömörítése az Aspose.3D for Java-val](/3d/java/3d-scenes-and-models/compress-3d-scenes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

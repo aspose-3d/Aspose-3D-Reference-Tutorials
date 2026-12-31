@@ -7,10 +7,6 @@ weight: 10
 url: /ru/net/meshes/convert-polygons-to-triangles/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Преобразование многоугольников в треугольники
 
 ## Введение
@@ -58,9 +54,3 @@ scene.Save("Your Output Directory" + "triangulated_out.fbx", FileFormat.FBX7400A
  Вы можете получить временную лицензию[здесь](https://purchase.aspose.com/temporary-license/).
 ### 5. Где я могу приобрести Aspose.3D для .NET?
  Вы можете приобрести Aspose.3D[здесь](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

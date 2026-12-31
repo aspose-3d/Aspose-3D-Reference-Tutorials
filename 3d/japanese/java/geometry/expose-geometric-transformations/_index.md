@@ -54,10 +54,6 @@ url: /ja/java/geometry/expose-geometric-transformations/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 3Dでノードを作成する方法 – Aspose.3D の変換
 
 ## はじめに
@@ -165,9 +161,3 @@ A: テスト用には [temporary license](https://purchase.aspose.com/temporary-
 - [Aspose Java でメッシュ作成 – Euler角で3Dノードを変換](/3d/java/geometry/transform-3d-nodes-with-euler-angles/)
 - [Aspose 3D Java で3Dシーンを作成](/3d/java/3d-scenes-and-models/)
 - [Java で FBX テクスチャを埋め込む – Aspose.3D で3Dオブジェクトにマテリアルを適用](/3d/java/geometry/apply-pbr-materials-to-objects/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

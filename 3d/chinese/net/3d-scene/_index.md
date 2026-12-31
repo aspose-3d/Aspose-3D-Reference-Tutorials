@@ -8,10 +8,6 @@ url: /zh/net/3d-scene/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 3D 场景中使用 Aspose.3D 保存网格
 
 ## 简介
@@ -88,13 +84,6 @@ weight: 21
 
 ---
 
-**Last Updated:** 2026-03-26  
-**Tested With:** Aspose.3D for .NET 24.11  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**最后更新：** 2026-03-26  
+**测试环境：** Aspose.3D for .NET 24.11  
+**作者：** Aspose  

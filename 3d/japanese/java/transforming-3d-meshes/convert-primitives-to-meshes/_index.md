@@ -69,10 +69,6 @@ url: /ja/java/transforming-3d-meshes/convert-primitives-to-meshes/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 3D グラフィックス チュートリアル: プリミティブをメッシュに変換
 
 ## はじめに
@@ -200,9 +196,3 @@ A: **[Aspose.3D forum](https://forum.aspose.com/c/3d/18)** でディスカッシ
 - [Java 3D グラフィックス チュートリアル - Aspose.3D で 3D キューブシーンを作成](/3d/java/geometry/create-3d-cube-scene/)
 - [3D メッシュでポリゴンを作成する方法 – Aspose.3D を使用した Java チュートリアル](/3d/java/transforming-3d-meshes/create-polygons-in-meshes/)
 - [Java でメッシュ法線を計算し、3D メッシュに法線を追加する方法（Aspose.3D 使用）](/3d/java/3d-mesh-data/generate-mesh-data/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

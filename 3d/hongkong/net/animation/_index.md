@@ -8,10 +8,6 @@ url: /zh-hant/net/animation/
 weight: 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.3D for .NET 動畫 3D 場景
 
 ## 簡介
@@ -96,13 +92,6 @@ weight: 30
 
 ---
 
-**Last Updated:** 2026-03-28  
-**Tested With:** Aspose.3D 24.11 for .NET  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**最後更新：** 2026-03-28  
+**測試環境：** Aspose.3D 24.11 for .NET  
+**作者：** Aspose  

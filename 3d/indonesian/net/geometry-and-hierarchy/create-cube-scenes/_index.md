@@ -15,10 +15,6 @@ url: /id/net/geometry-and-hierarchy/create-cube-scenes/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara membuat adegan kubus dengan Aspose.3D untuk .NET
 
 ## Pendahuluan
@@ -167,10 +163,3 @@ Dalam panduan ini kami menunjukkan **cara membuat kubus** adegan langkah demi la
 **Terakhir Diperbarui:** 2026-04-12  
 **Diuji Dengan:** Aspose.3D untuk .NET 24.11 (versi terbaru pada saat penulisan)  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

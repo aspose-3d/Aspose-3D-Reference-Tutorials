@@ -35,10 +35,6 @@ url: /el/java/load-and-save/
 weight: 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εργασία με αρχεία 3D στη Java - Δημιουργία, Φόρτωση, Αποθήκευση & Μετατροπή
 
 ## Εισαγωγή
@@ -146,15 +142,8 @@ SaveOptions διαμορφώνει τις ρυθμίσεις εξόδου όπω
 **Δοκιμή Με:** Aspose.3D for Java (τελευταία σταθερή έκδοση)  
 **Συγγραφέας:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Σχετικά Μαθήματα
 
 - [Java 3D Graphics Tutorial - Create Empty 3D Document](/3d/java/load-and-save/create-empty-3d-document/)
 - [Java 3D Graphics Tutorial - Create a 3D Cube Scene with Aspose.3D](/3d/java/geometry/create-3d-cube-scene/)
 - [convert 3d file java – Save 3D Scenes with Aspose.3D](/3d/java/load-and-save/save-3d-scenes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

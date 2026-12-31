@@ -7,10 +7,6 @@ weight: 12
 url: /it/net/meshes/convert-primitive-to-mesh/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Conversione della primitiva parametrica in mesh
 
 ## introduzione
@@ -26,7 +22,6 @@ Le forme primitive di Aspose.3D fungono da elementi costitutivi per la modellazi
 Che tu stia creando visualizzazioni 3D, simulazioni o risorse di gioco, le primitive di Aspose.3D forniscono una solida base per la modellazione procedurale. Grazie alla possibilità di definire e manipolare le primitive in modo programmatico, puoi semplificare la pipeline di creazione di contenuti 3D e creare modelli 3D straordinari in modo efficiente.
 
 In questo tutorial imparerai come convertire forme primitive come scatole, sfere, cilindri e piramidi in mesh 3D utilizzando Aspose.3D, consentendoti di creare modelli 3D complessi a livello di codice.
-
 
 ## Prerequisiti
 Prima di immergerti nel tutorial, assicurati di disporre dei seguenti prerequisiti:
@@ -79,9 +74,3 @@ Sì, Aspose.3D supporta un'ampia gamma di framework .NET, garantendo la compatib
  Sì, esplora Aspose.3D con[prova gratuita](https://releases.aspose.com/) sperimentare le sue capacità prima di prendere un impegno.
 ### Posso ottenere una licenza temporanea a scopo di test?
  Sì, assicurati a[licenza temporanea](https://purchase.aspose.com/temporary-license/) per valutare Aspose.3D in modo completo.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

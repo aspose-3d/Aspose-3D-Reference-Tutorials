@@ -7,10 +7,6 @@ weight: 13
 url: /ru/net/loading-and-saving/pdf/extract-all-3d-scenes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Извлечение всех 3D-сцен
 
 ## Введение
@@ -99,9 +95,3 @@ foreach (Scene scene in scenes)
 ### Вопрос 5: Нужна помощь или вы хотите присоединиться к сообществу Aspose.3D?
 
  A5: Посетите наш форум поддержки.[здесь](https://forum.aspose.com/c/3d/18).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

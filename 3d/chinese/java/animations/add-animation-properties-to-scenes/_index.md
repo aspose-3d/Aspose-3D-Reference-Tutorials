@@ -51,10 +51,6 @@ url: /zh/java/animations/add-animation-properties-to-scenes/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中使用 Aspose.3D 动画 3D 场景
 
 ## 介绍
@@ -227,10 +223,3 @@ scene.save(MyDir, FileFormat.FBX7500ASCII);
 - [使用 Aspose.3D for Java 创建 FBX 文件 – 3D 图形教程](/3d/java/load-and-save/create-empty-3d-document/)
 - [在 Java 中使用 Aspose.3D 保存 3D 场景 – 高效转换 3D 文件](/3d/java/load-and-save/save-3d-scenes/)
 - [使用 Aspose.3D 在 Java 中使用四元数导出模型为 FBX](/3d/java/geometry/transform-3d-nodes-with-quaternions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -10,10 +10,6 @@ url: /id/net/geometry-and-hierarchy/triangulate-mesh/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menyusun Mesh Menjadi Segitiga di Aspahan menjelaskan langkah‑ ini akan memberi Anda dasar yang kuat.
 
 ## Jawaban Cepat
@@ -140,10 +136,3 @@ Selamat! Anda telah berhasil mempelajari **cara menyusun mesh menjadi segitiga**
 **Terakhir Diperbarui:** 2026-01-25  
 **Diuji Dengan:** Aspose.3D 24.11 untuk .NET  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

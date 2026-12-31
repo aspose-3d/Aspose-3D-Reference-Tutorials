@@ -9,10 +9,6 @@ url: /cs/net/animation/
 weight: 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak animovat 3D scény pomocí Aspose.3D pro .NET
 
 ## Úvod
@@ -101,10 +97,3 @@ Odemkněte magii 3D animace s Aspose.3D pro .NET. Jednoduše nastavte cíle a ka
 **Poslední aktualizace:** 2026-03-28  
 **Testováno s:** Aspose.3D 24.11 for .NET  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

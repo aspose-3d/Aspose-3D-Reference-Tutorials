@@ -7,10 +7,6 @@ weight: 16
 url: /ko/net/geometry-and-hierarchy/node-hierarchy/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 노드 계층 이해
 
 ## 소개
@@ -135,9 +131,3 @@ A4: 물론이죠! Aspose.3D는 다목적이며 게임 개발 프로젝트에 통
 ### Q5: 임시 라이센스와 정식 라이센스의 차이점은 무엇입니까?
 
 A5: 임시 라이센스는 평가 목적으로 단기 액세스를 제공하는 반면, 정식 라이센스는 무제한 사용을 제공합니다.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 14
 url: /hu/net/rendering/render-scene-cubemap/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jelenet megjelenítése kockatérképbe hat arccal
 
 ## Bevezetés
@@ -92,9 +88,3 @@ Igen, az Aspose.3D különféle 3D fájlformátumokat támogat, rugalmasságot b
 Teljesen! Az Aspose.3D támogatja az animált 3D jelenetek megjelenítését.
 ### K: Hol találok részletes dokumentációt?
  Utal[Aspose.3D dokumentáció](https://reference.aspose.com/3d/net/) mélyreható tájékoztatásért.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

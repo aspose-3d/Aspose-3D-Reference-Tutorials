@@ -10,10 +10,6 @@ url: /fr/net/animation/property-to-document/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment animer un cube dans des scènes 3D avec Aspose.3D pour .NET
 
 ## Introduction
@@ -156,39 +152,41 @@ L’une des tâches les plus courantes après l’animation d’un cube est **ex
 
 ## Questions fréquentes
 
-### Q1 : Où puis‑je trouver la documentation d’Aspose.3D ?
+### Q1: Où puis‑je trouver la documentation d’Aspose.3D ?
 
-A1 : La documentation est disponible [ici](https://reference.aspose.com/3d/net/).
+A1: La documentation est disponible [ici](https://reference.aspose.com/3d/net/).
 
-### Q2 : Comment télécharger Aspose.3D pour .NET ?
+### Q2: Comment télécharger Aspose.3D pour .NET ?
 
-A2 : Vous pouvez le télécharger depuis la [page de diffusion](https://releases.aspose.com/3d/net/).
+A2: Vous pouvez le télécharger depuis la [page de diffusion](https://releases.aspose.com/3d/net/).
 
-### Q3 : Une version d’essai gratuite est‑elle disponible ?
+### Q3: Une version d’essai gratuite est‑elle disponible ?
 
-A3 : Oui, vous pouvez obtenir une version d’essai gratuite [ici](https://releases.aspose.com/).
+A3: Oui, vous pouvez obtenir une version d’essai gratuite [ici](https://releases.aspose.com/).
 
-### Q4 : Où puis‑je obtenir du support pour Aspose.3D ?
+### Q4: Où puis‑je obtenir du support pour Aspose.3D ?
 
-A4 : Visitez le [forum Aspose.3D](https://forum.aspose.com/c/3d/18) pour le support.
+A4: Visitez le [forum Aspose.3D](https://forum.aspose.com/c/3d/18) pour le support.
 
-### Q5 : Puis‑je obtenir une licence temporaire ?
+### Q5: Puis‑je obtenir une licence temporaire ?
 
-A5 : Oui, vous pouvez obtenir une licence temporaire [ici](https://purchase.aspose.com/temporary-license/).
+A5: Oui, vous pouvez obtenir une licence temporaire [ici](https://purchase.aspose.com/temporary-license/).
 
-## FAQ supplémentaires (optimisées par IA)
+### Q6: Puis‑je animer d’autres propriétés comme la rotation ou l’échelle ?
 
-**Q : Puis‑je animer d’autres propriétés comme la rotation ou l’échelle ?**  
-R : Absolument. Utilisez `cube1.Transform.FindProperty("Rotation")` ou `"Scale"` et liez les séquences d’images clés de la même façon.
+A6: Absolument. Utilisez `cube1.Transform.FindProperty("Rotation")` ou `"Scale"` et liez les séquences d’images clés de la même façon.
 
-**Q : Aspose.3D prend‑il en charge des types d’interpolation de keyframes autres que Bézier et Linéaire ?**  
-R : Oui, il prend également en charge `Interpolation.Step` et `Interpolation.Cubic` pour plus de contrôle.
+### Q7: Aspose.3D prend‑il en charge des types d’interpolation de keyframes autres que Bézier et Linéaire ?
 
-**Q : Comment prévisualiser l’animation avant l’exportation ?**  
-R : Aspose.3D fournit un visualiseur simple dans son API ; sinon, chargez le FBX exporté dans un visualiseur 3D comme Autodesk FBX Review.
+A7: Oui, il prend également en charge `Interpolation.Step` et `Interpolation.Cubic` pour plus de contrôle.
 
-**Q : Est‑il possible d’animer plusieurs cubes simultanément ?**  
-R : Créez des nœuds séparés pour chaque cube, récupérez leurs propriétés respectives et liez des séquences d’images clés indépendantes.
+### Q8: Comment prévisualiser l’animation avant l’exportation ?
+
+A8: Aspose.3D fournit un visualiseur simple dans son API ; sinon, chargez le FBX exporté dans un visualiseur 3D comme Autodesk FBX Review.
+
+### Q9: Est‑il possible d’animer plusieurs cubes simultanément ?
+
+A9: Créez des nœuds séparés pour chaque cube, récupérez leurs propriétés respectives et liez des séquences d’images clés indépendantes.
 
 ## Conclusion
 
@@ -199,10 +197,3 @@ Félicitations ! Vous venez de maîtriser **comment animer un cube** dans une 
 **Dernière mise à jour :** 2026-03-28  
 **Testé avec :** Aspose.3D 24.11 pour .NET  
 **Auteur :** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

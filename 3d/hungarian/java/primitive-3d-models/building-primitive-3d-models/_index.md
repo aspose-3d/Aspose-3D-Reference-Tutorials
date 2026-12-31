@@ -60,10 +60,6 @@ url: /hu/java/primitive-3d-models/building-primitive-3d-models/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exportálja a jelenetet FBX formátumba, és építsen hengert az Aspose.3D Java-val
 
 ## Bevezetés
@@ -191,8 +187,3 @@ Most már megtanulta, hogyan **exportálja a jelenetet FBX**-ként, és hogyan *
 - [Hogyan exportáljunk jelenetet FBX-be és nyerjünk ki 3D jelenet információt Java-ban](/3d/java/3d-scenes-and-models/get-scene-information/)
 - [Hogyan exportáljunk FBX-et és építsünk csomópont hierarchiákat Java-ban](/3d/java/geometry/build-node-hierarchies/)
 - [Hogyan hozzunk létre henger modelleket az Aspose.3D for Java-val](/3d/java/cylinders/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

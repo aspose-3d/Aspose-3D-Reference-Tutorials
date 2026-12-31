@@ -75,10 +75,6 @@ url: /id/java/3d-scenes-and-models/change-plane-orientation/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara membuat bidang miring di Java dan mengekspor file OBJ
 
 ## Pendahuluan
@@ -214,10 +210,3 @@ Dengan mengatur up‑vector khusus, Anda dapat **create sloped plane java** dan 
 - [Ekspor Model ke FBX dengan Quaternion di Java menggunakan Aspose.3D](/3d/java/geometry/transform-3d-nodes-with-quaternions/)
 - [Pelajari Cara Mengekspor File PLY di Java dengan Aspose.3D – cara mengekspor ply](/3d/java/point-clouds/ply-export-point-clouds-java/)
 - [Simpan Adegan 3D di Java dengan Aspose.3D – Konversi File 3D Secara Efisien](/3d/java/load-and-save/save-3d-scenes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

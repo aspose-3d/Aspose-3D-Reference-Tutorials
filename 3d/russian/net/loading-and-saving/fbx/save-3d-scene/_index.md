@@ -7,10 +7,6 @@ weight: 20
 url: /ru/net/loading-and-saving/fbx/save-3d-scene/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Сохранение 3D-сцены в файл FBX
 
 ## Введение
@@ -55,7 +51,6 @@ scene.Save(dstStream, FileFormat.FBX7500ASCII);
 ```
 
  Сохраните загруженную 3D-сцену в поток памяти, используя команду`Save` метод, указав желаемый формат файла (в данном случае FBX7500ASCII).
-
 
 ### Шаг 3. Сохраните сцену в локальный путь
 
@@ -110,9 +105,3 @@ scene.Save("UncompressedDocument.fbx", new FbxSaveOptions(FileFormat.FBX7500ASCI
 ### В5: Существует ли бесплатная пробная версия Aspose.3D?
 
  О5: Да, изучите возможности Aspose.3D, взяв[бесплатная пробная версия](https://releases.aspose.com/) сегодня!
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

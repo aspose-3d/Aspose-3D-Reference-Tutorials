@@ -7,10 +7,6 @@ weight: 22
 url: /net/meshes/split-mesh-by-material/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Splitting Mesh by Material
 
 ## Introduction
@@ -77,10 +73,3 @@ Generally, the CloneData policy may have slightly better performance due to shar
 Yes, you can render and visualize the resulting sub-meshes using Aspose.3D rendering capabilities.
 ### Q: Is Aspose.3D suitable for game development?
 While primarily used for modeling and rendering, Aspose.3D can be integrated into game development pipelines for specific tasks.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

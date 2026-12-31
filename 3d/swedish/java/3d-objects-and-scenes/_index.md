@@ -77,10 +77,6 @@ url: /sv/java/3d-objects-and-scenes/
 weight: 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man använder Aspose för att ändra sfärens radie i Java med XPath
 
 ## Introduktion
@@ -165,9 +161,9 @@ Du har nu ett komplett, produktionsklart arbetsflöde för **how to use Aspose**
 
 ---
 
-**Last Updated:** 2026-10-29  
-**Tested With:** Aspose.3D for Java 24.11 (2025)  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-10-29  
+**Testad med:** Aspose.3D for Java 24.11 (2025)  
+**Författare:** Aspose  
 
 ## Relaterade handledningar
 
@@ -193,10 +189,3 @@ for (Node childNode : scene.getRootNode().getChildNodes()) {
 // Save the updated scene
 scene.save("updated.fbx");
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

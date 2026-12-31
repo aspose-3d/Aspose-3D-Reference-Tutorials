@@ -7,10 +7,6 @@ weight: 18
 url: /hi/net/meshes/create-polygon-in-mesh/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # मेष में बहुभुज बनाना
 
 ## परिचय
@@ -65,9 +61,3 @@ mesh.CreatePolygon(0, 1, 2, 3);
  ए: व्यापक अन्वेषण करें[प्रलेखन](https://reference.aspose.com/3d/net/) गहन अंतर्दृष्टि के लिए उपलब्ध है।
 ### प्रश्न: मैं .NET के लिए Aspose.3D कैसे खरीदूं?
  ए: पर जाएँ[खरीद पृष्ठ](https://purchase.aspose.com/buy) अपना लाइसेंस प्राप्त करने और Aspose.3D की पूरी क्षमता को अनलॉक करने के लिए।
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

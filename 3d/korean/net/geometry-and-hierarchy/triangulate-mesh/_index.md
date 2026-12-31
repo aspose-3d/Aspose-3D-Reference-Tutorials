@@ -7,10 +7,6 @@ weight: 22
 url: /ko/net/geometry-and-hierarchy/triangulate-mesh/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 삼각측량 메쉬
 
 ## 소개
@@ -108,10 +104,3 @@ A2: 물론이죠. Aspose.3D는 데스크탑과 웹 애플리케이션 모두에 
 ### Q5: 구매하기 전에 Aspose.3D를 무료로 사용해 볼 수 있나요?
 
  A5: 물론이죠! 무료 평가판을 다운로드할 수 있습니다[여기](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

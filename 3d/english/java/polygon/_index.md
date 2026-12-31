@@ -53,10 +53,6 @@ url: /java/polygon/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Polygon Manipulation in 3D Models with Java
 
 ## Introduction
@@ -144,11 +140,3 @@ A: OBJ, FBX, glTF, and STL (when using the extended STL format) all preserve UV 
 - [How to Create UV Coordinates for Java 3D Models](/3d/java/polygon/generate-uv-coordinates/)
 - [How to Generate UV Coordinates – Apply UVs to 3D Objects in Java with Aspose.3D](/3d/java/geometry/apply-uv-coordinates-to-3d-objects/)
 - [How to Use Aspose – Convert Polygons to Triangles in Java 3D](/3d/java/polygon/convert-polygons-triangles/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -42,10 +42,6 @@ url: /ar/java/point-clouds/generate-point-clouds-spheres-java/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء سحابة نقاط Aspose 3D من كرات في Java
 
 ## مقدمة
@@ -165,27 +161,20 @@ scene.save("output_point_cloud.drc", dracoOptions);   // Write compressed point 
 **س: هل يجب استدعاء `opt.setCompressionLevel()` للحصول على نتائج أفضل؟**  
 ج: المستوى الافتراضي (5) يعمل في معظم الحالات. إذا كان حجم الملف أمرًا حاسمًا، جرب القيم بين **0** (الأسرع) و **10** (أقصى ضغط) لتحقيق التوازن بين السرعة والحجم.
 
-## الأسئلة المتكررة
+**س: هل يمكنني استخدام Aspose.3D مجانًا؟**  
+ج: نعم، يمكنك استكشاف Aspose.3D عبر نسخة تجريبية مجانية. زر [here](https://releases.aspose.com/) للبدء.
 
-### Q1: هل يمكنني استخدام Aspose.3D مجانًا؟
+**س: أين يمكنني العثور على دعم Aspose.3D؟**  
+ج: يمكنك العثور على الدعم والتواصل مع المجتمع عبر [Aspose.3D forum](https://forum.aspose.com/c/3d/18).
 
-A1: نعم، يمكنك استكشاف Aspose.3D عبر نسخة تجريبية مجانية. زر [here](https://releases.aspose.com/) للبدء.
+**س: كيف يمكنني شراء Aspose.3D؟**  
+ج: زر [purchase page](https://purchase.aspose.com/buy) لشراء Aspose.3D والاستفادة من كامل إمكاناته.
 
-### Q2: أين يمكنني العثور على دعم Aspose.3D؟
+**س: هل هناك ترخيص مؤقت متاح؟**  
+ج: نعم، يمكنك الحصول على ترخيص مؤقت [here](https://purchase.aspose.com/temporary-license/) لاحتياجات التطوير الخاصة بك.
 
-A2: يمكنك العثور على الدعم والتواصل مع المجتمع عبر [Aspose.3D forum](https://forum.aspose.com/c/3d/18).
-
-### Q3: كيف يمكنني شراء Aspose.3D؟
-
-A3: زر [purchase page](https://purchase.aspose.com/buy) لشراء Aspose.3D والاستفادة من كامل إمكاناته.
-
-### Q4: هل هناك ترخيص مؤقت متاح؟
-
-A4: نعم، يمكنك الحصول على ترخيص مؤقت [here](https://purchase.aspose.com/temporary-license/) لاحتياجات التطوير الخاصة بك.
-
-### Q5: أين يمكنني العثور على الوثائق؟
-
-A5: راجع [Aspose.3D Java documentation](https://reference.aspose.com/3d/java/) للحصول على معلومات شاملة.
+**س: أين يمكنني العثور على الوثائق؟**  
+ج: راجع [Aspose.3D Java documentation](https://reference.aspose.com/3d/java/) للحصول على معلومات شاملة.
 
 ## الخاتمة
 
@@ -225,15 +214,8 @@ FileFormat.DRACO.encode(sphere, "Your Document Directory" + "sphere.drc", opt);
 // ExEnd:5
 ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 
 - [كيفية تحويل الشبكة إلى سحابة نقاط في Java باستخدام Aspose.3D](/3d/java/point-clouds/create-point-clouds-java/)
 - [كيفية تصدير PLY - سحابات النقاط باستخدام Aspose.3D for Java](/3d/java/point-clouds/export-point-clouds-ply-java/)
 - [كيفية إنشاء شبكة كرة في Java – ضغط الشبكات ثلاثية الأبعاد باستخدام Google Draco](/3d/java/3d-mesh-data/compress-meshes-google-draco/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

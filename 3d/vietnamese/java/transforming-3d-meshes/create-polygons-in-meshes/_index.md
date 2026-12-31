@@ -70,10 +70,6 @@ url: /vi/java/transforming-3d-meshes/create-polygons-in-meshes/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo đa giác java – hướng dẫn cho lưới 3D với Aspose.3D
 
 ## Giới thiệu
@@ -185,15 +181,8 @@ A: Tham khảo **[diễn đàn Aspose.3D](https://forum.aspose.com/c/3d/18)** đ
 **Đã kiểm tra với:** Aspose.3D for Java (phiên bản mới nhất)  
 **Tác giả:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Hướng dẫn liên quan
 
 - [Tìm hiểu cách tam giác hoá lưới để tối ưu hoá việc render trong Java bằng Aspose.3D](/3d/java/geometry/triangulate-meshes-for-optimized-rendering/)
 - [Cách tính pháp tuyến lưới và thêm pháp tuyến vào lưới 3D trong Java (Sử dụng Aspose.3D)](/3d/java/3d-mesh-data/generate-mesh-data/)
 - [Cách tam giác hoá lưới và tạo dữ liệu Tangent và Binormal cho lưới 3D trong Java](/3d/java/transforming-3d-meshes/generate-tangent-binormal-data/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

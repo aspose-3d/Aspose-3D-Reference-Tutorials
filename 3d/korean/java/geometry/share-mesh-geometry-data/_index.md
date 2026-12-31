@@ -39,10 +39,6 @@ url: /ko/java/geometry/share-mesh-geometry-data/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mesh를 FBX로 변환하고 Java 3D에서 재질 색상 설정
 
 ## 소개
@@ -171,22 +167,20 @@ A4: 네, 무료 체험판은 [here](https://releases.aspose.com/)에서 받을 �
 **Q5: Aspose.3D 임시 라이선스를 어떻게 얻나요?**  
 A5: 임시 라이선스는 [here](https://purchase.aspose.com/temporary-license/)에서 받을 수 있습니다.
 
-## 자주 묻는 질문
+**Q6: 동일한 mesh를 애니메이션 캐릭터에 재사용할 수 있나요?**  
+A6: 네, 공유된 mesh는 스켈레톤 리그나 모프 타깃을 통해 애니메이션이 가능하며, 각 노드는 자체 재질을 유지합니다.
 
-**Q: 동일한 mesh를 애니메이션 캐릭터에 재사용할 수 있나요?**  
-A: 네, 공유된 mesh는 스켈레톤 리그나 모프 타깃을 통해 애니메이션이 가능하며, 각 노드는 자체 재질을 유지합니다.
+**Q7: FBX 내보내기가 UV 좌표를 보존하나요?**  
+A7: 물론입니다. Aspose.3D는 전체 UV 데이터를 기록하므로 텍스처가 다운스트림 툴에서 올바르게 매핑됩니다.
 
-**Q: FBX 내보내기가 UV 좌표를 보존하나요?**  
-A: 물론입니다. Aspose.3D는 전체 UV 데이터를 기록하므로 텍스처가 다운스트림 툴에서 올바르게 매핑됩니다.
+**Q8: Aspose.3D가 처리할 수 있는 최대 파일 크기는 얼마인가요?**  
+A8: 이 라이브러리는 전체 파일을 메모리에 로드하지 않고 2 GB를 초과하는 mesh도 스트리밍할 수 있어 대형 씬에 적합합니다.
 
-**Q: Aspose.3D가 처리할 수 있는 최대 파일 크기는 얼마인가요?**  
-A: 이 라이브러리는 전체 파일을 메모리에 로드하지 않고 2 GB를 초과하는 mesh도 스트리밍할 수 있어 대형 씬에 적합합니다.
+**Q9: FBX 버전을 어떻게 변경하나요?**  
+A9: `scene.save`에 `FileFormat.FBX201400ASCII`와 같은 다른 `FileFormat` enum 값을 전달하면 됩니다.
 
-**Q: FBX 버전을 어떻게 변경하나요?**  
-A: `scene.save`에 `FileFormat.FBX201400ASCII`와 같은 다른 `FileFormat` enum 값을 전달하면 됩니다.
-
-**Q: 노드의 일부만 내보낼 수 있나요?**  
-A: 네, 새로운 `Scene`을 만들고 원하는 노드만 추가한 뒤 해당 씬을 FBX로 저장하면 됩니다.
+**Q10: 노드의 일부만 내보낼 수 있나요?**  
+A10: 네, 새로운 `Scene`을 만들고 원하는 노드만 추가한 뒤 해당 씬을 FBX로 저장하면 됩니다.
 
 ## 결론
 
@@ -198,16 +192,8 @@ A: 네, 새로운 `Scene`을 만들고 원하는 노드만 추가한 뒤 해당 
 **테스트 환경:** Aspose.3D 24.11 for Java  
 **작성자:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 
 - [Java에서 Aspose.3D를 사용해 재질별 Mesh 분할 방법](/3d/java/3d-mesh-data/split-meshes-by-material/)
 - [Java에서 텍스처 FBX 삽입 – Aspose.3D로 3D 객체에 재질 적용](/3d/java/geometry/apply-materials-to-3d-objects/)
 - [Java에서 씬을 FBX로 내보내고 3D 씬 정보를 가져오는 방법](/3d/java/3d-scenes-and-models/get-scene-information/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

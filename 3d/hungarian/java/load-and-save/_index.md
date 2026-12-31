@@ -36,10 +36,6 @@ url: /hu/java/load-and-save/
 weight: 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 3D fájlok kezelése Java-ban – Létrehozás, betöltés, mentés és konvertálás
 
 ## Bevezetés
@@ -147,15 +143,8 @@ A SaveOptions konfigurálja a kimeneti beállításokat, mint például a formá
 **Tesztelve ezzel:** Aspose.3D for Java (latest stable release)  
 **Szerző:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó oktatóanyagok
 
 - [Java 3D grafika oktatóanyag – Üres 3D dokumentum létrehozása](/3d/java/load-and-save/create-empty-3d-document/)
 - [Java 3D grafika oktatóanyag – 3D kocka jelenet létrehozása az Aspose.3D-val](/3d/java/geometry/create-3d-cube-scene/)
 - [convert 3d file java – 3D jelenetek mentése az Aspose.3D-val](/3d/java/load-and-save/save-3d-scenes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

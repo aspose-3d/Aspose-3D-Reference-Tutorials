@@ -7,10 +7,6 @@ weight: 15
 url: /ko/net/geometry-and-hierarchy/mesh-geometry-data/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 메시 형상 데이터 작업
 
 ## 소개
@@ -132,9 +128,3 @@ A1: Aspose.3D는 기본적으로 .NET용으로 설계되었지만 다양한 플�
 ### Q5: 3D 장면 저장에 지원되는 파일 형식은 무엇입니까?
 
  A5: Aspose.3D는 FBX, STL 등을 포함한 다양한 파일 형식을 지원합니다. 다음을 참조하세요.[선적 서류 비치](https://reference.aspose.com/3d/net/) 전체 목록을 보려면.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

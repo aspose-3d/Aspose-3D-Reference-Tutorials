@@ -31,10 +31,6 @@ schemas:
     answer: Yes – the Java library works on Windows, macOS and Linux.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Create FBX: Java 3D Graphics Tutorial with Aspose.3D
 
 ## Introduction
@@ -161,10 +157,3 @@ You’ve just learned **how to create fbx** files programmatically using a **jav
 - [Create 3D Document Java – Working with 3D Files (Create, Load, Save & Convert)](/3d/java/load-and-save/)
 - [Java 3D Graphics Tutorial - Create a 3D Cube Scene with Aspose.3D](/3d/java/geometry/create-3d-cube-scene/)
 - [How to Convert FBX to Mesh and Write Binary Files in Java](/3d/java/3d-scenes-and-models/save-custom-mesh-formats/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

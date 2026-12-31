@@ -7,10 +7,6 @@ weight: 11
 url: /ko/net/meshes/generate-uv-coordinates/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # UV 좌표 생성
 
 ## 소개
@@ -80,9 +76,3 @@ Aspose.3D는 주로 .NET 언어를 지원하지만 상호 운용성 옵션을 �
  예, 다음을 얻을 수 있습니다.[임시 면허증](https://purchase.aspose.com/temporary-license/) 테스트 및 평가를 위해.
 ### Q: 추가 튜토리얼과 리소스는 어디서 찾을 수 있나요?
  탐색[Aspose.3D 문서](https://reference.aspose.com/3d/net/) 포괄적인 가이드와 예시를 보려면
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

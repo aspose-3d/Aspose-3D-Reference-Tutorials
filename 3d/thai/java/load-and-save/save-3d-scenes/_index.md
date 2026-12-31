@@ -57,10 +57,6 @@ url: /th/java/load-and-save/save-3d-scenes/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลงไฟล์ 3d java – บันทึกฉาก 3D ด้วย Aspose.3D สำหรับ Java
 
 ## บทนำ
@@ -208,15 +204,8 @@ A: ได้, คุณสามารถซื้อใบอนุญาตช
 **ทดสอบด้วย:** Aspose.3D for Java 24.12 (latest at time of writing)  
 **ผู้เขียน:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทเรียนที่เกี่ยวข้อง
 
 - [สร้างเอกสาร 3D Java – ทำงานกับไฟล์ 3D (สร้าง, โหลด, บันทึก & แปลง)](/3d/java/load-and-save/)
 - [อ่านฉาก 3D Java - โหลดฉาก 3D ที่มีอยู่ได้อย่างง่ายดายด้วย Aspose.3D](/3d/java/load-and-save/read-existing-3d-scenes/)
 - [ลดขนาดไฟล์ 3D – บีบอัดฉากด้วย Aspose.3D สำหรับ Java](/3d/java/3d-scenes-and-models/compress-3d-scenes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

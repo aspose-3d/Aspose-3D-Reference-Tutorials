@@ -122,10 +122,6 @@ url: /it/java/licensing/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Iniziare con Aspose.3D per Java
 
 ## Introduzione
@@ -203,10 +199,3 @@ A: Dopo aver chiamato `setLicense()`, prova un'operazione premium come il render
 - [Tutorial di grafica 3D Java - Creare una scena di cubo 3D con Aspose.3D](/3d/java/geometry/create-3d-cube-scene/)
 - [converti file 3d java – Salva scene 3D con Aspose.3D](/3d/java/load-and-save/save-3d-scenes/)
 - [Riduci la dimensione del file 3D – Comprimi scene con Aspose.3D per Java](/3d/java/3d-scenes-and-models/compress-3d-scenes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

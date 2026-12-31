@@ -7,10 +7,6 @@ weight: 19
 url: /fr/net/loading-and-saving/pdf/save-3d-in-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Enregistrer la 3D au format PDF
 
 ## Introduction
@@ -104,9 +100,3 @@ A2 : Absolument ! Comme le montre le didacticiel, vous pouvez ajuster les modes 
 ### Q5 : Comment puis-je obtenir une licence temporaire pour Aspose.3D pour .NET ?
 
  A5 : Pour obtenir un permis temporaire, visitez[ce lien](https://purchase.aspose.com/temporary-license/) et suivez les instructions fournies.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

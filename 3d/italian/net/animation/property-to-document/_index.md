@@ -10,10 +10,6 @@ url: /it/net/animation/property-to-document/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come animare un cubo in scene 3D con Aspose.3D per .NET
 
 ## Introduzione
@@ -179,19 +175,21 @@ A4: Visita il [forum di Aspose.3D](https://forum.aspose.com/c/3d/18) per il supp
 
 A5: Sì, puoi ottenere una licenza temporanea [qui](https://purchase.aspose.com/temporary-license/).
 
-## FAQ aggiuntive (Ottimizzate AI)
+### Q6: Posso animare altre proprietà come rotazione o scala?
 
-**D: Posso animare altre proprietà come rotazione o scala?**  
-R: Assolutamente. Usa `cube1.Transform.FindProperty("Rotation")` o `"Scale"` e collega le sequenze di fotogrammi chiave nello stesso modo.
+A6: Assolutamente. Usa `cube1.Transform.FindProperty("Rotation")` o `"Scale"` e collega le sequenze di fotogrammi chiave nello stesso modo.
 
-**D: Aspose.3D supporta tipi di interpolazione dei fotogrammi chiave diversi da Bezier e Linear?**  
-R: Sì, supporta anche `Interpolation.Step` e `Interpolation.Cubic` per un controllo maggiore.
+### Q7: Aspose.3D supporta tipi di interpolazione dei fotogrammi chiave diversi da Bezier e Linear?
 
-**D: Come posso visualizzare l'animazione prima dell'esportazione?**  
-R: Aspose.3D fornisce un visualizzatore semplice nella sua API; in alternativa, carica il FBX esportato in un visualizzatore 3D come Autodesk FBX Review.
+A7: Sì, supporta anche `Interpolation.Step` e `Interpolation.Cubic` per un controllo maggiore.
 
-**D: È possibile animare più cubi simultaneamente?**  
-R: Crea nodi separati per ogni cubo, recupera le rispettive proprietà e collega sequenze di fotogrammi chiave indipendenti.
+### Q8: Come posso visualizzare l'animazione prima dell'esportazione?
+
+A8: Aspose.3D fornisce un visualizzatore semplice nella sua API; in alternativa, carica il FBX esportato in un visualizzatore 3D come Autodesk FBX Review.
+
+### Q9: È possibile animare più cubi simultaneamente?
+
+A9: Crea nodi separati per ogni cubo, recupera le rispettive proprietà e collega sequenze di fotogrammi chiave indipendenti.
 
 ## Conclusione
 
@@ -202,10 +200,3 @@ Congratulazioni! Hai appena padroneggiato **come animare un cubo** in una scena 
 **Ultimo aggiornamento:** 2026-03-28  
 **Testato con:** Aspose.3D 24.11 per .NET  
 **Autore:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -10,10 +10,6 @@ url: /el/net/geometry-and-hierarchy/transformation-node-euler-angles/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετασχηματισμός Node με Γωνίες Euler
 
 ## Εισαγωγή
@@ -126,13 +122,6 @@ Console.WriteLine("\nTransformation added successfully to node.\nFile saved at "
 ## Συμπέρασμα
 
 Συγχαρητήρια! Έχετε μάθει με επιτυχία πώς να **δημιουργήσετε child node** και **προσθέσετε transformation node** χρησιμοποιώντας γωνίες Euler, και στη συνέχεια **να αποθηκεύσετε τη σκηνή ως FBX** με το Aspose.3D for .NET. Αυτή η ισχυρή βιβλιοθήκη ανοίγει το δρόμο για ατελείωτες δυνατότητες στην ανάπτυξη 3D γραφικών.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

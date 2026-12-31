@@ -7,10 +7,6 @@ weight: 13
 url: /sv/net/loading-and-saving/pdf/extract-all-3d-scenes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extraherar alla 3D-scener
 
 ## Introduktion
@@ -99,9 +95,3 @@ A2: Absolut! Aspose.3D vänder sig till utvecklare som arbetar med projekt av vi
 ### F5: Behöver du hjälp eller vill få kontakt med Aspose.3D-communityt?
 
  S5: Besök vårt supportforum[här](https://forum.aspose.com/c/3d/18).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

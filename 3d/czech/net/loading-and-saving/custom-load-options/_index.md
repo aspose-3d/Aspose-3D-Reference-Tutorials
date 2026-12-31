@@ -7,10 +7,6 @@ weight: 15
 url: /cs/net/loading-and-saving/custom-load-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vlastní možnosti načítání
 
 ## Úvod
@@ -189,9 +185,3 @@ A4: Ano, můžete prozkoumat možnosti Aspose.3D pro .NET stažením souboru[zku
 ### Q5: Kde mohu hledat podporu pro Aspose.3D pro .NET?
 
  A5: Navštivte[Aspose.3D fórum](https://forum.aspose.com/c/3d/18) za podporu a pomoc komunity.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

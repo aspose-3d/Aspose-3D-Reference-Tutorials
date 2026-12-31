@@ -73,10 +73,6 @@ url: /hi/java/point-clouds/load-ply-point-clouds-java/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PLY पॉइंट क्लाउड को विज़ुअलाइज़ करें – Java में PLY फ़ाइलें लोड करें
 
 ## परिचय
@@ -194,15 +190,8 @@ A: हाँ – स्वचालित परीक्षण या CI पा
 **परीक्षित संस्करण:** Aspose.3D for Java 24.11  
 **लेखक:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## संबंधित ट्यूटोरियल
 
 - [Java में Aspose.3D के साथ मेष को पॉइंट क्लाउड में कैसे बदलें](/3d/java/point-clouds/create-point-clouds-java/)
 - [Aspose.3D for Java के साथ PLY - पॉइंट क्लाउड को कैसे एक्सपोर्ट करें](/3d/java/point-clouds/export-point-clouds-ply-java/)
 - [Java में स्फीयर से Aspose 3D पॉइंट क्लाउड जेनरेट करें](/3d/java/point-clouds/generate-point-clouds-spheres-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

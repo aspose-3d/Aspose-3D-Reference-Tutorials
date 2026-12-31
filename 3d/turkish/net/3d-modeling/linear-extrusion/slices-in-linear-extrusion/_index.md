@@ -9,10 +9,6 @@ url: /tr/net/3d-modeling/linear-extrusion/slices-in-linear-extrusion/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.3D for .NET ile Dilim Kullanarak Doğrusal Ekstrüzyon Nasıl Yapılır
 
 ## Giriş
@@ -162,10 +158,3 @@ Artık Aspose.3D for .NET kullanarak dilimlerle **doğrusal ekstrüzyon** yapmay
 **Son Güncelleme:** 2026-03-23  
 **Test Edilen Versiyon:** Aspose.3D 24.11 for .NET (yazım anındaki en yeni sürüm)  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

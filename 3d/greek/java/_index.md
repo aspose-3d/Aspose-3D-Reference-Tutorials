@@ -52,10 +52,6 @@ url: /el/java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία keyframe animation, συμπίεση δεδομένων mesh με Aspose.3D
 
 Αν ψάχνετε για **πώς να δημιουργήσετε keyframe animation** σε Java ενώ διατηρείτε τις σκηνές σας ελαφριές, βρίσκεστε στο σωστό μέρος. Αυτό το κέντρο συγκεντρώνει τα πιο ολοκληρωμένα tutorials για Aspose.3D για Java, από τα βασικά της αδειοδότησης μέχρι την προχωρημένη συμπίεση mesh και το key‑frame animation. Είτε δημιουργείτε μια real‑time 3D animation, μια παρουσίαση προϊόντος, είτε μια επιστημονική προσομοίωση, αυτά τα βήμα‑βήμα guides θα σας βοηθήσουν να παραδώσετε ομαλή κίνηση και γρήγορους χρόνους φόρτωσης.
@@ -150,10 +146,3 @@ A: Εφαρμόστε mesh simplification, αφαιρέστε αχρησιμοπ
 **Τελευταία ενημέρωση:** 2026-12-13  
 **Δοκιμή με:** Aspose.3D for Java 24.12 (latest release)  
 **Συγγραφέας:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

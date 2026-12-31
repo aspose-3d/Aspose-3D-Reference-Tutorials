@@ -7,10 +7,6 @@ weight: 11
 url: /ko/net/loading-and-saving/ply/decode-mesh/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PLY 형식에서 메시 디코딩
 
 ## 소개
@@ -63,9 +59,3 @@ A: 그렇죠! Aspose.3D를 사용하면 메시를 조정하고 향상할 수 있
 답: 물론이죠! 당신의[무료 시험판](https://releases.aspose.com/) Aspose.3D의 마법을 직접 경험해보세요.
 ### Q: 연장 테스트를 위한 임시 라이센스를 어떻게 얻을 수 있나요?
  답: 방문하다[이 링크](https://purchase.aspose.com/temporary-license/) 몰입형 평가판 경험을 위한 임시 라이선스를 확보합니다.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

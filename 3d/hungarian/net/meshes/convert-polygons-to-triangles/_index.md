@@ -7,10 +7,6 @@ weight: 10
 url: /hu/net/meshes/convert-polygons-to-triangles/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sokszögek átalakítása háromszögekké
 
 ## Bevezetés
@@ -58,9 +54,3 @@ Ismételje meg ezeket a lépéseket az adott használati esetre, és sikeresen k
  Kaphat ideiglenes engedélyt[itt](https://purchase.aspose.com/temporary-license/).
 ### 5. Hol vásárolhatom meg az Aspose.3D-t .NET-hez?
  Az Aspose.3D megvásárolható[itt](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

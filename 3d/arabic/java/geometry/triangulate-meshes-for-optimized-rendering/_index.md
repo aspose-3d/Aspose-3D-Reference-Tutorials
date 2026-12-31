@@ -40,10 +40,6 @@ url: /ar/java/geometry/triangulate-meshes-for-optimized-rendering/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تقطيع الشبكة لتحسين العرض في Java باستخدام Aspose.3D
 
 تقطيع الشبكة هو التقنية الأساسية لتحويل الهندسة المتعددة الأضلاع المعقدة إلى مثلثات بسيطة، والتي تتعامل معها المتصفحات ومحركات العرض بأكثر كفاءة. في هذا الدرس ستتعلم **كيفية تقطيع الشبكة** باستخدام Aspose.3D for Java، خطوة تُحسّن مباشرة **أداء العرض** وتتيح لك **حفظ المشهد كملف FBX** لسلاسل المعالجة اللاحقة.
@@ -156,10 +152,3 @@ scene.save(MyDir, FileFormat.FBX7400ASCII);
 **آخر تحديث:** 2026-05-24  
 **تم الاختبار مع:** Aspose.3D for Java 24.11  
 **المؤلف:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

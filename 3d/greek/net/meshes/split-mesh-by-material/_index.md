@@ -7,10 +7,6 @@ weight: 22
 url: /el/net/meshes/split-mesh-by-material/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Σχίσιμο πλέγματος ανά υλικό
 
 ## Εισαγωγή
@@ -77,9 +73,3 @@ planes = PolygonModifier.SplitMesh(box, SplitMeshPolicy.CompactData);
 Ναι, μπορείτε να αποδώσετε και να οπτικοποιήσετε τα δευτερεύοντα πλέγματα που προκύπτουν χρησιμοποιώντας τις δυνατότητες απόδοσης Aspose.3D.
 ### Ε: Είναι το Aspose.3D κατάλληλο για ανάπτυξη παιχνιδιών;
 Ενώ χρησιμοποιείται κυρίως για μοντελοποίηση και απόδοση, το Aspose.3D μπορεί να ενσωματωθεί σε αγωγούς ανάπτυξης παιχνιδιών για συγκεκριμένες εργασίες.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

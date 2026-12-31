@@ -7,10 +7,6 @@ weight: 15
 url: /hu/net/loading-and-saving/custom-load-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Egyedi betöltési beállítások
 
 ## Bevezetés
@@ -189,9 +185,3 @@ A1: Abszolút! Az Aspose.3D for .NET felhasználóbarát felületet biztosít, �
 ### 5. kérdés: Hol kérhetek támogatást az Aspose.3D for .NET-hez?
 
  A5: Látogassa meg a[Aspose.3D fórum](https://forum.aspose.com/c/3d/18) közösségi támogatásért és segítségért.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -10,10 +10,6 @@ url: /id/net/3d-modeling/linear-extrusion/
 weight: 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekstrusi Linear
 
 ## Pendahuluan
@@ -91,10 +87,3 @@ A: Gunakan kembali objek geometri, batasi jumlah vertex per irisan, dan aktifkan
 **Terakhir Diperbarui:** 2026-03-21  
 **Diuji Dengan:** Aspose.3D for .NET (latest release)  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

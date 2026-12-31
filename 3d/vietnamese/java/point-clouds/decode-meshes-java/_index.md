@@ -67,10 +67,6 @@ url: /vi/java/point-clouds/decode-meshes-java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Điểm Đám Mây sang Lưới – Giải Mã Lưới với Aspose.3D Java
 
 ## Giới thiệu
@@ -200,11 +196,3 @@ A: Render được xử lý bởi engine của bạn; Aspose.3D tập trung vào
 - [Cách chuyển đổi Lưới sang Điểm Đám Mây trong Java với Aspose.3D](/3d/java/point-clouds/create-point-clouds-java/)
 - [Cách tạo đa giác trong Lưới 3D – Hướng dẫn Java với Aspose.3D](/3d/java/transforming-3d-meshes/create-polygons-in-meshes/)
 - [Cách tính chuẩn Lưới và thêm chuẩn vào Lưới 3D trong Java (Sử dụng Aspose.3D)](/3d/java/3d-mesh-data/generate-mesh-data/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

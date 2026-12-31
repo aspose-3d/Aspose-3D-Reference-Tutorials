@@ -11,10 +11,6 @@ url: /el/net/3d-modeling/linear-extrusion/twist-offset-in-linear-extrusion/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να προσθέσετε στρίψιμο σε γραμμική εξώθηση χρησιμοποιώντας το Aspose.3D για .NET
 
 ## Εισαγωγή
@@ -158,10 +154,3 @@ A7: Το στρίψιμο περιστρέφει σταδιακά το προφ�
 **Τελευταία ενημέρωση:** 2026-03-23  
 **Δοκιμή με:** Aspose.3D for .NET (τελευταία έκδοση)  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

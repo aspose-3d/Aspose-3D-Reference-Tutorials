@@ -7,10 +7,6 @@ weight: 21
 url: /th/net/geometry-and-hierarchy/transformation-node-matrix/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การแปลงโหนดโดยเมทริกซ์การแปลง
 
 ## การแนะนำ
@@ -118,9 +114,3 @@ A2: ได้ คุณสามารถรวมการแปลงหลา
 ### คำถามที่ 5: ฉันจะขอความช่วยเหลือหรือเชื่อมต่อกับชุมชน Aspose.3D ได้ที่ไหน
 
  A5: เยี่ยมชม[ฟอรั่ม Aspose.3D](https://forum.aspose.com/c/3d/18) เพื่อถามคำถาม แบ่งปันประสบการณ์ และเชื่อมต่อกับนักพัฒนารายอื่นโดยใช้ Aspose.3D
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

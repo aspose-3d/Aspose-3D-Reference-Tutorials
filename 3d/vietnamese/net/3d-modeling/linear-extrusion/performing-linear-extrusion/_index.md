@@ -10,10 +10,6 @@ url: /vi/net/3d-modeling/linear-extrusion/performing-linear-extrusion/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thực Hiện Đùn Đường Thẳng
 
 ## Giới Thiệu:
@@ -133,10 +129,3 @@ A5: Tất nhiên! Tải phiên bản dùng thử miễn phí [tại đây](https
 **Cập Nhật Cuối Cùng:** 2026-03-23  
 **Đã Kiểm Tra Với:** Aspose.3D cho .NET (phiên bản mới nhất)  
 **Tác Giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

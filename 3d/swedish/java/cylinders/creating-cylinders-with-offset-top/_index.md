@@ -66,10 +66,6 @@ url: /sv/java/cylinders/creating-cylinders-with-offset-top/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa förskjutna cylindrar i Java med en Aspose tillfällig licens
 
 ## Introduktion
@@ -230,10 +226,3 @@ A: Ja, en **aspose temporary license** kan erhållas för utvärdering **[tempor
 - [Hur man skapar cylinder-modeller med Aspose.3D för Java](/3d/java/cylinders/)
 - [Hur man skapar cylinderfläktform med Aspose.3D för Java](/3d/java/cylinders/creating-fan-cylinders/)
 - [Skapa barnnoder och exportera FBX i Java med Aspose.3D](/3d/java/geometry/build-node-hierarchies/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

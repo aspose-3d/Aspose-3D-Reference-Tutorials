@@ -54,10 +54,6 @@ url: /tr/java/geometry/apply-materials-to-3d-objects/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java kullanarak Aspose.3D ile FBX'i dokularla dışa aktarma
 
 ## Giriş
@@ -270,20 +266,12 @@ Artık Aspose.3D kullanarak Java uygulamasında **FBX'i dokularla dışa aktarma
 
 ---
 
-**Last Updated:** 2026-09-13  
-**Tested With:** Aspose.3D for Java latest release  
-**Author:** Aspose
+**Son Güncelleme:** 2026-09-13  
+**Test Edilen Versiyon:** Aspose.3D for Java latest release  
+**Yazar:** Aspose
 
 ## İlgili Eğitimler
 
 - [Create an FBX File with Aspose.3D for Java – 3D Graphics Tutorial](/3d/java/load-and-save/create-empty-3d-document/)
 - [Create Child Nodes and Export FBX in Java with Aspose.3D](/3d/java/geometry/build-node-hierarchies/)
 - [Save 3D Scenes in Java with Aspose.3D – Convert 3D Files Efficiently](/3d/java/load-and-save/save-3d-scenes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

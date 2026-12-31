@@ -71,10 +71,6 @@ url: /ko/java/3d-mesh-data/generate-mesh-data/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 Aspose.3D를 사용하여 메시 노멀을 계산하고 3D 메시에 추가하는 방법
 
 ## 소개  
@@ -217,11 +213,3 @@ A: 예, Aspose.3D는 노멀 생성 후 호출할 수 있는 `PolygonModifier.gen
 - [Java에서 Aspose.3D Java API를 사용하여 3D 객체에 노멀 설정하는 방법](/3d/java/geometry/set-up-normals-on-3d-objects/)
 - [Java에서 메쉬를 삼각분할하고 3D 메쉬에 대한 탄젠트 및 바이노멀 데이터를 생성하는 방법](/3d/java/transforming-3d-meshes/generate-tangent-binormal-data/)
 - [Java에서 UV 좌표를 생성하는 방법 – Aspose.3D로 3D 모델에 UV 생성](/3d/java/polygon/generate-uv-coordinates/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

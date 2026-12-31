@@ -10,10 +10,6 @@ url: /fr/net/3d-scene/flip-coordinate-system/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment inverser les coordonnées dans les scènes 3D avec Aspose.3D pour .NET
 
 ## Introduction
@@ -128,10 +124,3 @@ Vous savez maintenant **comment inverser les coordonnées** dans une scène 3D e
 **Dernière mise à jour :** 2026-03-26  
 **Testé avec :** Aspose.3D pour .NET (dernière version)  
 **Auteur :** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

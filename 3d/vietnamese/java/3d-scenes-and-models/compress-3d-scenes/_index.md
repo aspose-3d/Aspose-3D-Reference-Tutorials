@@ -72,10 +72,6 @@ url: /vi/java/3d-scenes-and-models/compress-3d-scenes/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách thu nhỏ mô hình 3D aspose bằng Aspose.3D cho Java
 
 Nếu bạn đang cung cấp tài sản 3D qua web, qua email, hoặc lưu trữ chúng trong một bucket đám mây, kích thước tệp lớn có thể nhanh chóng trở thành nút thắt. Trong hướng dẫn này, bạn sẽ học **cách thu nhỏ mô hình 3D aspose** bằng cách nén các cảnh 3D sử dụng Aspose.3D cho Java. Chúng tôi sẽ hướng dẫn tạo một cảnh, thêm đối tượng, điều chỉnh biến đổi, và cuối cùng lưu cảnh với các tùy chọn nén giữ nguyên chất lượng hình ảnh trong khi giảm đáng kể kích thước tệp. Hướng dẫn **Aspose 3D** từng bước này cho thấy chính xác **cách nén 3d** tài sản để giao nhanh hơn và giảm chi phí lưu trữ.
@@ -209,10 +205,3 @@ A: Sau khi lưu, so sánh `new File(originalPath).length()` với `new File(comp
 - [Đọc các cảnh 3D trong Java với Aspose.3D](/3d/java/load-and-save/read-existing-3d-scenes/)
 - [Lưu các cảnh 3D trong Java với Aspose.3D – Chuyển đổi tệp 3D hiệu quả](/3d/java/load-and-save/save-3d-scenes/)
 - [Tạo tệp FBX với Aspose.3D cho Java – Hướng dẫn đồ họa 3D](/3d/java/load-and-save/create-empty-3d-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

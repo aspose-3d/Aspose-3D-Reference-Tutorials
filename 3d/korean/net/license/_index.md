@@ -9,10 +9,6 @@ url: /ko/net/license/
 weight: 36
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 라이선스
 
 ## 소개
@@ -82,13 +78,6 @@ A: 예, 각 애플리케이션 도메인은 런타임에 라이선스를 로드�
 A: 물론입니다 – `.lic` 파일을 임베디드 리소스로 포함하고 스트림을 통해 로드하면 됩니다.
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ## 라이선스 튜토리얼
 ### [Aspose.3D for .NET에 라이선스 적용하기](./apply-license/)

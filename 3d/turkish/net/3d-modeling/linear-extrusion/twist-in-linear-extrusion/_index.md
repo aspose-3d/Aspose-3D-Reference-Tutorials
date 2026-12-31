@@ -9,10 +9,6 @@ url: /tr/net/3d-modeling/linear-extrusion/twist-in-linear-extrusion/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 #Doğru Ekstrüzyonda Burulmalı Ekstrüzyon Nasıl Oluşturulur
 
 ## Giriiş
@@ -146,10 +142,3 @@ C: Destek, örnekler ve tartışmalar için **[Aspose Forum](https://forum.aspos
 **Son Güncelleme:** 23.03.2026
 **Test Edilen Sürüm:** Aspose.3D 24.11 for .NET
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

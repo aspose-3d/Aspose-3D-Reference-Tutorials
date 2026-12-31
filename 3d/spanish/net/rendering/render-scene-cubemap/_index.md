@@ -7,10 +7,6 @@ weight: 14
 url: /es/net/rendering/render-scene-cubemap/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Representar una escena en un mapa cúbico con seis caras
 
 ## Introducción
@@ -92,9 +88,3 @@ Sí, Aspose.3D admite varios formatos de archivos 3D, lo que brinda flexibilidad
 ¡Absolutamente! Aspose.3D admite la representación de escenas animadas en 3D.
 ### P: ¿Dónde puedo encontrar documentación detallada?
  Referirse a[Documentación de Aspose.3D](https://reference.aspose.com/3d/net/) para obtener información detallada.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

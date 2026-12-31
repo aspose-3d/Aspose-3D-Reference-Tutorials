@@ -7,10 +7,6 @@ weight: 10
 url: /th/net/loading-and-saving/draco/decode-mesh/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ถอดรหัสตาข่าย
 
 ## การแนะนำ
@@ -61,9 +57,3 @@ var pointCloud = (PointCloud)FileFormat.Draco.Decode("Your Document Directory" +
  แน่นอน! คว้าของคุณ[ทดลองฟรี](https://releases.aspose.com/) เพื่อสัมผัสประสบการณ์อันทรงพลังของ Aspose.3D ก่อนที่จะตัดสินใจใดๆ
 ### ต้องการใบอนุญาตชั่วคราวสำหรับโครงการระยะสั้นหรือไม่?
  มุ่งหน้าไป[ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/) และรับใบอนุญาตชั่วคราวที่ปรับให้เหมาะกับความต้องการของโครงการของคุณ
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

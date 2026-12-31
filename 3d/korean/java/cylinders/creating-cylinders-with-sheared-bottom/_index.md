@@ -61,10 +61,6 @@ url: /ko/java/cylinders/creating-cylinders-with-sheared-bottom/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java와 Aspose.3D로 전단된 실린더 만들기
 
 ## 소개
@@ -223,9 +219,3 @@ A: Purchase options are available on the [Aspose.3D purchase page](https://purch
 - [Aspose 3D Java로 3D 씬 만들기 (Java)](/3d/java/3d-scenes-and-models/)
 - [java 3d 그래픽 튜토리얼 – 행렬 연결 Aspose.3D](/3d/java/geometry/transform-3d-nodes-with-matrices/)
 - [Java 3D 그래픽 튜토리얼 - Aspose.3D로 3D 큐브 씬 만들기](/3d/java/geometry/create-3d-cube-scene/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

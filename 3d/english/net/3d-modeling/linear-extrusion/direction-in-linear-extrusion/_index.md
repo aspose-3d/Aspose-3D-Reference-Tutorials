@@ -8,10 +8,6 @@ url: /net/3d-modeling/linear-extrusion/direction-in-linear-extrusion/
 date: 2026-03-23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Direction in Linear Extrusion
 
 ## Introduction
@@ -150,10 +146,3 @@ In this tutorial we showed **how to create 3D extrusion aspose** by leveraging b
 **Last Updated:** 2026-03-23  
 **Tested With:** Aspose.3D 24.11 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

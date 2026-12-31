@@ -53,10 +53,6 @@ url: /el/java/cylinders/creating-fan-cylinders/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε σχήμα ανεμιστήρα κυλίνδρου χρησιμοποιώντας το Aspose.3D για Java
 
 ## Εισαγωγή
@@ -192,20 +188,12 @@ A: Ναι, μπορείτε να εξερευνήσετε το Aspose.3D με μ
 **Q: Πώς μπορώ να αποκτήσω προσωρινή άδεια για δοκιμή;**  
 A: Αποκτήστε μία [εδώ](https://purchase.aspose.com/temporary-license/) για να ξεκλειδώσετε πλήρη λειτουργικότητα κατά την ανάπτυξη.
 
-**Last Updated:** 2026-08-02  
-**Tested With:** Aspose.3D 24.11 for Java  
-**Author:** Aspose
+**Τελευταία ενημέρωση:** 2026-08-02  
+**Δοκιμή με:** Aspose.3D 24.11 for Java  
+**Συγγραφέας:** Aspose
 
 ## Σχετικά Μαθήματα
 
 - [Πώς να Δημιουργήσετε Μοντέλα Κυλίνδρων με Aspose.3D για Java](/3d/java/cylinders/)
 - [Άδεια Προσωρινής Χρήσης Aspose – Δημιουργία Κυλίνδρου με Μετατόπιση Κορυφής (Java)](/3d/java/cylinders/creating-cylinders-with-offset-top/)
 - [Πώς να Αλλάξετε τον Προσανατολισμό Επιπέδου και να Εξάγετε OBJ σε Java](/3d/java/3d-scenes-and-models/change-plane-orientation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

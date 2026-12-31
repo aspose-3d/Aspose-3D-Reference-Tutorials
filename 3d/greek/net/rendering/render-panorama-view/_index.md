@@ -7,10 +7,6 @@ weight: 13
 url: /el/net/rendering/render-panorama-view/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εύκολη απόδοση πανοραμικών 3D με το Aspose.3D για .NET
 
 ## Εισαγωγή
@@ -94,9 +90,3 @@ renderer.Execute(equirectangular, final);
 Ναι, με την ενσωμάτωση του Aspose.3D για .NET στο έργο ιστού σας .NET.
 ### Ε: Υπάρχει κάποιο φόρουμ κοινότητας για υποστήριξη Aspose.3D;
  Ναι, επισκεφθείτε το[Aspose.3D φόρουμ](https://forum.aspose.com/c/3d/18) για κοινοτική υποστήριξη.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

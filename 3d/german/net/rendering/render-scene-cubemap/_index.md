@@ -7,10 +7,6 @@ weight: 14
 url: /de/net/rendering/render-scene-cubemap/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rendern der Szene in Cubemap mit sechs Gesichtern
 
 ## Einführung
@@ -92,9 +88,3 @@ Ja, Aspose.3D unterstützt verschiedene 3D-Dateiformate und bietet so Flexibilit
 Absolut! Aspose.3D unterstützt das Rendern animierter 3D-Szenen.
 ### F: Wo finde ich eine ausführliche Dokumentation?
  Siehe die[Aspose.3D-Dokumentation](https://reference.aspose.com/3d/net/) für ausführliche Informationen.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -8,10 +8,6 @@ url: /zh/net/geometry-and-hierarchy/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 几何与层次结构
 
 ## 介绍
@@ -152,10 +148,3 @@ A: 尽可能批量进行变换并复用矩阵对象以减少分配；“Transfor
 **最后更新：** 2026-03-31  
 **测试环境：** Aspose.3D for .NET (latest)  
 **作者：** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

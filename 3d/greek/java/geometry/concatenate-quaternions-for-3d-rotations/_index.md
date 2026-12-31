@@ -10,10 +10,6 @@ url: /el/java/geometry/concatenate-quaternions-for-3d-rotations/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ορισμός Quaternion Περιστροφής σε Java χρησιμοποιώντας το Aspose.3D
 
 ## Εισαγωγή
@@ -158,10 +154,3 @@ A6: Απόλυτα. Ενημερώνοντας το quaternion σε κάθε κ�
 **Τελευταία ενημέρωση:** 2026-02-12  
 **Δοκιμάστηκε με:** Aspose.3D for Java 24.11 (τελευταία έκδοση τη στιγμή της συγγραφής)  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

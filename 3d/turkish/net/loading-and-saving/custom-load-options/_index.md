@@ -7,10 +7,6 @@ weight: 15
 url: /tr/net/loading-and-saving/custom-load-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Özel Yükleme Seçenekleri
 
 ## giriiş
@@ -189,9 +185,3 @@ Cevap4: Evet, Aspose.3D for .NET'in yeteneklerini aşağıdaki dosyayı indirere
 ### S5: Aspose.3D for .NET desteğini nereden alabilirim?
 
  A5: ziyaret edin[Aspose.3D forumu](https://forum.aspose.com/c/3d/18) Toplumsal destek ve yardım için.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -39,10 +39,6 @@ url: /vi/java/polygon/convert-polygons-triangles/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Lưới Tam Giác – Chuyển Đa Giác Thành Tam Giác trong Java 3D bằng Aspose
 
 ## Giới thiệu
@@ -162,10 +158,3 @@ Bạn đã biết **how to triangulate mesh** với Aspose.3D cho Java, chuyển
 - [Cách tính chuẩn lưới và thêm chuẩn cho các lưới 3D trong Java (Sử dụng Aspose.3D)](/3d/java/3d-mesh-data/generate-mesh-data/)
 - [Cách tách lưới theo vật liệu trong Java bằng Aspose.3D](/3d/java/3d-mesh-data/split-meshes-by-material/)
 - [Cách lưới tam giác và tạo dữ liệu Tangent và Binormal cho các lưới 3D trong Java](/3d/java/transforming-3d-meshes/generate-tangent-binormal-data/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

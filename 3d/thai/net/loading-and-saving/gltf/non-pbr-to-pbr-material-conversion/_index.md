@@ -7,10 +7,6 @@ weight: 16
 url: /th/net/loading-and-saving/gltf/non-pbr-to-pbr-material-conversion/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การแปลงวัสดุที่ไม่ใช่ PBR เป็น PBR
 
 ## การแนะนำ
@@ -111,9 +107,3 @@ scene.Save("Your Output Directory" + "Non_PBRtoPBRMaterial_Out.gltf", options);
 ### คำถามที่ 5: มีการทดลองใช้ฟรีหรือไม่?
 
  A5: ได้ คุณสามารถทดลองใช้เวอร์ชันทดลองใช้ฟรีได้[ที่นี่](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

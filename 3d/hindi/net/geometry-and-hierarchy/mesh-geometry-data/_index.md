@@ -7,10 +7,6 @@ weight: 15
 url: /hi/net/geometry-and-hierarchy/mesh-geometry-data/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # मेष ज्यामिति डेटा के साथ कार्य करना
 
 ## परिचय
@@ -132,9 +128,3 @@ A1: Aspose.3D मुख्य रूप से .NET के लिए डिज�
 ### Q5: 3D दृश्यों को सहेजने के लिए कौन से फ़ाइल स्वरूप समर्थित हैं?
 
  A5: Aspose.3D FBX, STL और अन्य सहित विभिन्न फ़ाइल स्वरूपों का समर्थन करता है। को देखें[प्रलेखन](https://reference.aspose.com/3d/net/) पूरी सूची के लिए.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -65,10 +65,6 @@ url: /de/java/vrml-files/open-vrml-files-java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # VRML-Datei in Java mit Aspose.3D öffnen – 3D‑Szene erstellen
 
 ## Einführung
@@ -194,10 +190,3 @@ Entdecken Sie die vollständige API‑Dokumentation für weiterführende Szenari
 - [3D‑Szene in Java mit Aspose 3D Java erstellen](/3d/java/3d-scenes-and-models/)
 - [Wie man eine Szene nach FBX exportiert und 3D‑Szeneninformationen in Java abruft](/3d/java/3d-scenes-and-models/get-scene-information/)
 - [3D‑Dateigröße reduzieren – Szenen mit Aspose.3D für Java komprimieren](/3d/java/3d-scenes-and-models/compress-3d-scenes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

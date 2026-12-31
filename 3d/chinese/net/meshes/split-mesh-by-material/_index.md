@@ -7,10 +7,6 @@ weight: 22
 url: /zh/net/meshes/split-mesh-by-material/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 按材质分割网格
 
 ## 介绍
@@ -77,9 +73,3 @@ CloneData 策略确保每个子网格共享相同的控制点信息，而 Compac
 是的，您可以使用 Aspose.3D 渲染功能渲染和可视化生成的子网格。
 ### 问：Aspose.3D适合游戏开发吗？
 虽然 Aspose.3D 主要用于建模和渲染，但它可以集成到游戏开发管道中以执行特定任务。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

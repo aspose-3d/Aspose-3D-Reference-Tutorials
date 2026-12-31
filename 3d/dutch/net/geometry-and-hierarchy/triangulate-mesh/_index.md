@@ -7,10 +7,6 @@ weight: 22
 url: /nl/net/geometry-and-hierarchy/triangulate-mesh/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Triangulerend gaas
 
 ## Invoering
@@ -108,10 +104,3 @@ A2: Absoluut. Aspose.3D kan naadloos worden geïntegreerd in zowel desktop- als 
 ### V5: Kan ik Aspose.3D gratis uitproberen voordat ik een aankoop doe?
 
  A5: Zeker! U kunt een gratis proefversie downloaden[hier](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

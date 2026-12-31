@@ -10,10 +10,6 @@ url: /tr/java/load-and-save/detect-3d-file-formats/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java'da Aspose.3D ile 3D Dosyaları Nasıl Okunur
 
 ## Giriş
@@ -102,12 +98,10 @@ A4: Evet, [buradan](https://releases.aspose.com/) ücretsiz deneme sürümü ala
 ### S5: Aspose.3D ile ilgili sorun yaşarsam nereden yardım alabilirim?
 A5: Topluluktan ve uzmanlardan yardım almak için [Aspose.3D forumunu](https://forum.aspose.com/c/3d/18) ziyaret edin.
 
-**Additional Q&A**
-
-**S: Algılama API'si şifreli veya parola korumalı dosyalarla çalışır mı?**  
+### Q6: Algılama API'si şifreli veya parola korumalı dosyalarla çalışır mı?
 C: API sadece dosya başlığını okur, bu yüzden başlığı gizleyen şifreleme algılamanın `UNKNOWN` döndürmesine neden olur. Dosyayı önce çözün.
 
-**S: Byte dizisinde saklanan bir dosyanın formatını algılayabilir miyim?**  
+### Q7: Byte dizisinde saklanan bir dosyanın formatını algılayabilir miyim?
 C: Evet, ham baytları doğrudan geçirmek için `FileFormat.detect(byte[] data)` aşırı yüklemesini kullanın.
 
 ## Sonuç
@@ -116,13 +110,6 @@ Bu öğreticide, Java'da **3D dosyaları nasıl okunur** sorusunu Aspose.3D ile 
 
 ---
 
-**Last Updated:** 2026-03-02  
-**Tested With:** Aspose.3D 24.11 for Java  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Son Güncelleme:** 2026-03-02  
+**Test Edilen Versiyon:** Aspose.3D 24.11 for Java  
+**Yazar:** Aspose  

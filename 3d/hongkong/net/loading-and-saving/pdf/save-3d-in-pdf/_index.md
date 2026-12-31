@@ -7,10 +7,6 @@ weight: 19
 url: /zh-hant/net/loading-and-saving/pdf/save-3d-in-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將 3D 儲存為 PDF
 
 ## 介紹
@@ -104,9 +100,3 @@ A2：當然！如教程中所示，您可以調整渲染模式、照明方案等
 ### Q5：如何取得 Aspose.3D for .NET 的臨時授權？
 
  A5：若要取得臨時許可證，請訪問[這個連結](https://purchase.aspose.com/temporary-license/)並按照提供的說明進行操作。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

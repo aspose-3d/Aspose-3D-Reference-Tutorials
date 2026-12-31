@@ -7,10 +7,6 @@ weight: 11
 url: /hi/net/loading-and-saving/amf/export-scene-compressed-amf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # संपीड़ित एएमएफ प्रारूप में 3डी दृश्य निर्यात करना
 
 ## परिचय
@@ -104,9 +100,3 @@ A4: Aspose.3D को अलग-अलग जटिलता के दृश्�
 ### Q5: मुझे अतिरिक्त सहायता और सामुदायिक चर्चाएँ कहाँ मिल सकती हैं?
 
  A5: पर जाएँ[Aspose.3D फोरम](https://forum.aspose.com/c/3d/18) समर्थन और चर्चा के लिए.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

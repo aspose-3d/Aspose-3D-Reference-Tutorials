@@ -38,10 +38,6 @@ url: /ar/java/cylinders/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # العمل مع الأسطوانات في Aspose.3D للـ Java
 
 ## مقدمة
@@ -130,9 +126,3 @@ weight: 25
 - [كيفية نمذجة 3D - نماذج أولية باستخدام Aspose.3D للـ Java](/3d/java/primitive-3d-models/)
 - [إدراج نسيج FBX في Java – تطبيق المواد على كائنات 3D باستخدام Aspose.3D](/3d/java/geometry/apply-materials-to-3d-objects/)
 - [كيفية تصدير المشهد إلى FBX واسترجاع معلومات المشهد ثلاثي الأبعاد في Java](/3d/java/3d-scenes-and-models/get-scene-information/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

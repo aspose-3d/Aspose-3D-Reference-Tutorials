@@ -7,10 +7,6 @@ weight: 28
 url: /vi/net/materials/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nguyên vật liệu
 
 ## Giới thiệu
@@ -37,9 +33,3 @@ Mở khóa tiềm năng của Aspose.3D cho .NET ngay hôm nay. Tải xuống th
 Tạo cảnh 3D đầy mê hoặc với họa tiết được nhúng bằng Aspose.3D cho .NET. Hãy làm theo hướng dẫn từng bước của chúng tôi để có kết quả tuyệt vời.
 ### [Kết cấu nhúng](./dump-embedded-textures/)
 Mở khóa bí mật của kết cấu nhúng trong mô hình 3D với Aspose.3D cho .NET. Đi sâu vào hướng dẫn từng bước của chúng tôi để tích hợp liền mạch. Tải về dùng thử ngay!
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

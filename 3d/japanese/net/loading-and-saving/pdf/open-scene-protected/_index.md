@@ -7,10 +7,6 @@ weight: 17
 url: /ja/net/loading-and-saving/pdf/open-scene-protected/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 保護された PDF からシーンを開く
 
 ## 導入
@@ -103,9 +99,3 @@ A1: はい、Aspose.3D は幅広い 3D ファイル形式をサポートして�
 ### Q5: テストには一時ライセンスが必要ですか?
 
  A5: はい、テスト目的で一時ライセンスが必要な場合は、取得できます。[ここ](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -40,10 +40,6 @@ url: /ja/java/point-clouds/export-3d-scenes-point-clouds-java/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.3D for Java を使用した 3D シーンのポイントクラウドへのエクスポート
 
 ## はじめに
@@ -156,16 +152,14 @@ A4: Aspose.3D コミュニティフォーラムは [here](https://forum.aspose.c
 **Q5: Aspose.3D for Java を購入したいですか？**  
 A5: 購入オプションは [here](https://purchase.aspose.com/buy) でご確認ください。
 
-## よくある質問
+**Q6: エクスポートした OBJ ポイントクラウドを Unity で使用できますか？**  
+A6: はい、Unity の OBJ インポーターは頂点データを読み取るため、ポイントクラウドは点の集合として表示されます。
 
-**Q: エクスポートした OBJ ポイントクラウドを Unity で使用できますか？**  
-A: はい、Unity の OBJ インポーターは頂点データを読み取るため、ポイントクラウドは点の集合として表示されます。
+**Q7: OBJ ファイルを可視化する際にポイントサイズを制御する方法はありますか？**  
+A7: ポイントサイズはレンダリング設定であり、インポート後にビューアやグラフィックエンジンで調整できます。
 
-**Q: OBJ ファイルを可視化する際にポイントサイズを制御する方法はありますか？**  
-A: ポイントサイズはレンダリング設定であり、インポート後にビューアやグラフィックエンジンで調整できます。
-
-**Q: Aspose.3D は PLY のような他のポイントクラウド形式をサポートしていますか？**  
-A: 現在、ポイントクラウドのエクスポートは OBJ のみがサポートされています。必要に応じてサードパーティツールで OBJ を PLY に変換できます。
+**Q8: Aspose.3D は PLY のような他のポイントクラウド形式をサポートしていますか？**  
+A8: 現在、ポイントクラウドのエクスポートは OBJ のみがサポートされています。必要に応じてサードパーティツールで OBJ を PLY に変換できます。
 
 ---
 
@@ -173,15 +167,8 @@ A: 現在、ポイントクラウドのエクスポートは OBJ のみがサポ
 **テスト環境:** Aspose.3D for Java 24.12  
 **作者:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 関連チュートリアル
 
 - [Java で Aspose.3D を使用してメッシュをポイントクラウドに変換する方法](/3d/java/point-clouds/create-point-clouds-java/)
 - [Aspose.3D for Java で PLY（ポイントクラウド）をエクスポートする方法](/3d/java/point-clouds/export-point-clouds-ply-java/)
 - [Java で PLY ファイルをインポート – PLY ポイントクラウドをシームレスにロードする方法](/3d/java/point-clouds/load-ply-point-clouds-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

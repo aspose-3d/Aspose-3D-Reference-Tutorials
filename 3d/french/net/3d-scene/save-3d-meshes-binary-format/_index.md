@@ -11,10 +11,6 @@ url: /fr/net/3d-scene/save-3d-meshes-binary-format/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Enregistrer un maillage 3D au format binaire personnalisé à l'aide d'Aspose.3D pour .NET
 
 ## Introduction
@@ -166,41 +162,32 @@ Dans ce tutoriel, nous avons couvert le processus complet d'**enregistrement de 
 
 ## FAQ
 
-### Q1 : Puis-je utiliser Aspose.3D pour .NET avec d'autres langages de programmation ?
-R1 : Aspose.3D prend principalement en charge les langages .NET, mais vous pouvez explorer des options de compatibilité pour d'autres langages.
+### Q1: Puis-je utiliser Aspose.3D pour .NET avec d'autres langages de programmation ?
+R1: Aspose.3D prend principalement en charge les langages .NET, mais vous pouvez explorer des options de compatibilité pour d'autres langages.
 
-### Q2 : Où puis-je trouver des exemples et ressources supplémentaires ?
-R2 : Le [forum Aspose.3D](https://forum.aspose.com/c/3d/18) est un excellent endroit pour trouver du support, des exemples et interagir avec la communauté.
+### Q2: Où puis-je trouver des exemples et ressources supplémentaires ?
+R2: Le [forum Aspose.3D](https://forum.aspose.com/c/3d/18) est un excellent endroit pour trouver du support, des exemples et interagir avec la communauté.
 
-### Q3 : Existe-t-il une version d'essai disponible pour Aspose.3D ?
-R3 : Oui, vous pouvez obtenir un essai gratuit depuis [here](https://releases.aspose.com/).
+### Q3: Existe-t-il une version d'essai disponible pour Aspose.3D ?
+R3: Oui, vous pouvez obtenir un essai gratuit depuis [here](https://releases.aspose.com/).
 
-### Q4 : Comment obtenir une licence temporaire pour Aspose.3D ?
-R4 : Visitez [this link](https://purchase.aspose.com/temporary-license/) pour obtenir une licence temporaire à des fins de test.
+### Q4: Comment obtenir une licence temporaire pour Aspose.3D ?
+R4: Visitez [this link](https://purchase.aspose.com/temporary-license/) pour obtenir une licence temporaire à des fins de test.
 
-### Q5 : Puis-je acheter Aspose.3D pour .NET ?
-R5 : Oui, vous pouvez acheter Aspose.3D depuis la [page d'achat](https://purchase.aspose.com/buy).
+### Q5: Puis-je acheter Aspose.3D pour .NET ?
+R5: Oui, vous pouvez acheter Aspose.3D depuis la [page d'achat](https://purchase.aspose.com/buy).
 
-## Questions fréquemment posées
+### Q6: Cette approche fonctionne-t-elle avec des maillages animés ?
+R6: Oui, vous pouvez exporter les sommets transformés de chaque image en parcourant les images clés d'animation avant d'écrire les données binaires.
 
-**Q : Cette approche fonctionne-t-elle avec des maillages animés ?**  
-R : Oui, vous pouvez exporter les sommets transformés de chaque image en parcourant les images clés d'animation avant d'écrire les données binaires.
+### Q7: Puis-je ajouter des attributs de sommet personnalisés tels que les poids d'os ?
+R7: Absolument. Étendez le `VertexDeclaration` avec des champs supplémentaires (par ex., `VertexFieldSemantic.BoneWeight`) et écrivez les données additionnelles après le bloc de sommet standard.
 
-**Q : Puis-je ajouter des attributs de sommet personnalisés tels que les poids d'os ?**  
-R : Absolument. Étendez le `VertexDeclaration` avec des champs supplémentaires (par ex., `VertexFieldSemantic.BoneWeight`) et écrivez les données additionnelles après le bloc de sommet standard.
-
-**Q : Quelle est la meilleure façon de lire le fichier binaire personnalisé dans une scène ?**  
-R : Implémentez un lecteur binaire correspondant qui lit la matrice de transformation, le nombre de sommets, le nombre d'indices, puis reconstruit un `TriMesh` avec `TriMesh.FromBinary`.
+### Q8: Quelle est la meilleure façon de lire le fichier binaire personnalisé dans une scène ?
+R8: Implémentez un lecteur binaire correspondant qui lit la matrice de transformation, le nombre de sommets, le nombre d'indices, puis reconstruit un `TriMesh` avec `TriMesh.FromBinary`.
 
 ---
 
 **Dernière mise à jour :** 2026-03-28  
 **Testé avec :** Aspose.3D 24.11 for .NET (latest at time of writing)  
 **Auteur :** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

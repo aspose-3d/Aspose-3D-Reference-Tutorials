@@ -63,10 +63,6 @@ url: /cs/java/cylinders/creating-cylinders-with-sheared-bottom/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit zkosený válec v Javě s Aspose.3D
 
 ## Úvod
@@ -225,9 +221,3 @@ A: Možnosti nákupu jsou k dispozici na [Aspose.3D purchase page](https://purch
 - [Vytvořit 3D scénu v Javě s Aspose 3D Java](/3d/java/3d-scenes-and-models/)
 - [java 3d grafika tutoriál – Konkatenace matic Aspose.3D](/3d/java/geometry/transform-3d-nodes-with-matrices/)
 - [Java 3D grafika tutoriál – Vytvořit 3D kostkovou scénu s Aspose.3D](/3d/java/geometry/create-3d-cube-scene/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

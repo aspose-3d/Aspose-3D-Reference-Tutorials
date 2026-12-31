@@ -9,10 +9,6 @@ url: /vi/net/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Áp Dụng PBR – Chuyển Văn Bản Thành Lưới với Aspose.3D cho .NET
 
 ## Giới thiệu
@@ -114,10 +110,3 @@ Thiết lập **hoạt họa camera**, hoạt họa các thuộc tính lưới, 
 **Cập nhật lần cuối:** 2026-03-28  
 **Đã kiểm tra với:** Aspose.3D 24.12 for .NET  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

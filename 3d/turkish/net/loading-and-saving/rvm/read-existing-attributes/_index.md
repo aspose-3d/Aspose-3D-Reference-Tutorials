@@ -7,10 +7,6 @@ weight: 18
 url: /tr/net/loading-and-saving/rvm/read-existing-attributes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Niteliklerle okuma sahnesi
 
 ## giriiş
@@ -40,8 +36,6 @@ using Aspose.ThreeD;
 
 Bu ad alanları, 3 boyutlu manipülasyonumuz için gerekli yapı taşlarını sağlayacaktır.
 
-
-
 ## Adım 1: RVM Dosyasını Yükleyin
 ```csharp
 Scene scene = Scene.FromFile("att-test.rvm");
@@ -49,11 +43,10 @@ Scene scene = Scene.FromFile("att-test.rvm");
 
 Aspose.3D harici nitelik dosyasını yükleyecektir`att-test.att` `att-test.attrib` veya`att-test.txt` aynı dizinde mevcutsa otomatik olarak.
 
-
 ## 2. Adım: Özellik dosyasını manuel olarak yükleyin
 
-"keskin"
-FileFormat.RvmBinary.LoadAttributes(scene, "öznitelik-dosyası.att");
+```csharp
+FileFormat.RvmBinary.LoadAttributes(scene, "attribute-file.att");
 ```
 
 If the attribute file has different name or in different directory, you can use this way to manually load the attribute file and apply attributes to the scene.
@@ -85,9 +78,3 @@ A4: You can acquire a temporary license [here](https://satın alma.aspose.com/te
 ### Q5: Where can I purchase Aspose.3D for .NET?
 
 A5: Visit the [purchase page](https://Aspose.3D'nin tam sürümünü edinmek için satın alma.aspose.com/buy) adresini ziyaret edin.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

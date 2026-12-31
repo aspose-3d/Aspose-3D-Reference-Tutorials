@@ -7,10 +7,6 @@ weight: 13
 url: /hu/net/geometry-and-hierarchy/expose-geometric-transformation/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Geometriai transzformáció feltárása
 
 ## Bevezetés
@@ -104,9 +100,3 @@ Az alábbi lépések követésével sikeresen felfedte a geometriai transzformá
 ### 5. kérdés: Hogyan vásárolhatom meg az Aspose.3D-t .NET-hez?
 
  5. válasz: Az Aspose.3D .NET-hez való megvásárlásához látogasson el a következő oldalra[vásárlási oldal](https://purchase.aspose.com/buy) az Aspose honlapján.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

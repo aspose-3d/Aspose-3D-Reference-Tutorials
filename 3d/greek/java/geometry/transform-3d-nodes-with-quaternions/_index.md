@@ -39,10 +39,6 @@ url: /el/java/geometry/transform-3d-nodes-with-quaternions/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή Μοντέλου σε FBX με Τεταρτοδυναμικούς σε Java χρησιμοποιώντας Aspose.3D
 
 ## Εισαγωγή
@@ -187,10 +183,3 @@ A: Ναι. Δημιουργήστε ένα αντικείμενο `Animation`, �
 - [Πώς να Εξάγετε Σκηνή σε FBX και να Ανακτήσετε Πληροφορίες 3D Σκηνής σε Java](/3d/java/3d-scenes-and-models/get-scene-information/)
 - [Μετατροπή 3D σε FBX και Βελτιστοποίηση Αποθήκευσης σε Java με Aspose.3D](/3d/java/load-and-save/optimize-3d-file-saving/)
 - [Δημιουργία Mesh Aspose Java – Μετασχηματισμός 3D Κόμβων με Γωνίες Euler](/3d/java/geometry/transform-3d-nodes-with-euler-angles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

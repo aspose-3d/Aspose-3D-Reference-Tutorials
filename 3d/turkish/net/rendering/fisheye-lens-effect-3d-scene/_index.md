@@ -7,10 +7,6 @@ weight: 12
 url: /tr/net/rendering/fisheye-lens-effect-3d-scene/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.3D for .NET ile Balıkgözü Lens Efekti Uygulama
 
 ## giriiş
@@ -83,9 +79,3 @@ Evet, balık gözü efektini herhangi bir 3D sahneye uygulayabilirsiniz. En iyi 
 3B sahnenin boyutu öncelikle sistem kaynaklarıyla sınırlıdır. Donanımınızın sahnenizin boyutunu karşılayabileceğinden emin olun.
 ### Balık gözü efekti sonucu için PNG yerine farklı bir çıktı formatı kullanabilir miyim?
 Evet, çıktıyı ihtiyaçlarınıza göre farklı görüntü formatlarında kaydetmek için kodu değiştirebilirsiniz.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

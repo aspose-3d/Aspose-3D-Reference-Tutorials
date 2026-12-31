@@ -9,10 +9,6 @@ url: /ja/net/3d-modeling/linear-extrusion/slices-in-linear-extrusion/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.3D for .NET を使用したスライス付き線形押し出しの方法
 
 ## はじめに
@@ -157,13 +153,6 @@ A5: はい、評価目的で一時ライセンスを [here](https://purchase.asp
 
 ---
 
-**Last Updated:** 2026-03-23  
-**Tested With:** Aspose.3D 24.11 for .NET (latest at time of writing)  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**最終更新日:** 2026-03-23  
+**テスト環境:** Aspose.3D 24.11 for .NET (latest at time of writing)  
+**作者:** Aspose  

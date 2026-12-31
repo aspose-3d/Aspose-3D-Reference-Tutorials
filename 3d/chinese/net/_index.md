@@ -7,10 +7,6 @@ url: /zh/net/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Aspose.3D for .NET 中应用 PBR – 将文本转换为网格
 
 ## 介绍
@@ -110,10 +106,3 @@ weight: 10
 **最后更新：** 2026-03-28  
 **测试环境：** Aspose.3D 24.12 for .NET  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

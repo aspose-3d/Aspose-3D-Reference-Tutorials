@@ -9,10 +9,6 @@ url: /th/java/load-and-save/detect-3d-file-formats/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีอ่านไฟล์ 3D ใน Java ด้วย Aspose.3D
 
 ## การแนะนำ
@@ -109,13 +105,11 @@ A4: ไม่เคยสำรวจคุณสมบัติของ Aspose
 
 A5: ฟอรั่ม Aspose.3D](https://forum.aspose.com/c/3d/18) เพื่อขอความช่วยเหลือจากชุมชนและผู้เชี่ยวชาญ
 
-**คำถามและคำตอบเพิ่มเติม**
+### API รองรับไฟล์ที่เก็บข้อมูลหรือป้องกันด้วยรหัสผ่านหรือไม่
+API เฉพาะเจาะจงของไฟล์เพื่อให้มั่นใจว่าสามารถเก็บข้อมูลนี้ได้ที่ `UNKNOWN` อ่านถอดรหัสไฟล์ก่อน
 
-**ถาม: API รองรับไฟล์ที่เก็บข้อมูลหรือป้องกันด้วยรหัสผ่านหรือไม่**
-ตอบ: API เฉพาะเจาะจงของไฟล์เพื่อให้มั่นใจว่าสามารถเก็บข้อมูลนี้ได้ที่ `UNKNOWN` อ่านถอดรหัสไฟล์ก่อน
-
-**ถาม: สามารถจัดเก็บข้อมูลไฟล์ในอาเรย์ได้หรือไม่**
-ตอบ: สามารถใช้โอเวอร์โหลด `FileFormat.detect(byte[] data)` ได้เพื่อส่งพารามิเตอร์ดิบโดยตรง
+### สามารถจัดเก็บข้อมูลไฟล์ในอาเรย์ได้หรือไม่
+สามารถใช้โอเวอร์โหลด `FileFormat.detect(byte[] data)` ได้เพื่อส่งพารามิเตอร์ดิบโดยตรง
 
 ## บทสรุป
 
@@ -123,13 +117,6 @@ A5: ฟอรั่ม Aspose.3D](https://forum.aspose.com/c/3d/18) เพื่
 
 ---
 
-**Last Updated:** 2026-03-02  
-**Tested With:** Aspose.3D 24.11 for Java  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**อัปเดตล่าสุด:** 2026-03-02  
+**ทดสอบด้วย:** Aspose.3D 24.11 for Java  
+**ผู้เขียน:** Aspose  

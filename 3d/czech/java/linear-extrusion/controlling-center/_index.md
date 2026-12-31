@@ -70,10 +70,6 @@ url: /cs/java/linear-extrusion/controlling-center/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření 3D sítě Java – Střed v lineární extruzi
 
 ## Úvod
@@ -227,20 +223,12 @@ Po dokončení tohoto **java 3d graphics tutorial** nyní víte, jak **create 3d
 
 ---
 
-**Last Updated:** 2026-06-13  
-**Tested With:** Aspose.3D for Java 24.11  
-**Author:** Aspose
+**Poslední aktualizace:** 2026-06-13  
+**Testováno s:** Aspose.3D for Java 24.11  
+**Autor:** Aspose
 
 ## Související tutoriály
 
 - [Vytvoření 3D extruze Java s Aspose.3D](/3d/java/linear-extrusion/performing-linear-extrusion/)
 - [Jak nastavit směr v lineární extruzi s Aspose.3D pro Java](/3d/java/linear-extrusion/setting-direction/)
 - [Vytvoření 3D scény s twistem v lineární extruzi – Aspose.3D pro Java](/3d/java/linear-extrusion/applying-twist/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

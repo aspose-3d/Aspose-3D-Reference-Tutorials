@@ -7,10 +7,6 @@ weight: 22
 url: /th/net/meshes/split-mesh-by-material/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การแยกตาข่ายตามวัสดุ
 
 ## การแนะนำ
@@ -77,9 +73,3 @@ planes = PolygonModifier.SplitMesh(box, SplitMeshPolicy.CompactData);
 ใช่ คุณสามารถเรนเดอร์และแสดงภาพตาข่ายย่อยผลลัพธ์ได้โดยใช้ความสามารถในการเรนเดอร์ Aspose.3D
 ### ถาม: Aspose.3D เหมาะสำหรับการพัฒนาเกมหรือไม่
 แม้ว่าจะใช้เป็นหลักในการสร้างแบบจำลองและการเรนเดอร์ แต่ Aspose.3D ก็สามารถรวมเข้ากับขั้นตอนการพัฒนาเกมสำหรับงานเฉพาะได้
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

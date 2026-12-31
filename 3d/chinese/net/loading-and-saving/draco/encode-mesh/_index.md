@@ -7,10 +7,6 @@ weight: 19
 url: /zh/net/loading-and-saving/draco/encode-mesh/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 以 Google Draco 格式编码 3D 网格
 
 ## 介绍
@@ -64,9 +60,3 @@ Aspose.3D 主要是为 .NET 设计的，但 Aspose 为 Java 和其他平台提�
 临时许可证允许您在有限的时间内评估完整版本的 Aspose.3D。
 ### 在哪里可以找到 Aspose.3D for .NET 的详细文档？
 请参阅[文档](https://reference.aspose.com/3d/net/)以获得全面的信息。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -53,10 +53,6 @@ url: /ko/java/geometry/create-3d-cube-scene/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 3D 그래픽 튜토리얼: Aspose.3D로 3D 큐브 씬 만들기
 
 ## 소개
@@ -194,11 +190,3 @@ A: 임시 라이선스를 [here](https://purchase.aspose.com/temporary-license/)
 - [Java로 3D 씬 만들기 - Aspose.3D로 PBR 재질 적용](/3d/java/geometry/apply-pbr-materials-to-objects/)
 - [java 3d 그래픽 튜토리얼 – 행렬 연결 Aspose.3D](/3d/java/geometry/transform-3d-nodes-with-matrices/)
 - [Java에서 애니메이션 3D 씬 만들기 – Aspose.3D 튜토리얼](/3d/java/animations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

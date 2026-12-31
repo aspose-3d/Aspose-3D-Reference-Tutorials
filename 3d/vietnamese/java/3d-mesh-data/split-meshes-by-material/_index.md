@@ -81,10 +81,6 @@ url: /vi/java/3d-mesh-data/split-meshes-by-material/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tách mesh theo vật liệu trong Java bằng Aspose.3D
 
 ## Giới thiệu
@@ -236,19 +232,12 @@ Bạn đã có một phương pháp hoàn chỉnh, sẵn sàng cho môi trườn
 
 ---
 
-**Last Updated:** 2026-11-04  
-**Tested With:** Aspose.3D for Java 24.11  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-11-04  
+**Kiểm tra với:** Aspose.3D for Java 24.11  
+**Tác giả:** Aspose
 
 ## Các hướng dẫn liên quan
 
 - [How to Calculate Mesh Normals and Add Normals to 3D Meshes in Java (Using Aspose.3D)](/3d/java/3d-mesh-data/generate-mesh-data/)
 - [Learn How to Triangulate Meshes for Optimized Rendering in Java Using Aspose.3D](/3d/java/geometry/triangulate-meshes-for-optimized-rendering/)
 - [Reduce 3D Model Size: Create Sphere Mesh in Java with Draco](/3d/java/3d-mesh-data/compress-meshes-google-draco/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

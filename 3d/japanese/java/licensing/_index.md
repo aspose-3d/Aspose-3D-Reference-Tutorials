@@ -120,10 +120,6 @@ url: /ja/java/licensing/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.3D for Java の開始
 
 ## はじめに
@@ -196,17 +192,8 @@ A: `setLicense()` を呼び出した後、高解像度レンダリングなど�
 **テスト環境:** Aspose.3D for Java 24.11 (latest at time of writing)  
 **作者:** Aspose
 
-
-
 ## 関連チュートリアル
 
 - [Java 3D グラフィックスチュートリアル - Aspose.3D で 3D キューブシーンを作成する](/3d/java/geometry/create-3d-cube-scene/)
 - [Java で 3D ファイルを変換 – Aspose.3D で 3D シーンを保存する](/3d/java/load-and-save/save-3d-scenes/)
 - [3D ファイルサイズの削減 – Aspose.3D for Java でシーンを圧縮する](/3d/java/3d-scenes-and-models/compress-3d-scenes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

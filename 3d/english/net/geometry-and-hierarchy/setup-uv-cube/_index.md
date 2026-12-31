@@ -8,10 +8,6 @@ url: /net/geometry-and-hierarchy/setup-uv-cube/
 date: 2026-01-22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Set UV on Cube
 
 ## Introduction
@@ -134,38 +130,24 @@ A: Absolutely. You can modify `elementUV.Data` or `elementUV.Indices` and then r
 **Q: Do I need to regenerate the mesh if I change UVs?**  
 A: No, updating the UV element is sufficient; the geometry remains unchanged.
 
+**Q: What is Aspose.3D for .NET?**  
+A: Aspose.3D for .NET is a powerful library for 3D modeling and manipulation in .NET applications.
+
+**Q: Where can I find the Aspose.3D documentation?**  
+A: The documentation is available [here](https://reference.aspose.com/3d/net/).
+
+**Q: Is there a free trial available?**  
+A: Yes, you can access the free trial [here](https://releases.aspose.com/).
+
+**Q: How can I get support for Aspose.3D?**  
+A: Visit the support forum [here](https://forum.aspose.com/c/3d/18).
+
+**Q: Are temporary licenses available?**  
+A: Yes, you can obtain a temporary license [here](https://purchase.aspose.com/temporary-license/).
+
 ## Conclusion
 
 Congratulations! You've successfully learned **how to set uv** on a cube using Aspose.3D for .NET. This opens up possibilities for creating intricate and visually stunning 3D scenes with precise texture mapping.
-
-## FAQ's
-
-### Q1: What is Aspose.3D for .NET?
-
-A1: Aspose.3D for .NET is a powerful library for 3D modeling and manipulation in .NET applications.
-
-### Q2: Where can I find the Aspose.3D documentation?
-
-A2: The documentation is available [here](https://reference.aspose.com/3d/net/).
-
-### Q3: Is there a free trial available?
-
-A3: Yes, you can access the free trial [here](https://releases.aspose.com/).
-
-### Q4: How can I get support for Aspose.3D?
-
-A4: Visit the support forum [here](https://forum.aspose.com/c/3d/18).
-
-### Q5: Are temporary licenses available?
-
-A5: Yes, you can obtain a temporary license [here](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

@@ -54,10 +54,6 @@ url: /pl/java/polygon/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipulacja wielokątami w modelach 3D w Javie
 
 ## Wprowadzenie
@@ -136,20 +132,12 @@ A: OBJ, FBX, glTF oraz STL (przy użyciu rozszerzonego formatu STL) zachowują d
 
 ---
 
-**Last Updated:** 2026-07-17  
-**Tested With:** Aspose.3D for Java 23.10  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-07-17  
+**Testowano z:** Aspose.3D for Java 23.10  
+**Autor:** Aspose
 
 ## Powiązane samouczki
 
 - [Jak tworzyć współrzędne UV dla modeli Java 3D](/3d/java/polygon/generate-uv-coordinates/)
 - [Jak generować współrzędne UV – stosować UV do obiektów 3D w Javie z Aspose.3D](/3d/java/geometry/apply-uv-coordinates-to-3d-objects/)
 - [Jak używać Aspose – konwertować wielokąty na trójkąty w Java 3D](/3d/java/polygon/convert-polygons-triangles/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

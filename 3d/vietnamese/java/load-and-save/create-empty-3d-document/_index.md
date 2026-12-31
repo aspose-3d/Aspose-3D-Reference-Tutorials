@@ -32,10 +32,6 @@ url: /vi/java/load-and-save/create-empty-3d-document/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Tạo FBX: Hướng Dẫn Đồ Họa 3D Java với Aspose.3D
 
 ## Giới thiệu
@@ -162,10 +158,3 @@ Bạn vừa học được **cách tạo fbx** bằng cách lập trình sử d�
 - [Tạo Tài liệu 3D Java – Làm việc với các Tệp 3D (Tạo, Tải, Lưu & Chuyển đổi)](/3d/java/load-and-save/)
 - [Hướng dẫn Đồ họa 3D Java - Tạo Cảnh Khối Lập phương 3D với Aspose.3D](/3d/java/geometry/create-3d-cube-scene/)
 - [Cách Chuyển đổi FBX sang Mesh và Ghi Tệp Nhị phân trong Java](/3d/java/3d-scenes-and-models/save-custom-mesh-formats/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

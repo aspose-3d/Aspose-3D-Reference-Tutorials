@@ -58,10 +58,6 @@ url: /ja/java/primitive-3d-models/building-primitive-3d-models/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # FBXとしてシーンをエクスポートし、Aspose.3D Javaでシリンダーを作成する
 
 ## はじめに
@@ -187,8 +183,3 @@ A: ウェブサイトから [一時ライセンス](https://purchase.aspose.com/
 - [JavaでシーンをFBXにエクスポートし、3Dシーン情報を取得する方法](/3d/java/3d-scenes-and-models/get-scene-information/)
 - [JavaでFBXをエクスポートし、ノード階層を構築する方法](/3d/java/geometry/build-node-hierarchies/)
 - [Aspose.3D for Javaでシリンダーモデルを作成する方法](/3d/java/cylinders/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -9,10 +9,6 @@ url: /ar/java/load-and-save/optimize-3d-file-saving/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحسين حفظ ملفات 3D في Java باستخدام Aspose.3D SaveOptions
 
 ## المقدمة
@@ -147,19 +143,21 @@ public static void html5SaveOption() throws IOException {
 
 ج5: نعم، استخدم الطريقة `setFileSystem(new LocalFileSystem(MyDir))` في فئة `ObjSaveOptions` لحفظ التبعيات محليًا.
 
-## الأسئلة المتكررة الشائعة
+### س6: هل يدعم Aspose.3D التحويل الجماعي لعدة ملفات إلى FBX؟
 
-**س: هل يدعم Aspose.3D التحويل الجماعي لعدة ملفات إلى FBX؟**  
-ج: نعم، يمكنك تكرار مجموعة من كائنات `Scene` واستدعاء `scene.save(..., new FbxSaveOptions())` لكل ملف.
+ج6: نعم، يمكنك تكرار مجموعة من كائنات `Scene` واستدعاء `scene.save(..., new FbxSaveOptions())` لكل ملف.
 
-**س: هل يمكنني تحويل مشهد يحتوي على تحريكات إلى FBX؟**  
-ج: بالتأكيد. يحافظ Aspose.3D على بيانات التحريك عند استخدام `FbxSaveOptions`. فقط تأكد من أن المشهد الأصلي يحتوي على عقد متحركة.
+### س7: هل يمكنني تحويل مشهد يحتوي على تحريكات إلى FBX؟
 
-**س: هل هناك طريقة لتقليل حجم ملف FBX دون فقدان جودة الهندسة؟**  
-ج: فعّل ضغط الشبكة عبر `FbxSaveOptions.setCompressionLevel(int)` وفكّر في تكميم مواضع الرؤوس باستخدام `DracoSaveOptions`.
+ج7: بالتأكيد. يحافظ Aspose.3D على بيانات التحريك عند استخدام `FbxSaveOptions`. فقط تأكد من أن المشهد الأصلي يحتوي على عقد متحركة.
 
-**س: ما نموذج الترخيص المطلوب للنشر التجاري؟**  
-ج: يلزم الحصول على ترخيص Aspose.3D مدفوع للاستخدام في الإنتاج. يتوفر ترخيص تجريبي مجاني للتطوير والاختبار.
+### س8: هل هناك طريقة لتقليل حجم ملف FBX دون فقدان جودة الهندسة؟
+
+ج8: فعّل ضغط الشبكة عبر `FbxSaveOptions.setCompressionLevel(int)` وفكّر في تكميم مواضع الرؤوس باستخدام `DracoSaveOptions`.
+
+### س9: ما نموذج الترخيص المطلوب للنشر التجاري؟
+
+ج9: يلزم الحصول على ترخيص Aspose.3D مدفوع للاستخدام في الإنتاج. يتوفر ترخيص تجريبي مجاني للتطوير والاختبار.
 
 ## الخاتمة
 
@@ -170,10 +168,3 @@ public static void html5SaveOption() throws IOException {
 **آخر تحديث:** 2026-02-25  
 **تم الاختبار مع:** Aspose.3D for Java 24.11 (latest)  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

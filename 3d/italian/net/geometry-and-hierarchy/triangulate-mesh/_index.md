@@ -7,10 +7,6 @@ weight: 22
 url: /it/net/geometry-and-hierarchy/triangulate-mesh/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maglia triangolare
 
 ## introduzione
@@ -108,10 +104,3 @@ A2: Assolutamente. Aspose.3D può essere perfettamente integrato sia nelle appli
 ### Q5: Posso provare Aspose.3D gratuitamente prima dell'acquisto?
 
  A5: Certamente! È possibile scaricare una versione di prova gratuita[Qui](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

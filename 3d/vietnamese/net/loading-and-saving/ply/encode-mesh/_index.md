@@ -7,10 +7,6 @@ weight: 13
 url: /vi/net/loading-and-saving/ply/encode-mesh/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mã hóa lưới sang định dạng PLY
 
 ## Giới thiệu
@@ -62,9 +58,3 @@ Tuyệt đối! Aspose.3D hỗ trợ mã hóa nhiều hình dạng 3D khác nhau
  Truy cập diễn đàn Aspose.3D[đây](https://forum.aspose.com/c/3d/18) để kết nối với cộng đồng và tìm kiếm sự giúp đỡ.
 ### 5. Aspose.3D có bản dùng thử miễn phí không?
  Chắc chắn! Khám phá các khả năng của Aspose.3D với bản dùng thử miễn phí[đây](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

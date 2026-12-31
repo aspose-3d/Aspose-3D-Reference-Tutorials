@@ -70,10 +70,6 @@ url: /pt/java/transforming-3d-meshes/create-polygons-in-meshes/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar polígonos java – tutorial para malhas 3D com Aspose.3D
 
 ## Introdução
@@ -185,15 +181,8 @@ A: Visite o **[Aspose.3D forum](https://forum.aspose.com/c/3d/18)** para ajuda d
 **Testado com:** Aspose.3D para Java (última versão)  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriais Relacionados
 
 - [Aprenda a Triangular Malhas para Renderização Otimizada em Java Usando Aspose.3D](/3d/java/geometry/triangulate-meshes-for-optimized-rendering/)
 - [Como Calcular Normais de Malha e Adicionar Normais a Malhas 3D em Java (Usando Aspose.3D)](/3d/java/3d-mesh-data/generate-mesh-data/)
 - [Como Triangular Malhas e Gerar Dados de Tangente e Binormal para Malhas 3D em Java](/3d/java/transforming-3d-meshes/generate-tangent-binormal-data/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

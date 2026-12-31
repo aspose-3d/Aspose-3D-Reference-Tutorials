@@ -63,10 +63,6 @@ url: /vi/java/vrml-files/open-vrml-files-java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mở tệp VRML trong Java với Aspose.3D – tạo cảnh 3D
 
 ## Giới thiệu
@@ -190,10 +186,3 @@ Khám phá tài liệu API đầy đủ để biết các kịch bản nâng cao
 - [Tạo cảnh 3D Java với Aspose 3D Java](/3d/java/3d-scenes-and-models/)
 - [Cách xuất cảnh sang FBX và lấy thông tin cảnh 3D trong Java](/3d/java/3d-scenes-and-models/get-scene-information/)
 - [Giảm kích thước tệp 3D – Nén cảnh với Aspose.3D cho Java](/3d/java/3d-scenes-and-models/compress-3d-scenes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

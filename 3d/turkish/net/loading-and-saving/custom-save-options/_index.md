@@ -7,10 +7,6 @@ weight: 21
 url: /tr/net/loading-and-saving/custom-save-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Özel Kaydetme Seçenekleri
 
 ## giriiş
@@ -137,9 +133,3 @@ C1: Evet, Aspose.3D çeşitli .NET çerçeveleriyle uyumludur ve geliştirme ort
 ### S5: Aspose.3D için nasıl geçici lisans alabilirim?
 
  Cevap5: Geçici bir lisans edinin[Burada](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

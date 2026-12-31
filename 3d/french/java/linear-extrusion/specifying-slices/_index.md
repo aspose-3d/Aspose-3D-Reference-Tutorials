@@ -59,10 +59,6 @@ url: /fr/java/linear-extrusion/specifying-slices/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer une extrusion 3D avec des tranches – Aspose.3D for Java
 
 ## Introduction
@@ -182,10 +178,3 @@ R : Oui, une licence temporaire peut être obtenue [ici](https://purchase.aspo
 **Dernière mise à jour :** 2026-05-24  
 **Testé avec :** Aspose.3D for Java 24.11 (le plus récent au moment de la rédaction)  
 **Auteur :** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

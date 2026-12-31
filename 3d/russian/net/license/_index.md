@@ -7,10 +7,6 @@ weight: 36
 url: /ru/net/license/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Лицензия
 
 ## Введение
@@ -28,9 +24,3 @@ url: /ru/net/license/
 ## Учебные пособия по лицензиям
 ### [Применение лицензии к Aspose.3D для .NET](./apply-license/)
 Раскройте возможности Aspose.3D для .NET, легко применив лицензию. Следуйте нашему пошаговому руководству, чтобы интеграция прошла гладко.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

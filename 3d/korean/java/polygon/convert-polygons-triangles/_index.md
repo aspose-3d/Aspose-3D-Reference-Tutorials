@@ -38,10 +38,6 @@ url: /ko/java/polygon/convert-polygons-triangles/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 메시 삼각형화 방법 – Java 3D에서 Aspose를 사용하여 다각형을 삼각형으로 변환
 
 ## 소개
@@ -160,10 +156,3 @@ A: 예, 평가 또는 제한된 기간 사용을 위해 [temporary license](http
 - [Java에서 메쉬 노멀 계산 및 추가 방법 (Aspose.3D 사용)](/3d/java/3d-mesh-data/generate-mesh-data/)
 - [Java에서 Aspose.3D를 사용하여 재질별 메쉬 분할 방법](/3d/java/3d-mesh-data/split-meshes-by-material/)
 - [Java에서 메쉬를 삼각형화하고 탄젠트·바이노멀 데이터 생성 방법](/3d/java/transforming-3d-meshes/generate-tangent-binormal-data/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

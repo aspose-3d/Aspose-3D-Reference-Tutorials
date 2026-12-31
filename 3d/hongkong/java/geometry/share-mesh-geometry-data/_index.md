@@ -38,10 +38,6 @@ url: /zh-hant/java/geometry/share-mesh-geometry-data/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 3D 中將 Mesh 轉換為 FBX 並設定材質顏色
 
 ## 介紹
@@ -168,22 +164,20 @@ A4: 有，您可以在 [此處](https://releases.aspose.com/) 下載免費試用
 **Q5: 如何取得 Aspose.3D 的臨時授權？**  
 A5: 請至 [此處](https://purchase.aspose.com/temporary-license/) 取得臨時授權。
 
-## 常見問答
+**Q6: 我可以將相同的 mesh 用於動畫角色嗎？**  
+A6: 可以，共享的 mesh 可透過骨架綁定或形變目標進行動畫，同時每個節點保有自己的材質。
 
-**Q: 我可以將相同的 mesh 用於動畫角色嗎？**  
-A: 可以，共享的 mesh 可透過骨架綁定或形變目標進行動畫，同時每個節點保有自己的材質。
+**Q7: FBX 匯出會保留 UV 座標嗎？**  
+A7: 會，Aspose.3D 會寫入完整的 UV 資料，確保紋理在下游工具中正確映射。
 
-**Q: FBX 匯出會保留 UV 座標嗎？**  
-A: 會，Aspose.3D 會寫入完整的 UV 資料，確保紋理在下游工具中正確映射。
+**Q8: Aspose.3D 能處理的最大檔案大小是多少？**  
+A8: 此函式庫可串流超過 2 GB 的 mesh，而不必一次載入整個檔案，適合大型場景。
 
-**Q: Aspose.3D 能處理的最大檔案大小是多少？**  
-A: 此函式庫可串流超過 2 GB 的 mesh，而不必一次載入整個檔案，適合大型場景。
+**Q9: 如何變更 FBX 版本？**  
+A9: 在 `scene.save` 時傳入不同的 `FileFormat` 列舉值，例如 `FileFormat.FBX201400ASCII`。
 
-**Q: 如何變更 FBX 版本？**  
-A: 在 `scene.save` 時傳入不同的 `FileFormat` 列舉值，例如 `FileFormat.FBX201400ASCII`。
-
-**Q: 能只匯出部分節點嗎？**  
-A: 可以，您可以建立新的 `Scene`，將需要的節點加入後再匯出為 FBX。
+**Q10: 能只匯出部分節點嗎？**  
+A10: 可以，您可以建立新的 `Scene`，將需要的節點加入後再匯出為 FBX。
 
 ## 結論
 
@@ -195,16 +189,8 @@ A: 可以，您可以建立新的 `Scene`，將需要的節點加入後再匯出
 **測試環境：** Aspose.3D 24.11 for Java  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相關教學
 
 - [How to Split Mesh by Material in Java Using Aspose.3D](/3d/java/3d-mesh-data/split-meshes-by-material/)
 - [Embed Texture FBX in Java – Apply Materials to 3D Objects with Aspose.3D](/3d/java/geometry/apply-materials-to-3d-objects/)
 - [How to Export Scene to FBX and Retrieve 3D Scene Info in Java](/3d/java/3d-scenes-and-models/get-scene-information/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

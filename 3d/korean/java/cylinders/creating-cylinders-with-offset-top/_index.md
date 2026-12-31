@@ -66,10 +66,6 @@ url: /ko/java/cylinders/creating-cylinders-with-offset-top/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 Aspose 임시 라이선스로 오프셋 실린더 만들기
 
 ## 소개
@@ -238,10 +234,3 @@ A: 예, 평가용 **aspose temporary license**를 **[temporary license request p
 - [Aspose.3D for Java로 실린더 모델 만들기](/3d/java/cylinders/)
 - [Aspose.3D for Java를 사용해 실린더 팬 형태 만들기](/3d/java/cylinders/creating-fan-cylinders/)
 - [Aspose.3D와 함께 Java에서 자식 노드 생성 및 FBX 내보내기](/3d/java/geometry/build-node-hierarchies/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

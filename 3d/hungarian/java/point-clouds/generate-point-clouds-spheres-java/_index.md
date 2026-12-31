@@ -43,10 +43,6 @@ url: /hu/java/point-clouds/generate-point-clouds-spheres-java/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose 3D pontfelhő generálása gömbökből Java-ban
 
 ## Bevezetés
@@ -167,27 +163,20 @@ A: Teljesen. A three.js tartalmaz egy Draco betöltőt, amely közvetlenül beol
 **Q: Szükséges meghívni a `opt.setCompressionLevel()`-t a jobb eredményekért?**  
 A: Az alapértelmezett szint (5) a legtöbb esetben megfelelő. Ha a fájlméret kritikus, kísérletezzen a **0** (leggyorsabb) és **10** (maximális tömörítés) közötti értékekkel a sebesség és méret egyensúlyához.
 
-## GYIK
+**Q: Használhatom ingyenesen az Aspose.3D-t?**  
+A: Igen, ingyenes próba verzióval felfedezheti az Aspose.3D-t. Látogasson el [ide](https://releases.aspose.com/) a kezdéshez.
 
-### Q1: Használhatom ingyenesen az Aspose.3D-t?
+**Q: Hol találok támogatást az Aspose.3D-hez?**  
+A: Támogatást és a közösséggel való kapcsolattartást a [Aspose.3D fórumon](https://forum.aspose.com/c/3d/18) találja.
 
-A1: Igen, ingyenes próba verzióval felfedezheti az Aspose.3D-t. Látogasson el [ide](https://releases.aspose.com/) a kezdéshez.
+**Q: Hogyan vásárolhatom meg az Aspose.3D-t?**  
+A: Látogassa meg a [vásárlási oldalt](https://purchase.aspose.com/buy), hogy megvásárolja az Aspose.3D-t és feloldja teljes potenciálját.
 
-### Q2: Hol találok támogatást az Aspose.3D-hez?
+**Q: Elérhető ideiglenes licenc?**  
+A: Igen, ideiglenes licencet szerezhet [itt](https://purchase.aspose.com/temporary-license/) a fejlesztési igényeihez.
 
-A2: Támogatást és a közösséggel való kapcsolattartást a [Aspose.3D fórumon](https://forum.aspose.com/c/3d/18) találja.
-
-### Q3: Hogyan vásárolhatom meg az Aspose.3D-t?
-
-A3: Látogassa meg a [vásárlási oldalt](https://purchase.aspose.com/buy), hogy megvásárolja az Aspose.3D-t és feloldja teljes potenciálját.
-
-### Q4: Elérhető ideiglenes licenc?
-
-A4: Igen, ideiglenes licencet szerezhet [itt](https://purchase.aspose.com/temporary-license/) a fejlesztési igényeihez.
-
-### Q5: Hol találom a dokumentációt?
-
-A5: Tekintse meg a részletes [Aspose.3D Java dokumentációt](https://reference.aspose.com/3d/java/) a teljes körű információkért.
+**Q: Hol találom a dokumentációt?**  
+A: Tekintse meg a részletes [Aspose.3D Java dokumentációt](https://reference.aspose.com/3d/java/) a teljes körű információkért.
 
 ## Összegzés
 
@@ -195,9 +184,9 @@ Gratulálunk! Sikeresen **create draco point cloud** egy gömbből az Aspose.3D 
 
 ---
 
-**Last Updated:** 2026-05-29  
-**Tested With:** Aspose.3D for Java 24.10  
-**Author:** Aspose  
+**Utolsó frissítés:** 2026-05-29  
+**Tesztelve:** Aspose.3D for Java 24.10  
+**Szerző:** Aspose  
 
 ```java
 import com.aspose.threed.DracoSaveOptions;
@@ -227,15 +216,8 @@ FileFormat.DRACO.encode(sphere, "Your Document Directory" + "sphere.drc", opt);
 // ExEnd:5
 ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó oktatóanyagok
 
 - [Hogyan konvertáljunk hálót pontfelhővé Java-ban az Aspose.3D használatával](/3d/java/point-clouds/create-point-clouds-java/)
 - [Hogyan exportáljunk PLY - pontfelhőket az Aspose.3D for Java-val](/3d/java/point-clouds/export-point-clouds-ply-java/)
 - [Hogyan hozzunk létre gömb hálót Java-ban – 3D hálók tömörítése a Google Draco-val](/3d/java/3d-mesh-data/compress-meshes-google-draco/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

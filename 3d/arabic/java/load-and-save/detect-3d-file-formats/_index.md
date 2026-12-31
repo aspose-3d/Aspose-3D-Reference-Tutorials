@@ -9,10 +9,6 @@ url: /ar/java/load-and-save/detect-3d-file-formats/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية قراءة ملفات 3D في Java باستخدام Aspose.3D
 
 ## مقدمة
@@ -110,13 +106,11 @@ System.out.println("File Format: " + inputFormat.toString());
 
 قم بزيارة [منتدى Aspose.3D](https://forum.aspose.com/c/3d/18) للحصول على مساعدة من المجتمع والخبراء.
 
-**أسئلة وأجوبة إضافية**
+### هل تعمل واجهة برمجة تطبيقات الباطن مع الملفات المشفرة أو المحمية بكلمة مرور؟
+تقرأ الواجهة فقط رأس الملف، لذا فإن التشفير الذي يخفي الرأس سيتسبب في إرجاع `UNKNOWN`. يجب فك تشفير الملف الجديد.
 
-**س: هل تعمل واجهة برمجة تطبيقات الباطن مع الملفات المشفرة أو المحمية بكلمة مرور؟**
-ج: تقرأ الواجهة فقط رأس الملف، لذا فإن التشفير الذي يخفي الرأس سيتسبب في إرجاع `UNKNOWN`. يجب فك تشفير الملف الجديد.
-
-**س: هل يمكنني اكتشاف صيغه مخزنه في مصفوفة القرص؟**
-ج: نعم، استخدم النسخة التجريبية `FileFormat.detect(byte[] data)` لتتمرير البايتات الخام مباشرة.
+### هل يمكنني اكتشاف صيغه مخزنه في مصفوفة القرص؟
+نعم، استخدم النسخة التجريبية `FileFormat.detect(byte[] data)` لتتمرير البايتات الخام مباشرة.
 
 ## خاتمة
 
@@ -124,13 +118,6 @@ System.out.println("File Format: " + inputFormat.toString());
 
 ---
 
-**Last Updated:** 2026-03-02  
-**Tested With:** Aspose.3D 24.11 for Java  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**آخر تحديث:** 2026-03-02  
+**تم الاختبار مع:** Aspose.3D 24.11 for Java  
+**المؤلف:** Aspose  

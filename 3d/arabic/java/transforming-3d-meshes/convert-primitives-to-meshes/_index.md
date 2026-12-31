@@ -69,10 +69,6 @@ url: /ar/java/transforming-3d-meshes/convert-primitives-to-meshes/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # دروس رسومات Java 3D: تحويل الأشكال الأولية إلى شبكات
 
 ## مقدمة
@@ -200,8 +196,3 @@ System.out.println("\n Converted the primitive Box to a mesh successfully.\nFile
 - [دروس رسومات Java 3D - إنشاء مشهد مكعب ثلاثي الأبعاد باستخدام Aspose.3D](/3d/java/geometry/create-3d-cube-scene/)
 - [كيفية إنشاء مضلعات في شبكات ثلاثية الأبعاد – درس Java مع Aspose.3D](/3d/java/transforming-3d-meshes/create-polygons-in-meshes/)
 - [كيفية حساب الاتجاهات العمودية للشبكة وإضافتها إلى شبكات ثلاثية الأبعاد في Java (باستخدام Aspose.3D)](/3d/java/3d-mesh-data/generate-mesh-data/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

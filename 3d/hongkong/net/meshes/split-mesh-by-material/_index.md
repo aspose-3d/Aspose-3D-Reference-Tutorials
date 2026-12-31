@@ -7,10 +7,6 @@ weight: 22
 url: /zh-hant/net/meshes/split-mesh-by-material/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 依材質分割網格
 
 ## 介紹
@@ -77,9 +73,3 @@ CloneData 策略確保每個子網格共享相同的控制點信息，而 Compac
 是的，您可以使用 Aspose.3D 渲染功能渲染和視覺化產生的子網格。
 ### Q：Aspose.3D適合遊戲開發嗎？
 雖然 Aspose.3D 主要用於建模和渲染，但它可以整合到遊戲開發管道中以執行特定任務。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

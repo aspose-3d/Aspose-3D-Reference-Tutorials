@@ -70,10 +70,6 @@ url: /fr/java/3d-scenes-and-models/save-custom-mesh-formats/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment convertir FBX en maillage et écrire des fichiers binaires en Java
 
 ## Introduction
@@ -121,7 +117,9 @@ import com.aspose.threed.*;
 
 import java.io.*;
 import java.util.List;
-```## Étape 1 : charger le modèle 3D (convertir fbx en maillage)
+```
+
+## Étape 1 : charger le modèle 3D (convertir fbx en maillage)
 
 ```java
 Scene scene = new Scene();
@@ -153,7 +151,9 @@ import java.io.*;
 import java.util.List;
 import com.aspose.threed.*;
 
-``````java
+```
+
+```java
 try (DataOutputStream writer = new DataOutputStream(new BufferedOutputStream(new FileOutputStream("Your Document Directory" + "Save3DMeshesInCustomBinaryFormat_out")))) {    scene.getRootNode().accept(new NodeVisitor() {
         @Override
         public boolean call(Node node) {
@@ -239,11 +239,3 @@ Vous disposez maintenant d’un modèle solide, prêt pour la production, pour *
 - [Enregistrer des scènes 3D en Java avec Aspose.3D – Convertir des fichiers 3D efficacement](/3d/java/load-and-save/save-3d-scenes/)
 - [Apprendre à trianguler les maillages pour un rendu optimisé en Java avec Aspose.3D](/3d/java/geometry/triangulate-meshes-for-optimized-rendering/)
 - [Convertir un maillage en FBX et définir la couleur du matériau en Java 3D avec Aspose.3D](/3d/java/geometry/share-mesh-geometry-data/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

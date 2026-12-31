@@ -69,10 +69,6 @@ url: /hu/java/primitive-3d-models/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 3D konvertálása FBX-re – Primitív modellezés Aspose.3D for Java segítségével  
 
 ## Bevezetés  
@@ -167,10 +163,3 @@ V: Részletes dokumentáció elérhető a hivatalos Aspose weboldalon a 3D API s
 - [Gyermek csomópontok létrehozása és FBX exportálása Java-ban az Aspose.3D segítségével](/3d/java/geometry/build-node-hierarchies/)
 - [Háló konvertálása FBX-re és anyagszín beállítása Java 3D-ben](/3d/java/geometry/share-mesh-geometry-data/)
 - [3D konvertálása FBX-re és mentés optimalizálása Java-ban az Aspose.3D segítségével](/3d/java/load-and-save/optimize-3d-file-saving/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

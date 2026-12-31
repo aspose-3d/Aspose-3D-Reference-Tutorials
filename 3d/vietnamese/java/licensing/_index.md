@@ -122,10 +122,6 @@ url: /vi/java/licensing/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bắt đầu với Aspose.3D cho Java
 
 ## Giới thiệu
@@ -194,21 +190,12 @@ A: Sau khi gọi `setLicense()`, thử một thao tác cao cấp như render đ�
 
 ---
 
-**Last Updated:** 2026-08-22  
-**Tested With:** Aspose.3D for Java 24.11 (latest at time of writing)  
-**Author:** Aspose
-
-
+**Cập nhật lần cuối:** 2026-08-22  
+**Kiểm tra với:** Aspose.3D for Java 24.11 (latest at time of writing)  
+**Tác giả:** Aspose
 
 ## Các hướng dẫn liên quan
 
 - [Hướng dẫn Đồ họa 3D Java - Tạo cảnh khối lập phương 3D với Aspose.3D](/3d/java/geometry/create-3d-cube-scene/)
 - [chuyển đổi tệp 3d java – Lưu cảnh 3D với Aspose.3D](/3d/java/load-and-save/save-3d-scenes/)
 - [Giảm kích thước tệp 3D – Nén cảnh với Aspose.3D cho Java](/3d/java/3d-scenes-and-models/compress-3d-scenes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

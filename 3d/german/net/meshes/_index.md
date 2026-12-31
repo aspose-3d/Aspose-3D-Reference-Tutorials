@@ -7,10 +7,6 @@ weight: 26
 url: /de/net/meshes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maschen
 
 ## Einführung
@@ -29,20 +25,17 @@ Ermöglicht Benutzern die Triangulation aller Polygone innerhalb einer Szene und
 
 [Lesen Sie das Tutorial: Tangenten- und Binormaldaten erstellen](./convert-polygons-to-triangles/)
 
- 
 ## Erzeugen Sie Texturkoordinaten für das Netz
 
 Aspose.3D erleichtert die Generierung von Texturkoordinaten für Netze und verbessert so deren visuellen Realismus und die Kompatibilität mit Textur-Mapping-Rendering. Diese Funktion automatisiert den Prozess der Zuweisung von UV-Koordinaten zu Netzscheitelpunkten und sorgt so für eine genaue Texturzuordnung und eine verbesserte visuelle Wiedergabetreue in 3D-Szenen und -Modellen.
 
 [Lesen Sie das Tutorial: Texturkoordinate generieren](./generate-uv-coordinates/)
 
-
 ## Konvertieren von Primitiv in Mesh
 
 Entdecken Sie die Leistungsfähigkeit von Aspose.3D für .NET! Erfahren Sie, wie Sie Grundelemente wie Quader/Kugel/Zylinder mühelos in ein vielseitiges Netz umwandeln und so Ihr 3D-Grafikspiel auf ein neues Niveau heben. Unsere Schritt-für-Schritt-Anleitung sorgt für einen reibungslosen Integrationsprozess.
 
 [Lesen Sie das Tutorial: Konvertieren von Primitiv in Mesh](./convert-primitive-to-mesh/)
-
 
 ## Konvertieren Sie ein Kugelnetz in ein Dreiecksnetz mit benutzerdefiniertem Speicherlayout
 
@@ -75,9 +68,3 @@ Meistern Sie mit Aspose.3D für .NET die Kunst, 3D-Netze nach Material aufzuteil
 [Lesen Sie das Tutorial: Netz nach Material aufteilen](./split-mesh-by-material/)
 
 Zusammenfassend bieten unsere Aspose.3D für .NET-Tutorials einen umfassenden Leitfaden zur Beherrschung verschiedener Aspekte der 3D-Modellierung. Tauchen Sie ein, verbessern Sie Ihre Fähigkeiten und verbessern Sie Ihr 3D-Entwicklungsspiel!
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

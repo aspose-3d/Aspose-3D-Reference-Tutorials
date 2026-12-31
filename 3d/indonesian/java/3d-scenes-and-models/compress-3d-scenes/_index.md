@@ -72,10 +72,6 @@ url: /id/java/3d-scenes-and-models/compress-3d-scenes/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara memperkecil model 3D aspose dengan Aspose.3D untuk Java
 
 Jika Anda mengirimkan aset 3D melalui web, email, atau menyimpannya di bucket cloud, ukuran file yang besar dapat dengan cepat menjadi hambatan. Dalam tutorial ini Anda akan belajar **cara memperkecil model 3D aspose** dengan mengompresi adegan 3D menggunakan Aspose.3D untuk Java. Kami akan melangkah melalui pembuatan adegan, menambahkan objek, menyesuaikan transformasi, dan akhirnya menyimpan adegan dengan opsi kompresi yang menjaga kualitas visual tetap utuh sambil memperkecil file secara dramatis. Tutorial **Aspose 3D** langkah‑demi‑langkah ini menunjukkan secara tepat **cara mengompres 3d** aset untuk pengiriman lebih cepat dan biaya penyimpanan lebih rendah.
@@ -209,10 +205,3 @@ A: Setelah menyimpan, bandingkan `new File(originalPath).length()` dengan `new F
 - [Baca Adegan 3D di Java dengan Aspose.3D](/3d/java/load-and-save/read-existing-3d-scenes/)
 - [Simpan Adegan 3D di Java dengan Aspose.3D – Konversi File 3D Secara Efisien](/3d/java/load-and-save/save-3d-scenes/)
 - [Buat File FBX dengan Aspose.3D untuk Java – Tutorial Grafik 3D](/3d/java/load-and-save/create-empty-3d-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ url: /cs/java/load-and-save/upgrade-materials-to-pbr/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aktualizace 3D materiálů PBR v Javě s Aspose.3D
 
 ## Úvod
@@ -170,18 +166,11 @@ Po provedení výše uvedených kroků nyní víte **jak upgradovat 3d materiál
 **Testováno s:** Aspose.3D 24.10 pro Javu  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Související tutoriály
 
 - [Vytvoření 3D krychle v Javě a aplikace PBR materiálů s Aspose.3D](/3d/java/geometry/)
 - [Vytvoření 3D dokumentu v Javě – Práce s 3D soubory (vytvoření, načtení, uložení a konverze)](/3d/java/load-and-save/)
 - [Uložení renderovaných 3D scén do souborů obrázků s Aspose.3D pro Javu](/3d/java/rendering-3d-scenes/render-to-file/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```java
 // ExStart:SaveInGLTF

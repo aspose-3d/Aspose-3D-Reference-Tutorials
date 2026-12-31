@@ -9,10 +9,6 @@ url: /id/net/animation/
 weight: 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menganimasikan Adegan 3D dengan Aspose.3D untuk .NET
 
 ## Pendahuluan
@@ -102,10 +98,3 @@ Buka keajaiban animasi 3D dengan Aspose.3D untuk .NET. Atur target dan kamera de
 **Penulis:** Aspose  
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

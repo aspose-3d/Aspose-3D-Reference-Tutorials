@@ -49,10 +49,6 @@ url: /th/java/cylinders/creating-fan-cylinders/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างรูปทรงพัดลมทรงกระบอกโดยใช้ Aspose.3D สำหรับ Java
 
 ## บทนำ
@@ -195,11 +191,3 @@ A: รับใบอนุญาตหนึ่งใบจาก [here](https:
 - [วิธีสร้างโมเดลทรงกระบอกด้วย Aspose.3D สำหรับ Java](/3d/java/cylinders/)
 - [ใบอนุญาตชั่วคราวของ Aspose – สร้างทรงกระบอกที่มีส่วนบนเยื้อง (Java)](/3d/java/cylinders/creating-cylinders-with-offset-top/)
 - [วิธีเปลี่ยนการวางแนวของ Plane และส่งออก OBJ ใน Java](/3d/java/3d-scenes-and-models/change-plane-orientation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

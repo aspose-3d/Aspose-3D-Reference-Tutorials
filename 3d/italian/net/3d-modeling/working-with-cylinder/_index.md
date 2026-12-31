@@ -10,10 +10,6 @@ url: /it/net/3d-modeling/working-with-cylinder/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come creare un cilindro con base inclinata – Aspose.3D per .NET
 
 ## Introduzione
@@ -134,26 +130,17 @@ Visita il **[forum Aspose.3D](https://forum.aspose.com/c/3d/18) ** per aiuto del
 ### Come posso ottenere una licenza temporanea?
 Ottieni la tua licenza temporanea **[qui](https://purchase.aspose.com/temporary-license/) **.
 
-**Domande aggiuntive**
+### Come esportare il modello in un formato diverso, come STL?
+Sostituisci `FileFormat.WavefrontOBJ` con `FileFormat.STL` nella chiamata `scene.Save`.
 
-**Q: Come esportare il modello in un formato diverso, come STL?**  
-A: Sostituisci `FileFormat.WavefrontOBJ` con `FileFormat.STL` nella chiamata `scene.Save`.
+### Posso animare i cilindri dopo la creazione?
+Sì, puoi aggiungere animazioni a fotogrammi chiave alle trasformazioni dei nodi usando le classi `Animation` fornite da Aspose.3D.
 
-**Q: Posso animare i cilindri dopo la creazione?**  
-A: Sì, puoi aggiungere animazioni a fotogrammi chiave alle trasformazioni dei nodi usando le classi `Animation` fornite da Aspose.3D.
-
-**Q: L'API supporta .NET Core?**  
-A: La libreria è pienamente compatibile con .NET Core, .NET 5+ e .NET 6+.
+### L'API supporta .NET Core?
+La libreria è pienamente compatibile con .NET Core, .NET 5+ e .NET 6+.
 
 ---
 
 **Ultimo aggiornamento:** 2026-03-26  
 **Testato con:** Aspose.3D per .NET (ultima release)  
 **Autore:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

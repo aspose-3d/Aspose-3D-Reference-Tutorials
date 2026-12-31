@@ -7,10 +7,6 @@ weight: 10
 url: /zh/net/rendering/apply-visual-effects/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 3D 视口中应用视觉效果
 
 ## 介绍
@@ -185,9 +181,3 @@ A4：Aspose.3D提供了多种内置的后处理效果，您可以使用该库创
 ### Q5：我可以将Aspose.3D用于商业项目吗？
 
  A5：是的，您可以将Aspose.3D用于商业目的。请参阅[购买页面](https://purchase.aspose.com/buy)了解许可详细信息。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

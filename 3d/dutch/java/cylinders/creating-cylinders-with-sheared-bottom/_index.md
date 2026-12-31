@@ -63,10 +63,6 @@ url: /nl/java/cylinders/creating-cylinders-with-sheared-bottom/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een scheve cilinder te maken in Java met Aspose.3D
 
 ## Inleiding
@@ -223,9 +219,3 @@ A: Aankoopopties zijn beschikbaar op de [Aspose.3D aankooppagina](https://purcha
 - [Maak 3D‑scene Java met Aspose 3D Java](/3d/java/3d-scenes-and-models/)
 - [java 3d graphics tutorial – Matrices samenvoegen Aspose.3D](/3d/java/geometry/transform-3d-nodes-with-matrices/)
 - [Java 3D Graphics Tutorial - Maak een 3D‑kubus‑scene met Aspose.3D](/3d/java/geometry/create-3d-cube-scene/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

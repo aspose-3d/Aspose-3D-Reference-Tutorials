@@ -7,10 +7,6 @@ weight: 10
 url: /hu/net/loading-and-saving/cancellation-token/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # A CancellationToken használata
 
 ## Bevezetés
@@ -126,9 +122,3 @@ Gratulálunk! Sikeresen navigált az Aspose.3D for .NET CancellationToken haszn�
 ### 5. kérdés: Mi az Aspose.3D legújabb verziója .NET-hez?
 
  5. válasz: Maradjon naprakész a[letöltési oldal](https://releases.aspose.com/3d/net/) a legújabb kiadáshoz.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 10
 url: /ru/net/3d-modeling/linear-extrusion/center-in-linear-extrusion/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Центр линейной экструзии
 
 ## Введение
@@ -115,10 +111,3 @@ A1: Aspose.3D в первую очередь поддерживает языки
 ### Вопрос 5: Где я могу приобрести лицензию Aspose.3D для .NET?
 
  A5: Купите лицензию[здесь](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

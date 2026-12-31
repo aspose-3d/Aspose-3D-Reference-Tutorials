@@ -9,10 +9,6 @@ url: /pl/net/geometry-and-hierarchy/transformation-node-quaternion/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zastosuj rotację kwaternionową do węzła Transform w Aspose.3D dla .NET
 
 ## Wstęp
@@ -161,10 +157,3 @@ Gratulacje! Nauczyłeś się **jak zastosować rotację kwaternionową**, **usta
 **Ostatnia aktualizacja:** 2026-01-22  
 **Testowano z:** Aspose.3D 24.11 for .NET  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

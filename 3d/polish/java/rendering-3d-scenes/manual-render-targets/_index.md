@@ -51,10 +51,6 @@ url: /pl/java/rendering-3d-scenes/manual-render-targets/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # aspose 3d render texture – Utwórz teksturę renderowania w Javie z ręcznym sterowaniem docelowym renderowaniem
 
 ## Wprowadzenie
@@ -260,10 +256,3 @@ ImageIO.write(image, "png", new File(output));
 - [Jak renderować sceny 3D w Javie – podstawowe techniki renderowania](/3d/java/rendering-3d-scenes/basic-rendering/)
 - [Samouczek grafiki 3D w Javie – tworzenie sceny sześcianu 3D z Aspose.3D](/3d/java/geometry/create-3d-cube-scene/)
 - [Jak osadzić teksturę w FBX przy użyciu Javy – stosowanie materiałów do obiektów 3D przy użyciu Aspose.3D](/3d/java/geometry/apply-materials-to-3d-objects/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

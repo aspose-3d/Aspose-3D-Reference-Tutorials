@@ -16,10 +16,6 @@ url: /th/net/animation/setup-target-camera/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มกล้องไปยังฉากและตั้งค่าเป้าหมายสำหรับการแอนิเมชัน 3 มิติ
 
 ## บทนำ
@@ -149,10 +145,3 @@ scene.Save(output);
 **อัปเดตล่าสุด:** 2026-04-08  
 **ทดสอบด้วย:** Aspose.3D 24.11 for .NET (latest at time of writing)  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

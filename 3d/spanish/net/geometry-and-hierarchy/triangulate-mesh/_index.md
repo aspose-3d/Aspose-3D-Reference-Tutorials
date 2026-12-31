@@ -10,10 +10,6 @@ url: /es/net/geometry-and-hierarchy/triangulate-mesh/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo triangular una malla en Aspose.3D para .NET
 
 ## Introducción
@@ -131,19 +127,21 @@ A4: Sí, puedes obtener soporte de la comunidad y compartir tus consultas en el 
 
 A5: ¡Claro! Puedes descargar una versión de prueba gratuita [aquí](https://releases.aspose.com/).
 
-## Preguntas frecuentes
+### Q6: ¿La triangulación afecta las coordenadas UV?
 
-**P: ¿La triangulación afecta las coordenadas UV?**  
-R: El método `PolygonModifier.Triangulate` conserva los mapeos UV existentes, pero costuras UV complejas pueden requerir ajustes manuales.
+A6: El método `PolygonModifier.Triangulate` conserva los mapeos UV existentes, pero costuras UV complejas pueden requerir ajustes manuales.
 
-**P: ¿Puedo procesar varios archivos en lote?**  
-R: Sí, envuelve el código dentro de un bucle que itere sobre una colección de rutas de archivo y aplica los mismos pasos a cada escena.
+### Q7: ¿Puedo procesar varios archivos en lote?
 
-**P: ¿Hay forma de mantener la malla original como copia de seguridad?**  
-R: Clona la malla antes de la triangulación (`Mesh original = mesh.Clone();`) y guárdala si necesitas revertir los cambios.
+A7: Sí, envuelve el código dentro de un bucle que itere sobre una colección de rutas de archivo y aplica los mismos pasos a cada escena.
 
-**P: ¿Qué versiones de .NET son compatibles?**  
-R: Aspose.3D funciona con .NET Framework 4.5+, .NET Core 3.1+, y .NET 5/6/7.
+### Q8: ¿Hay forma de mantener la malla original como copia de seguridad?
+
+A8: Clona la malla antes de la triangulación (`Mesh original = mesh.Clone();`) y guárdala si necesitas revertir los cambios.
+
+### Q9: ¿Qué versiones de .NET son compatibles?
+
+A9: Aspose.3D funciona con .NET Framework 4.5+, .NET Core 3.1+, y .NET 5/6/7.
 
 ## Conclusión
 
@@ -154,10 +152,3 @@ R: Aspose.3D funciona con .NET Framework 4.5+, .NET Core 3.1+, y .NET 5/6/7.
 **Última actualización:** 2026-01-25  
 **Probado con:** Aspose.3D 24.11 for .NET  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 21
 url: /pl/net/meshes/split-all-meshes-by-material/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dzielenie wszystkich siatek sceny według materiału
 
 ## Wstęp
@@ -72,9 +68,3 @@ Aspose.3D jest przeznaczony głównie dla .NET, ale zapewnia interoperacyjność
  Odwiedzić[Forum Aspose.3D](https://forum.aspose.com/c/3d/18) za wsparcie społeczności i dyskusje.
 ### 5. Czy mogę uzyskać licencję tymczasową?
  Tak, możesz uzyskać licencję tymczasową[Tutaj](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

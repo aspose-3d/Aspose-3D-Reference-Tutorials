@@ -7,10 +7,6 @@ weight: 20
 url: /el/net/loading-and-saving/fbx/save-3d-scene/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποθήκευση 3D σκηνής σε αρχείο FBX
 
 ## Εισαγωγή
@@ -55,7 +51,6 @@ scene.Save(dstStream, FileFormat.FBX7500ASCII);
 ```
 
  Αποθηκεύστε τη φορτωμένη τρισδιάστατη σκηνή σε ροή μνήμης χρησιμοποιώντας το`Save` μέθοδο, καθορίζοντας την επιθυμητή μορφή αρχείου (στην περίπτωση αυτή, FBX7500ASCII).
-
 
 ### Βήμα 3: Αποθήκευση σκηνής σε τοπική διαδρομή
 
@@ -110,9 +105,3 @@ A1: Ναι, το Aspose.3D υποστηρίζει ένα ευρύ φάσμα μ�
 ### Ε5: Υπάρχει διαθέσιμη δωρεάν δοκιμή για το Aspose.3D;
 
  A5: Ναι, εξερευνήστε τις δυνατότητες του Aspose.3D, πιάνοντάς το[δωρεάν δοκιμή](https://releases.aspose.com/) σήμερα!
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

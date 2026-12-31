@@ -7,10 +7,6 @@ weight: 10
 url: /sv/net/meshes/convert-polygons-to-triangles/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konvertera polygoner till trianglar
 
 ## Introduktion
@@ -58,9 +54,3 @@ Sammanfattningsvis erbjuder Aspose.3D för .NET en sömlös lösning för att ko
  Du kan få en tillfällig licens[här](https://purchase.aspose.com/temporary-license/).
 ### 5. Var kan jag köpa Aspose.3D för .NET?
  Du kan köpa Aspose.3D[här](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

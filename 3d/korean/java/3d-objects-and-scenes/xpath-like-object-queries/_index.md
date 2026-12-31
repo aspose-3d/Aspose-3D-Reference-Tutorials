@@ -58,10 +58,6 @@ url: /ko/java/3d-objects-and-scenes/xpath-like-object-queries/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 3D 씬에서 이름으로 객체 선택 – Aspose.3D와 함께하는 XPath‑유사 쿼리
 
 ## 소개  
@@ -226,13 +222,6 @@ You now know how to **select objects by name** in Java 3D scenes using XPath‑l
 **테스트 환경:** Aspose.3D for Java 24.11  
 **작성자:** Aspose  
 
-
-
-
-
-
-
-
 ```java
 import com.aspose.threed.*;
 
@@ -245,11 +234,3 @@ import java.util.List;
 - [Aspose.3D와 Java에서 XPath를 사용하여 구체 반경 수정하기](/3d/java/3d-objects-and-scenes/)
 - [Aspose.3D와 Java에서 3D 씬 읽기](/3d/java/load-and-save/read-existing-3d-scenes/)
 - [Aspose.3D Java API를 사용하여 노드에 기하학적 변환 적용하기](/3d/java/geometry/expose-geometric-transformations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -11,10 +11,6 @@ url: /id/java/transforming-3d-meshes/generate-tangent-binormal-data/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menyusun Mesh menjadi Segitiga dan Menghasilkan Data Tangent serta Binormal untuk Mesh 3D di Java
 
 Membuat grafik 3‑D yang realistis sering bergantung pada **cara menyusun mesh menjadi segitiga** dan kemudian menghitung tangent mesh untuk shading yang tepat. Pada tutorial ini Anda akan belajar langkah demi langkah cara menyusun mesh menjadi segitiga, menghasilkan data tangent dan binormal, serta menyimpan scene yang telah diperbarui—semua menggunakan **Aspose.3D Java**. Pada akhir tutorial, Anda akan memiliki alur kerja yang solid dan siap produksi yang dapat langsung Anda gunakan dalam pipeline 3‑D berbasis Java mana pun.
@@ -62,7 +58,6 @@ MyDir = MyDir + "document.fbx";
 Scene scene = new Scene();
 scene.open(MyDir);
 ````
-
 
 > **Tip profesional:** Ganti `"Your Document Directory"` dengan jalur absolut di mesin Anda, dan pastikan nama file sesuai dengan file FBX yang sebenarnya ingin Anda edit.
 
@@ -115,10 +110,3 @@ J: Buka file yang diekspor di viewer 3‑D yang menampilkan atribut vertex (misa
 **Terakhir Diperbarui:** 2026-03-18  
 **Diuji Dengan:** Aspose.3D untuk Java 24.11  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

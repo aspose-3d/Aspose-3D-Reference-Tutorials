@@ -10,10 +10,6 @@ url: /tr/net/3d-scene/save-3d-meshes-binary-format/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.3D for .NET kullanarak özel ikili formatta 3D ağını kaydetme
 
 ## Giriş
@@ -187,26 +183,20 @@ A4: Visit [this link](https://purchase.aspose.com/temporary-license/) to get a t
 
 A5: Yes, you can buy Aspose.3D from the [purchase page](https://purchase.aspose.com/buy).
 
-## Sıkça Sorulan Sorular
+### S6: Does this approach work with animated meshes?
 
-**S:** Does this approach work with animated meshes?  
-**A:** Yes, you can export each frame’s transformed vertices by iterating over animation keyframes before writing the binary data.
+A6: Yes, you can export each frame’s transformed vertices by iterating over animation keyframes before writing the binary data.
 
-**S:** Can I add custom vertex attributes such as bone weights?  
-**A:** Absolutely. Extend the `VertexDeclaration` with additional fields (e.g., `VertexFieldSemantic.BoneWeight`) and write the extra data after the standard vertex block.
+### S7: Can I add custom vertex attributes such as bone weights?
 
-**S:** What is the best way to read the custom binary file back into a scene?  
-**A:** Implement a matching binary reader that reads the transform matrix, vertex count, index count, then reconstructs a `TriMesh` using `TriMesh.FromBinary`.
+A7: Absolutely. Extend the `VertexDeclaration` with additional fields (e.g., `VertexFieldSemantic.BoneWeight`) and write the extra data after the standard vertex block.
+
+### S8: What is the best way to read the custom binary file back into a scene?
+
+A8: Implement a matching binary reader that reads the transform matrix, vertex count, index count, then reconstructs a `TriMesh` using `TriMesh.FromBinary`.
 
 ---
 
 **Son Güncelleme:** 2026-03-28  
 **Test Edilen Versiyon:** Aspose.3D 24.11 for .NET (latest at time of writing)  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 14
 url: /net/rendering/render-scene-cubemap/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rendering Scene into Cubemap with Six Faces
 
 ## Introduction
@@ -92,10 +88,3 @@ Yes, you can access the free trial [here](https://releases.aspose.com/).
 Absolutely! Aspose.3D supports rendering animated 3D scenes.
 ### Q: Where can I find detailed documentation?
 Refer to the [Aspose.3D documentation](https://reference.aspose.com/3d/net/) for in-depth information.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

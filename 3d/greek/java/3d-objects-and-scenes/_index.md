@@ -80,10 +80,6 @@ url: /el/java/3d-objects-and-scenes/
 weight: 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να χρησιμοποιήσετε το Aspose για να τροποποιήσετε την ακτίνα σφαίρας σε Java με XPath
 
 ## Εισαγωγή
@@ -168,9 +164,9 @@ weight: 33
 
 ---
 
-**Last Updated:** 2026-10-29  
-**Tested With:** Aspose.3D for Java 24.11 (2025)  
-**Author:** Aspose  
+**Τελευταία ενημέρωση:** 2026-10-29  
+**Δοκιμή με:** Aspose.3D for Java 24.11 (2025)  
+**Συγγραφέας:** Aspose  
 
 ## Σχετικά μαθήματα
 
@@ -197,10 +193,3 @@ for (Node childNode : scene.getRootNode().getChildNodes()) {
 // Save the updated scene
 scene.save("updated.fbx");
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

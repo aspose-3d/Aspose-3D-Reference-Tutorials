@@ -7,10 +7,6 @@ weight: 10
 url: /el/net/3d-modeling/linear-extrusion/center-in-linear-extrusion/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Κέντρο στη Γραμμική Εξώθηση
 
 ## Εισαγωγή
@@ -115,10 +111,3 @@ A1: Το Aspose.3D υποστηρίζει κυρίως γλώσσες .NET όπ�
 ### Ε5: Πού μπορώ να αγοράσω την άδεια χρήσης Aspose.3D για .NET;
 
  A5: Αγοράστε την άδειά σας[εδώ](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

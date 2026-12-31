@@ -60,10 +60,6 @@ url: /vi/java/3d-objects-and-scenes/xpath-like-object-queries/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chọn các đối tượng theo tên trong cảnh Java 3D – Truy vấn kiểu XPath‑like với Aspose.3D
 
 ## Giới thiệu  
@@ -229,13 +225,6 @@ Bạn giờ đã biết cách **select objects by name** trong các cảnh Java 
 **Kiểm thử với:** Aspose.3D for Java 24.11  
 **Tác giả:** Aspose  
 
-
-
-
-
-
-
-
 ```java
 import com.aspose.threed.*;
 
@@ -248,11 +237,3 @@ import java.util.List;
 - [Cách sử dụng XPath để sửa đổi bán kính hình cầu trong Java với Aspose.3D](/3d/java/3d-objects-and-scenes/)
 - [Đọc các cảnh 3D trong Java với Aspose.3D](/3d/java/load-and-save/read-existing-3d-scenes/)
 - [Áp dụng biến đổi hình học cho một Node bằng Aspose.3D Java API](/3d/java/geometry/expose-geometric-transformations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

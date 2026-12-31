@@ -34,10 +34,6 @@ url: /cs/java/point-clouds/create-point-clouds-java/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod sítě na bodový mrak v Javě s Aspose 3D API
 
 V mnoha projektech grafiky, simulací a vizualizace dat potřebujete převést 3D síť na **bodový mrak**. Tento tutoriál vám ukáže **jak převést síť na bodový mrak** pomocí **Aspose 3D API** pro Javu a následně výsledek uložit jako kompaktní soubor DRACO. Na konci budete mít připravený soubor s bodovým mrakem, který můžete pomocí několika řádků kódu nasadit do renderovacích enginů, AI pipeline nebo AR/VR aplikací.
@@ -134,15 +130,8 @@ A: Podrobná reference API je k dispozici na [documentation](https://reference
 **Testováno s:** Aspose.3D Java 24.12  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Související tutoriály
 
 - [aspose 3d point cloud – Export 3D scén jako bodové mraky s Aspose.3D pro Javu](/3d/java/point-clouds/export-3d-scenes-point-clouds-java/)
 - [Generovat Aspose 3D bodový mrak ze sfér v Javě](/3d/java/point-clouds/generate-point-clouds-spheres-java/)
 - [Import PLY souboru v Javě – Načíst PLY bodové mraky bez problémů](/3d/java/point-clouds/load-ply-point-clouds-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

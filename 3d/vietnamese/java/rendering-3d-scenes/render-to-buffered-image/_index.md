@@ -7,10 +7,6 @@ weight: 12
 url: /vi/java/rendering-3d-scenes/render-to-buffered-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kết xuất cảnh 3D thành hình ảnh được đệm để xử lý thêm trong Java
 
 ## Giới thiệu
@@ -112,9 +108,3 @@ Chúc mừng! Bạn đã học thành công cách sử dụng Aspose.3D cho Java
 ### Câu hỏi 5: Có sẵn các tùy chọn hiển thị bổ sung không?
 
  Câu trả lời 5: Có, hãy khám phá tài liệu Aspose.3D[đây](https://reference.aspose.com/3d/java/) để biết thông tin toàn diện về các tùy chọn kết xuất.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

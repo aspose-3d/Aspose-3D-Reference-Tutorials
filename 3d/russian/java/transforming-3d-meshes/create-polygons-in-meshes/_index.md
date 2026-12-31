@@ -70,10 +70,6 @@ url: /ru/java/transforming-3d-meshes/create-polygons-in-meshes/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание полигонов Java – руководство по 3D‑сеткам с Aspose.3D
 
 ## Введение
@@ -183,15 +179,8 @@ A: Посетите **[Aspose.3D forum](https://forum.aspose.com/c/3d/18)** дл
 **Тестировано с:** Aspose.3D for Java (latest release)  
 **Автор:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Связанные руководства
 
 - [Узнайте, как триангулировать сетки для оптимизированного рендеринга в Java с использованием Aspose.3D](/3d/java/geometry/triangulate-meshes-for-optimized-rendering/)
 - [Как вычислить нормали сетки и добавить нормали к 3D‑сеткам в Java (используя Aspose.3D)](/3d/java/3d-mesh-data/generate-mesh-data/)
 - [Как триангулировать сетку и сгенерировать данные тангенса и бинормали для 3D‑сеток в Java](/3d/java/transforming-3d-meshes/generate-tangent-binormal-data/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

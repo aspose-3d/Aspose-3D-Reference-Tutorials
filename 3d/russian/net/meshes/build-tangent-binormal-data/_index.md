@@ -7,10 +7,6 @@ weight: 10
 url: /ru/net/meshes/build-tangent-binormal-data/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Построение касательных и бинормальных данных
 
 ## Введение
@@ -91,9 +87,3 @@ Aspose.3D поддерживает множество форматов, таки
  Aspose.3D имеет обширный портал документации по адресу[здесь](https://docs.aspose.com/3d/net/) Кроме того, форум сообщества Aspose по адресу[здесь](https://forum.aspose.com/) всегда полно полезных разработчиков.
 ### Могу ли я использовать Aspose.3D для коммерческих проектов? 
  Да! Aspose.3D предлагает различные варианты лицензирования в соответствии с вашими потребностями. Посетите их страницу с ценами на[здесь](https://purchase.aspose.com/buy)
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

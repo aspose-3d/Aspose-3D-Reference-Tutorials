@@ -10,10 +10,6 @@ url: /de/java/load-and-save/detect-3d-file-formats/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man 3D-Dateien in Java mit Aspose.3D liest
 
 ## Einführung
@@ -112,12 +108,10 @@ A4: Ja, Sie können die Funktionen von Aspose.3D erkunden, indem Sie eine kosten
 
 A5: Besuchen Sie das [Aspose.3D‑Forum](https://forum.aspose.com/c/3d/18), um Unterstützung von der Community und Experten zu erhalten.
 
-**Zusätzliche Fragen & Antworten**
-
-**Q: Funktioniert die Erkennungs‑API mit verschlüsselten oder passwortgeschützten Dateien?**  
+### Q6: Funktioniert die Erkennungs‑API mit verschlüsselten oder passwortgeschützten Dateien?
 A: Die API liest nur den Dateikopf, sodass eine Verschlüsselung, die den Header verbirgt, dazu führt, dass die Erkennung `UNKNOWN` zurückgibt. Entschlüsseln Sie die Datei zuerst.
 
-**Q: Kann ich das Format einer in einem Byte‑Array gespeicherten Datei erkennen?**  
+### Q7: Kann ich das Format einer in einem Byte‑Array gespeicherten Datei erkennen?
 A: Ja, verwenden Sie die Überladung `FileFormat.detect(byte[] data)`, um die rohen Bytes direkt zu übergeben.
 
 ## Fazit
@@ -129,10 +123,3 @@ In diesem Tutorial haben wir **wie man 3d** Dateien in Java behandelt, indem wir
 **Zuletzt aktualisiert:** 2026-03-02  
 **Getestet mit:** Aspose.3D 24.11 für Java  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

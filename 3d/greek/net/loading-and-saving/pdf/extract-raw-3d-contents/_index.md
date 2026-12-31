@@ -7,10 +7,6 @@ weight: 14
 url: /el/net/loading-and-saving/pdf/extract-raw-3d-contents/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εξαγωγή ακατέργαστου 3D περιεχομένου από PDF
 
 ## Εισαγωγή
@@ -96,9 +92,3 @@ A1: Ναι, το Aspose.3D υποστηρίζει ένα ευρύ φάσμα μ�
 ### Ε5: Υπάρχει διαθέσιμη τεκμηρίωση για το Aspose.3D;
 
  A5: Ναι, η τεκμηρίωση μπορεί να βρεθεί[εδώ](https://reference.aspose.com/3d/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

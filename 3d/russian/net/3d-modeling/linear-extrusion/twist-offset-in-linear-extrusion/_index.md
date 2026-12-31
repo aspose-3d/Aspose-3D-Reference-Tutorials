@@ -10,10 +10,6 @@ url: /ru/net/3d-modeling/linear-extrusion/twist-offset-in-linear-extrusion/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как добавить крутку в линейную экструзию с помощью Aspose.3D для .NET
 
 ## Введение
@@ -157,10 +153,3 @@ scene.Save("Your Output Directory" + "TwistOffsetInLinearExtrusion.obj", FileFor
 **Последнее обновление:** 2026-03-23  
 **Тестировано с:** Aspose.3D для .NET (последний релиз)  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

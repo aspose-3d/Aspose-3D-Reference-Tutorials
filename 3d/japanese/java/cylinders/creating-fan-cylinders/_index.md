@@ -48,10 +48,6 @@ url: /ja/java/cylinders/creating-fan-cylinders/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.3D for Java を使用してシリンダーファン形状を作成する方法
 
 ## はじめに
@@ -196,10 +192,3 @@ A: 開発中にフル機能を解放するための一時ライセンスは [her
 - [Aspose.3D for Java でシリンダーモデルを作成する方法](/3d/java/cylinders/)
 - [Aspose 一時ライセンス – オフセットトップ付きシリンダーの作成 (Java)](/3d/java/cylinders/creating-cylinders-with-offset-top/)
 - [Java で平面の向きを変更し OBJ をエクスポートする方法](/3d/java/3d-scenes-and-models/change-plane-orientation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

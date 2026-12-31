@@ -7,10 +7,6 @@ weight: 12
 url: /hu/java/rendering-3d-scenes/render-to-buffered-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rendereljen 3D-s jeleneteket pufferelt képekké a további Java-feldolgozáshoz
 
 ## Bevezetés
@@ -112,9 +108,3 @@ Gratulálunk! Sikeresen megtanulta az Aspose.3D for Java használatát 3D jelene
 ### 5. kérdés: Vannak további renderelési lehetőségek?
 
  5. válasz: Igen, nézze meg az Aspose.3D dokumentációt[itt](https://reference.aspose.com/3d/java/) átfogó tájékoztatást a renderelési lehetőségekről.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

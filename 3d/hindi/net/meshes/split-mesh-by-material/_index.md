@@ -7,10 +7,6 @@ weight: 22
 url: /hi/net/meshes/split-mesh-by-material/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # सामग्री द्वारा जाल को विभाजित करना
 
 ## परिचय
@@ -77,9 +73,3 @@ CloneData नीति सुनिश्चित करती है कि �
 हाँ, आप Aspose.3D रेंडरिंग क्षमताओं का उपयोग करके परिणामी उप-मेशों को रेंडर और विज़ुअलाइज़ कर सकते हैं।
 ### प्रश्न: क्या Aspose.3D खेल विकास के लिए उपयुक्त है?
 जबकि मुख्य रूप से मॉडलिंग और रेंडरिंग के लिए उपयोग किया जाता है, Aspose.3D को विशिष्ट कार्यों के लिए गेम डेवलपमेंट पाइपलाइनों में एकीकृत किया जा सकता है।
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

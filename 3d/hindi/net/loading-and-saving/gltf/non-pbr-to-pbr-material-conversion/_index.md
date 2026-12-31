@@ -7,10 +7,6 @@ weight: 16
 url: /hi/net/loading-and-saving/gltf/non-pbr-to-pbr-material-conversion/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # गैर-पीबीआर से पीबीआर सामग्री रूपांतरण
 
 ## परिचय
@@ -111,9 +107,3 @@ A1: हाँ, Aspose.3D आपकी परियोजनाओं में �
 ### Q5: क्या कोई निःशुल्क परीक्षण उपलब्ध है?
 
  A5: हां, आप निःशुल्क परीक्षण संस्करण तलाश सकते हैं[यहाँ](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

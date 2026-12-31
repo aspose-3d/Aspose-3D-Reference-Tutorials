@@ -9,10 +9,6 @@ url: /fr/net/3d-modeling/primitive-3d-models/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer des modèles de boîte 3D et de cylindre avec Aspose.3D
 
 ## Introduction
@@ -139,15 +135,8 @@ Félicitations ! Vous avez créé avec succès les primitives **create 3d box*
 
 ---
 
-**Last Updated:** 2026-03-26  
-**Tested With:** Aspose.3D 24.11 for .NET  
-**Author:** Aspose  
+**Dernière mise à jour :** 2026-03-26  
+**Testé avec :** Aspose.3D 24.11 for .NET  
+**Auteur :** Aspose  
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

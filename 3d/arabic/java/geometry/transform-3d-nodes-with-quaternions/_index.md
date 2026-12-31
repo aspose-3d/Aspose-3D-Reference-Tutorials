@@ -38,10 +38,6 @@ url: /ar/java/geometry/transform-3d-nodes-with-quaternions/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل النموذج إلى FBX باستخدام الكواتيرنيونات في جافا باستخدام Aspose.3D
 
 ## المقدمة
@@ -188,11 +184,3 @@ System.out.println("\nTransformation added successfully to node.\nFile saved at 
 - [كيفية تصدير المشهد إلى FBX واسترجاع معلومات المشهد ثلاثي الأبعاد في جافا](/3d/java/3d-scenes-and-models/get-scene-information/)
 - [تحويل 3D إلى FBX وتحسين الحفظ في جافا باستخدام Aspose.3D](/3d/java/load-and-save/optimize-3d-file-saving/)
 - [إنشاء شبكة Aspose Java – تحويل عقد 3D باستخدام زوايا أويلر](/3d/java/geometry/transform-3d-nodes-with-euler-angles/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

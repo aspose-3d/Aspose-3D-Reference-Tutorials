@@ -52,10 +52,6 @@ url: /java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create keyframe animation, compress mesh data with Aspose.3D
 
 If you’re looking for **how to create keyframe animation** in Java while keeping your scenes lightweight, you’ve landed in the right place. This hub gathers the most complete Aspose.3D for Java tutorials, from licensing basics to advanced mesh compression and key‑frame animation. Whether you’re building a real‑time 3D animation, a product showcase, or a scientific simulation, these step‑by‑step guides will help you deliver smooth motion and fast load times.
@@ -147,17 +143,6 @@ A: Apply mesh simplification, remove unused vertices, and enable Draco compressi
 - [How to Position Camera and Initialize 3D Scene in Java | Aspose.3D Tutorial](/3d/java/animations/set-up-target-camera/)
 - [Reduce 3D File Size – Compress Scenes with Aspose.3D for Java](/3d/java/3d-scenes-and-models/compress-3d-scenes/)
 
-
-
-
-
 **Last Updated:** 2026-12-13  
 **Tested With:** Aspose.3D for Java 24.12 (latest release)  
 **Author:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

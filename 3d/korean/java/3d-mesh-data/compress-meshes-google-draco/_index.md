@@ -75,10 +75,6 @@ url: /ko/java/3d-mesh-data/compress-meshes-google-draco/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 구형 메쉬와 Draco를 사용한 3D 모델 크기 감소 방법
 
 ## 소개
@@ -227,10 +223,3 @@ A: 네, **[Aspose.3D Forum](https://forum.aspose.com/c/3d/18)**에서 토론에 
 - [Aspose.3D for Java로 장면 압축 – 3D 파일 크기 감소](/3d/java/3d-scenes-and-models/compress-3d-scenes/)
 - [Aspose.3D for Java를 사용해 구형으로 Draco 포인트 클라우드 생성](/3d/java/point-clouds/generate-point-clouds-spheres-java/)
 - [Aspose.3D를 사용해 Java에서 최적화된 렌더링을 위한 메쉬 삼각형화 방법 배우기](/3d/java/geometry/triangulate-meshes-for-optimized-rendering/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

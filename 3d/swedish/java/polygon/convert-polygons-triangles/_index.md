@@ -39,10 +39,6 @@ url: /sv/java/polygon/convert-polygons-triangles/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man triangulerar mesh – Konvertera polygoner till trianglar i Java 3D med Aspose
 
 ## Introduktion
@@ -161,11 +157,3 @@ Du vet nu **how to triangulate mesh** med Aspose.3D för Java, och hur du omvand
 - [Hur man beräknar meshnormaler och lägger till normaler till 3D-meshar i Java (med Aspose.3D)](/3d/java/3d-mesh-data/generate-mesh-data/)
 - [Hur man delar mesh efter material i Java med Aspose.3D](/3d/java/3d-mesh-data/split-meshes-by-material/)
 - [Hur man triangulerar mesh och genererar tangent- och binormaldata för 3D-meshar i Java](/3d/java/transforming-3d-meshes/generate-tangent-binormal-data/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

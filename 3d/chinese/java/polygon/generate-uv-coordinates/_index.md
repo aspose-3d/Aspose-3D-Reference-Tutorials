@@ -64,10 +64,6 @@ url: /zh/java/polygon/generate-uv-coordinates/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中创建 UV 坐标 – 为 3D 模型生成 UV
 
 ## 介绍
@@ -222,9 +218,3 @@ A5：可以，您可在 [here](httpshttps://purchase.aspose.com/temporary-licens
 - [如何创建 UV – 在 Java 中使用 Aspose.3D 将 UV 坐标应用于 3D 对象](/3d/java/geometry/apply-uv-coordinates-to-3d-objects/)
 - [创建 UV 映射 Java – 使用 Java 在 3D 模型中进行多边形操作](/3d/java/polygon/)
 - [如何导出 OBJ - 在 Java 中修改平面方向以实现精确的 3D 场景定位](/3d/java/3d-scenes-and-models/change-plane-orientation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

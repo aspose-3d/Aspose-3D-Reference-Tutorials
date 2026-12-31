@@ -7,10 +7,6 @@ weight: 18
 url: /net/meshes/create-polygon-in-mesh/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Creating a Polygon in Mesh
 
 ## Introduction
@@ -65,10 +61,3 @@ A: Yes, join the community discussion and get support on the [Aspose.3D forum](h
 A: Explore the extensive [documentation](https://reference.aspose.com/3d/net/) available for in-depth insights.
 ### Q: How do I purchase Aspose.3D for .NET?
 A: Visit the [purchase page](https://purchase.aspose.com/buy) to acquire your license and unlock the full potential of Aspose.3D.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

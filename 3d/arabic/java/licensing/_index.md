@@ -120,10 +120,6 @@ url: /ar/java/licensing/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # البدء مع Aspose.3D لـ Java
 
 ## مقدمة
@@ -192,21 +188,12 @@ weight: 22
 
 ---
 
-**Last Updated:** 2026-08-22  
-**Tested With:** Aspose.3D for Java 24.11 (latest at time of writing)  
-**Author:** Aspose
-
-
+**آخر تحديث:** 2026-08-22  
+**تم الاختبار مع:** Aspose.3D for Java 24.11 (latest at time of writing)  
+**المؤلف:** Aspose
 
 ## دروس ذات صلة
 
 - [دروس رسومات 3D Java - إنشاء مشهد مكعب 3D باستخدام Aspose.3D](/3d/java/geometry/create-3d-cube-scene/)
 - [تحويل ملف 3D Java – حفظ مشاهد 3D باستخدام Aspose.3D](/3d/java/load-and-save/save-3d-scenes/)
 - [تقليل حجم ملف 3D – ضغط المشاهد باستخدام Aspose.3D لـ Java](/3d/java/3d-scenes-and-models/compress-3d-scenes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

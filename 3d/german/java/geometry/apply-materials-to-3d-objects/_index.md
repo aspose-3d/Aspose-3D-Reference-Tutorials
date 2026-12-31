@@ -54,10 +54,6 @@ url: /de/java/geometry/apply-materials-to-3d-objects/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man FBX mit Texturen in Java mit Aspose.3D exportiert
 
 ## Einführung
@@ -268,20 +264,12 @@ Sie wissen jetzt, wie man **FBX mit Texturen** in einer Java‑Anwendung mit Asp
 
 ---
 
-**Last Updated:** 2026-09-13  
-**Tested With:** Aspose.3D for Java latest release  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-09-13  
+**Getestet mit:** Aspose.3D for Java latest release  
+**Autor:** Aspose
 
 ## Verwandte Tutorials
 
 - [Erstellen einer FBX-Datei mit Aspose.3D für Java – 3D‑Grafik‑Tutorial](/3d/java/load-and-save/create-empty-3d-document/)
 - [Kinderknoten erstellen und FBX in Java mit Aspose.3D exportieren](/3d/java/geometry/build-node-hierarchies/)
 - [3D‑Szenen in Java mit Aspose.3D speichern – 3D‑Dateien effizient konvertieren](/3d/java/load-and-save/save-3d-scenes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

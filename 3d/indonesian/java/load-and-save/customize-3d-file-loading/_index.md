@@ -10,10 +10,6 @@ url: /id/java/load-and-save/customize-3d-file-loading/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Balik Sistem Koordinat – Kustomisasi Pemuatan File 3D di Java dengan Aspose.3D
 
 Dalam lanskap desain dan pengembangan 3D yang terus berkembang, **flipping the coordinate system** saat mengimpor model adalah kebutuhan umum. Baik Anda mengonversi aset dari sistem right‑handed ke left‑handed atau perlu menyelaraskan model dengan konvensi sumbu engine Anda, Aspose.3D for Java memberikan kontrol yang sangat detail. Tutorial ini memandu Anda cara **customize 3D import** menggunakan `LoadOptions` Aspose.3D, mencakup format paling populer seperti 3DS, OBJ, STL, U3D, glTF, PLY, X, dan FBX opsional.
@@ -186,10 +182,3 @@ A5: Ya, dapatkan lisensi sementara [di sini](https://purchase.aspose.com/tempora
 **Terakhir Diperbarui:** 2026-02-25  
 **Diuji Dengan:** Aspose.3D for Java 24.11 (latest)  
 **Penulis:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

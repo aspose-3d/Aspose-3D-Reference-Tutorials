@@ -9,10 +9,6 @@ url: /cs/net/license/
 weight: 36
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Licence
 
 ## Úvod
@@ -58,13 +54,6 @@ A: Ano, každá aplikační doména musí licenci načíst za běhu.
 A: Rozhodně – vložte soubor `.lic` jako embedded resource a načtěte jej pomocí streamu.
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ## Licence tutoriály
 ### [Applying License to Aspose.3D for .NET](./apply-license/)

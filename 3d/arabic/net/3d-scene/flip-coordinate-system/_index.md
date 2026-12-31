@@ -9,10 +9,6 @@ url: /ar/net/3d-scene/flip-coordinate-system/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية عكس الإحداثيات في المشاهد ثلاثية الأبعاد باستخدام Aspose.3D لـ .NET
 
 ## المقدمة
@@ -127,10 +123,3 @@ Console.WriteLine("\nCoordinate system has been flipped successfully.\nFile save
 **آخر تحديث:** 2026-03-26  
 **تم الاختبار مع:** Aspose.3D لـ .NET (أحدث إصدار)  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

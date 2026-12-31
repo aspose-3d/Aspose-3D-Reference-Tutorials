@@ -10,10 +10,6 @@ url: /ru/net/3d-modeling/working-with-cylinder/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать цилиндр с наклонным основанием – Aspose.3D for .NET
 
 ## Введение
@@ -132,24 +128,15 @@ scene.Save("Your Document Directory" + "CustomizedShearBottomCylinder.obj", File
 ### Как получить временную лицензию?
 Получите временную лицензию **[здесь](https://purchase.aspose.com/temporary-license/) **.
 
-**Дополнительные вопросы и ответы**
-
-**Q: Как экспортировать модель в другой формат, например STL?**  
+### Как экспортировать модель в другой формат, например STL?
 **A:** Замените `FileFormat.WavefrontOBJ` на `FileFormat.STL` в вызове `scene.Save`.
 
-**Q: Можно ли анимировать цилиндры после создания?**  
+### Можно ли анимировать цилиндры после создания?
 **A:** Да, вы можете добавить анимацию ключевых кадров к трансформациям узлов, используя классы `Animation`, предоставленные Aspose.3D.
 
-**Q: Поддерживает ли API .NET Core?**  
+### Поддерживает ли API .NET Core?
 **A:** Библиотека полностью совместима с .NET Core, .NET 5+ и .NET 6+.
 
 **Последнее обновление:** 2026-03-26  
 **Тестировано с:** Aspose.3D for .NET (последний релиз)  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

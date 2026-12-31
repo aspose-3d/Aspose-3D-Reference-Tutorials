@@ -7,10 +7,6 @@ weight: 30
 url: /ar/net/rendering/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استدعاء
 
 ## مقدمة
@@ -22,12 +18,10 @@ url: /ar/net/rendering/
 
 [اقرأ البرنامج التعليمي: البرنامج التعليمي لصب واستقبال الظلال](./cast-receive-shadows/)
 
-
 ## التقاط منافذ العرض في مشاهد ثلاثية الأبعاد
 في هذا البرنامج التعليمي، استكشفنا عملية التقاط إطارات العرض في مشاهد ثلاثية الأبعاد باستخدام Aspose.3D لـ .NET. ومن خلال الاستفادة من ميزاته القوية، يمكنك الارتقاء بمشاريع الرسومات ثلاثية الأبعاد الخاصة بك إلى آفاق جديدة، مما يوفر تجارب بصرية آسرة.
 
 [اقرأ البرنامج التعليمي: التقاط إطارات العرض في مشاهد ثلاثية الأبعاد](./capture-viewport/)
-
 
 ## عرض صورة نموذجية ثلاثية الأبعاد من الكاميرا
 ### [عرض برنامج تعليمي لصورة نموذجية ثلاثية الأبعاد](./render-3d-model-image/)
@@ -61,9 +55,3 @@ url: /ar/net/rendering/
 تعرف على كيفية إنشاء عروض بانورامية ثلاثية الأبعاد مذهلة باستخدام Aspose.3D لـ .NET. اتبع دليلنا خطوة بخطوة لعرض مشهد غامر.
 ### [تقديم المشهد في Cubemap مع ستة وجوه](./render-scene-cubemap/)
 قم بإنشاء خرائط مكعبة مذهلة باستخدام Aspose.3D لـ .NET. اتبع دليلنا خطوة بخطوة لتحويل المشاهد ثلاثية الأبعاد إلى خرائط مكعبة جذابة ذات ستة وجوه.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

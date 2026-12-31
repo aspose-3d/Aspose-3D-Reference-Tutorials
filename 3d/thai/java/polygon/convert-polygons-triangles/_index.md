@@ -39,10 +39,6 @@ url: /th/java/polygon/convert-polygons-triangles/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีทำสามเหลี่ยมเมช – แปลงรูปหลายเหลี่ยมเป็นสามเหลี่ยมใน Java 3D ด้วย Aspose
 
 ## บทนำ
@@ -161,11 +157,3 @@ A: มี, สำรวจตัวเลือก [temporary license](https://p
 - [วิธีคำนวณ Normal ของเมชและเพิ่ม Normal ให้กับเมช 3D ใน Java (ใช้ Aspose.3D)](/3d/java/3d-mesh-data/generate-mesh-data/)
 - [วิธีแยกเมชตามวัสดุใน Java ด้วย Aspose.3D](/3d/java/3d-mesh-data/split-meshes-by-material/)
 - [วิธีทำสามเหลี่ยมเมชและสร้างข้อมูล Tangent และ Binormal สำหรับเมช 3D ใน Java](/3d/java/transforming-3d-meshes/generate-tangent-binormal-data/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

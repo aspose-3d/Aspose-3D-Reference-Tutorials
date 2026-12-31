@@ -10,10 +10,6 @@ url: /vi/net/geometry-and-hierarchy/setup-uv-cube/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C Lới thiệu
 
 Việc các cảnh 3D hấp dẫn và bắt mắt thường đòi hỏi quy trình tỉ cho .. năng toàn diện cho mô hình 3D, ánh xạ texture và thao tác.
@@ -147,17 +143,10 @@ A4: Truy cập diễn đàn hỗ trợ [here](https://forum.aspose.com/c/3d/18).
 
 A5: Có, bạn có thể lấy giấy phép tạm thời [here](https://purchase.aspose.com/temporary-license/).
 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
-
 ---
 
-**Last Updated:** 2026-01-22  
-**Tested With:** Aspose.3D for .NET (latest stable release)  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-01-22  
+**Kiểm tra với:** Aspose.3D for .NET (latest stable release)  
+**Tác giả:** Aspose  
 
 ---

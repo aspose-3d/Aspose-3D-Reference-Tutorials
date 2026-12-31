@@ -10,10 +10,6 @@ url: /pt/net/animation/property-to-document/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Animar um Cubo em Cenários 3D com Aspose.3D para .NET
 
 ## Introdução
@@ -179,19 +175,21 @@ Visite o [forum do Aspose.3D](https://forum.aspose.com/c/3d/18) para suporte.
 
 Sim, você pode obter uma licença temporária [aqui](https://purchase.aspose.com/temporary-license/).
 
-## FAQ Adicional (Otimizado por IA)
+### Q6: Posso animar outras propriedades como rotação ou escala?
 
-**Q: Posso animar outras propriedades como rotação ou escala?**  
-A: Absolutamente. Use `cube1.Transform.FindProperty("Rotation")` ou `"Scale"` e vincule sequências de quadros‑chave da mesma forma.
+Absolutamente. Use `cube1.Transform.FindProperty("Rotation")` ou `"Scale"` e vincule sequências de quadros‑chave da mesma forma.
 
-**Q: O Aspose.3D suporta tipos de interpolação de quadros‑chave além de Bezier e Linear?**  
-A: Sim, ele também suporta `Interpolation.Step` e `Interpolation.Cubic` para maior controle.
+### Q7: O Aspose.3D suporta tipos de interpolação de quadros‑chave além de Bezier e Linear?
 
-**Q: Como posso visualizar a animação antes de exportar?**  
-A: O Aspose.3D fornece um visualizador simples em sua API; alternativamente, carregue o FBX exportado em um visualizador 3D como o Autodesk FBX Review.
+Sim, ele também suporta `Interpolation.Step` e `Interpolation.Cubic` para maior controle.
 
-**Q: É possível animar vários cubos simultaneamente?**  
-A: Crie nós separados para cada cubo, recupere suas respectivas propriedades e vincule sequências de quadros‑chave independentes.
+### Q8: Como posso visualizar a animação antes de exportar?
+
+O Aspose.3D fornece um visualizador simples em sua API; alternativamente, carregue o FBX exportado em um visualizador 3D como o Autodesk FBX Review.
+
+### Q9: É possível animar vários cubos simultaneamente?
+
+Crie nós separados para cada cubo, recupere suas respectivas propriedades e vincule sequências de quadros‑chave independentes.
 
 ## Conclusão
 
@@ -199,13 +197,6 @@ Parabéns! Você acabou de dominar **como animar cubo** em uma cena 3D usando As
 
 ---
 
-**Last Updated:** 2026-03-28  
-**Tested With:** Aspose.3D 24.11 for .NET  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Última atualização:** 2026-03-28  
+**Testado com:** Aspose.3D 24.11 for .NET  
+**Autor:** Aspose  

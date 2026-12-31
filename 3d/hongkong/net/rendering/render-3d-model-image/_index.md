@@ -7,10 +7,6 @@ weight: 11
 url: /zh-hant/net/rendering/render-3d-model-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 渲染來自相機的 3D 模型影像
 
 ## 介紹
@@ -95,9 +91,3 @@ scene.Render(cam, "Your Output Directory" + "Render3DModelImageFromCamera.png", 
 答：請參閱[文件](https://reference.aspose.com/3d/net/)有關 Aspose.3D for .NET 的深入指導。
 ### Q：如何購買 Aspose.3D for .NET？
 答：訪問[購買頁面](https://purchase.aspose.com/buy)取得最適合您需求的許可證。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

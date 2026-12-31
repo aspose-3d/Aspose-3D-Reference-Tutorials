@@ -43,10 +43,6 @@ url: /ar/java/linear-extrusion/setting-direction/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تغيير اتجاه البثق في نماذج ثلاثية الأبعاد – Aspose.3D Java
 
 ## مقدمة
@@ -173,14 +169,8 @@ scene.save(MyDir + "DirectionInLinearExtrusion.obj", FileFormat.WAVEFRONTOBJ);
 **تم الاختبار مع:** Aspose.3D للغة Java (أحدث إصدار)  
 **المؤلف:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 
 - [كيفية بثق الشكل - إنشاء نماذج ثلاثية الأبعاد باستخدام البثق الخطي في Java](/3d/java/linear-extrusion/)
 - [إنشاء بثق ثلاثي الأبعاد Java باستخدام Aspose.3D](/3d/java/linear-extrusion/performing-linear-extrusion/)
 - [دورة رسومات Java 3D – المركز في البثق الخطي](/3d/java/linear-extrusion/controlling-center/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

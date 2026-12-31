@@ -8,10 +8,6 @@ url: /ja/java/load-and-save/detect-3d-file-formats/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでAspose.3Dを使用して3Dファイルを読む方法
 
 ## はじめに
@@ -110,12 +106,10 @@ A4: はい、[here](https://releases.aspose.com/) から無料トライアルを
 
 A5: コミュニティや専門家から支援を受けられる [Aspose.3D forum](https://forum.aspose.com/c/3d/18) をご利用ください。
 
-**追加の Q&A**
-
-**Q: 検出 API は暗号化またはパスワード保護されたファイルでも機能しますか？**  
+### Q6: 検出 API は暗号化またはパスワード保護されたファイルでも機能しますか？
 A: API はヘッダーのみを読み取るため、ヘッダーが隠蔽されている暗号化ファイルは `UNKNOWN` を返します。事前に復号が必要です。
 
-**Q: バイト配列に格納されたファイルの形式を検出できますか？**  
+### Q7: バイト配列に格納されたファイルの形式を検出できますか？
 A: はい、`FileFormat.detect(byte[] data)` オーバーロードを使用して、生データを直接渡すことができます。
 
 ## 結論
@@ -124,13 +118,6 @@ A: はい、`FileFormat.detect(byte[] data)` オーバーロードを使用し�
 
 ---
 
-**Last Updated:** 2026-03-02  
-**Tested With:** Aspose.3D 24.11 for Java  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**最終更新日:** 2026-03-02  
+**テスト環境:** Aspose.3D 24.11 for Java  
+**作者:** Aspose  

@@ -39,10 +39,6 @@ url: /es/java/geometry/transform-3d-nodes-with-quaternions/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir modelo a FBX con cuaterniones en Java usando Aspose.3D
 
 ## Introducción
@@ -189,11 +185,3 @@ A: Sí. Crea un objeto `Animation`, agrega fotogramas clave a la transformación
 - [Cómo exportar escena a FBX y recuperar información de escena 3D en Java](/3d/java/3d-scenes-and-models/get-scene-information/)
 - [Convertir 3D a FBX y optimizar el guardado en Java con Aspose.3D](/3d/java/load-and-save/optimize-3d-file-saving/)
 - [Crear malla Aspose Java – Transformar nodos 3D con ángulos de Euler](/3d/java/geometry/transform-3d-nodes-with-euler-angles/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

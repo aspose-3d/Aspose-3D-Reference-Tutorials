@@ -7,10 +7,6 @@ weight: 11
 url: /hi/net/materials/dump-embedded-textures/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # डंपिंग एंबेडेड बनावट
 
 ## परिचय
@@ -77,9 +73,3 @@ Aspose.3D का जादू उजागर करने के लिए ब�
  उत्तर: हाँ, एक अस्थायी लाइसेंस उपलब्ध है[यहाँ](https://purchase.aspose.com/temporary-license/).
 ### प्रश्न: मुझे Aspose.3D के लिए व्यापक दस्तावेज़ कहाँ मिल सकते हैं?
  उत्तर: दस्तावेज़ सुलभ है[यहाँ](https://reference.aspose.com/3d/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -49,10 +49,6 @@ url: /zh/net/3d-modeling/
 weight: 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 创建 3d 圆柱模型
 
 ## 简介
@@ -159,14 +155,8 @@ A: 不需要。Aspose.3D 是纯 .NET 库，可在满足 .NET 运行时要求的�
 **测试环境：** Aspose.3D 24.11 for .NET  
 **作者：** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相关教程
 
 - [在 3D 场景中更改平面方向 – Aspose.3D for .NET](/3d/net/3d-modeling/change-plane-orientation/)
 - [如何保存网格 – Aspose.3D for .NET 3D 场景指南](/3d/net/3d-scene/)
 - [如何创建网格 – 使用网格几何数据](/3d/net/geometry-and-hierarchy/mesh-geometry-data/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

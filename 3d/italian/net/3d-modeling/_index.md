@@ -50,10 +50,6 @@ url: /it/net/3d-modeling/
 weight: 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea modelli di cilindri 3d
 
 ## Introduzione
@@ -158,19 +154,12 @@ Esplora il mondo della modellazione 3D con Aspose.3D per .NET. Crea modelli prim
 
 ---
 
-**Last updated:** 2026-08-07  
-**Tested with:** Aspose.3D 24.11 for .NET  
-**Author:** Aspose
-
-{{< blocks/products/products-backtop-button >}}
+**Ultimo aggiornamento:** 2026-08-07  
+**Testato con:** Aspose.3D 24.11 for .NET  
+**Autore:** Aspose
 
 ## Tutorial correlati
 
 - [Modifica dell'orientamento del piano in scene 3D – Aspose.3D per .NET](/3d/net/3d-modeling/change-plane-orientation/)
 - [Come salvare una mesh – Guida alla scena 3D con Aspose.3D per .NET](/3d/net/3d-scene/)
 - [Come creare una mesh – Lavorare con i dati di geometria della mesh](/3d/net/geometry-and-hierarchy/mesh-geometry-data/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

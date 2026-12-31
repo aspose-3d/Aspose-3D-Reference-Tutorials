@@ -69,10 +69,6 @@ url: /tr/java/primitive-3d-models/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 3D'yi FBX'e Dönüştür – Aspose.3D for Java ile Primitive Modelleme  
 
 ## Giriş  
@@ -167,10 +163,3 @@ C: Ayrıntılı belgeler, resmi Aspose web sitesinde 3D API bölümünde mevcutt
 - [Java'da Çocuk Düğümler Oluşturun ve FBX Dışa Aktarın (Aspose.3D)](/3d/java/geometry/build-node-hierarchies/)
 - [Java 3D'de Mesh'i FBX'e Dönüştür ve Malzeme Rengini Ayarla](/3d/java/geometry/share-mesh-geometry-data/)
 - [Java'da Aspose.3D ile 3D'yi FBX'e Dönüştür ve Kaydetmeyi Optimize Et](/3d/java/load-and-save/optimize-3d-file-saving/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

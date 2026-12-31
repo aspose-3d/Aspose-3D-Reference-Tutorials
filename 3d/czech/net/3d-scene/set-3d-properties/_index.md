@@ -10,10 +10,6 @@ url: /cs/net/3d-scene/set-3d-properties/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Seznam vlastností materiálu ve 3D scénách s Aspose.3D
 
 ## Úvod
@@ -194,10 +190,3 @@ A: Ano, knihovna je plně kompatibilní s .NET 6 a novějšími verzemi.
 **Poslední aktualizace:** 2026-03-28  
 **Testováno s:** Aspose.3D 24.11 pro .NET  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

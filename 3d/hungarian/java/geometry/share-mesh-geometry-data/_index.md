@@ -40,10 +40,6 @@ url: /hu/java/geometry/share-mesh-geometry-data/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Háló konvertálása FBX-re és anyagszín beállítása Java 3D-ben
 
 ## Bevezetés
@@ -172,22 +168,20 @@ A4: Igen, ingyenes próbát [itt](https://releases.aspose.com/) kaphatsz.
 **Q5: Hogyan szerezhetek ideiglenes licencet az Aspose.3D‑hez?**  
 A5: Ideiglenes licencet [itt](https://purchase.aspose.com/temporary-license/) szerezhetsz.
 
-## Gyakran ismételt kérdések
+**Q6: Újra felhasználhatom ugyanazt a hálót animált karakterekhez?**  
+A6: Igen, a megosztott háló animálható csontvázak vagy morf célpontok segítségével, miközben minden csomópont megtartja saját anyagát.
 
-**Q: Újra felhasználhatom ugyanazt a hálót animált karakterekhez?**  
-A: Igen, a megosztott háló animálható csontvázak vagy morf célpontok segítségével, miközben minden csomópont megtartja saját anyagát.
+**Q7: Megőrzi az FBX export a UV koordinátákat?**  
+A7: Teljesen, az Aspose.3D teljes UV adatot ír, így a textúrák helyesen térképeződnek a további eszközökben.
 
-**Q: Megőrzi az FBX export a UV koordinátákat?**  
-A: Teljesen, az Aspose.3D teljes UV adatot ír, így a textúrák helyesen térképeződnek a további eszközökben.
+**Q8: Mi a maximális fájlméret, amelyet az Aspose.3D kezelni tud?**  
+A8: A könyvtár képes 2 GB-nál nagyobb hálókat streamelni anélkül, hogy az egész fájlt memóriába töltené, így nagy jelenetekhez is alkalmas.
 
-**Q: Mi a maximális fájlméret, amelyet az Aspose.3D kezelni tud?**  
-A: A könyvtár képes 2 GB-nál nagyobb hálókat streamelni anélkül, hogy az egész fájlt memóriába töltené, így nagy jelenetekhez is alkalmas.
+**Q9: Hogyan változtathatom meg az FBX verziót?**  
+A9: Adj át egy másik `FileFormat` enum értéket, például `FileFormat.FBX201400ASCII`, a `scene.save`‑nek.
 
-**Q: Hogyan változtathatom meg az FBX verziót?**  
-A: Adj át egy másik `FileFormat` enum értéket, például `FileFormat.FBX201400ASCII`, a `scene.save`‑nek.
-
-**Q: Lehetséges csak a csomópontok egy részhalmazát exportálni?**  
-A: Igen, létrehozhatsz egy új `Scene`‑t, hozzáadhatod a kívánt csomópontokat, majd elmentheted azt FBX‑ként.
+**Q10: Lehetséges csak a csomópontok egy részhalmazát exportálni?**  
+A10: Igen, létrehozhatsz egy új `Scene`‑t, hozzáadhatod a kívánt csomópontokat, majd elmentheted azt FBX‑ként.
 
 ## Következtetés
 
@@ -199,16 +193,8 @@ Gratulálunk! Sikeresen **konvertáltad a hálót FBX-re**, megosztottad a hál�
 **Tesztelve ezzel:** Aspose.3D 24.11 for Java  
 **Szerző:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó oktatóanyagok
 
 - [Hogyan válasszuk szét a hálót anyag szerint Java-ban az Aspose.3D használatával](/3d/java/3d-mesh-data/split-meshes-by-material/)
 - [Textúra beágyazása FBX-be Java-ban – Anyagok alkalmazása 3D objektumokra az Aspose.3D segítségével](/3d/java/geometry/apply-materials-to-3d-objects/)
 - [Hogyan exportáljunk jelenetet FBX-be és szerezzünk 3D jelenet információt Java-ban](/3d/java/3d-scenes-and-models/get-scene-information/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

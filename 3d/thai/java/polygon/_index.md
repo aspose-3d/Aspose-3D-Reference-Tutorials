@@ -50,10 +50,6 @@ url: /th/java/polygon/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การจัดการโพลิกอนในโมเดล 3 มิติด้วย Java
 
 ## บทนำ
@@ -143,11 +139,3 @@ A: OBJ, FBX, glTF, และ STL (เมื่อใช้รูปแบบ STL
 - [วิธีสร้างพิกัด UV สำหรับโมเดล Java 3D](/3d/java/polygon/generate-uv-coordinates/)
 - [วิธีสร้างพิกัด UV – ใช้ UV กับวัตถุ 3D ใน Java ด้วย Aspose.3D](/3d/java/geometry/apply-uv-coordinates-to-3d-objects/)
 - [วิธีใช้ Aspose – แปลงโพลิกอนเป็นสามเหลี่ยมใน Java 3D](/3d/java/polygon/convert-polygons-triangles/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

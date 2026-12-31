@@ -37,10 +37,6 @@ schemas:
       FileFormat.FBX)` for FBX—both operations complete in a single line of code.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Working with Cylinders in Aspose.3D for Java
 
 ## Introduction
@@ -129,10 +125,3 @@ A: Call `scene.save("myModel.obj", FileFormat.OBJ)` for OBJ or `scene.save("myMo
 - [How to Model 3D - Primitive Models with Aspose.3D for Java](/3d/java/primitive-3d-models/)
 - [Embed Texture FBX in Java – Apply Materials to 3D Objects with Aspose.3D](/3d/java/geometry/apply-materials-to-3d-objects/)
 - [How to Export Scene to FBX and Retrieve 3D Scene Info in Java](/3d/java/3d-scenes-and-models/get-scene-information/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

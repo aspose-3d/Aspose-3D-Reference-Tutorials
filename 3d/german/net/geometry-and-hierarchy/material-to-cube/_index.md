@@ -7,10 +7,6 @@ weight: 14
 url: /de/net/geometry-and-hierarchy/material-to-cube/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Auftragen von Material auf den Würfel
 
 ## Einführung
@@ -142,9 +138,3 @@ A3: Ja, Aspose.3D bietet umfassende Unterstützung für die Erstellung und Bearb
 ### F5: Wie kann ich bei Problemen oder Fragen Unterstützung erhalten?
 
  A5: Besuchen Sie die[Aspose.3D-Forum](https://forum.aspose.com/c/3d/18) um mit der Community in Kontakt zu treten und Hilfe zu suchen.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

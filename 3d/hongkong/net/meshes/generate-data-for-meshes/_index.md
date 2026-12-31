@@ -7,10 +7,6 @@ weight: 20
 url: /zh-hant/net/meshes/generate-data-for-meshes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 產生網格的法線數據
 
 ## 介紹
@@ -72,9 +68,3 @@ Console.WriteLine("\nNormal data generated successfully for all meshes.");
 提供全面的文檔[這裡](https://reference.aspose.com/3d/net/).
 ### 如果我需要購買 Aspose.3D 許可證怎麼辦？
 您可以從以下位置購買許可證[購買頁面](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

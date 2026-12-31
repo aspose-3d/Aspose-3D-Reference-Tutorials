@@ -7,10 +7,6 @@ weight: 11
 url: /ru/net/loading-and-saving/ply/decode-mesh/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Декодирование сетки из формата PLY
 
 ## Введение
@@ -63,9 +59,3 @@ Console.WriteLine($"Mesh Triangles: {mesh.Triangles.Count}");
 А: Конечно! возьми свой[бесплатная пробная версия](https://releases.aspose.com/) и испытайте магию Aspose.3D на собственном опыте.
 ### Вопрос: Как я могу получить временную лицензию на расширенное тестирование?
  Визит[эта ссылка](https://purchase.aspose.com/temporary-license/) получить временную лицензию на пробную версию с эффектом погружения.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

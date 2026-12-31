@@ -9,10 +9,6 @@ url: /zh-hant/net/3d-scene/save-3d-meshes-binary-format/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.3D for .NET 將 3D 網格儲存為自訂二進位格式
 
 ## 簡介
@@ -178,26 +174,17 @@ A4: 前往 [此連結](https://purchase.aspose.com/temporary-license/) 取得測
 ### Q5: 我可以購買 Aspose.3D for .NET 嗎？
 A5: 可以，您可在 [購買頁面](https://purchase.aspose.com/buy) 購買 Aspose.3D。
 
-## 常見問題
+### Q6: 此方法能用於動畫網格嗎？
+A6: 可以，您可在寫入二進位資料前，遍歷動畫關鍵幀，匯出每一幀的變換後頂點。
 
-**Q: 此方法能用於動畫網格嗎？**  
-A: 可以，您可在寫入二進位資料前，遍歷動畫關鍵幀，匯出每一幀的變換後頂點。
+### Q7: 我可以加入自訂頂點屬性，例如骨骼權重嗎？
+A7: 完全可以。將 `VertexDeclaration` 擴充額外欄位（例如 `VertexFieldSemantic.BoneWeight`），並在標準頂點區塊之後寫入這些額外資料。
 
-**Q: 我可以加入自訂頂點屬性，例如骨骼權重嗎？**  
-A: 完全可以。將 `VertexDeclaration` 擴充額外欄位（例如 `VertexFieldSemantic.BoneWeight`），並在標準頂點區塊之後寫入這些額外資料。
-
-**Q: 如何將自訂二進位檔案讀回場景？**  
-A: 實作相對應的二進位讀取器，讀取變換矩陣、頂點數量、索引數量，然後使用 `TriMesh.FromBinary` 重建 `TriMesh`。
+### Q8: 如何將自訂二進位檔案讀回場景？
+A8: 實作相對應的二進位讀取器，讀取變換矩陣、頂點數量、索引數量，然後使用 `TriMesh.FromBinary` 重建 `TriMesh`。
 
 ---
 
 **最後更新：** 2026-03-28  
 **測試環境：** Aspose.3D 24.11 for .NET (latest at time of writing)  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -10,10 +10,6 @@ url: /hu/net/geometry-and-hierarchy/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Geometria és hierarchia
 
 ## Bevezetés
@@ -151,13 +147,6 @@ A: Győződjön meg róla, hogy a normálok helyesen vannak beállítva (lásd a
 **Q: Vannak teljesítménybeli szempontok, ha sok transzformációs mátrixot használok?**  
 A: Csoportosítsa a transzformációkat, ahol csak lehetséges, és újrahasználja a mátrix objektumokat a memóriafoglalások csökkentése érdekében; a „Csomópont transzformálása transzformációs mátrixszal” útmutató tartalmaz legjobb gyakorlatokat.
 
-**Last Updated:** 2026-03-31  
-**Tested With:** Aspose.3D for .NET (latest)  
-**Author:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Utolsó frissítés:** 2026-03-31  
+**Tesztelve:** Aspose.3D for .NET (latest)  
+**Szerző:** Aspose

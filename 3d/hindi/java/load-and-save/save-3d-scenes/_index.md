@@ -57,10 +57,6 @@ url: /hi/java/load-and-save/save-3d-scenes/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 3D फ़ाइल जावा को परिवर्तित करें – Aspose.3D for Java के साथ 3D सीन सहेजें
 
 ## परिचय
@@ -210,15 +206,8 @@ System.out.println("\nConverted 3D document to stream successfully.");
 **परीक्षित संस्करण:** Aspose.3D for Java 24.12 (लेखन के समय नवीनतम)  
 **लेखक:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## संबंधित ट्यूटोरियल
 
 - [Create 3D Document Java – 3D फ़ाइलों के साथ काम करना (बनाएँ, लोड करें, सहेजें एवं परिवर्तित करें)](/3d/java/load-and-save/)
 - [Read 3D Scene Java - Aspose.3D के साथ मौजूदा 3D सीन को आसानी से लोड करें](/3d/java/load-and-save/read-existing-3d-scenes/)
 - [Reduce 3D File Size – Aspose.3D for Java के साथ सीन को संकुचित करें](/3d/java/3d-scenes-and-models/compress-3d-scenes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

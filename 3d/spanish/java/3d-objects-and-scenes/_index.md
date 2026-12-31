@@ -80,10 +80,6 @@ url: /es/java/3d-objects-and-scenes/
 weight: 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo usar Aspose para modificar el radio de una esfera en Java con XPath
 
 ## Introducción
@@ -168,9 +164,9 @@ Ahora tienes un flujo de trabajo completo y listo para producción para **how to
 
 ---
 
-**Last Updated:** 2026-10-29  
-**Tested With:** Aspose.3D for Java 24.11 (2025)  
-**Author:** Aspose  
+**Última actualización:** 2026-10-29  
+**Probado con:** Aspose.3D for Java 24.11 (2025)  
+**Autor:** Aspose  
 
 ## Tutoriales relacionados
 
@@ -196,10 +192,3 @@ for (Node childNode : scene.getRootNode().getChildNodes()) {
 // Save the updated scene
 scene.save("updated.fbx");
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

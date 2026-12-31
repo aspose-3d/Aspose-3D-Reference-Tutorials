@@ -8,10 +8,6 @@ url: /net/loading-and-saving/
 date: 2026-01-25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Loading and Saving
 
 ## Introduction
@@ -71,7 +67,6 @@ Explore the possibilities of 3D modeling with Aspose.3D for .NET. Learn to open 
 ### Saving 3D in PDF
 Explore Aspose.3D for .NET. Your go-to library for seamless 3D modeling and rendering. Effortlessly save 3D models in PDF.  [Read more](./pdf/save-3d-in-pdf/)
 
-
 ## [Stanford Triangle Format - PLY](ply)
 ### Encode a mesh into PLY format directly
 Direct encoding of mesh data into PLY files, streamlining the process of saving 3D models.  [Read more](ply/encode-mesh)
@@ -81,12 +76,10 @@ Decoding mesh data from PLY files, ensuring seamless access to 3D content for va
 ### Encode scene into Draco as point cloud
 Encode meshes as point clouds in the PLY format, enabling efficient representation of 3D data.  [Read more](ply/export-to-ply-point-cloud)
 
-
 ## [Aveva PDMS RVM Support](rvm)
 
 ### Reading RVM Attributes to 3D Scene
 Reading attributes from an external file and integrating them seamlessly into the RVM scene.  [Read more](./rvm/read-existing-attributes/)
-
 
 ## [Google Draco Support](draco)
 ### Encode a mesh into Draco format directly
@@ -108,7 +101,6 @@ Export custom user data to glTF files, enriching 3D models with additional infor
 
 ### Non-PBR to PBR material conversion
 Conversion of non-PBR (Physically Based Rendering) materials to PBR materials during glTF exporting.  [Read more](./gltf/non-pbr-to-pbr-material-conversion)
-
 
 ## [Autodesk FBX Support](fbx)
 ### Embed textures to FBX file
@@ -152,10 +144,3 @@ A: Yes, the library provides a PDF save option that embeds the 3D scene for inte
 **Last Updated:** 2026-01-25  
 **Tested With:** Aspose.3D 24.12 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

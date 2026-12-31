@@ -7,10 +7,6 @@ weight: 13
 url: /es/net/geometry-and-hierarchy/expose-geometric-transformation/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exponiendo la transformación geométrica
 
 ## Introducción
@@ -104,9 +100,3 @@ R1: Aspose.3D es compatible con una amplia gama de marcos .NET, lo que garantiza
 ### P5: ¿Cómo compro Aspose.3D para .NET?
 
  R5: Para comprar Aspose.3D para .NET, visite el[pagina de compra](https://purchase.aspose.com/buy) en el sitio web de Aspose.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

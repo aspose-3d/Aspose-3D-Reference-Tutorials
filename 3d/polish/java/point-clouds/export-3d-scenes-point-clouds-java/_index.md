@@ -44,10 +44,6 @@ url: /pl/java/point-clouds/export-3d-scenes-point-clouds-java/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Eksportuj sceny 3D jako chmury punktów przy użyciu Aspose.3D dla Javy
 
 ## Wprowadzenie
@@ -174,15 +170,8 @@ O: Obecnie jedynie OBJ jest obsługiwany przy eksporcie chmur punktów; w razie 
 **Testowano z:** Aspose.3D for Java 24.12  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Powiązane samouczki
 
 - [Jak przekonwertować siatkę na chmurę punktów w Javie przy użyciu Aspose.3D](/3d/java/point-clouds/create-point-clouds-java/)
 - [Jak wyeksportować PLY – chmury punktów przy użyciu Aspose.3D dla Javy](/3d/java/point-clouds/export-point-clouds-ply-java/)
 - [Import pliku PLY w Javie – Ładowanie chmur punktów PLY bezproblemowo](/3d/java/point-clouds/load-ply-point-clouds-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

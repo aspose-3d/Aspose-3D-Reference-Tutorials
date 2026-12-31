@@ -66,10 +66,6 @@ url: /th/java/cylinders/creating-cylinders-with-offset-top/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างทรงกระบอกแบบออฟเซ็ตใน Java ด้วยใบอนุญาตชั่วคราวของ Aspose
 
 ## บทนำ
@@ -230,10 +226,3 @@ scene.save("Your Document Directory" + "CustomizedOffsetTopCylinder.obj", FileFo
 - [วิธีสร้างโมเดลทรงกระบอกด้วย Aspose.3D for Java](/3d/java/cylinders/)
 - [วิธีสร้างรูปทรงพัดลมทรงกระบอกโดยใช้ Aspose.3D for Java](/3d/java/cylinders/creating-fan-cylinders/)
 - [สร้าง Child Nodes และส่งออก FBX ใน Java ด้วย Aspose.3D](/3d/java/geometry/build-node-hierarchies/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

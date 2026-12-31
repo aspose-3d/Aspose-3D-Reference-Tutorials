@@ -7,10 +7,6 @@ weight: 11
 url: /vi/net/rendering/capture-viewport/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chụp các khung nhìn trong cảnh 3D
 
 ## Giới thiệu
@@ -130,9 +126,3 @@ Câu trả lời 2: Mặc dù Aspose.3D được thiết kế chủ yếu cho đ
 ### Câu hỏi 5: Làm cách nào tôi có thể tìm kiếm sự giúp đỡ hoặc tham gia vào cộng đồng?
 
  Câu trả lời 5: Tham gia cộng đồng Aspose.3D trên[diễn đàn hỗ trợ](https://forum.aspose.com/c/3d/18) để được hỗ trợ và hợp tác.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

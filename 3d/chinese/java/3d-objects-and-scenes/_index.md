@@ -74,10 +74,6 @@ url: /zh/java/3d-objects-and-scenes/
 weight: 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose 在 Java 中通过 XPath 修改球体半径
 
 ## 介绍
@@ -190,10 +186,3 @@ for (Node childNode : scene.getRootNode().getChildNodes()) {
 // Save the updated scene
 scene.save("updated.fbx");
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

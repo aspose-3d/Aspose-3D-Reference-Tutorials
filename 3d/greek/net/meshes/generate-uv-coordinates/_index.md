@@ -7,10 +7,6 @@ weight: 11
 url: /el/net/meshes/generate-uv-coordinates/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία συντεταγμένων UV
 
 ## Εισαγωγή
@@ -80,9 +76,3 @@ scene.Save("Your Output Directory" + "Aspose.obj", FileFormat.WavefrontOBJ);
  Ναι, μπορείτε να αποκτήσετε ένα[προσωρινή άδεια](https://purchase.aspose.com/temporary-license/) για δοκιμές και αξιολόγηση.
 ### Ε: Πού μπορώ να βρω επιπλέον σεμινάρια και πόρους;
  Εξερευνήστε το[Aspose.3D Documentation](https://reference.aspose.com/3d/net/) για ολοκληρωμένους οδηγούς και παραδείγματα.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

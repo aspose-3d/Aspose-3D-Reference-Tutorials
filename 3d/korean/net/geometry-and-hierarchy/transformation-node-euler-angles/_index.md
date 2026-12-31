@@ -7,10 +7,6 @@ weight: 19
 url: /ko/net/geometry-and-hierarchy/transformation-node-euler-angles/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 오일러 각도로 노드 변환
 
 ## 소개
@@ -49,7 +45,6 @@ Scene scene = new Scene();
 ```
 
  다음을 사용하여 새로운 3D 장면을 만드는 것부터 시작하세요.`Scene` 수업.
-
 
 ## 2단계: 기본 상자를 사용하여 메쉬 만들기
 
@@ -119,9 +114,3 @@ A2: 예, 여러 변형을 결합하고 적용하여 복잡한 효과를 얻을 �
 ### Q5: 도움이 필요하거나 구체적인 질문이 있습니까?
 
  A5: 다음을 방문하세요.[Aspose.3D 포럼](https://forum.aspose.com/c/3d/18) 지역 사회 지원을 위해.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

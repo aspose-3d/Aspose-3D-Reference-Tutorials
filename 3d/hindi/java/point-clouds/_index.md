@@ -40,10 +40,6 @@ url: /hi/java/point-clouds/
 weight: 34
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में मेष से पॉइंट क्लाउड बनाना और PLY लोड करना
 
 ## परिचय
@@ -161,17 +157,12 @@ A: लाइब्रेरी 64‑बिट JVM पर 2 GB तक की �
 **Q: वृहद पॉइंट क्लाउड को संभालने के लिए कोई प्रदर्शन टिप्स हैं?**  
 A: `LoadOptions.setStreaming(true)` सक्षम करें और `PointCloudBuilder` का उपयोग करके बिंदुओं को बैच‑प्रोसेस करें, जिससे 1‑मिलियन‑पॉइंट क्लाउड के लिए भी अधिकतम मेमोरी 300 MB से नीचे रहती है।
 
-**Last Updated:** 2026-07-04  
-**Tested With:** Aspose.3D for Java 24.11  
-**Author:** Aspose
+**अंतिम अपडेट:** 2026-07-04  
+**परीक्षण किया गया:** Aspose.3D for Java 24.11  
+**लेखक:** Aspose
 
 ## संबंधित ट्यूटोरियल
 
 - [Aspose.3D for Java के साथ PLY - पॉइंट क्लाउड को एक्सपोर्ट कैसे करें](/3d/java/point-clouds/export-point-clouds-ply-java/)
 - [aspose 3d पॉइंट क्लाउड - Aspose.3D for Java के साथ 3D सीन को पॉइंट क्लाउड के रूप में एक्सपोर्ट करें](/3d/java/point-clouds/export-3d-scenes-point-clouds-java/)
 - [Aspose.3D के साथ मेष को कुशलतापूर्वक डिकोड करें – java 3d ग्राफ़िक्स लाइब्रेरी](/3d/java/point-clouds/decode-meshes-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -7,10 +7,6 @@ weight: 30
 url: /ja/net/rendering/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # レンダリング
 
 ## 導入
@@ -22,12 +18,10 @@ Aspose.3D for .NET を使用して、3D レンダリングの領域でシャド�
 
 [チュートリアルを読む: 影の投影と受信のチュートリアル](./cast-receive-shadows/)
 
-
 ## 3D シーンでのビューポートのキャプチャ
 このチュートリアルでは、Aspose.3D for .NET を使用して 3D シーンでビューポートをキャプチャするプロセスについて説明しました。その強力な機能を活用すると、3D グラフィックス プロジェクトを新たな高みに引き上げ、魅力的なビジュアル エクスペリエンスを提供できます。
 
 [チュートリアルを読む: 3D シーンでのビューポートのキャプチャ](./capture-viewport/)
-
 
 ## カメラからの 3D モデル画像のレンダリング
 ### [3D モデル画像のレンダリングのチュートリアル](./render-3d-model-image/)
@@ -61,9 +55,3 @@ Aspose.3D for .NET を使用して 3D シーンを強化しましょう!魅惑�
 Aspose.3D for .NET を使用して見事な 3D パノラマ ビューを作成する方法を学びます。没入型シーンのレンダリングについては、ステップバイステップのガイドに従ってください。
 ### [シーンを 6 つの面を持つキューブマップにレンダリングする](./render-scene-cubemap/)
 Aspose.3D for .NET を使用して、素晴らしいキューブマップを作成します。 3D シーンを魅力的な 6 面のキューブマップにレンダリングするためのステップバイステップ ガイドに従ってください。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

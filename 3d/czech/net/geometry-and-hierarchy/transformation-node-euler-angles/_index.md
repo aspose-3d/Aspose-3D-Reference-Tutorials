@@ -10,10 +10,6 @@ url: /cs/net/geometry-and-hierarchy/transformation-node-euler-angles/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Transformace uzlu pomocí Eulerových úhlů
 
 ## Úvod
@@ -127,13 +123,6 @@ A: Navštivte [forum Aspose.3D](https://forum.aspose.com/c/3d/18) pro podporu ko
 ## Závěr
 
 Gratulujeme! Úspěšně jste se naučili, jak **vytvořit podřízený uzel** a **přidat transformační uzel** pomocí Eulerových úhlů a následně **uložit scénu jako FBX** s Aspose.3D pro .NET. Tato výkonná knihovna otevírá dveře k neomezeným možnostem ve vývoji 3D grafiky.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

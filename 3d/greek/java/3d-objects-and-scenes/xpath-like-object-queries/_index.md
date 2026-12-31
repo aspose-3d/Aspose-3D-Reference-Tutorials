@@ -62,10 +62,6 @@ url: /el/java/3d-objects-and-scenes/xpath-like-object-queries/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Επιλογή αντικειμένων κατά όνομα σε σκηνή Java 3D – ερωτήματα τύπου XPath με το Aspose.3D
 
 ## Εισαγωγή  
@@ -228,16 +224,9 @@ A: Απόλυτα – τα ερωτήματα λειτουργούν πάνω σ
 
 ---
 
-**Last Updated:** 2026-10-03  
-**Tested With:** Aspose.3D for Java 24.11  
-**Author:** Aspose  
-
-
-
-
-
-
-
+**Τελευταία ενημέρωση:** 2026-10-03  
+**Δοκιμή με:** Aspose.3D for Java 24.11  
+**Συγγραφέας:** Aspose  
 
 ```java
 import com.aspose.threed.*;
@@ -251,11 +240,3 @@ import java.util.List;
 - [How to Use XPath to Modify Sphere Radius in Java with Aspose.3D](/3d/java/3d-objects-and-scenes/)
 - [Read 3D Scenes in Java with Aspose.3D](/3d/java/load-and-save/read-existing-3d-scenes/)
 - [Apply Geometric Transformations to a Node Using Aspose.3D Java API](/3d/java/geometry/expose-geometric-transformations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

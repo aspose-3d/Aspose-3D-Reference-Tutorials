@@ -15,10 +15,6 @@ url: /tr/net/geometry-and-hierarchy/create-cube-scenes/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.3D for .NET ile küp sahneleri nasıl oluşturulur
 
 ## Giriş
@@ -165,10 +161,3 @@ Bu rehberde **küp sahneleri nasıl oluşturulur** adım adım gösterdik; `Scen
 **Son Güncelleme:** 2026-04-12  
 **Test Edilen:** Aspose.3D for .NET 24.11 (yazım zamanındaki en son sürüm)  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

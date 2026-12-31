@@ -7,10 +7,6 @@ weight: 15
 url: /tr/net/geometry-and-hierarchy/mesh-geometry-data/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mesh Geometri Verileriyle Çalışma
 
 ## giriiş
@@ -132,9 +128,3 @@ Cevap1: Aspose.3D öncelikle .NET için tasarlanmıştır ancak farklı platform
 ### S5: 3D sahneleri kaydetmek için hangi dosya formatları destekleniyor?
 
  Cevap5: Aspose.3D, FBX, STL ve daha fazlası dahil olmak üzere çeşitli dosya formatlarını destekler. Bakın[dokümantasyon](https://reference.aspose.com/3d/net/) tam bir liste için.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 16
 url: /nl/net/geometry-and-hierarchy/node-hierarchy/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Knooppunthiërarchie begrijpen
 
 ## Invoering
@@ -135,9 +131,3 @@ A4: Absoluut! Aspose.3D is veelzijdig en kan worden geïntegreerd in game-ontwik
 ### V5: Wat is het verschil tussen een tijdelijke licentie en een volledige licentie?
 
 A5: Een tijdelijke licentie biedt toegang op korte termijn voor evaluatiedoeleinden, terwijl een volledige licentie onbeperkt gebruik biedt.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

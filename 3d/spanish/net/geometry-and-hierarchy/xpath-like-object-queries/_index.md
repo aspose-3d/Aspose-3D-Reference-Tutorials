@@ -8,10 +8,6 @@ url: /net/geometry-and-hierarchy/xpath-like-object-queries/
 date: 2026-01-25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add Camera to Scene with Aspose.3D – XPath Queries
 
 ## Introduction
@@ -144,15 +140,8 @@ A: It combines a rich API for object queries, robust scene management, and cross
 ## Conclusion
 You’ve now learned how to **add a camera to a scene**, **add light to scene**, and **query 3D objects** using XPath‑like syntax in Aspose.3D for .NET. These techniques let you efficiently manipulate complex hierarchies, select nodes by name, and retrieve single objects—all essential for modern 3D applications.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
-
 ---
 
-**Last Updated:** 2026-01-25  
-**Tested With:** Aspose.3D 24.11 for .NET  
-**Author:** Aspose
+**Última actualización:** 2026-01-25  
+**Probado con:** Aspose.3D 24.11 for .NET  
+**Autor:** Aspose

@@ -7,10 +7,6 @@ weight: 21
 url: /ja/net/meshes/split-all-meshes-by-material/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # シーンのすべてのメッシュをマテリアルごとに分割する
 
 ## 導入
@@ -72,9 +68,3 @@ Aspose.3D は主に .NET 用に設計されていますが、.NET 言語バイ�
 訪問[Aspose.3D フォーラム](https://forum.aspose.com/c/3d/18)コミュニティのサポートとディスカッションのために。
 ### 5. 一時ライセンスを取得できますか?
 はい、仮免許を取得できます[ここ](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

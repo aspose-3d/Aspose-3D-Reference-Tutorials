@@ -81,10 +81,6 @@ url: /es/java/3d-mesh-data/split-meshes-by-material/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo dividir una malla por material en Java usando Aspose.3D
 
 ## Introducción
@@ -236,19 +232,12 @@ Ahora dispones de un método completo y listo para producción para **dividir la
 
 ---
 
-**Last Updated:** 2026-11-04  
-**Tested With:** Aspose.3D for Java 24.11  
-**Author:** Aspose
+**Última actualización:** 2026-11-04  
+**Probado con:** Aspose.3D for Java 24.11  
+**Autor:** Aspose
 
 ## Tutoriales relacionados
 
 - [Cómo calcular normales de malla y agregar normales a mallas 3D en Java (Usando Aspose.3D)](/3d/java/3d-mesh-data/generate-mesh-data/)
 - [Aprende a triangular mallas para un renderizado optimizado en Java usando Aspose.3D](/3d/java/geometry/triangulate-meshes-for-optimized-rendering/)
 - [Reducir el tamaño de modelos 3D: crear una malla de esfera en Java con Draco](/3d/java/3d-mesh-data/compress-meshes-google-draco/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

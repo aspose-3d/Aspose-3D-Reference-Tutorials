@@ -10,10 +10,6 @@ url: /hi/java/load-and-save/detect-3d-file-formats/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java में Aspose.3D के साथ 3D फ़ाइलें कैसे पढ़ें
 
 ## परिचय
@@ -110,12 +106,10 @@ A4: हाँ, आप [यहाँ](https://releases.aspose.com/) से मु
 
 A5: समुदाय और विशेषज्ञों से सहायता पाने के लिए [Aspose.3D forum](https://forum.aspose.com/c/3d/18) पर जाएँ।
 
-**Additional Q&A**
-
-**Q: क्या डिटेक्शन API एन्क्रिप्टेड या पासवर्ड‑प्रोटेक्टेड फ़ाइलों के साथ काम करता है?**  
+### Q6: क्या डिटेक्शन API एन्क्रिप्टेड या पासवर्ड‑प्रोटेक्टेड फ़ाइलों के साथ काम करता है?
 A: API केवल फ़ाइल हेडर पढ़ता है, इसलिए यदि एन्क्रिप्शन हेडर को छुपा देता है तो डिटेक्शन `UNKNOWN` रिटर्न करेगा। पहले फ़ाइल को डिक्रिप्ट करें।
 
-**Q: क्या मैं बाइट एरे में संग्रहीत फ़ाइल का फ़ॉर्मेट डिटेक्ट कर सकता हूँ?**  
+### Q7: क्या मैं बाइट एरे में संग्रहीत फ़ाइल का फ़ॉर्मेट डिटेक्ट कर सकता हूँ?
 A: हाँ, ओवरलोड `FileFormat.detect(byte[] data)` का उपयोग करके रॉ बाइट्स सीधे पास कर सकते हैं।
 
 ## निष्कर्ष
@@ -124,13 +118,6 @@ A: हाँ, ओवरलोड `FileFormat.detect(byte[] data)` का उप�
 
 ---
 
-**Last Updated:** 2026-03-02  
-**Tested With:** Aspose.3D 24.11 for Java  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**अंतिम अपडेट:** 2026-03-02  
+**परीक्षण किया गया:** Aspose.3D 24.11 for Java  
+**लेखक:** Aspose  

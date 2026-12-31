@@ -10,10 +10,6 @@ url: /id/net/3d-scene/flip-coordinate-system/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Membalik Koordinat dalam Adegan 3D dengan Aspose.3D untuk .NET
 
 ## Pendahuluan
@@ -128,10 +124,3 @@ Anda kini tahu **cara membalik koordinat** dalam adegan 3D menggunakan Aspose.3D
 **Terakhir Diperbarui:** 2026-03-26  
 **Diuji Dengan:** Aspose.3D untuk .NET (rilis terbaru)  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

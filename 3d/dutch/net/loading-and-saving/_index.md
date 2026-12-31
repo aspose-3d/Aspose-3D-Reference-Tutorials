@@ -7,10 +7,6 @@ weight: 27
 url: /nl/net/loading-and-saving/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Laden en opslaan
 
 ## Invoering
@@ -53,7 +49,6 @@ Ontdek de grenzeloze mogelijkheden van 3D-ontwikkeling met Aspose.3D voor .NET. 
 ### 3D opslaan in PDF
  Ontdek Aspose.3D voor .NET. Uw favoriete bibliotheek voor naadloze 3D-modellering en -weergave. Bewaar 3D-modellen moeiteloos in PDF.[Lees verder](./pdf/save-3d-in-pdf/)
 
-
 ## [Stanford Triangle-formaat - PLY](ply)
 ### Codeer een mesh rechtstreeks in PLY-formaat
  Directe codering van mesh-gegevens in PLY-bestanden, waardoor het proces van het opslaan van 3D-modellen wordt gestroomlijnd.[Lees verder](ply/encode-mesh)
@@ -63,12 +58,10 @@ Ontdek de grenzeloze mogelijkheden van 3D-ontwikkeling met Aspose.3D voor .NET. 
 ### Codeer de scène in Draco als puntenwolk
 Codeer meshes als puntenwolken in het PLY-formaat, waardoor een efficiënte weergave van 3D-gegevens mogelijk is.[Lees verder](ply/export-to-ply-point-cloud)
 
-
 ## [Aveva PDMS RVM-ondersteuning](rvm)
 
 ### RVM-kenmerken aan 3D-scène lezen
  Attributen uit een extern bestand lezen en naadloos integreren in de RVM-scène.[Lees verder](./rvm/read-existing-attributes/)
-
 
 ## [Google Draco-ondersteuning](draco)
 ### Codeer een mesh rechtstreeks in Draco-formaat
@@ -91,7 +84,6 @@ Exporteer aangepaste gebruikersgegevens naar glTF-bestanden en verrijk 3D-modell
 ### Conversie van niet-PBR naar PBR-materiaal
  Conversie van niet-PBR-materialen (Physically Based Rendering) naar PBR-materialen tijdens glTF-export.[Lees verder](./gltf/non-pbr-to-pbr-material-conversion)
 
-
 ## [Autodesk FBX-ondersteuning](fbx)
 ### Embed texturen in het FBX-bestand
 Sluit texturen rechtstreeks in FBX-bestanden in. Deze functie stroomlijnt het 3D-activaverpakkingsproces door textuurgegevens op te nemen in het FBX-bestand zelf.
@@ -111,9 +103,3 @@ Exporteer metagegevens zoals scène-eigenschappen, objectkenmerken en andere rel
 ### Laad ingebedde texturen van USDZ naar het geheugen
 
 Toegang tot ingebedde textuurgegevens in USDZ-bestanden.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

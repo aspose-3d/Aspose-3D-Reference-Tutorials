@@ -7,10 +7,6 @@ weight: 18
 url: /sv/net/loading-and-saving/rvm/read-existing-attributes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lässcen med attribut
 
 ## Introduktion
@@ -40,8 +36,6 @@ using Aspose.ThreeD;
 
 Dessa namnområden kommer att tillhandahålla de väsentliga byggstenarna för vår 3D-manipulation.
 
-
-
 ## Steg 1: Ladda RVM-fil
 ```csharp
 Scene scene = Scene.FromFile("att-test.rvm");
@@ -49,10 +43,9 @@ Scene scene = Scene.FromFile("att-test.rvm");
 
 Aspose.3D kommer att ladda den externa attributfilen`att-test.att` `att-test.attrib` eller`att-test.txt` automatiskt om det finns i samma katalog.
 
-
 ## Steg 2: Ladda attributfilen manuellt
 
-``csharp
+```csharp
 FileFormat.RvmBinary.LoadAttributes(scen, "attribut-fil.att");
 ```
 
@@ -85,9 +78,3 @@ A4: You can acquire a temporary license [here](https://buy.aspose.com/temporary-
 ### Q5: Where can I purchase Aspose.3D for .NET?
 
 A5: Visit the [purchase page](https://buy.aspose.com/buy) för att förvärva den fullständiga versionen av Aspose.3D.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

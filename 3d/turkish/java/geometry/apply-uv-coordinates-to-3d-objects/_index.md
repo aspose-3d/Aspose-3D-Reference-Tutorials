@@ -59,10 +59,6 @@ url: /tr/java/geometry/apply-uv-coordinates-to-3d-objects/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # uv mapping 3d modeller – Java ile Aspose.3D'de UV Koordinatlarını Oluşturma ve UV'leri 3D Nesnelere Uygulama
 
 ## Giriş
@@ -217,10 +213,3 @@ Bu öğreticide **how to generate UV coordinates** konusunu ve bunları Aspose.3
 - [Java ile FBX'e Doku Gömme – Aspose.3D kullanarak 3D Nesnelere Malzeme Uygulama](/3d/java/geometry/apply-materials-to-3d-objects/)
 - [Java ile Aspose.3D kullanarak Nesnelerde 3D Grafik Normalleri Ayarlama](/3d/java/geometry/set-up-normals-on-3d-objects/)
 - [Java ile UV Mapping Oluşturma – Java ile 3D Modellerde Poligon Manipülasyonu](/3d/java/polygon/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

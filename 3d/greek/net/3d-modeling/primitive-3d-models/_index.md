@@ -9,10 +9,6 @@ url: /el/net/3d-modeling/primitive-3d-models/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία 3D Κουτιού και Κυλίνδρου με Aspose.3D
 
 ## Εισαγωγή
@@ -137,15 +133,8 @@ A5: Ναι, εξερευνήστε περισσότερα tutorials και πα�
 
 ---
 
-**Last Updated:** 2026-03-26  
-**Tested With:** Aspose.3D 24.11 for .NET  
-**Author:** Aspose  
+**Τελευταία ενημέρωση:** 2026-03-26  
+**Δοκιμή με:** Aspose.3D 24.11 for .NET  
+**Συγγραφέας:** Aspose  
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

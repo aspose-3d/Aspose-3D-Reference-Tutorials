@@ -7,10 +7,6 @@ weight: 14
 url: /ko/net/loading-and-saving/pdf/extract-raw-3d-contents/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF에서 Raw 3D 컨텐츠 추출
 
 ## 소개
@@ -96,9 +92,3 @@ A1: 예, Aspose.3D는 광범위한 3D 파일 형식을 지원하므로 다양한
 ### Q5: Aspose.3D에 사용할 수 있는 문서가 있습니까?
 
  A5: 예, 문서를 찾을 수 있습니다.[여기](https://reference.aspose.com/3d/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

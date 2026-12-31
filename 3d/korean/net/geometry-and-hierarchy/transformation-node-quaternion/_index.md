@@ -7,10 +7,6 @@ weight: 20
 url: /ko/net/geometry-and-hierarchy/transformation-node-quaternion/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 쿼터니언으로 노드 변환
 
 ## 소개
@@ -127,10 +123,3 @@ A1: 쿼터니언은 3D 공간에서 회전을 나타내는 데 사용되는 수�
 ### Q5: Aspose.3D에 대한 임시 라이선스를 어떻게 얻나요?
 
  A5: 임시 라이센스 받기[여기](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

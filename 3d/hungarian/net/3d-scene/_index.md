@@ -10,10 +10,6 @@ url: /hu/net/3d-scene/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan mentse el a hálót 3D jelenetekben az Aspose.3D használatával
 
 ## Bevezetés
@@ -91,10 +87,3 @@ V: Az Aspose örökös és előfizetéses licenceket kínál; ingyenes fejleszt�
 **Utolsó frissítés:** 2026-03-26  
 **Tesztelve:** Aspose.3D for .NET 24.11  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -43,10 +43,6 @@ url: /ko/java/linear-extrusion/setting-direction/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 3D 모델에서 압출 방향 변경 – Aspose.3D Java
 
 ## 소개
@@ -171,15 +167,8 @@ scene.save(MyDir + "DirectionInLinearExtrusion.obj", FileFormat.WAVEFRONTOBJ);
 **테스트 환경:** Aspose.3D for Java (latest release)  
 **작성자:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 
 - [형상 압출 방법 - Java에서 선형 압출로 3D 모델 만들기](/3d/java/linear-extrusion/)
 - [Aspose.3D를 사용한 Java 3D 압출 생성](/3d/java/linear-extrusion/performing-linear-extrusion/)
 - [Java 3D 그래픽 튜토리얼 – 선형 압출에서 중심 제어](/3d/java/linear-extrusion/controlling-center/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

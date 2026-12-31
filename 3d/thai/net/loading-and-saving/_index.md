@@ -7,10 +7,6 @@ weight: 27
 url: /th/net/loading-and-saving/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # กำลังโหลดและบันทึก
 
 ## การแนะนำ
@@ -53,7 +49,6 @@ url: /th/net/loading-and-saving/
 ### บันทึก 3D ในรูปแบบ PDF
  สำรวจ Aspose.3D สำหรับ .NET ไลบรารี่ที่ใช้งานง่ายของคุณสำหรับการสร้างแบบจำลองและการเรนเดอร์ 3D ที่ราบรื่น บันทึกโมเดล 3 มิติในรูปแบบ PDF ได้อย่างง่ายดาย[อ่านเพิ่มเติม](./pdf/save-3d-in-pdf/)
 
-
 ## [รูปแบบสามเหลี่ยมสแตนฟอร์ด - PLY](ply)
 ### เข้ารหัส mesh เป็นรูปแบบ PLY โดยตรง
  การเข้ารหัสข้อมูล mesh โดยตรงลงในไฟล์ PLY ทำให้กระบวนการบันทึกโมเดล 3 มิติคล่องตัวขึ้น[อ่านเพิ่มเติม](ply/encode-mesh)
@@ -63,12 +58,10 @@ url: /th/net/loading-and-saving/
 ### เข้ารหัสฉากลงใน Draco ในรูปแบบพอยต์คลาวด์
 เข้ารหัส mesh เป็นจุดคลาวด์ในรูปแบบ PLY ช่วยให้สามารถแสดงข้อมูล 3D ได้อย่างมีประสิทธิภาพ[อ่านเพิ่มเติม](ply/export-to-ply-point-cloud)
 
-
 ## [รองรับ Aveva PDMS RVM](rvm)
 
 ### การอ่านคุณลักษณะ RVM ของฉาก 3 มิติ
  อ่านคุณลักษณะจากไฟล์ภายนอกและรวมเข้ากับฉาก RVM ได้อย่างราบรื่น[อ่านเพิ่มเติม](./rvm/read-existing-attributes/)
-
 
 ## [การสนับสนุนของ Google เดรโก](draco)
 ### เข้ารหัส mesh เป็นรูปแบบ Draco โดยตรง
@@ -91,7 +84,6 @@ url: /th/net/loading-and-saving/
 ### การแปลงวัสดุที่ไม่ใช่ PBR เป็น PBR
  การแปลงวัสดุที่ไม่ใช่ PBR (การเรนเดอร์ตามทางกายภาพ) ไปเป็นวัสดุ PBR ในระหว่างการส่งออก glTF[อ่านเพิ่มเติม](./gltf/non-pbr-to-pbr-material-conversion)
 
-
 ## [รองรับ Autodesk FBX](fbx)
 ### ฝังพื้นผิวลงในไฟล์ FBX
 ฝังพื้นผิวลงในไฟล์ FBX โดยตรง คุณสมบัตินี้ปรับปรุงกระบวนการบรรจุสินทรัพย์ 3 มิติโดยรวมข้อมูลพื้นผิวภายในไฟล์ FBX เอง
@@ -111,9 +103,3 @@ url: /th/net/loading-and-saving/
 ### โหลดพื้นผิวที่ฝังจาก USDZ ไปยังหน่วยความจำ
 
 เข้าถึงข้อมูลพื้นผิวที่ฝังอยู่ภายในไฟล์ USDZ
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

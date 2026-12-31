@@ -7,10 +7,6 @@ weight: 12
 url: /hi/net/rendering/fisheye-lens-effect-3d-scene/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET के लिए Aspose.3D के साथ फिशआई लेंस प्रभाव लागू करना
 
 ## परिचय
@@ -83,9 +79,3 @@ renderer.Execute(fisheye, final);
 3डी दृश्य का आकार मुख्य रूप से सिस्टम संसाधनों द्वारा सीमित है। सुनिश्चित करें कि आपका हार्डवेयर आपके दृश्य के आकार को संभाल सकता है।
 ### क्या मैं फिशआई प्रभाव परिणाम के लिए पीएनजी के बजाय एक अलग आउटपुट प्रारूप का उपयोग कर सकता हूं?
 हां, आप अपनी आवश्यकताओं के आधार पर आउटपुट को विभिन्न छवि प्रारूपों में सहेजने के लिए कोड को संशोधित कर सकते हैं।
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

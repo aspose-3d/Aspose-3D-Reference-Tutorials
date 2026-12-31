@@ -70,10 +70,6 @@ url: /pl/java/transforming-3d-meshes/create-polygons-in-meshes/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tworzenie wielokątów w Javie – samouczek dla siatek 3D z Aspose.3D
 
 ## Wprowadzenie
@@ -182,15 +178,8 @@ A: Odwiedź **[Aspose.3D forum](https://forum.aspose.com/c/3d/18)**, aby uzyska�
 **Testowano z:** Aspose.3D for Java (latest release)  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Powiązane samouczki
 
 - [Jak triangulować siatki dla zoptymalizowanego renderowania w Javie przy użyciu Aspose.3D](/3d/java/geometry/triangulate-meshes-for-optimized-rendering/)
 - [Jak obliczyć normalne siatki i dodać normalne do siatek 3D w Javie (przy użyciu Aspose.3D)](/3d/java/3d-mesh-data/generate-mesh-data/)
 - [Jak triangulować siatkę i generować dane stycznych i binormalnych dla siatek 3D w Javie](/3d/java/transforming-3d-meshes/generate-tangent-binormal-data/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -10,10 +10,6 @@ url: /nl/net/3d-modeling/working-with-cylinder/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een Cilinder met Schuine Bodem te Maken – Aspose.3D voor .NET
 
 ## Inleiding
@@ -134,26 +130,17 @@ Bezoek het **[Aspose.3D‑forum](https://forum.aspose.com/c/3d/18) ** voor commu
 ### Hoe kan ik een tijdelijke licentie verkrijgen?
 Vraag je tijdelijke licentie **[hier](https://purchase.aspose.com/temporary-license/) ** aan.
 
-**Aanvullende V&A**
+### Hoe exporteer ik het model in een ander formaat, zoals STL?
+Vervang `FileFormat.WavefrontOBJ` door `FileFormat.STL` in de `scene.Save`‑aanroep.
 
-**V: Hoe exporteer ik het model in een ander formaat, zoals STL?**  
-A: Vervang `FileFormat.WavefrontOBJ` door `FileFormat.STL` in de `scene.Save`‑aanroep.
+### Kan ik de cilinders na creatie animeren?
+Ja, je kunt key‑frame‑animaties toevoegen aan node‑transformaties met de `Animation`‑klassen die door Aspose.3D worden geleverd.
 
-**V: Kan ik de cilinders na creatie animeren?**  
-A: Ja, je kunt key‑frame‑animaties toevoegen aan node‑transformaties met de `Animation`‑klassen die door Aspose.3D worden geleverd.
-
-**V: Ondersteunt de API .NET Core?**  
-A: De bibliotheek is volledig compatibel met .NET Core, .NET 5+ en .NET 6+.
+### Ondersteunt de API .NET Core?
+De bibliotheek is volledig compatibel met .NET Core, .NET 5+ en .NET 6+.
 
 ---
 
 **Laatst bijgewerkt:** 2026-03-26  
 **Getest met:** Aspose.3D voor .NET (laatste release)  
 **Auteur:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

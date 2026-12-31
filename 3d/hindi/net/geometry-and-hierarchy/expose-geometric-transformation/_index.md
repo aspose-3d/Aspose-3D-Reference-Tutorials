@@ -7,10 +7,6 @@ weight: 13
 url: /hi/net/geometry-and-hierarchy/expose-geometric-transformation/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ज्यामितीय परिवर्तन को उजागर करना
 
 ## परिचय
@@ -104,9 +100,3 @@ A1: Aspose.3D .NET फ्रेमवर्क की एक विस्तृ�
 ### Q5: मैं .NET के लिए Aspose.3D कैसे खरीदूं?
 
  A5: .NET के लिए Aspose.3D खरीदने के लिए, पर जाएँ[खरीद पृष्ठ](https://purchase.aspose.com/buy) Aspose वेबसाइट पर।
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

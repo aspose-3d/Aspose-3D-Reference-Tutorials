@@ -73,10 +73,6 @@ url: /vi/java/3d-mesh-data/generate-mesh-data/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tính vector pháp tuyến của lưới và thêm chúng vào các lưới 3D trong Java bằng Aspose.3D
 
 ## Giới thiệu  
@@ -210,20 +206,12 @@ A: Có, Aspose.3D cung cấp `PolygonModifier.generateTangentBinormal(mesh)` mà
 
 ---
 
-**Last Updated:** 2026-11-17  
-**Tested With:** Aspose.3D for Java 24.11 (phiên bản mới nhất tại thời điểm viết)  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-11-17  
+**Kiểm tra với:** Aspose.3D for Java 24.11 (phiên bản mới nhất tại thời điểm viết)  
+**Tác giả:** Aspose
 
 ## Các hướng dẫn liên quan
 
 - [Cách đặt vector pháp tuyến cho các đối tượng 3D trong Java bằng Aspose.3D Java API](/3d/java/geometry/set-up-normals-on-3d-objects/)
 - [Cách tam giác hoá lưới và tạo dữ liệu Tangent và Binormal cho lưới 3D trong Java](/3d/java/transforming-3d-meshes/generate-tangent-binormal-data/)
 - [Học cách tạo tọa độ UV trong Java – Tạo UV cho mô hình 3D với Aspose.3D](/3d/java/polygon/generate-uv-coordinates/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

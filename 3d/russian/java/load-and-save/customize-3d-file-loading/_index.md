@@ -10,10 +10,6 @@ url: /ru/java/load-and-save/customize-3d-file-loading/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Переворот системы координат – Настройка загрузки 3D‑файлов в Java с Aspose.3D
 
 В постоянно меняющемся мире 3D‑дизайна и разработки **переворот системы координат** при импорте моделей является распространённым требованием. Независимо от того, конвертируете ли вы ресурсы из правосторонней в левостороннюю систему или нужно согласовать модели с конвенциями осей вашего движка, Aspose.3D for Java предоставляет тонкий контроль. В этом руководстве мы покажем, как **настроить импорт 3D** с помощью `LoadOptions` Aspose.3D, охватывая самые популярные форматы, такие как 3DS, OBJ, STL, U3D, glTF, PLY, X и дополнительный FBX.
@@ -186,10 +182,3 @@ A5: Да, временную лицензию можно получить [зд�
 **Последнее обновление:** 2026-02-25  
 **Тестировано с:** Aspose.3D for Java 24.11 (latest)  
 **Автор:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

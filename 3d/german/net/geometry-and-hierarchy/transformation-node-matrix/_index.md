@@ -7,10 +7,6 @@ weight: 21
 url: /de/net/geometry-and-hierarchy/transformation-node-matrix/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Knoten durch Transformationsmatrix transformieren
 
 ## Einführung
@@ -118,9 +114,3 @@ A2: Ja, Sie können mehrere Transformationen kombinieren, indem Sie ihre jeweili
 ### F5: Wo kann ich Hilfe suchen oder mich mit der Aspose.3D-Community verbinden?
 
  A5: Besuchen Sie die[Aspose.3D-Forum](https://forum.aspose.com/c/3d/18) um Fragen zu stellen, Erfahrungen auszutauschen und mit anderen Entwicklern über Aspose.3D in Kontakt zu treten.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

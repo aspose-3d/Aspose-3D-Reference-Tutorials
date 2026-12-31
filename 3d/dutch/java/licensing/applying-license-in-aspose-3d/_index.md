@@ -57,10 +57,6 @@ url: /nl/java/licensing/applying-license-in-aspose-3d/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe Aspose 3D-licentie in Java instellen (set aspose 3d license)
 
 ## Introductie
@@ -195,10 +191,3 @@ Metered metered = new Metered();
 ```java
 metered.setMeteredKey("your-public-key", "your-private-key");
 ```
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 27
 url: /hi/net/loading-and-saving/fbx
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ऑटोडेस्क एफबीएक्स समर्थन
 
 ## परिचय
@@ -32,9 +28,3 @@ Aspose.3D उपयोगकर्ताओं को आसानी से 3D 
 .NET के लिए Aspose.3D के साथ असीमित संभावनाओं की यात्रा पर निकलें। चाहे आप नौसिखिया हों या अनुभवी डेवलपर, हमारे ट्यूटोरियल सभी कौशल स्तरों को पूरा करते हैं। अपने 3D मॉडलिंग अनुभव को बदलें - .NET के लिए Aspose.3D के साथ खोजें, बनाएं और नया करें।
 
 क्या आप अपने 3डी मॉडलिंग कौशल को उन्नत करने के लिए तैयार हैं? ट्यूटोरियल तलाशना शुरू करें. .NET के लिए Aspose.3D की पूरी क्षमता का उपयोग करें और अपनी 3D उत्कृष्ट कृतियों को सहजता से बनाएं।
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

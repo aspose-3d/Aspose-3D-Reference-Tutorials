@@ -7,10 +7,6 @@ weight: 10
 url: /ko/net/license/apply-license/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET용 Aspose.3D에 라이선스 적용
 
 ## 소개
@@ -124,9 +120,3 @@ metered.SetMeteredKey("your-public-key", "your-private-key");
 ### Q5: 라이센스는 어떻게 구매할 수 있나요?
 
  A5: 라이센스 구매[여기](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

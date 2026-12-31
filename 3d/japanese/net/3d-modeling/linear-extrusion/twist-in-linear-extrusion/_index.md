@@ -8,10 +8,6 @@ url: /ja/net/3d-modeling/linear-extrusion/twist-in-linear-extrusion/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 線形押出しでねじれを加える押し出しの作成方法
 
 ## はじめに
@@ -142,13 +138,6 @@ A: **[Aspose Forum](https://forum.aspose.com/c/3d/18)** で Aspose.3D コミュ�
 
 ---
 
-**Last Updated:** 2026-03-23  
-**Tested With:** Aspose.3D 24.11 for .NET  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**最終更新日:** 2026-03-23  
+**テスト環境:** Aspose.3D 24.11 for .NET  
+**作者:** Aspose  

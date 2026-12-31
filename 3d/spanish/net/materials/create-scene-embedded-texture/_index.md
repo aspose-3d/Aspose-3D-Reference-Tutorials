@@ -7,10 +7,6 @@ weight: 10
 url: /es/net/materials/create-scene-embedded-texture/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear una escena con textura incrustada
 
 ## Introducción
@@ -115,9 +111,3 @@ R: Aspose.3D proporciona capacidades de animación; consulte la documentación p
  R: Visita el[Foro Aspose.3D](https://forum.aspose.com/c/3d/18) para apoyo y debates de la comunidad.
 ### P: ¿Puedo utilizar Aspose.3D para proyectos comerciales?
  R: Sí, puedes comprar una licencia.[aquí](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

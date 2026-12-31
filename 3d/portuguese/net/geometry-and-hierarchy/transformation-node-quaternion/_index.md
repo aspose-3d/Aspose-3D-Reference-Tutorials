@@ -7,10 +7,6 @@ weight: 20
 url: /pt/net/geometry-and-hierarchy/transformation-node-quaternion/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Transformando Nó por Quaternion
 
 ## Introdução
@@ -127,10 +123,3 @@ A1: Quaternions são entidades matemáticas usadas para representar rotações n
 ### Q5: Como obtenho uma licença temporária para Aspose.3D?
 
  A5: Obtenha uma licença temporária[aqui](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

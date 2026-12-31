@@ -7,10 +7,6 @@ weight: 12
 url: /vi/net/loading-and-saving/detect-format/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Phát hiện định dạng
 
 ## Giới thiệu
@@ -99,9 +95,3 @@ Câu trả lời 1: Có, Aspose.3D hỗ trợ nhiều định dạng tệp 3D, m
 ### Câu hỏi 5: Tôi có thể dùng thử Aspose.3D miễn phí trước khi mua không?
 
  A5: Chắc chắn rồi! Tải xuống phiên bản dùng thử miễn phí từ[Bản phát hành Aspose.3D](https://releases.aspose.com/) để trải nghiệm trực tiếp khả năng của nó.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

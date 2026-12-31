@@ -7,10 +7,6 @@ weight: 10
 url: /zh/net/materials/create-scene-embedded-texture/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 创建带有嵌入纹理的场景
 
 ## 介绍
@@ -115,9 +111,3 @@ A：Aspose.3D提供动画功能；请参阅文档以获取详细说明。
 答：访问[Aspose.3D 论坛](https://forum.aspose.com/c/3d/18)以获得社区支持和讨论。
 ### 问：我可以将 Aspose.3D 用于商业项目吗？
 答：是的，您可以购买许可证[这里](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

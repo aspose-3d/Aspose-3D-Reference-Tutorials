@@ -7,10 +7,6 @@ weight: 11
 url: /net/rendering/capture-viewport/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Capturing Viewports in 3D Scenes
 
 ## Introduction
@@ -130,10 +126,3 @@ A4: Yes, you can access a free trial [here](https://releases.aspose.com/).
 ### Q5: How can I seek help or participate in the community?
 
 A5: Join the Aspose.3D community on the [support forum](https://forum.aspose.com/c/3d/18) for assistance and collaboration.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

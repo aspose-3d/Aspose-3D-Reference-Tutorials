@@ -48,10 +48,6 @@ url: /th/java/rendering-3d-scenes/manual-render-targets/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # aspose 3d render texture – สร้าง Render Texture Java ด้วยการควบคุม Render Target ด้วยตนเอง
 
 ## บทนำ
@@ -256,11 +252,3 @@ ImageIO.write(image, "png", new File(output));
 - [วิธีการเรนเดอร์ 3D Scene ใน Java – เทคนิคการเรนเดอร์พื้นฐาน](/3d/java/rendering-3d-scenes/basic-rendering/)
 - [บทเรียนกราฟิก 3D Java - สร้าง Scene ลูกบาศก์ 3D ด้วย Aspose.3D](/3d/java/geometry/create-3d-cube-scene/)
 - [วิธีฝังเทกซ์เจอร์ใน FBX ด้วย Java – ใช้วัสดุกับวัตถุ 3D ด้วย Aspose.3D](/3d/java/geometry/apply-materials-to-3d-objects/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

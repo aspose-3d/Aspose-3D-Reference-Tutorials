@@ -70,10 +70,6 @@ url: /ar/java/transforming-3d-meshes/create-polygons-in-meshes/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مضلعات java – دليل للرسومات ثلاثية الأبعاد باستخدام Aspose.3D
 
 ## المقدمة
@@ -185,15 +181,8 @@ mesh.createPolygon(0, 1, 2, 3);
 **تم الاختبار باستخدام:** Aspose.3D for Java (latest release)  
 **المؤلف:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 
 - [تعلم كيفية مثلثية الشبكات لأداء محسّن في Java باستخدام Aspose.3D](/3d/java/geometry/triangulate-meshes-for-optimized-rendering/)
 - [كيفية حساب المتجهات العمودية للشبكة وإضافة المتجهات العمودية إلى الشبكات ثلاثية الأبعاد في Java (باستخدام Aspose.3D)](/3d/java/3d-mesh-data/generate-mesh-data/)
 - [كيفية مثلثية الشبكة وتوليد بيانات الظل المماسية والبيانية للشبكات ثلاثية الأبعاد في Java](/3d/java/transforming-3d-meshes/generate-tangent-binormal-data/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

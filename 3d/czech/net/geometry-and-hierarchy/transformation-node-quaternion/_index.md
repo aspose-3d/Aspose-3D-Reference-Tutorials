@@ -7,10 +7,6 @@ weight: 20
 url: /cs/net/geometry-and-hierarchy/transformation-node-quaternion/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Transforming Node by Quaternion
 
 ## Úvod
@@ -127,10 +123,3 @@ A1: Čtveřice jsou matematické entity používané k reprezentaci rotací ve 3
 ### Q5: Jak získám dočasnou licenci pro Aspose.3D?
 
  A5: Získejte dočasnou licenci[tady](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

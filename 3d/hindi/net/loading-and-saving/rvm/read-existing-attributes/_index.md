@@ -7,10 +7,6 @@ weight: 18
 url: /hi/net/loading-and-saving/rvm/read-existing-attributes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # विशेषताओं के साथ दृश्य पढ़ना
 
 ## परिचय
@@ -40,8 +36,6 @@ using Aspose.ThreeD;
 
 ये नामस्थान हमारे 3डी हेरफेर के लिए आवश्यक बिल्डिंग ब्लॉक प्रदान करेंगे।
 
-
-
 ## चरण 1: आरवीएम फ़ाइल लोड करें
 ```csharp
 Scene scene = Scene.FromFile("att-test.rvm");
@@ -49,11 +43,10 @@ Scene scene = Scene.FromFile("att-test.rvm");
 
 Aspose.3D बाहरी विशेषता फ़ाइल लोड करेगा`att-test.att` `att-test.attrib` या`att-test.txt` यदि यह उसी निर्देशिका में मौजूद है तो स्वचालित रूप से।
 
-
 ## चरण 2: विशेषता फ़ाइल को मैन्युअल रूप से लोड करें
 
-``सीशार्प
-FileFormat.RvmBinary.LoadAttributes(दृश्य, "विशेषता-फ़ाइल.att");
+```csharp
+FileFormat.RvmBinary.LoadAttributes(scene, "attribute-file.att");
 ```
 
 If the attribute file has different name or in different directory, you can use this way to manually load the attribute file and apply attributes to the scene.
@@ -85,9 +78,3 @@ A4: You can acquire a temporary license [here](https://buy.aspose.com/temporary-
 ### Q5: Where can I purchase Aspose.3D for .NET?
 
 A5: Visit the [purchase page](https://Aspose.3D का पूर्ण संस्करण प्राप्त करने के लिए buy.aspose.com/buy)।
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

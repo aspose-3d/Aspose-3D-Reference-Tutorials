@@ -10,10 +10,6 @@ url: /th/net/animation/property-to-document/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีทำให้ลูกบาศก์เคลื่อนไหวในฉาก 3D ด้วย Aspose.3D สำหรับ .NET
 
 ## บทนำ
@@ -171,19 +167,17 @@ A4: เยี่ยมชม [ฟอรั่ม Aspose.3D](https://forum.aspose
 ### Q5: ฉันสามารถขอรับไลเซนส์ชั่วคราวได้หรือไม่?
 A5: มี, คุณสามารถรับไลเซนส์ชั่วคราว [ที่นี่](https://purchase.aspose.com/temporary-license/).
 
-## FAQ เพิ่มเติม (AI‑Optimized)
+### Q6: ฉันสามารถทำแอนิเมชันคุณสมบัติอื่น ๆ เช่น การหมุนหรือการสเกลได้หรือไม่?
+A6: แน่นอน ใช้ `cube1.Transform.FindProperty("Rotation")` หรือ `"Scale"` และผูกลำดับ keyframe ในลักษณะเดียวกัน
 
-**Q: ฉันสามารถทำแอนิเมชันคุณสมบัติอื่น ๆ เช่น การหมุนหรือการสเกลได้หรือไม่?**  
-A: แน่นอน ใช้ `cube1.Transform.FindProperty("Rotation")` หรือ `"Scale"` และผูกลำดับ keyframe ในลักษณะเดียวกัน
+### Q7: Aspose.3D รองรับประเภทการแทรกค่ากลาง keyframe นอกเหนือจาก Bezier และ Linear หรือไม่?
+A7: ใช่, ยังรองรับ `Interpolation.Step` และ `Interpolation.Cubic` เพื่อการควบคุมที่มากขึ้น
 
-**Q: Aspose.3D รองรับประเภทการแทรกค่ากลาง keyframe นอกเหนือจาก Bezier และ Linear หรือไม่?**  
-A: ใช่, ยังรองรับ `Interpolation.Step` และ `Interpolation.Cubic` เพื่อการควบคุมที่มากขึ้น
+### Q8: ฉันจะดูตัวอย่างแอนิเมชันก่อนการส่งออกได้อย่างไร?
+A8: Aspose.3D มีตัวดูอย่างง่ายใน API; หรือคุณสามารถโหลด FBX ที่ส่งออกไปยังโปรแกรมดู 3D เช่น Autodesk FBX Review
 
-**Q: ฉันจะดูตัวอย่างแอนิเมชันก่อนการส่งออกได้อย่างไร?**  
-A: Aspose.3D มีตัวดูอย่างง่ายใน API; หรือคุณสามารถโหลด FBX ที่ส่งออกไปยังโปรแกรมดู 3D เช่น Autodesk FBX Review
-
-**Q: สามารถทำแอนิเมชันหลายลูกบาศก์พร้อมกันได้หรือไม่?**  
-A: สร้างโหนดแยกสำหรับแต่ละลูกบาศก์ ดึงคุณสมบัติเฉพาะของแต่ละอัน และผูกลำดับ keyframe อย่างอิสระ
+### Q9: สามารถทำแอนิเมชันหลายลูกบาศก์พร้อมกันได้หรือไม่?
+A9: สร้างโหนดแยกสำหรับแต่ละลูกบาศก์ ดึงคุณสมบัติเฉพาะของแต่ละอัน และผูกลำดับ keyframe อย่างอิสระ
 
 ## สรุป
 
@@ -194,10 +188,3 @@ A: สร้างโหนดแยกสำหรับแต่ละลู�
 **อัปเดตล่าสุด:** 2026-03-28  
 **ทดสอบด้วย:** Aspose.3D 24.11 for .NET  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

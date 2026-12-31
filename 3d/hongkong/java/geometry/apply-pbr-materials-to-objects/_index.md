@@ -52,10 +52,6 @@ url: /zh-hant/java/geometry/apply-pbr-materials-to-objects/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中匯出 STL – 使用 Aspose.3D 建立 3D 場景
 
 ## 介紹
@@ -196,10 +192,3 @@ scene.save(MyDir + "PBR_Material_Box_Out.stl", FileFormat.STLASCII);
 - [使用 Aspose 3D Java 建立 3D 場景](/3d/java/3d-scenes-and-models/)
 - [如何將場景匯出為 FBX 並在 Java 中取得 3D 場景資訊](/3d/java/3d-scenes-and-models/get-scene-information/)
 - [如何匯出 OBJ - 調整平面方向以在 Java 中精確定位 3D 場景](/3d/java/3d-scenes-and-models/change-plane-orientation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

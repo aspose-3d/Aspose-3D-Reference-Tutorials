@@ -7,10 +7,6 @@ weight: 13
 url: /es/net/loading-and-saving/ply/encode-mesh/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Codificación de malla en formato PLY
 
 ## Introducción
@@ -62,9 +58,3 @@ Sí, Aspose.3D se integra perfectamente con varios proyectos .NET, proporcionand
  Visita el foro de Aspose.3D[aquí](https://forum.aspose.com/c/3d/18) para conectarse con la comunidad y buscar ayuda.
 ### 5. ¿Existe una prueba gratuita disponible para Aspose.3D?
  ¡Ciertamente! Explore las capacidades de Aspose.3D con una prueba gratuita[aquí](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

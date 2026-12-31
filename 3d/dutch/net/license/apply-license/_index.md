@@ -7,10 +7,6 @@ weight: 10
 url: /nl/net/license/apply-license/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Licentie toepassen op Aspose.3D voor .NET
 
 ## Invoering
@@ -124,9 +120,3 @@ Gefeliciteerd! U hebt met succes geleerd hoe u een licentie kunt aanvragen voor 
 ### Vraag 5: Hoe kan ik een licentie kopen?
 
  A5: Koop uw licentie[hier](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

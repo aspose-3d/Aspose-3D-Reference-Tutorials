@@ -7,10 +7,6 @@ weight: 26
 url: /id/net/meshes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jerat
 
 ## Perkenalan
@@ -29,20 +25,17 @@ Memberdayakan pengguna untuk melakukan triangulasi semua poligon dalam sebuah ad
 
 [Baca tutorialnya: Membangun Data Tangen dan Binormal](./convert-polygons-to-triangles/)
 
- 
 ## Hasilkan koordinat tekstur untuk mesh
 
 Aspose.3D memfasilitasi pembuatan koordinat tekstur untuk jerat, meningkatkan realisme visual dan kompatibilitas dengan rendering yang dipetakan tekstur. Fitur ini mengotomatiskan proses penetapan koordinat UV ke simpul mesh, memastikan pemetaan tekstur yang akurat dan meningkatkan fidelitas visual dalam adegan dan model 3D.
 
 [Baca tutorialnya: Menghasilkan koordinat tekstur](./generate-uv-coordinates/)
 
-
 ## Mengubah Primitif menjadi Mesh
 
 Temukan kekuatan Aspose.3D untuk .NET! Pelajari cara dengan mudah mengonversi primitif seperti Kotak/Bola/Silinder menjadi Mesh serbaguna, sehingga meningkatkan permainan grafis 3D Anda. Panduan langkah demi langkah kami memastikan proses integrasi yang lancar.
 
 [Baca tutorial: Mengubah Primitif ke Mesh](./convert-primitive-to-mesh/)
-
 
 ## Ubah Sphere Mesh menjadi Triangle Mesh dengan tata letak memori khusus
 
@@ -75,9 +68,3 @@ Kuasai seni memisahkan jerat 3D berdasarkan material dengan Aspose.3D untuk .NET
 [Baca tutorialnya: Split Mesh berdasarkan Material](./split-mesh-by-material/)
 
 Kesimpulannya, tutorial Aspose.3D untuk .NET kami menawarkan panduan komprehensif untuk menguasai berbagai aspek pemodelan 3D. Selami, tingkatkan keterampilan Anda, dan tingkatkan game pengembangan 3D Anda!
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

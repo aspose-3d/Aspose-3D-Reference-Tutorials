@@ -78,10 +78,6 @@ url: /hu/java/3d-mesh-data/compress-meshes-google-draco/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan csökkentsük a 3d modell méretét Java gömb hálóval és Draco
 
 ## Bevezetés
@@ -230,10 +226,3 @@ Ebben az útmutatóban bemutattuk, hogyan **csökkenthetjük a 3d modell méret�
 - [3D fájlméret csökkentése – Jelenetek tömörítése Aspose.3D for Java használatával](/3d/java/3d-scenes-and-models/compress-3d-scenes/)
 - [Draco pontfelhő generálása gömbökkel az Aspose.3D for Java segítségével](/3d/java/point-clouds/generate-point-clouds-spheres-java/)
 - [Ismerje meg, hogyan trianguláljon hálókat optimalizált rendereléshez Java‑ban az Aspose.3D használatával](/3d/java/geometry/triangulate-meshes-for-optimized-rendering/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

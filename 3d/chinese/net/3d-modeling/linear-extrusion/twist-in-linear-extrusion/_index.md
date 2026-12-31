@@ -8,10 +8,6 @@ url: /zh/net/3d-modeling/linear-extrusion/twist-in-linear-extrusion/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在线性挤压中创建带扭转的挤压
 
 ## 介绍
@@ -145,10 +141,3 @@ A: 加入 Aspose.3D 社区 **[Aspose Forum](https://forum.aspose.com/c/3d/18)**�
 **最后更新：** 2026-03-23  
 **测试环境：** Aspose.3D 24.11 for .NET  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

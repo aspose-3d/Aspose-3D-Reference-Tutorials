@@ -10,10 +10,6 @@ url: /cs/net/3d-scene/save-3d-meshes-binary-format/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložte 3D síť v vlastním binárním formátu pomocí Aspose.3D pro .NET
 
 ## Úvod
@@ -200,13 +196,6 @@ A: Implementujte odpovídající binární čtečku, která načte transformačn
 
 ---
 
-**Last Updated:** 2026-03-28  
+**Poslední aktualizace:** 2026-03-28  
 **Testováno s:** Aspose.3D 24.11 pro .NET (nejnovější v době psaní)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

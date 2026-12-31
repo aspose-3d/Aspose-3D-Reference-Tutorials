@@ -10,10 +10,6 @@ url: /ar/net/3d-modeling/linear-extrusion/performing-linear-extrusion/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تنفيذ البثق الخطي
 
 ## مقدمة:
@@ -131,10 +127,3 @@ scene.Save(RunExamples.GetOutputFilePath("LinearExtrusion.obj"), FileFormat.Wave
 **آخر تحديث:** 2026-03-23  
 **تم الاختبار مع:** Aspose.3D for .NET (latest release)  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

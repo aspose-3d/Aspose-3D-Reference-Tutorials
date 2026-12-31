@@ -7,10 +7,6 @@ weight: 21
 url: /zh/net/meshes/split-all-meshes-by-material/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 按材质分割场景的所有网格
 
 ## 介绍
@@ -72,9 +68,3 @@ Aspose.3D 主要是为.NET 设计的，但它通过.NET 语言绑定提供与其
 参观[Aspose.3D 论坛](https://forum.aspose.com/c/3d/18)以获得社区支持和讨论。
 ### 5. 我可以获得临时许可证吗？
 是的，您可以获得临时许可证[这里](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 11
 url: /cs/net/materials/dump-embedded-textures/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dumping Embedded Textures
 
 ## Úvod
@@ -77,9 +73,3 @@ Odpověď: Aspose.3D primárně podporuje jazyky .NET, ale můžete prozkoumat o
  Odpověď: Ano, je k dispozici dočasná licence[tady](https://purchase.aspose.com/temporary-license/).
 ### Otázka: Kde najdu komplexní dokumentaci k Aspose.3D?
  Odpověď: Dokumentace je přístupná[tady](https://reference.aspose.com/3d/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

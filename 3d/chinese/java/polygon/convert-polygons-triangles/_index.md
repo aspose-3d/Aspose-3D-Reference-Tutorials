@@ -37,10 +37,6 @@ url: /zh/java/polygon/convert-polygons-triangles/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何对网格进行三角化 – 在 Java 3D 中使用 Aspose 将多边形转换为三角形
 
 ## 介绍
@@ -159,11 +155,3 @@ scene.save(MyDir + "triangulated_out.fbx", FileFormat.FBX7400ASCII);
 - [如何在 Java 中计算网格法线并为 3D 网格添加法线（使用 Aspose.3D）](/3d/java/3d-mesh-data/generate-mesh-data/)
 - [如何在 Java 中使用 Aspose.3D 按材质拆分网格](/3d/java/3d-mesh-data/split-meshes-by-material/)
 - [如何在 Java 中对网格进行三角化并生成切线和双法线数据](/3d/java/transforming-3d-meshes/generate-tangent-binormal-data/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

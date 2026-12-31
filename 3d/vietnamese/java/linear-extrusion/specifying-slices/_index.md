@@ -58,10 +58,6 @@ url: /vi/java/linear-extrusion/specifying-slices/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Đùn 3D với Các Lát – Aspose.3D cho Java
 
 ## Giới thiệu
@@ -179,10 +175,3 @@ A: Có, giấy phép tạm thời có thể được mua [tại đây](https://p
 **Cập nhật lần cuối:** 2026-05-24  
 **Kiểm tra với:** Aspose.3D cho Java 24.11 (phiên bản mới nhất tại thời điểm viết)  
 **Tác giả:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

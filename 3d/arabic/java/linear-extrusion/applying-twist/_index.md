@@ -65,10 +65,6 @@ url: /ar/java/linear-extrusion/applying-twist/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose 3D Java: إنشاء مشهد ثلاثي الأبعاد مع استخراج ملتوي
 
 في هذا **java 3d scene** ستتعلم كيفية **إنشاء مشهد ثلاثي الأبعاد**، وتطبيق *linear extrusion twist*، وأخيرًا **تصدير ملفات OBJ Java** باستخدام **Aspose 3D Java**. سواء كنت تبني أصلًا للعبة، أو نموذجًا أوليًا CAD، أو تأثيرًا بصريًا، فإن إضافة الالتواء أثناء الاستخراج يمنح نماذجك مظهرًا ديناميكيًا يشبه الحلزون لا يمكن تحقيقه مع الاستخراج العادي.
@@ -252,10 +248,3 @@ scene.save(MyDir + "TwistInLinearExtrusion.obj", FileFormat.WAVEFRONTOBJ);
 - [كيفية إنشاء مشهد 3d مع إزاحة الالتواء في الاستخراج الخطي باستخدام Aspose.3D for Java](/3d/java/linear-extrusion/using-twist-offset/)
 - [كيفية ضبط الاتجاه في الاستخراج الخطي باستخدام Aspose.3D for Java](/3d/java/linear-extrusion/setting-direction/)
 - [إنشاء استخراج 3D Java باستخدام Aspose.3D](/3d/java/linear-extrusion/performing-linear-extrusion/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

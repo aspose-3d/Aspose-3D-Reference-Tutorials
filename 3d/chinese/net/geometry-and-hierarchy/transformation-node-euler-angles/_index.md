@@ -7,10 +7,6 @@ weight: 19
 url: /zh/net/geometry-and-hierarchy/transformation-node-euler-angles/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 通过欧拉角变换节点
 
 ## 介绍
@@ -49,7 +45,6 @@ Scene scene = new Scene();
 ```
 
 首先使用创建一个新的 3D 场景`Scene`班级。
-
 
 ## 第 2 步：使用原始 Box 创建网格
 
@@ -119,9 +114,3 @@ A2：是的，您可以组合并应用多种变换来实现复杂的效果。
 ### Q5：需要帮助或有具体问题吗？
 
  A5：访问[Aspose.3D 论坛](https://forum.aspose.com/c/3d/18)以获得社区支持。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

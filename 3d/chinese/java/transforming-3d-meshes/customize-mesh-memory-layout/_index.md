@@ -45,10 +45,6 @@ url: /zh/java/transforming-3d-meshes/customize-mesh-memory-layout/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中将网格转换为三角形并自定义布局
 
 ## 介绍
@@ -178,8 +174,3 @@ System.out.println("\nConverted a Box mesh to triangle mesh with custom memory l
 - [学习如何使用 Aspose.3D 在 Java 中对网格进行三角化以实现优化渲染](/3d/java/geometry/triangulate-meshes-for-optimized-rendering/)
 - [如何在 Java 中计算网格法线并向 3D 网格添加法线（使用 Aspose.3D）](/3d/java/3d-mesh-data/generate-mesh-data/)
 - [如何在 Java 中使用 Aspose.3D 按材质拆分网格](/3d/java/3d-mesh-data/split-meshes-by-material/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -47,10 +47,6 @@ url: /vi/java/transforming-3d-meshes/customize-mesh-memory-layout/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách chuyển đổi lưới sang tam giác và tùy chỉnh bố cục trong Java
 
 ## Giới thiệu
@@ -178,8 +174,3 @@ A: Có, giấy phép tạm thời có thể mua tại [temporary license purchas
 - [Tìm hiểu cách tam giác hoá Mesh để tối ưu hoá việc render trong Java bằng Aspose.3D](/3d/java/geometry/triangulate-meshes-for-optimized-rendering/)
 - [Cách tính chuẩn Mesh và thêm chuẩn vào Mesh 3D trong Java (Sử dụng Aspose.3D)](/3d/java/3d-mesh-data/generate-mesh-data/)
 - [Cách tách Mesh theo vật liệu trong Java bằng Aspose.3D](/3d/java/3d-mesh-data/split-meshes-by-material/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -37,10 +37,6 @@ url: /vi/java/load-and-save/read-existing-3d-scenes/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đọc 3D Scene Java: Tải Các Cảnh 3D Hiện Có Một Cách Dễ Dàng Với Aspose.3D
 
 ## Giới thiệu
@@ -161,20 +157,12 @@ Chúc mừng! Bạn giờ đã biết cách **đọc 3d scene java** bằng Aspo
 
 ---
 
-**Last Updated:** 2026-07-04  
-**Tested With:** Aspose.3D for Java 24.12 (latest at time of writing)  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-07-04  
+**Kiểm tra với:** Aspose.3D for Java 24.12 (latest at time of writing)  
+**Tác giả:** Aspose
 
 ## Hướng dẫn liên quan
 
 - [chuyển đổi tệp 3d java – Lưu Cảnh 3D với Aspose.3D](/3d/java/load-and-save/save-3d-scenes/)
 - [Cách Đọc Tệp 3D trong Java với Aspose.3D](/3d/java/load-and-save/detect-3d-file-formats/)
 - [Lưu Cảnh 3D Đã Render thành Tệp Hình Ảnh với Aspose.3D cho Java](/3d/java/rendering-3d-scenes/render-to-file/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -43,10 +43,6 @@ url: /ar/java/point-clouds/export-3d-scenes-point-clouds-java/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تصدير مشاهد 3D كسحب نقاط باستخدام Aspose.3D للـ Java
 
 ## مقدمة
@@ -158,16 +154,14 @@ scene.save("Your Document Directory" + "export3DSceneAsPointCloud.obj", opt);
 **س5: هل ترغب في شراء Aspose.3D للـ Java؟**  
 ج5: استكشف خيارات الشراء [هنا](https://purchase.aspose.com/buy).
 
-## أسئلة شائعة
+**س6: هل يمكنني استخدام سحب نقاط OBJ المُصدَّر في Unity؟**  
+ج6: نعم، مستورد OBJ في Unity يقرأ بيانات الرؤوس، لذا سيظهر سحب النقاط كمجموعة من النقاط.
 
-**س: هل يمكنني استخدام سحب نقاط OBJ المُصدَّر في Unity؟**  
-ج: نعم، مستورد OBJ في Unity يقرأ بيانات الرؤوس، لذا سيظهر سحب النقاط كمجموعة من النقاط.
+**س7: هل هناك طريقة للتحكم في حجم النقطة عند عرض ملف OBJ؟**  
+ج7: حجم النقطة هو إعداد عرض؛ يمكنك ضبطه في العارض أو محرك الرسومات بعد الاستيراد.
 
-**س: هل هناك طريقة للتحكم في حجم النقطة عند عرض ملف OBJ؟**  
-ج: حجم النقطة هو إعداد عرض؛ يمكنك ضبطه في العارض أو محرك الرسومات بعد الاستيراد.
-
-**س: هل يدعم Aspose.3D صيغ سحب نقاط أخرى مثل PLY؟**  
-ج: حاليًا يتم دعم OBJ فقط لتصدير سحب النقاط؛ يمكنك تحويل OBJ إلى PLY باستخدام أدوات طرف ثالث إذا لزم الأمر.
+**س8: هل يدعم Aspose.3D صيغ سحب نقاط أخرى مثل PLY؟**  
+ج8: حاليًا يتم دعم OBJ فقط لتصدير سحب النقاط؛ يمكنك تحويل OBJ إلى PLY باستخدام أدوات طرف ثالث إذا لزم الأمر.
 
 ---
 
@@ -175,15 +169,8 @@ scene.save("Your Document Directory" + "export3DSceneAsPointCloud.obj", opt);
 **تم الاختبار مع:** Aspose.3D للـ Java 24.12  
 **المؤلف:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 
 - [How to Convert Mesh to Point Cloud in Java with Aspose.3D](/3d/java/point-clouds/create-point-clouds-java/)
 - [How to Export PLY - Point Clouds with Aspose.3D for Java](/3d/java/point-clouds/export-point-clouds-ply-java/)
 - [Import PLY File Java – Load PLY Point Clouds Seamlessly](/3d/java/point-clouds/load-ply-point-clouds-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

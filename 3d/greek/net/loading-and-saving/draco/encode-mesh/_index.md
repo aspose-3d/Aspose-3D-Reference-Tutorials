@@ -7,10 +7,6 @@ weight: 19
 url: /el/net/loading-and-saving/draco/encode-mesh/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Κωδικοποίηση 3D Mesh σε μορφή Google Draco
 
 ## Εισαγωγή
@@ -64,9 +60,3 @@ File.WriteAllBytes("YourOutputDirectory/SphereMeshtoDRC_Out.drc", b);
 Μια προσωρινή άδεια σάς επιτρέπει να αξιολογήσετε την πλήρη έκδοση του Aspose.3D για περιορισμένο χρονικό διάστημα.
 ### Πού μπορώ να βρω αναλυτική τεκμηρίωση για το Aspose.3D για .NET;
  Αναφέρομαι στο[τεκμηρίωση](https://reference.aspose.com/3d/net/) για ολοκληρωμένη ενημέρωση.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

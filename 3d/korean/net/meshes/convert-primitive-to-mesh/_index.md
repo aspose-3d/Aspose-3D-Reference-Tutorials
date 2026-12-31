@@ -7,10 +7,6 @@ weight: 12
 url: /ko/net/meshes/convert-primitive-to-mesh/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 파라메트릭 프리미티브를 메시로 변환
 
 ## 소개
@@ -26,7 +22,6 @@ Aspose.3D의 기본 모양은 절차적 모델링을 위한 구성 요소 역할
 3D 시각화, 시뮬레이션 또는 게임 자산을 생성하는 경우 Aspose.3D의 기본 요소는 절차적 모델링을 위한 견고한 기반을 제공합니다. 기본 요소를 프로그래밍 방식으로 정의하고 조작하는 기능을 사용하면 3D 콘텐츠 제작 파이프라인을 간소화하고 인상적인 3D 모델을 효율적으로 구축할 수 있습니다.
 
 이 튜토리얼에서는 Aspose.3D를 사용하여 상자, 구, 원통 및 피라미드와 같은 기본 모양을 3D 메시로 변환하여 프로그래밍 방식으로 복잡한 3D 모델을 만드는 방법을 배웁니다.
-
 
 ## 전제 조건
 튜토리얼을 시작하기 전에 다음 전제 조건이 충족되었는지 확인하세요.
@@ -79,9 +74,3 @@ Console.WriteLine("\nConverted the primitive Box to a mesh successfully.\nFile s
  예, Aspose.3D를 탐색해 보세요.[무료 시험판](https://releases.aspose.com/) 약속을 하기 전에 그 능력을 경험해 보세요.
 ### 테스트 목적으로 임시 라이센스를 얻을 수 있나요?
  예, 확보하세요[임시 면허증](https://purchase.aspose.com/temporary-license/) Aspose.3D를 종합적으로 평가합니다.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

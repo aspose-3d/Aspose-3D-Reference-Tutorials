@@ -57,10 +57,6 @@ url: /tr/java/linear-extrusion/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Şekli Ekstrüde Etme – Java'da Lineer Ekstrüzyon ile 3B Modeller Oluşturma
 
 Java uygulamasında **şekli nasıl ekstrüde ederim** diye merak ettiyseniz, doğru yerdesiniz. Bu öğreticide Aspose.3D for Java'nın lineer ekstrüzyon özelliklerini adım adım inceleyecek, basit 2‑D profilleri tam teşekküllü 3‑D modellere nasıl dönüştüreceğinizi göstereceğiz. CAD tarzı bir görüntüleyici, bir oyun varlık hattı oluşturuyor ya da sadece geometrilerle deneme yapıyor olun, lineer ekstrüzyonu ustalaşmak, sadece birkaç satır kodla karmaşık şekiller yaratma konusunda size güven verecek.
@@ -164,9 +160,3 @@ A: Evet, “Applying Twist” ve “Using Twist Offset” öğreticileri, aynı 
 **Son Güncelleme:** 2026-05-24  
 **Test Edilen:** Aspose.3D for Java 24.11  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

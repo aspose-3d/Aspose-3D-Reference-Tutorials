@@ -75,10 +75,6 @@ url: /hi/java/3d-mesh-data/generate-mesh-data/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.3D का उपयोग करके जावा में मेष नॉर्मल्स की गणना कैसे करें और उन्हें 3D मेष में जोड़ें
 
 ## परिचय  
@@ -220,10 +216,3 @@ A: हाँ, Aspose.3D `PolygonModifier.generateTangentBinormal(mesh)` प्�
 - [जावा में Aspose.3D Java API का उपयोग करके 3D ऑब्जेक्ट्स पर नॉर्मल्स सेट कैसे करें](/3d/java/geometry/set-up-normals-on-3d-objects/)
 - [जावा में 3D मेष के लिए मेष को ट्रायएंगलेट कैसे करें और टैंजेंट व बिनॉर्मल डेटा जनरेट करें](/3d/java/transforming-3d-meshes/generate-tangent-binormal-data/)
 - [जावा में UV कोऑर्डिनेट्स बनाना सीखें – Aspose.3D के साथ 3D मॉडल्स के लिए UV जनरेट करें](/3d/java/polygon/generate-uv-coordinates/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

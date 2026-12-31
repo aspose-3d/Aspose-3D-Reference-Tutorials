@@ -7,10 +7,6 @@ weight: 12
 url: /ar/net/meshes/convert-primitive-to-mesh/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل البدائية البارامترية إلى شبكة
 
 ## مقدمة
@@ -26,7 +22,6 @@ url: /ar/net/meshes/convert-primitive-to-mesh/
 سواء كنت تقوم بإنشاء تصورات ثلاثية الأبعاد، أو عمليات محاكاة، أو أصول لعبة، فإن أساسيات Aspose.3D توفر أساسًا متينًا للنمذجة الإجرائية. من خلال القدرة على تحديد العناصر الأولية ومعالجتها برمجيًا، يمكنك تبسيط مسار إنشاء المحتوى ثلاثي الأبعاد الخاص بك وإنشاء نماذج ثلاثية الأبعاد رائعة بكفاءة.
 
 ستتعلم في هذا البرنامج التعليمي كيفية تحويل الأشكال البدائية مثل الصناديق والمجالات والأسطوانات والأهرامات إلى شبكات ثلاثية الأبعاد باستخدام Aspose.3D، مما يتيح لك إنشاء نماذج ثلاثية الأبعاد معقدة برمجيًا.
-
 
 ## المتطلبات الأساسية
 قبل الغوص في البرنامج التعليمي، تأكد من توفر المتطلبات الأساسية التالية:
@@ -79,9 +74,3 @@ Console.WriteLine("\nConverted the primitive Box to a mesh successfully.\nFile s
  نعم، استكشف Aspose.3D باستخدام[تجربة مجانية](https://releases.aspose.com/) لتجربة قدراتها قبل الالتزام.
 ### هل يمكنني الحصول على ترخيص مؤقت لأغراض الاختبار؟
  نعم آمن أ[ترخيص مؤقت](https://purchase.aspose.com/temporary-license/) لتقييم Aspose.3D بشكل شامل.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

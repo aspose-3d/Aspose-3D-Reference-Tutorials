@@ -57,10 +57,6 @@ url: /el/java/linear-extrusion/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Εξωθήσετε Σχήμα – Δημιουργία 3D Μοντέλων με Γραμμική Εξώθηση σε Java
 
 Αν ποτέ αναρωτηθήκατε **πώς να εξωθήσετε σχήμα** σε μια εφαρμογή Java, βρίσκεστε στο σωστό μέρος. Σε αυτό το tutorial θα περάσουμε από τις δυνατότητες γραμμικής εξώθησης του Aspose.3D for Java, δείχνοντάς σας πώς να μετατρέψετε απλά 2‑D προφίλ σε πλήρη 3‑D μοντέλα. Είτε χτίζετε έναν προβολέα τύπου CAD, μια αλυσίδα δημιουργίας περιουσιακών στοιχείων για παιχνίδια, ή απλώς πειραματίζεστε με γεωμετρία, η κατανόηση της γραμμικής εξώθησης θα σας δώσει την αυτοπεποίθηση να δημιουργήσετε σύνθετα σχήματα με λίγες μόνο γραμμές κώδικα.
@@ -164,9 +160,3 @@ A: Ναι, τα tutorials “Applying Twist” και “Using Twist Offset” �
 **Τελευταία Ενημέρωση:** 2026-05-24  
 **Δοκιμάστηκε Με:** Aspose.3D for Java 24.11  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

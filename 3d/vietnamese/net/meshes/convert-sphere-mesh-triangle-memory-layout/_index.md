@@ -7,10 +7,6 @@ weight: 15
 url: /vi/net/meshes/convert-sphere-mesh-triangle-memory-layout/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi lưới hình cầu thành lưới tam giác với bố cục bộ nhớ tùy chỉnh
 
 ## Giới thiệu
@@ -80,9 +76,3 @@ Trả lời: Có, Aspose.3D cho .NET tương thích với nhiều khung .NET kh�
  Đáp: Khám phá tài liệu Aspose.3D cho .NET và[Kho lưu trữ GitHub](https://github.com/aspose-3d/Aspose.3D-for-.NET) cho các dự án mẫu.
 ### Câu hỏi: Có cộng đồng tích cực nào hỗ trợ Aspose.3D cho .NET không?
  A: Vâng, hãy tham gia[Aspose.3D cho diễn đàn .NET](https://forum.aspose.com/c/3d/18) để nhận được sự giúp đỡ từ cộng đồng.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

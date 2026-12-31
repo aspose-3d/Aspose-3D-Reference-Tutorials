@@ -7,10 +7,6 @@ weight: 17
 url: /ar/net/loading-and-saving/pdf/open-scene-protected/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # مشهد الافتتاح من ملف PDF المحمي
 
 ## مقدمة
@@ -103,9 +99,3 @@ scene.Open(RunExamples.GetDataFilePath("House_Design.pdf"), opt);
 ### س5: هل أحتاج إلى ترخيص مؤقت للاختبار؟
 
  ج5: نعم، إذا كنت بحاجة إلى ترخيص مؤقت لأغراض الاختبار، فيمكنك الحصول عليه[هنا](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -9,10 +9,6 @@ url: /nl/net/3d-modeling/linear-extrusion/twist-in-linear-extrusion/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een Extrusie met een Draai te Maken in Lineaire Extrusie
 
 ## Introductie
@@ -146,10 +142,3 @@ A: Word lid van de Aspose.3D‑community op **[Aspose Forum](https://forum.aspos
 **Laatst Bijgewerkt:** 2026-03-23  
 **Getest Met:** Aspose.3D 24.11 for .NET  
 **Auteur:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

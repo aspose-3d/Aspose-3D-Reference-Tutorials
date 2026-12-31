@@ -10,10 +10,6 @@ url: /nl/net/3d-scene/set-3d-properties/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lijst materiaaleigenschappen in 3D‑scènes met Aspose.3D
 
 ## Introductie
@@ -172,32 +168,28 @@ A4: Raadpleeg de [documentatie](https://reference.aspose.com/3d/net/) voor uitge
 
 A5: Zeker! Download de [gratis proefversie](https://releases.aspose.com/) om de functies te verkennen.
 
-## Veelgestelde vragen
+### Q6: Wat betekent `Vector3(1, 0, 1)`?
 
-**Q: Wat betekent `Vector3(1, 0, 1)`?**  
-A: Het stelt de diffuse kleur in op magenta (rood = 1, groen = 0, blauw = 1) in lineaire kleurruimte.
+A6: Het stelt de diffuse kleur in op magenta (rood = 1, groen = 0, blauw = 1) in lineaire kleurruimte.
 
-**Q: Moet ik `scene.Save` aanroepen na het wijzigen van eigenschappen?**  
-A: Ja, het opslaan van de scene schrijft je aanpassingen naar schijf; anders blijven de wijzigingen alleen in het geheugen.
+### Q7: Moet ik `scene.Save` aanroepen na het wijzigen van eigenschappen?
 
-**Q: Kan ik aangepaste FBX‑attributen opsommen?**  
-A: Absoluut. De `PropertyCollection` bevat alle aangepaste attributen, die je kunt benaderen via `GetProperty("customName")`.
+A7: Ja, het opslaan van de scene schrijft je aanpassingen naar schijf; anders blijven de wijzigingen alleen in het geheugen.
 
-**Q: Is er een manier om meerdere materialen in batch bij te werken?**  
-A: Loop door `scene.RootNode.ChildNodes` en herhaal de stappen voor eigenschap‑aanpassing voor elk materiaal.
+### Q8: Kan ik aangepaste FBX‑attributen opsommen?
 
-**Q: Ondersteunt Aspose.3D .NET 6?**  
-A: Ja, de bibliotheek is volledig compatibel met .NET 6 en later.
+A8: Absoluut. De `PropertyCollection` bevat alle aangepaste attributen, die je kunt benaderen via `GetProperty("customName")`.
+
+### Q9: Is er een manier om meerdere materialen in batch bij te werken?
+
+A9: Loop door `scene.RootNode.ChildNodes` en herhaal de stappen voor eigenschap‑aanpassing voor elk materiaal.
+
+### Q10: Ondersteunt Aspose.3D .NET 6?
+
+A10: Ja, de bibliotheek is volledig compatibel met .NET 6 en later.
 
 ---
 
 **Laatst bijgewerkt:** 2026-03-28  
 **Getest met:** Aspose.3D 24.11 for .NET  
 **Auteur:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

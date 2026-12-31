@@ -10,12 +10,6 @@ url: /ru/java/geometry/concatenate-quaternions-for-3d-rotations/
 weight: 11
 ---
 
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Установка кватерниона вращения в Java с помощью Aspose.3D
 
 ## Введение
@@ -162,10 +156,3 @@ A6: Абсолютно. Обновляя кватернион каждый ка�
 **Последнее обновление:** 2026-02-12  
 **Тестировано с:** Aspose.3D for Java 24.11 (последняя на момент написания)  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

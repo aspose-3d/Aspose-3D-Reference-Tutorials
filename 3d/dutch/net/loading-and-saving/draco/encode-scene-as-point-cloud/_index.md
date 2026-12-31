@@ -7,10 +7,6 @@ weight: 14
 url: /nl/net/loading-and-saving/draco/encode-scene-as-point-cloud/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Scène coderen als Point Cloud
 
 ## Invoering
@@ -66,9 +62,3 @@ Ja, je kunt Aspose.3D verkennen met een gratis proefperiode. Download het[hier](
  Bezoek het Aspose.3D-forum[hier](https://forum.aspose.com/c/3d/18) voor gemeenschapsondersteuning en discussies.
 ### Heb ik een tijdelijke licentie nodig voor testen?
  Ja, als u de bibliotheek test, kunt u een tijdelijke licentie verkrijgen[hier](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

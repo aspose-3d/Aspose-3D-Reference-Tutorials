@@ -71,10 +71,6 @@ url: /pt/java/linear-extrusion/controlling-center/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar Malha 3D Java – Centro na Extrusão Linear
 
 ## Introdução
@@ -228,20 +224,12 @@ Ao concluir este **java 3d graphics tutorial**, você agora sabe como **create 3
 
 ---
 
-**Last Updated:** 2026-06-13  
-**Tested With:** Aspose.3D for Java 24.11  
-**Author:** Aspose
+**Última atualização:** 2026-06-13  
+**Testado com:** Aspose.3D for Java 24.11  
+**Autor:** Aspose
 
 ## Tutoriais Relacionados
 
 - [Criar Extrusão 3D Java com Aspose.3D](/3d/java/linear-extrusion/performing-linear-extrusion/)
 - [Como Definir Direção na Extrusão Linear com Aspose.3D para Java](/3d/java/linear-extrusion/setting-direction/)
 - [Criar Cena 3D com Torção na Extrusão Linear – Aspose.3D para Java](/3d/java/linear-extrusion/applying-twist/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

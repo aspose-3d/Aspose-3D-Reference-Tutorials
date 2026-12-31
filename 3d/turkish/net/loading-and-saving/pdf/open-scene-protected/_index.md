@@ -7,10 +7,6 @@ weight: 17
 url: /tr/net/loading-and-saving/pdf/open-scene-protected/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Korumalı PDF'den Sahne Açma
 
 ## giriiş
@@ -103,9 +99,3 @@ Cevap1: Evet, Aspose.3D çok çeşitli 3D dosya formatlarını destekleyerek pro
 ### S5: Test için geçici bir lisansa ihtiyacım var mı?
 
  C5: Evet, test amacıyla geçici bir lisansa ihtiyacınız varsa, bir tane alabilirsiniz.[Burada](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

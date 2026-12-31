@@ -9,10 +9,6 @@ url: /tr/net/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PBR Nasıl Uygulanır – Aspose.3D for .NET ile Metni Mesh'e Dönüştürme
 
 ## Giriş
@@ -111,13 +107,6 @@ Gerçekçi gölgeler ekleyin, **fisheye lens effect** ile deney yapın ve aydın
 
 ---
 
-**Last Updated:** 2026-03-28  
-**Tested With:** Aspose.3D 24.12 for .NET  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Son Güncelleme:** 2026-03-28  
+**Test Edilen Versiyon:** Aspose.3D 24.12 for .NET  
+**Yazar:** Aspose  

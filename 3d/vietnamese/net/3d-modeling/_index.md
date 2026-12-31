@@ -49,10 +49,6 @@ url: /vi/net/3d-modeling/
 weight: 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo mô hình hình trụ 3D
 
 ## Giới thiệu
@@ -161,14 +157,8 @@ A: Không. Aspose.3D là một thư viện .NET thuần và chạy trên bất k
 **Kiểm tra với:** Aspose.3D 24.11 for .NET  
 **Tác giả:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Các hướng dẫn liên quan
 
 - [Thay đổi hướng mặt phẳng trong cảnh 3D – Aspose.3D cho .NET](/3d/net/3d-modeling/change-plane-orientation/)
 - [Cách lưu lưới – Hướng dẫn cảnh 3D với Aspose.3D cho .NET](/3d/net/3d-scene/)
 - [Cách tạo lưới – Làm việc với dữ liệu hình học lưới](/3d/net/geometry-and-hierarchy/mesh-geometry-data/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -10,10 +10,6 @@ url: /hi/net/3d-modeling/linear-extrusion/
 weight: 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # लीनियर एक्सट्रूज़न
 
 ## परिचय
@@ -91,10 +87,3 @@ A: ज्यॉमेट्री ऑब्जेक्ट्स को पु�
 **अंतिम अपडेट:** 2026-03-21  
 **परीक्षित संस्करण:** Aspose.3D for .NET (latest release)  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

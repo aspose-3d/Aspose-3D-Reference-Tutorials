@@ -7,10 +7,6 @@ weight: 16
 url: /hi/net/loading-and-saving/ply/export-to-ply-point-cloud/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # प्वाइंट क्लाउड के रूप में PLY प्रारूप में निर्यात करना
 
 ## परिचय
@@ -65,9 +61,3 @@ Aspose.3D विभिन्न .NET फ्रेमवर्क का सम�
  हां, ए के साथ सुविधाओं का पता लगाएं[मुफ्त परीक्षण](https://releases.aspose.com/) प्रतिबद्धता बनाने से पहले.
 ### 5. मैं अस्थायी लाइसेंस कैसे प्राप्त करूं?
  अस्थायी लाइसेंसिंग विकल्पों के लिए, पर जाएँ[इस लिंक](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 18
 url: /el/net/loading-and-saving/rvm/read-existing-attributes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ανάγνωση σκηνής με χαρακτηριστικά
 
 ## Εισαγωγή
@@ -40,8 +36,6 @@ using Aspose.ThreeD;
 
 Αυτοί οι χώροι ονομάτων θα παρέχουν τα βασικά δομικά στοιχεία για τον τρισδιάστατο χειρισμό μας.
 
-
-
 ## Βήμα 1: Φόρτωση αρχείου RVM
 ```csharp
 Scene scene = Scene.FromFile("att-test.rvm");
@@ -49,10 +43,9 @@ Scene scene = Scene.FromFile("att-test.rvm");
 
 Το Aspose.3D θα φορτώσει το αρχείο εξωτερικού χαρακτηριστικού`att-test.att` `att-test.attrib` ή`att-test.txt` αυτόματα εάν υπάρχει στον ίδιο κατάλογο.
 
-
 ## Βήμα 2: Μη αυτόματη φόρτωση του αρχείου χαρακτηριστικών
 
-`` απότομη
+```csharp
 FileFormat.RvmBinary.LoadAttributes(scene, "attribute-file.att");
 ```
 
@@ -85,9 +78,3 @@ A4: You can acquire a temporary license [here](https://buy.aspose.com/temporary-
 ### Q5: Where can I purchase Aspose.3D for .NET?
 
 A5: Visit the [purchase page](https://buy.aspose.com/buy) για να αποκτήσετε την πλήρη έκδοση του Aspose.3D.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -56,10 +56,6 @@ url: /ko/java/geometry/set-up-normals-on-3d-objects/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 Aspose.3D를 사용하여 객체에 3D 그래픽 노멀 설정
 
 ## 소개
@@ -181,15 +177,9 @@ A5: 지원 및 토론을 위해 [Aspose.3D 포럼](https://forum.aspose.com/c/3d
 ```java
 System.out.println("\nNormals have been set up successfully on the cube.");
 ```
-{{< blocks/products/products-backtop-button >}}
 
 ## 관련 튜토리얼
 
 - [Java에서 텍스처 FBX 삽입 – Aspose.3D로 3D 객체에 재질 적용](/3d/java/geometry/apply-materials-to-3d-objects/)
 - [UV 만들기 – Aspose.3D와 함께 Java에서 3D 객체에 UV 좌표 적용](/3d/java/geometry/apply-uv-coordinates-to-3d-objects/)
 - [최적화된 렌더링을 위한 메쉬 삼각분할 – Aspose.3D와 함께 Java에서](/3d/java/geometry/triangulate-meshes-for-optimized-rendering/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

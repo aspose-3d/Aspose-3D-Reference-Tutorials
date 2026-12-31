@@ -7,10 +7,6 @@ weight: 19
 url: /th/net/loading-and-saving/pdf/save-3d-in-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึก 3D ในรูปแบบ PDF
 
 ## การแนะนำ
@@ -104,9 +100,3 @@ A2: แน่นอน! ดังที่แสดงในบทช่วย�
 ### คำถามที่ 5: ฉันจะขอรับใบอนุญาตชั่วคราวสำหรับ Aspose.3D สำหรับ .NET ได้อย่างไร
 
  A5: หากต้องการรับใบอนุญาตชั่วคราว โปรดไปที่[ลิงค์นี้](https://purchase.aspose.com/temporary-license/) และปฏิบัติตามคำแนะนำที่ให้ไว้
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

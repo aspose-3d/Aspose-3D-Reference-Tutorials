@@ -7,10 +7,6 @@ weight: 27
 url: /id/net/loading-and-saving/pdf
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dukungan Adobe PDF
 
 ## Perkenalan
@@ -33,15 +29,8 @@ Aspose.3D memungkinkan pengguna membuka file PDF 3D terenkripsi dengan lancar, m
 
 Aspose.3D memberdayakan pengguna untuk dengan mudah menyimpan adegan 3D ke dalam file PDF, memungkinkan integrasi konten 3D ke dalam dokumen. Dengan fitur ini, pengguna dapat membuat PDF dinamis dan interaktif yang diperkaya dengan visual 3D menawan, meningkatkan kemampuan komunikasi dan presentasi.
 
-
 ## Siap Memulai?
 
 Mulailah perjalanan dengan kemungkinan tak terbatas dengan Aspose.3D untuk .NET. Baik Anda seorang pemula atau pengembang berpengalaman, tutorial kami melayani semua tingkat keahlian. Ubah pengalaman pemodelan 3D Anda - jelajahi, buat, dan berinovasi dengan Aspose.3D untuk .NET.
 
 Siap untuk meningkatkan keterampilan pemodelan 3D Anda? Mulailah menjelajahi tutorialnya. Keluarkan potensi penuh Aspose.3D untuk .NET dan ciptakan karya 3D Anda dengan mudah.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

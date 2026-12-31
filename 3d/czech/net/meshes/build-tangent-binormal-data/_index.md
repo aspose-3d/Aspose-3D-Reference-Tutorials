@@ -7,10 +7,6 @@ weight: 10
 url: /cs/net/meshes/build-tangent-binormal-data/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Budování tečných a binormálních dat
 
 ## Úvod
@@ -91,9 +87,3 @@ Aspose.3D podporuje četné formáty jako OBJ, STL a glTF. Před pokračováním
  Aspose.3D má komplexní dokumentační portál na adrese[tady](https://docs.aspose.com/3d/net/) Navíc komunitní fórum Aspose na adrese[tady](https://forum.aspose.com/) je vždy plná užitečných vývojářů.
 ### Mohu použít Aspose.3D pro komerční projekty? 
  Ano! Aspose.3D nabízí různé možnosti licencování, aby vyhovovaly vašim potřebám. Podívejte se na jejich ceník na[tady](https://purchase.aspose.com/buy)
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

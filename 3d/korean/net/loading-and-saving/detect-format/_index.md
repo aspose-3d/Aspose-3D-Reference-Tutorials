@@ -7,10 +7,6 @@ weight: 12
 url: /ko/net/loading-and-saving/detect-format/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 형식 감지
 
 ## 소개
@@ -99,9 +95,3 @@ A1: 예, Aspose.3D는 광범위한 3D 파일 형식을 지원하여 프로젝트
 ### Q5: 구매하기 전에 Aspose.3D를 무료로 사용해 볼 수 있나요?
 
  A5: 물론이죠! 다음에서 무료 평가판을 다운로드하세요.[Aspose.3D 릴리스](https://releases.aspose.com/) 그 능력을 직접 경험해보세요.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

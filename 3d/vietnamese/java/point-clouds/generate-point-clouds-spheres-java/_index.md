@@ -43,10 +43,6 @@ url: /vi/java/point-clouds/generate-point-clouds-spheres-java/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Point Cloud 3D Aspose từ Các Hình Cầu trong Java
 
 ## Giới thiệu
@@ -167,27 +163,20 @@ Aspose.3D hỗ trợ **hơn 30** định dạng file 3‑D (bao gồm OBJ, STL, 
 **H: Có cần gọi `opt.setCompressionLevel()` để có kết quả tốt hơn không?**  
 Đ: Mức nén mặc định (5) đáp ứng hầu hết các trường hợp. Nếu kích thước file là yếu tố quan trọng, bạn có thể thử các giá trị từ **0** (nhanh nhất) tới **10** (nén tối đa) để cân bằng tốc độ và kích thước.
 
-## FAQ's
+**H: Tôi có thể sử dụng Aspose.3D miễn phí không?**  
+Đ: Có, bạn có thể khám phá Aspose.3D với bản dùng thử miễn phí. Truy cập [tại đây](https://releases.aspose.com/) để bắt đầu.
 
-### Q1: Tôi có thể sử dụng Aspose.3D miễn phí không?
+**H: Tôi có thể tìm hỗ trợ cho Aspose.3D ở đâu?**  
+Đ: Bạn có thể tìm hỗ trợ và kết nối với cộng đồng trên [diễn đàn Aspose.3D](https://forum.aspose.com/c/3d/18).
 
-A1: Có, bạn có thể khám phá Aspose.3D với bản dùng thử miễn phí. Truy cập [tại đây](https://releases.aspose.com/) để bắt đầu.
+**H: Làm sao để mua Aspose.3D?**  
+Đ: Truy cập [trang mua hàng](https://purchase.aspose.com/buy) để mua Aspose.3D và mở khóa toàn bộ tính năng.
 
-### Q2: Tôi có thể tìm hỗ trợ cho Aspose.3D ở đâu?
+**H: Có giấy phép tạm thời không?**  
+Đ: Có, bạn có thể nhận giấy phép tạm thời [tại đây](https://purchase.aspose.com/temporary-license/) cho nhu cầu phát triển.
 
-A2: Bạn có thể tìm hỗ trợ và kết nối với cộng đồng trên [diễn đàn Aspose.3D](https://forum.aspose.com/c/3d/18).
-
-### Q3: Làm sao để mua Aspose.3D?
-
-A3: Truy cập [trang mua hàng](https://purchase.aspose.com/buy) để mua Aspose.3D và mở khóa toàn bộ tính năng.
-
-### Q4: Có giấy phép tạm thời không?
-
-A4: Có, bạn có thể nhận giấy phép tạm thời [tại đây](https://purchase.aspose.com/temporary-license/) cho nhu cầu phát triển.
-
-### Q5: Tôi có thể tìm tài liệu ở đâu?
-
-A5: Tham khảo chi tiết [tài liệu Aspose.3D Java](https://reference.aspose.com/3d/java/) để có thông tin toàn diện.
+**H: Tôi có thể tìm tài liệu ở đâu?**  
+Đ: Tham khảo chi tiết [tài liệu Aspose.3D Java](https://reference.aspose.com/3d/java/) để có thông tin toàn diện.
 
 ## Kết luận
 
@@ -227,15 +216,8 @@ FileFormat.DRACO.encode(sphere, "Your Document Directory" + "sphere.drc", opt);
 // ExEnd:5
 ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Hướng dẫn liên quan
 
 - [Cách Chuyển Đổi Mesh sang Point Cloud trong Java với Aspose.3D](/3d/java/point-clouds/create-point-clouds-java/)
 - [Cách Xuất PLY - Point Clouds với Aspose.3D cho Java](/3d/java/point-clouds/export-point-clouds-ply-java/)
 - [Cách Tạo Mesh Hình Cầu trong Java – Nén Mesh 3D bằng Google Draco](/3d/java/3d-mesh-data/compress-meshes-google-draco/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

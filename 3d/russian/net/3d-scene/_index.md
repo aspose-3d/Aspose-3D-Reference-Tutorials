@@ -10,10 +10,6 @@ url: /ru/net/3d-scene/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как сохранить меш в 3D‑сценах с Aspose.3D
 
 ## Введение
@@ -93,10 +89,3 @@ A: Aspose предлагает бессрочные и подписные лиц
 **Последнее обновление:** 2026-03-26  
 **Тестировано с:** Aspose.3D for .NET 24.11  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

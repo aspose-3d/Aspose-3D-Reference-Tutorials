@@ -70,10 +70,6 @@ url: /ru/java/transforming-3d-meshes/convert-primitives-to-meshes/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Учебник по 3D графике Java: преобразование примитивов в сетки
 
 ## Введение
@@ -201,8 +197,3 @@ A: Присоединяйтесь к обсуждениям на **[Aspose.3D fo
 - [Учебник по 3D графике Java — создание сцены с 3D кубом с Aspose.3D](/3d/java/geometry/create-3d-cube-scene/)
 - [Как создавать полигоны в 3D сетках — учебник Java с Aspose.3D](/3d/java/transforming-3d-meshes/create-polygons-in-meshes/)
 - [Как вычислить нормали сетки и добавить их в 3D сетки в Java (используя Aspose.3D)](/3d/java/3d-mesh-data/generate-mesh-data/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

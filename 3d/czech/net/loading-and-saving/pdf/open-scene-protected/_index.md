@@ -7,10 +7,6 @@ weight: 17
 url: /cs/net/loading-and-saving/pdf/open-scene-protected/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Otevírání scény z chráněného PDF
 
 ## Úvod
@@ -103,9 +99,3 @@ Odpověď 1: Ano, Aspose.3D podporuje širokou škálu 3D formátů souborů, co
 ### Q5: Potřebuji pro testování dočasnou licenci?
 
  A5: Ano, pokud požadujete dočasnou licenci pro testovací účely, můžete ji získat[tady](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

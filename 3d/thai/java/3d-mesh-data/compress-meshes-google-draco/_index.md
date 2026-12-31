@@ -75,10 +75,6 @@ url: /th/java/3d-mesh-data/compress-meshes-google-draco/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีลดขนาดโมเดล 3 มิติด้วยเมชทรงทรงกลมใน Java และ Draco
 
 ## บทนำ
@@ -226,10 +222,3 @@ Files.write(Paths.get(MyDir, "SphereMeshtoDRC_Out.drc"), b);
 - [ลดขนาดไฟล์ 3D – บีบอัดฉากด้วย Aspose.3D for Java](/3d/java/3d-scenes-and-models/compress-3d-scenes/)
 - [สร้างคลาวด์จุด Draco จากทรงกลมโดยใช้ Aspose.3D for Java](/3d/java/point-clouds/generate-point-clouds-spheres-java/)
 - [เรียนรู้วิธีทำให้เมชเป็นสามเหลี่ยมเพื่อการเรนเดอร์ที่เพิ่มประสิทธิภาพใน Java ด้วย Aspose.3D](/3d/java/geometry/triangulate-meshes-for-optimized-rendering/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

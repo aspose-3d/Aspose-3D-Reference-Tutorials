@@ -10,10 +10,6 @@ url: /de/java/geometry/concatenate-quaternions-for-3d-rotations/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rotations-Quaternion in Java mit Aspose.3D setzen
 
 ## Einführung
@@ -133,12 +129,10 @@ System.out.println("\nQuaternions concatenated successfully.\nFile saved at " + 
 
 ### F1: Kann ich Aspose.3D für Java kostenlos nutzen?
 
-**Kann ich Aspose.3D für Java kostenlos nutzen?**
 Aspose.3D bietet eine [kostenlose Testversion](https://releases.aspose.com/) an, mit der Sie die Funktionen erkunden können. Für den erweiterten Einsatz sollten Sie den Kauf einer [Lizenz](https://purchase.aspose.com/buy) in Betracht ziehen.
 
 ### F2: Wo finde ich eine umfassende Dokumentation für Aspose.3D?
 
-**Wo finde ich eine umfassende Dokumentation für Aspose.3D?**
 Die [Dokumentation](https://reference.aspose.com/3d/java/) bietet detaillierte Informationen und Beispiele, die Ihnen den Einstieg erleichtern.
 
 ### F3: Wie kann ich Unterstützung für Aspose.3D erhalten?
@@ -148,12 +142,10 @@ Besuchen Sie das [Aspose.3D-Forum](https://forum.aspose.com/c/3d/18), um Fragen 
 
 ### F4: Sind temporäre Lizenzen für Aspose.3D verfügbar?
 
-**Sind temporäre Lizenzen für Aspose.3D verfügbar?**
 Ja, Sie können eine [temporäre Lizenz](https://purchase.aspose.com/temporary-license/) für Test- und Evaluierungszwecke erhalten.
 
 ### F5: Welche Dateiformate werden zum Speichern von 3D-Szenen unterstützt?
 
-**Welche Dateiformate werden zum Speichern von 3D-Szenen unterstützt?**
 Aspose.3D unterstützt verschiedene Formate, und Sie können Szenen im FBX-Format speichern, wie in diesem Tutorial gezeigt.
 
 ### F6: Funktioniert dieser Ansatz für **Java-3D-Animationen** in Echtzeit?
@@ -166,10 +158,3 @@ Absolut. Indem Sie den Quaternion in jedem Frame aktualisieren und mit „setRot
 **Zuletzt aktualisiert:** 2026-02-12
 **Getestet mit:** Aspose.3D für Java 24.11 (aktuell zum Zeitpunkt des Schreibens)
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

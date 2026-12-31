@@ -9,10 +9,6 @@ url: /ar/net/3d-scene/set-3d-properties/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # سرد خصائص المواد في مشاهد 3D باستخدام Aspose.3D
 
 ## مقدمة
@@ -166,30 +162,21 @@ foreach (var pp in pdiffuse.Properties)
 ### س5: هل يمكنني تجربة Aspose.3D for .NET مجانًا قبل الشراء؟
 ج5: بالتأكيد! حمّل [free trial version](https://releases.aspose.com/) لاستكشاف ميزاته.
 
-## الأسئلة المتكررة
+### س6: ماذا يمثل `Vector3(1, 0, 1)`؟
+ج6: يحدد لون diffuse إلى اللون الأرجواني (red = 1, green = 0, blue = 1) في مساحة اللون الخطية.
 
-**س: ماذا يمثل `Vector3(1, 0, 1)`؟**  
-ج: يحدد لون diffuse إلى اللون الأرجواني (red = 1, green = 0, blue = 1) في مساحة اللون الخطية.
+### س7: هل أحتاج إلى استدعاء `scene.Save` بعد تغيير الخصائص؟
+ج7: نعم، حفظ المشهد يكتب تعديلاتك إلى القرص؛ وإلا ستبقى التغييرات في الذاكرة فقط.
 
-**س: هل أحتاج إلى استدعاء `scene.Save` بعد تغيير الخصائص؟**  
-ج: نعم، حفظ المشهد يكتب تعديلاتك إلى القرص؛ وإلا ستبقى التغييرات في الذاكرة فقط.
+### س8: هل يمكنني تعداد سمات FBX المخصصة؟
+ج8: بالتأكيد. ستتضمن `PropertyCollection` أي سمات مخصصة، ويمكنك الوصول إليها عبر `GetProperty("customName")`.
 
-**س: هل يمكنني تعداد سمات FBX المخصصة؟**  
-ج: بالتأكيد. ستتضمن `PropertyCollection` أي سمات مخصصة، ويمكنك الوصول إليها عبر `GetProperty("customName")`.
+### س9: هل هناك طريقة لتحديث عدة مواد دفعة واحدة؟
+ج9: كرّر حلقة عبر `scene.RootNode.ChildNodes` وطبق خطوات تعديل الخصائص على كل مادة.
 
-**س: هل هناك طريقة لتحديث عدة مواد دفعة واحدة؟**  
-ج: كرّر حلقة عبر `scene.RootNode.ChildNodes` وطبق خطوات تعديل الخصائص على كل مادة.
-
-**س: هل يدعم Aspose.3D .NET 6؟**  
-ج: نعم، المكتبة متوافقة بالكامل مع .NET 6 وما بعده.
+### س10: هل يدعم Aspose.3D .NET 6؟
+ج10: نعم، المكتبة متوافقة بالكامل مع .NET 6 وما بعده.
 
 **آخر تحديث:** 2026-03-28  
 **تم الاختبار مع:** Aspose.3D 24.11 for .NET  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

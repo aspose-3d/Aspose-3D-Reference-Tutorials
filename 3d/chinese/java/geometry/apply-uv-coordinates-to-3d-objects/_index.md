@@ -58,10 +58,6 @@ url: /zh/java/geometry/apply-uv-coordinates-to-3d-objects/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # uv 映射 3d 模型 – 如何在 Java 中使用 Aspose.3D 生成 UV 坐标并将 UV 应用于 3D 对象
 
 ## 介绍
@@ -216,10 +212,3 @@ A: 创建具有不同 `TextureMapping` 值（例如 `NORMAL`、`SPECULAR`）的�
 - [如何在 Java 中将纹理嵌入 FBX – 使用 Aspose.3D 为 3D 对象应用材质](/3d/java/geometry/apply-materials-to-3d-objects/)
 - [在 Java 中使用 Aspose.3D 为对象设置 3D 图形法线](/3d/java/geometry/set-up-normals-on-3d-objects/)
 - [创建 UV Mapping Java – 使用 Java 对 3D 模型进行多边形操作](/3d/java/polygon/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -39,10 +39,6 @@ schemas:
       call `scene.dispose()` when working with large scenes in long‑running applications.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Transform 3D Nodes with Euler Angles in Java using Aspose.3D
 
 ## Introduction
@@ -93,13 +89,13 @@ Node cubeNode = new Node("cube");
 
 `Mesh` is a container that holds vertex and face data for a 3-D object. It provides methods to define geometry programmatically or load it from existing files. To create a mesh, instantiate the class, add vertices, define polygons, and then assign the mesh to a node. This step establishes the geometric foundation before any transformation is applied, allowing you to reuse the same mesh across multiple nodes if needed.
 
-` ```java
+```java
 // Use Box primitive and convert to mesh
 Mesh mesh = new Box().toMesh();
 
 // Point node to the Mesh geometry
 cubeNode.setEntity(mesh);
-` ```
+```
 ## How can I set translation java on a node?
 
 `Transform` is the component attached to every `Node` that controls position, rotation, and scale. The `setTranslation()` method of `Transform` moves the node by specifying a `Vector3` offset. By calling this method you shift the entire mesh relative to the scene’s origin while preserving its internal geometry. This approach is ideal for positioning objects in a world coordinate system or aligning multiple models together.
@@ -124,10 +120,9 @@ scene.getRootNode().getChildNodes().add(cubeNode);
 
 `scene.getRootNode().addChildNode(node)` adds a node to the root of the scene graph, making it part of the renderable hierarchy. Once the node is attached, any transforms applied to it—such as translation, rotation, or scaling—are automatically considered during rendering and export operations. Adding nodes in this way also enables hierarchical relationships, allowing child nodes to inherit transformations from their parents.
 
-` ```java
+```java
 // Add cube to the scene
 scene.getRootNode().addChildNode(cubeNode);
-` ```
 // Save 3D scene in the supported file formats
 scene.save(MyDir, FileFormat.FBX7500ASCII);
 // ExEnd:AddTransformationToNodeByEulerAngles
@@ -137,8 +132,6 @@ System.out.println("\nTransformation added successfully to node.\nFile saved at 
 ## How to save the 3D scene to a file?
 
 `scene.save()` writes the entire scene, including all meshes, materials, and transforms, to a specified file format. By passing the output path and a `FileFormat` enum (e.g., `FileFormat.FBX7500ASCII`), you can export to FBX, OBJ, STL, or any other supported format. This method serializes the scene graph in a single operation, ensuring that all transformations are preserved in the exported file. Replace `"Your Document Directory"` with the actual folder path on your machine.
-
-CODE_BLOCK_PLACEHOLDER_6_END
 
 ## Common Use Cases
 
@@ -171,19 +164,12 @@ A: The Java garbage collector handles most resources, but you can explicitly cal
 
 ---
 
-**Last Updated:** 2026-06-13  
-**Tested With:** Aspose.3D 23.12 for Java  
-**Author:** Aspose  
-
-{{< blocks/products/products-backtop-button >}}
+**Dernière mise à jour :** 2026-06-13  
+**Testé avec :** Aspose.3D 23.12 for Java  
+**Auteur :** Aspose  
 
 ## Related Tutorials
 
 - [Set Rotation Quaternion in Java using Aspose.3D](/3d/java/geometry/concatenate-quaternions-for-3d-rotations/)
 - [Create Node Aspose 3D in Java – Expose Transformations](/3d/java/geometry/expose-geometric-transformations/)
 - [Java 3D Graphics Tutorial - Create a 3D Cube Scene with Aspose.3D](/3d/java/geometry/create-3d-cube-scene/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

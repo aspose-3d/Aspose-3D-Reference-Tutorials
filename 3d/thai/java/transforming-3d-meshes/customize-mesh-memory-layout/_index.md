@@ -46,10 +46,6 @@ url: /th/java/transforming-3d-meshes/customize-mesh-memory-layout/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีแปลงเมชเป็นสามเหลี่ยมและปรับแต่งเลเอาต์ใน Java
 
 ## บทนำ
@@ -180,8 +176,3 @@ A: ใช่, สามารถรับใบอนุญาตชั่วค
 - [เรียนรู้วิธีทำให้เมชเป็นสามเหลี่ยมเพื่อการเรนเดอร์ที่เพิ่มประสิทธิภาพใน Java ด้วย Aspose.3D](/3d/java/geometry/triangulate-meshes-for-optimized-rendering/)
 - [วิธีคำนวณ Normal ของเมชและเพิ่ม Normal ให้กับเมช 3D ใน Java (ใช้ Aspose.3D)](/3d/java/3d-mesh-data/generate-mesh-data/)
 - [วิธีแยกเมชตามวัสดุใน Java ด้วย Aspose.3D](/3d/java/3d-mesh-data/split-meshes-by-material/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

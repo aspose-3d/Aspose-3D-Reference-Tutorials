@@ -10,10 +10,6 @@ url: /el/net/3d-modeling/working-with-cylinder/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε Cylinder με Shear Bottom – Aspose.3D for .NET
 
 ## Εισαγωγή
@@ -132,26 +128,17 @@ scene.Save("Your Document Directory" + "CustomizedShearBottomCylinder.obj", File
 ### Πώς μπορώ να αποκτήσω προσωρινή άδεια;
 Αποκτήστε την προσωρινή άδεια **[εδώ](https://purchase.aspose.com/temporary-license/) **.
 
-**Πρόσθετες Ε&Ρ;**
+### Πώς εξάγω το μοντέλο σε διαφορετική μορφή, όπως STL;
+Αντικαταστήστε το `FileFormat.WavefrontOBJ` με `FileFormat.STL` στην κλήση `scene.Save`.
 
-**Ε: Πώς εξάγω το μοντέλο σε διαφορετική μορφή, όπως STL;**  
-Α: Αντικαταστήστε το `FileFormat.WavefrontOBJ` με `FileFormat.STL` στην κλήση `scene.Save`.
+### Μπορώ να δημιουργήσω animation για τα cylinders μετά τη δημιουργία;
+Ναι, μπορείτε να προσθέσετε key‑frame animations σε node transforms χρησιμοποιώντας τις κλάσεις `Animation` που παρέχονται από το Aspose.3D.
 
-**Ε: Μπορώ να δημιουργήσω animation για τα cylinders μετά τη δημιουργία;**  
-Α: Ναι, μπορείτε να προσθέσετε key‑frame animations σε node transforms χρησιμοποιώντας τις κλάσεις `Animation` που παρέχονται από το Aspose.3D.
-
-**Ε: Υποστηρίζει το API το .NET Core;**  
-Α: Η βιβλιοθήκη είναι πλήρως συμβατή με .NET Core, .NET 5+ και .NET 6+.
+### Υποστηρίζει το API το .NET Core;
+Η βιβλιοθήκη είναι πλήρως συμβατή με .NET Core, .NET 5+ και .NET 6+.
 
 ---
 
 **Τελευταία ενημέρωση:** 2026-03-26  
 **Δοκιμάστηκε με:** Aspose.3D for .NET (τελευταία έκδοση)  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

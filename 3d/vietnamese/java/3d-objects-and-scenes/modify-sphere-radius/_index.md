@@ -82,10 +82,6 @@ url: /vi/java/3d-objects-and-scenes/modify-sphere-radius/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo hình cầu 3d và xuất ra OBJ
 
 ## Giới thiệu
@@ -225,9 +221,3 @@ A: Chắc chắn – chỉ cần thay đổi enum `FileFormat` khi gọi `scene.
 - [Cách đặt Normal cho các đối tượng 3D trong Java bằng Aspose.3D Java API](/3d/java/geometry/set-up-normals-on-3d-objects/)
 - [Cách nhúng Texture trong FBX với Java – Áp dụng vật liệu cho các đối tượng 3D bằng Aspose.3D](/3d/java/geometry/apply-materials-to-3d-objects/)
 - [Cách thay đổi hướng mặt phẳng và xuất OBJ trong Java](/3d/java/3d-scenes-and-models/change-plane-orientation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

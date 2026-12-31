@@ -7,10 +7,6 @@ weight: 11
 url: /net/materials/dump-embedded-textures/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dumping Embedded Textures
 
 ## Introduction
@@ -77,10 +73,3 @@ A: Visit the [Aspose.3D forum](https://forum.aspose.com/c/3d/18) for community s
 A: Yes, a temporary license is available [here](https://purchase.aspose.com/temporary-license/).
 ### Q: Where can I find comprehensive documentation for Aspose.3D?
 A: The documentation is accessible [here](https://reference.aspose.com/3d/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

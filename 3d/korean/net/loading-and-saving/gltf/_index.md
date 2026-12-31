@@ -7,10 +7,6 @@ weight: 27
 url: /ko/net/loading-and-saving/gltf
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 크로노스 glTF 지원
 
 ## 소개
@@ -29,7 +25,6 @@ Aspose.3D는 사용자가 맞춤형 사용자 데이터를 glTF 파일로 원활
 
 Aspose.3D는 glTF 내보내기 중에 비PBR(물리 기반 렌더링) 재료를 PBR 재료로 쉽게 변환합니다. 이 기능은 재료를 PBR 워크플로우로 원활하게 전환하고 최신 렌더링 엔진 및 애플리케이션과의 호환성을 보장함으로써 3D 모델의 시각적 충실도와 사실성을 향상시킵니다.
 
-
 [튜토리얼 읽기: 비PBR에서 PBR 재질로 변환](non-pbr-to-pbr-material-conversion)
 
 ## 시작할 준비가 되셨나요?
@@ -37,9 +32,3 @@ Aspose.3D는 glTF 내보내기 중에 비PBR(물리 기반 렌더링) 재료를 
 .NET용 Aspose.3D로 무한한 가능성의 여정을 시작해 보세요. 초보자이든 숙련된 개발자이든 상관없이 당사의 튜토리얼은 모든 기술 수준에 맞춰 제공됩니다. 3D 모델링 경험을 혁신하세요 - .NET용 Aspose.3D를 사용하여 탐색하고, 만들고, 혁신하세요.
 
 3D 모델링 기술을 향상할 준비가 되셨나요? 튜토리얼을 살펴보세요. .NET용 Aspose.3D의 잠재력을 최대한 활용하고 3D 걸작을 손쉽게 조각해 보세요.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

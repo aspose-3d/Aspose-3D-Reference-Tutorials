@@ -75,10 +75,6 @@ url: /el/java/3d-scenes-and-models/change-plane-orientation/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε κεκλιμένο επίπεδο σε Java και να εξάγετε αρχείο OBJ
 
 ## Εισαγωγή
@@ -207,19 +203,12 @@ try {
 
 ---
 
-**Last Updated:** 2026-12-29  
-**Tested With:** Aspose.3D for Java 24.11  
-**Author:** Aspose
+**Τελευταία ενημέρωση:** 2026-12-29  
+**Δοκιμή με:** Aspose.3D for Java 24.11  
+**Συγγραφέας:** Aspose
 
 ## Σχετικά tutorials
 
 - [Export Model to FBX with Quaternions in Java using Aspose.3D](/3d/java/geometry/transform-3d-nodes-with-quaternions/)
 - [Learn to Export PLY Files in Java with Aspose.3D – how to export ply](/3d/java/point-clouds/ply-export-point-clouds-java/)
 - [Save 3D Scenes in Java with Aspose.3D – Convert 3D Files Efficiently](/3d/java/load-and-save/save-3d-scenes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

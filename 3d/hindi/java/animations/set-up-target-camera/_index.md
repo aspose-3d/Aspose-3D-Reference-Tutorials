@@ -50,10 +50,6 @@ url: /hi/java/animations/set-up-target-camera/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # कैमरा को कैसे स्थित करें और जावा में 3D सीन को इनिशियलाइज़ करें | Aspose.3D ट्यूटोरियल
 
 ## परिचय
@@ -167,11 +163,3 @@ scene.save(MyDir, FileFormat.DISCREET3DS);
 
 - [Aspose 3D Java के साथ जावा में 3D सीन बनाएं](/3d/java/3d-scenes-and-models/)
 - [कीफ़्रेम एनीमेशन ट्यूटोरियल – जावा में एनीमेटेड 3D सीन](/3d/java/animations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

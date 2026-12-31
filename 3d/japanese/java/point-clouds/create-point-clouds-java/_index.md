@@ -33,10 +33,6 @@ url: /ja/java/point-clouds/create-point-clouds-java/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでAspose 3D APIを使用してメッシュをポイントクラウドに変換する
 
 ## クイック回答
@@ -131,15 +127,8 @@ A: 詳細な API リファレンスは[ドキュメント](https://reference.asp
 **テスト環境:** Aspose.3D Java 24.12  
 **作者:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 関連チュートリアル
 
 - [aspose 3d ポイントクラウド - Aspose.3D for Javaで3Dシーンをポイントクラウドとしてエクスポート](/3d/java/point-clouds/export-3d-scenes-point-clouds-java/)
 - [Javaで球体からAspose 3Dポイントクラウドを生成](/3d/java/point-clouds/generate-point-clouds-spheres-java/)
 - [PLYファイルのインポート（Java） – PLYポイントクラウドをシームレスにロード](/3d/java/point-clouds/load-ply-point-clouds-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

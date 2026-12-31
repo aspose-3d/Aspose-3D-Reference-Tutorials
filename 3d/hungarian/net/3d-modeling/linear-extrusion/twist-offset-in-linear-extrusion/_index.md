@@ -10,10 +10,6 @@ url: /hu/net/3d-modeling/linear-extrusion/twist-offset-in-linear-extrusion/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan adjunk csavart elfordulást lineáris extrudáláshoz az Aspose.3D for .NET segítségével
 
 ## Bevezetés
@@ -157,10 +153,3 @@ A7: A csavart fokozatosan forgatja a profilt az extrudálás hossza mentén, mí
 **Utoljára frissítve:** 2026-03-23  
 **Tesztelve:** Aspose.3D for .NET (legújabb kiadás)  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

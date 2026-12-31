@@ -7,10 +7,6 @@ weight: 10
 url: /th/net/loading-and-saving/cancellation-token/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การใช้ CancellationToken
 
 ## การแนะนำ
@@ -126,9 +122,3 @@ catch (ImportException e)
 ### คำถามที่ 5: Aspose.3D สำหรับ .NET เวอร์ชันล่าสุดคืออะไร
 
  A5: ติดตามข่าวสารล่าสุดโดยการตรวจสอบ[หน้าดาวน์โหลด](https://releases.aspose.com/3d/net/) สำหรับรุ่นล่าสุด
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

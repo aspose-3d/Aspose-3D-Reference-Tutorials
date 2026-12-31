@@ -7,10 +7,6 @@ weight: 10
 url: /tr/net/meshes/build-tangent-binormal-data/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Teğet ve Binormal Veri Oluşturma
 
 ## giriiş
@@ -91,9 +87,3 @@ Aspose.3D, OBJ, STL ve glTF gibi çok sayıda formatı destekler. Devam etmeden 
  Aspose.3D'nin kapsamlı bir dokümantasyon portalı bulunmaktadır.[Burada](https://docs.aspose.com/3d/net/) Ayrıca Aspose topluluk forumu:[Burada](https://forum.aspose.com/) her zaman yardımsever geliştiricilerle doludur.
 ### Aspose.3D'yi ticari projeler için kullanabilir miyim? 
  Evet! Aspose.3D ihtiyaçlarınıza uygun çeşitli lisanslama seçenekleri sunar. Fiyatlandırma sayfalarına göz atın:[Burada](https://purchase.aspose.com/buy)
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

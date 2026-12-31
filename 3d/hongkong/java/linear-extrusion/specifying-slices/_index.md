@@ -57,10 +57,6 @@ url: /zh-hant/java/linear-extrusion/specifying-slices/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用切片建立 3D 拉伸 – Aspose.3D for Java
 
 ## 介紹
@@ -180,10 +176,3 @@ scene.save(MyDir + "SlicesInLinearExtrusion.obj", FileFormat.WAVEFRONTOBJ);
 **最後更新：** 2026-05-24  
 **測試環境：** Aspose.3D for Java 24.11（撰寫時最新）  
 **作者：** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

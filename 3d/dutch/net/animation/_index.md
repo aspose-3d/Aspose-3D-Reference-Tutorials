@@ -9,10 +9,6 @@ url: /nl/net/animation/
 weight: 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe 3D‑scènes te animeren met Aspose.3D voor .NET
 
 ## Inleiding
@@ -102,10 +98,3 @@ Ontgrendel de magie van 3D‑animatie met Aspose.3D voor .NET. Stel moeiteloos d
 **Auteur:** Aspose  
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 11
 url: /hu/net/materials/dump-embedded-textures/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Beágyazott textúrák dömpingje
 
 ## Bevezetés
@@ -77,9 +73,3 @@ V: Az Aspose.3D elsősorban a .NET nyelveket támogatja, de felfedezhet más nye
  V: Igen, ideiglenes licenc áll rendelkezésre[itt](https://purchase.aspose.com/temporary-license/).
 ### K: Hol találok átfogó dokumentációt az Aspose.3D-hez?
  V: A dokumentáció elérhető[itt](https://reference.aspose.com/3d/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

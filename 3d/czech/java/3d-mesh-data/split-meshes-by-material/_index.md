@@ -81,10 +81,6 @@ url: /cs/java/3d-mesh-data/split-meshes-by-material/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak rozdělit mesh podle materiálu v Javě pomocí Aspose.3D
 
 ## Úvod
@@ -245,10 +241,3 @@ Nyní máte kompletní, připravenou metodu pro **rozdělení mesh podle materi�
 - [Jak vypočítat normály mesh a přidat normály do 3D meshů v Javě (pomocí Aspose.3D)](/3d/java/3d-mesh-data/generate-mesh-data/)
 - [Naučte se, jak triangulovat meshe pro optimalizované vykreslování v Javě pomocí Aspose.3D](/3d/java/geometry/triangulate-meshes-for-optimized-rendering/)
 - [Snížení velikosti 3D modelu: Vytvořit sphere mesh v Javě s Dracem](/3d/java/3d-mesh-data/compress-meshes-google-draco/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

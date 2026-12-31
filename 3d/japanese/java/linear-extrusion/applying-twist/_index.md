@@ -64,10 +64,6 @@ url: /ja/java/linear-extrusion/applying-twist/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose 3D Java: ツイスト押し出しで3Dシーンを作成する
 
 この **java 3d scene** チュートリアルでは、**3Dシーンの作成**方法、*線形押し出しツイスト*の適用、そして最終的に **Aspose 3D Java** を使用して **OBJ Java** ファイルを **エクスポート** する方法を学びます。ゲームアセット、CADプロトタイプ、またはビジュアルエフェクトを作成する場合でも、押し出し時にツイストを加えることで、モデルに動的で螺旋状の外観が得られ、単純な押し出しでは不可能です。
@@ -158,36 +154,41 @@ A4: [一時ライセンスページ](https://purchase.aspose.com/temporary-licen
 
 A5: [購入ページ](https://purchase.aspose.com/buy) から購入できます。
 
-## 追加 FAQ（AI 最適化）
+### Q6: ツイスト方向を変更できますか？
 
-**Q: ツイスト方向を変更できますか？**  
-A: はい – `setTwist()` に負の角度を渡すと逆方向に回転します。
+A6: はい – `setTwist()` に負の角度を渡すと逆方向に回転します。
 
-**Q: 押し出し途中で異なるツイスト値を適用できますか？**  
-A: Aspose 3D Java は均一なツイストを適用します。可変ツイストを実現するには、手動で複数のセグメントを生成する必要があります。
+### Q7: 押し出し途中で異なるツイスト値を適用できますか？
 
-**Q: エクスポートした OBJ ファイルはどうやって見るのですか？**  
-A: 任意の標準 3D ビューア（例: Blender、MeshLab）で OBJ ファイルを開くことができます。
+A7: Aspose 3D Java は均一なツイストを適用します。可変ツイストを実現するには、手動で複数のセグメントを生成する必要があります。
 
-**Q: ライブラリはツイスト押し出しにテクスチャマッピングをサポートしていますか？**  
-A: はい – 押し出し後、ノードのメッシュにマテリアルや UV 座標を割り当てることができます。
+### Q8: エクスポートした OBJ ファイルはどうやって見るのですか？
 
-## クイックリファレンス FAQ（新）
+A8: 任意の標準 3D ビューア（例: Blender、MeshLab）で OBJ ファイルを開くことができます。
 
-**Q: Aspose 3D Java で OBJ をエクスポートするには？**  
-A: シーン構築後に `scene.save("output.obj", FileFormat.WAVEFRONTOBJ);` を呼び出します。
+### Q9: ライブラリはツイスト押し出しにテクスチャマッピングをサポートしていますか？
 
-**Q: スムーズなツイストの推奨スライス数は？**  
-A: ほとんどのモデルで滑らかさとパフォーマンスのバランスが取れるのは 100 スライスです。
+A9: はい – 押し出し後、ノードのメッシュにマテリアルや UV 座標を割り当てることができます。
 
-**Q: このコードを Maven プロジェクトで使用できますか？**  
-A: はい – `pom.xml` に Aspose 3D Java の依存関係を追加すれば、同じコードがそのまま動作します。
+### Q10: Aspose 3D Java で OBJ をエクスポートするには？
 
-**Q: 開発ビルドにライセンスは必要ですか？**  
-A: 評価には一時ライセンスで十分ですが、商用展開にはフルライセンスが必要です。
+A10: シーン構築後に `scene.save("output.obj", FileFormat.WAVEFRONTOBJ);` を呼び出します。
 
-**Q: Java 11 はサポートされていますか？**  
-A: はい – Aspose 3D Java は Java 8 から Java 17 まで対応しています。
+### Q11: スムーズなツイストの推奨スライス数は？
+
+A11: ほとんどのモデルで滑らかさとパフォーマンスのバランスが取れるのは 100 スライスです。
+
+### Q12: このコードを Maven プロジェクトで使用できますか？
+
+A12: はい – `pom.xml` に Aspose 3D Java の依存関係を追加すれば、同じコードがそのまま動作します。
+
+### Q13: 開発ビルドにライセンスは必要ですか？
+
+A13: 評価には一時ライセンスで十分ですが、商用展開にはフルライセンスが必要です。
+
+### Q14: Java 11 はサポートされていますか？
+
+A14: はい – Aspose 3D Java は Java 8 から Java 17 まで対応しています。
 
 ## 結論
 
@@ -249,10 +250,3 @@ scene.save(MyDir + "TwistInLinearExtrusion.obj", FileFormat.WAVEFRONTOBJ);
 - [Aspose.3D for Java を使用した線形押し出しでツイストオフセットを持つ 3D シーンの作成方法](/3d/java/linear-extrusion/using-twist-offset/)
 - [Aspose.3D for Java で線形押し出しの方向を設定する方法](/3d/java/linear-extrusion/setting-direction/)
 - [Aspose.3D を使用した Java での 3D 押し出しの作成](/3d/java/linear-extrusion/performing-linear-extrusion/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

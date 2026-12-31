@@ -9,10 +9,6 @@ url: /ko/net/geometry-and-hierarchy/concatenate-quaternions/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.3D for .NET을 사용한 쿼터니언 연결 방법
 
 ## 소개
@@ -143,10 +139,3 @@ A: 예, 임시 라이선스는 [여기](https://purchase.aspose.com/temporary-li
 **마지막 업데이트:** 2026-01-17  
 **테스트 환경:** Aspose.3D 24.11 for .NET  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

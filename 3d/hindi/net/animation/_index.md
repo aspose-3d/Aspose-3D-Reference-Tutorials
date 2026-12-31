@@ -10,10 +10,6 @@ url: /hi/net/animation/
 weight: 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.3D for .NET के साथ 3D दृश्यों को एनीमेट कैसे करें
 
 ## परिचय
@@ -98,13 +94,6 @@ Aspose.3D for .NET के साथ 3D एनीमेशन का जादू
 
 ---
 
-**Last Updated:** 2026-03-28  
-**Tested With:** Aspose.3D 24.11 for .NET  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**अंतिम अपडेट:** 2026-03-28  
+**परीक्षण किया गया:** Aspose.3D 24.11 for .NET  
+**लेखक:** Aspose  

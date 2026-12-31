@@ -9,10 +9,6 @@ url: /ru/net/3d-modeling/linear-extrusion/twist-in-linear-extrusion/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать экструзию со скручиванием в линейной экструзии
 
 ## Введение
@@ -120,7 +116,6 @@ scene.Save("Your Output Directory" + "TwistInLinearExtrusion.obj", FileFormat.Wa
 - **Отрицательные значения поворота:** Отрицательный `Twist` вращает в противоположном направлении — полезно для зеркальных конструкций.
 - **Пути к файлам:** Убедитесь, что выходной каталог существует и у вас есть права на запись; в противном случае `scene.Save` вызовет исключение.
 
-
 ## Заключение
 
 В этом уроке мы показали, **как создать экструзию** с поворотом, используя Aspose.3D для .NET. Регулируя свойства `Twist` и `Slices`, вы можете создавать самые разнообразные фигуры, от простых скрученных стержней до сложных спиральных структур, всего несколькими строками кода.
@@ -147,10 +142,3 @@ scene.Save("Your Output Directory" + "TwistInLinearExtrusion.obj", FileFormat.Wa
 **Последнее обновление:** 23.03.2026
 **Протестировано с:** Aspose.3D 24.11 для .NET
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

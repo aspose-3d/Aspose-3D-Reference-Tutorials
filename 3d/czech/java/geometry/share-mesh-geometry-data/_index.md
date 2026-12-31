@@ -39,10 +39,6 @@ url: /cs/java/geometry/share-mesh-geometry-data/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod sítě na FBX a nastavení barvy materiálu v Java 3D
 
 ## Úvod
@@ -198,16 +194,8 @@ Gratulujeme! Úspěšně jste **převáděli mesh na FBX**, sdíleli data geomet
 **Testováno s:** Aspose.3D 24.11 for Java  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Související tutoriály
 
 - [Jak rozdělit síť podle materiálu v Javě pomocí Aspose.3D](/3d/java/3d-mesh-data/split-meshes-by-material/)
 - [Vložit texturu FBX v Javě — Použít materiály na 3D objekty s Aspose.3D](/3d/java/geometry/apply-materials-to-3d-objects/)
 - [Jak exportovat scénu do FBX a získat informace o 3D scéně v Javě](/3d/java/3d-scenes-and-models/get-scene-information/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

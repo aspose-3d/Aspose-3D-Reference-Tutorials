@@ -67,10 +67,6 @@ url: /zh/java/primitive-3d-models/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将 3D 转换为 FBX – 使用 Aspose.3D for Java 进行原始建模  
 
 ## 介绍  
@@ -165,10 +161,3 @@ Aspose.3D 支持 **50 多种输入和输出格式**，并且能够在不将整�
 - [在 Java 中使用 Aspose.3D 创建子节点并导出 FBX](/3d/java/geometry/build-node-hierarchies/)
 - [在 Java 3D 中将网格转换为 FBX 并设置材质颜色](/3d/java/geometry/share-mesh-geometry-data/)
 - [在 Java 中使用 Aspose.3D 将 3D 转换为 FBX 并优化保存](/3d/java/load-and-save/optimize-3d-file-saving/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

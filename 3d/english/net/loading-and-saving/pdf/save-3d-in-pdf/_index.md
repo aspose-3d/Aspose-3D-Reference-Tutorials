@@ -7,10 +7,6 @@ weight: 19
 url: /net/loading-and-saving/pdf/save-3d-in-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Saving 3D in PDF
 
 ## Introduction
@@ -104,10 +100,3 @@ A4: Yes, you can access the [free trial](https://releases.aspose.com/) to explor
 ### Q5: How can I obtain a temporary license for Aspose.3D for .NET?
 
 A5: To get a temporary license, visit [this link](https://purchase.aspose.com/temporary-license/) and follow the provided instructions.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -15,10 +15,6 @@ url: /vi/net/geometry-and-hierarchy/apply-pbr-material-to-box/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách áp dụng vật liệu PBR cho một hộp
 
 ## Giới thiệu
@@ -139,8 +135,3 @@ Khám phá đồ họa 3D với Aspose.3D cho .NET mở ra cánh cửa cho vô v
 **Cập nhật lần cuối:** 2026-04-12  
 **Kiểm tra với:** Aspose.3D 24.11 for .NET  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

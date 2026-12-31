@@ -68,10 +68,6 @@ url: /zh-hant/java/3d-scenes-and-models/save-custom-mesh-formats/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中將 FBX 轉換為網格並寫入二進位檔案
 
 ## 介紹
@@ -117,7 +113,9 @@ import com.aspose.threed.*;
 
 import java.io.*;
 import java.util.List;
-```## 第一步：載入 3D 模型（convert fbx to mesh）
+```
+
+## 第一步：載入 3D 模型（convert fbx to mesh）
 
 ```java
 Scene scene = new Scene();
@@ -149,7 +147,9 @@ import java.io.*;
 import java.util.List;
 import com.aspose.threed.*;
 
-````java
+```
+
+```java
 try (DataOutputStream writer = new DataOutputStream(new BufferedOutputStream(new FileOutputStream("Your Document Directory" + "Save3DMeshesInCustomBinaryFormat_out")))) {    scene.getRootNode().accept(new NodeVisitor() {
         @Override
         public boolean call(Node node) {
@@ -235,10 +235,3 @@ A: 可在標頭區段加入版本號，為可選屬性（法線、UV）添加旗
 - [在 Java 中使用 Aspose.3D 儲存 3D 場景 – 高效轉換 3D 檔案](/3d/java/load-and-save/save-3d-scenes/)
 - [學習如何使用 Aspose.3D 在 Java 中三角化網格以優化渲染](/3d/java/geometry/triangulate-meshes-for-optimized-rendering/)
 - [將網格轉換為 FBX 並設定材質顏色（Java 3D）使用 Aspose.3D](/3d/java/geometry/share-mesh-geometry-data/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

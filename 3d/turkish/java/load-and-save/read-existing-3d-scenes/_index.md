@@ -38,10 +38,6 @@ url: /tr/java/load-and-save/read-existing-3d-scenes/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 3D Sahneyi Java ile Okuma: Mevcut 3D Sahneleri Aspose.3D ile Kolayca Yükleme
 
 ## Giriş
@@ -171,10 +167,3 @@ Tebrikler! Artık Aspose.3D kullanarak **read 3d scene java** dosyalarını nas�
 - [convert 3d file java – Aspose.3D ile 3D Sahneleri Kaydet](/3d/java/load-and-save/save-3d-scenes/)
 - [Java'da Aspose.3D ile 3D Dosyaları Nasıl Okunur](/3d/java/load-and-save/detect-3d-file-formats/)
 - [Aspose.3D for Java ile Renderlanan 3D Sahneleri Görüntü Dosyalarına Kaydet](/3d/java/rendering-3d-scenes/render-to-file/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

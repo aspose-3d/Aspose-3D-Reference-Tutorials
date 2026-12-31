@@ -7,10 +7,6 @@ weight: 11
 url: /tr/net/3d-modeling/linear-extrusion/direction-in-linear-extrusion/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Doğrusal Ekstrüzyonda Yön
 
 ## giriiş
@@ -116,9 +112,3 @@ Bu eğitimde Aspose.3D for .NET'i kullanarak 3D modellemenin büyüleyici dünya
 ### S5: Aspose.3D for .NET'in ayrıntılı belgelerini nerede bulabilirim?
 
  A5: Kapsamlı bölüme bakın[Aspose.3D .NET Belgeleri](https://reference.aspose.com/3d/net/) derinlemesine bilgi için.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

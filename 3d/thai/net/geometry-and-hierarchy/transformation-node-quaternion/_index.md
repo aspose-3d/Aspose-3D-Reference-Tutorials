@@ -9,10 +9,6 @@ url: /th/net/geometry-and-hierarchy/transformation-node-quaternion/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ใช้การหมุนแบบควอเทอร์เนียนเพื่อแปลงโหนดใน Aspose.3D สำหรับ .NET
 
 ## บทนำ
@@ -173,13 +169,6 @@ A5: รับใบอนุญาตชั่วคราวได้จาก 
 
 ---
 
-**Last Updated:** 2026-01-22  
-**Tested With:** Aspose.3D 24.11 for .NET  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**อัปเดตล่าสุด:** 2026-01-22  
+**ทดสอบด้วย:** Aspose.3D 24.11 for .NET  
+**ผู้เขียน:** Aspose  

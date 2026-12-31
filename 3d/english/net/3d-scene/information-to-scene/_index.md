@@ -8,10 +8,6 @@ url: /net/3d-scene/information-to-scene/
 date: 2026-03-26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Add Vendor Info and Save FBX Scene Using Aspose.3D
 
 ## Introduction
@@ -126,10 +122,3 @@ A: Refer to the [documentation](https://reference.aspose.com/3d/net/) for in‑d
 **Last Updated:** 2026-03-26  
 **Tested With:** Aspose.3D 24.11 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

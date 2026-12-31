@@ -39,10 +39,6 @@ url: /ja/java/geometry/share-mesh-geometry-data/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 3DでメッシュをFBXに変換し、マテリアルカラーを設定する
 
 ## はじめに
@@ -171,22 +167,20 @@ A4: はい、無料トライアルは [here](https://releases.aspose.com/) か�
 **Q5: Aspose.3D の一時ライセンスはどこで取得できますか？**  
 A5: 一時ライセンスは [here](https://purchase.aspose.com/temporary-license/) で取得できます。
 
-## よくある質問
+**Q6: 同じメッシュをアニメーションキャラクターに再利用できますか？**  
+A6: はい、共有メッシュはスケルトンリグやモーフターゲットでアニメーション化でき、各ノードは独自のマテリアルを保持します。
 
-**Q: 同じメッシュをアニメーションキャラクターに再利用できますか？**  
-A: はい、共有メッシュはスケルトンリグやモーフターゲットでアニメーション化でき、各ノードは独自のマテリアルを保持します。
+**Q7: FBX エクスポートは UV 座標を保持しますか？**  
+A7: もちろんです。Aspose.3D は完全な UV データを書き込むため、下流ツールでテクスチャが正しくマッピングされます。
 
-**Q: FBX エクスポートは UV 座標を保持しますか？**  
-A: もちろんです。Aspose.3D は完全な UV データを書き込むため、下流ツールでテクスチャが正しくマッピングされます。
+**Q8: Aspose.3D が扱える最大ファイルサイズはどれくらいですか？**  
+A8: このライブラリは 2 GB を超えるメッシュでも、全体をメモリに読み込まずにストリーミングできるため、大規模シーンに適しています。
 
-**Q: Aspose.3D が扱える最大ファイルサイズはどれくらいですか？**  
-A: このライブラリは 2 GB を超えるメッシュでも、全体をメモリに読み込まずにストリーミングできるため、大規模シーンに適しています。
+**Q9: FBX バージョンを変更するには？**  
+A9: `scene.save` に `FileFormat.FBX201400ASCII` のような別の `FileFormat` 列挙値を渡します。
 
-**Q: FBX バージョンを変更するには？**  
-A: `scene.save` に `FileFormat.FBX201400ASCII` のような別の `FileFormat` 列挙値を渡します。
-
-**Q: ノードのサブセットだけをエクスポートできますか？**  
-A: はい、新しい `Scene` を作成し、目的のノードを追加してからそのシーンを FBX として保存できます。
+**Q10: ノードのサブセットだけをエクスポートできますか？**  
+A10: はい、新しい `Scene` を作成し、目的のノードを追加してからそのシーンを FBX として保存できます。
 
 ## 結論
 
@@ -198,16 +192,8 @@ A: はい、新しい `Scene` を作成し、目的のノードを追加して�
 **テスト環境:** Aspose.3D 24.11 for Java  
 **作者:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 関連チュートリアル
 
 - [Aspose.3D を使用した Java でのマテリアル別メッシュ分割方法](/3d/java/3d-mesh-data/split-meshes-by-material/)
 - [Java でテクスチャ FBX を埋め込む – Aspose.3D で 3D オブジェクトにマテリアルを適用](/3d/java/geometry/apply-materials-to-3d-objects/)
 - [シーンを FBX にエクスポートし、Java で 3D シーン情報を取得する方法](/3d/java/3d-scenes-and-models/get-scene-information/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

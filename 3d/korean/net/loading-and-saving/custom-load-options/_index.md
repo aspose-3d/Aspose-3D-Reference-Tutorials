@@ -7,10 +7,6 @@ weight: 15
 url: /ko/net/loading-and-saving/custom-load-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 사용자 정의 로드 옵션
 
 ## 소개
@@ -189,9 +185,3 @@ A4: 예, 다음을 다운로드하여 .NET용 Aspose.3D의 기능을 탐색할 �
 ### Q5: .NET용 Aspose.3D에 대한 지원은 어디서 찾을 수 있습니까?
 
  A5: 다음을 방문하세요.[Aspose.3D 포럼](https://forum.aspose.com/c/3d/18) 지역 사회 지원 및 지원을 위해.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

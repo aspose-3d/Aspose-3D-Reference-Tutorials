@@ -53,10 +53,6 @@ url: /zh-hant/java/geometry/expose-geometric-transformations/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 3D 中使用 Aspose.3D 建立節點 – 變換
 
 ## 簡介
@@ -165,8 +161,3 @@ A: 請取得[臨時授權](https://purchase.aspose.com/temporary-license/)以供
 - [建立 Mesh Aspose Java – 使用歐拉角變換 3D 節點](/3d/java/geometry/transform-3d-nodes-with-euler-angles/)
 - [使用 Aspose 3D Java 建立 3D 場景](/3d/java/3d-scenes-and-models/)
 - [在 Java 中嵌入 FBX 紋理 – 使用 Aspose.3D 為 3D 物件套用材質](/3d/java/geometry/apply-pbr-materials-to-objects/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

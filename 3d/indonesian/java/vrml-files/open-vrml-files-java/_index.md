@@ -65,10 +65,6 @@ url: /id/java/vrml-files/open-vrml-files-java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buka file VRML di Java dengan Aspose.3D – buat adegan 3D
 
 ## Pendahuluan
@@ -194,11 +190,3 @@ Jelajahi dokumentasi API lengkap untuk skenario lanjutan: [documentation](https:
 - [Buat Adegan 3D Java dengan Aspose 3D Java](/3d/java/3d-scenes-and-models/)
 - [Cara Mengekspor Adegan ke FBX dan Mengambil Info Adegan 3D di Java](/3d/java/3d-scenes-and-models/get-scene-information/)
 - [Kurangi Ukuran File 3D – Kompres Adegan dengan Aspose.3D untuk Java](/3d/java/3d-scenes-and-models/compress-3d-scenes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

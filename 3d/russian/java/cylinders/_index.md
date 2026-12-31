@@ -39,10 +39,6 @@ url: /ru/java/cylinders/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Работа с цилиндрами в Aspose.3D для Java
 
 ## Введение
@@ -131,10 +127,3 @@ A: Вызовите `scene.save("myModel.obj", FileFormat.OBJ)` для OBJ ил�
 - [Как моделировать 3D — простые модели с Aspose.3D для Java](/3d/java/primitive-3d-models/)
 - [Встраивание текстур FBX в Java – применение материалов к 3D‑объектам с Aspose.3D](/3d/java/geometry/apply-materials-to-3d-objects/)
 - [Как экспортировать сцену в FBX и получить информацию о 3D‑сцене в Java](/3d/java/3d-scenes-and-models/get-scene-information/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

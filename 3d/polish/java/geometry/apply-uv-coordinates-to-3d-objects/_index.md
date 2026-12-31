@@ -59,10 +59,6 @@ url: /pl/java/geometry/apply-uv-coordinates-to-3d-objects/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # mapowanie UV modeli 3D – Jak wygenerować współrzędne UV i zastosować UV do obiektów 3D w Javie z Aspose.3D
 
 ## Wprowadzenie
@@ -215,10 +211,3 @@ W tym samouczku omówiliśmy **jak generować współrzędne UV** i dołączać 
 - [Jak osadzić teksturę w FBX przy użyciu Javy – Zastosuj materiały do obiektów 3D przy użyciu Aspose.3D](/3d/java/geometry/apply-materials-to-3d-objects/)
 - [Ustaw normalne grafiki 3D na obiektach w Javie z Aspose.3D](/3d/java/geometry/set-up-normals-on-3d-objects/)
 - [Utwórz mapowanie UV w Javie – Manipulacja wielokątami w modelach 3D przy użyciu Javy](/3d/java/polygon/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

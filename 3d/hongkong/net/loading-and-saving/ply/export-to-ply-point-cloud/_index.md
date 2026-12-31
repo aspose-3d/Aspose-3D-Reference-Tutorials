@@ -7,10 +7,6 @@ weight: 16
 url: /zh-hant/net/loading-and-saving/ply/export-to-ply-point-cloud/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 匯出為 PLY 格式作為點雲
 
 ## 介紹
@@ -65,9 +61,3 @@ Aspose.3D支援各種.NET框架，確保跨各種開發環境的兼容性。
 是的，探索功能[免費試用](https://releases.aspose.com/)在做出承諾之前。
 ### 5. 如何取得臨時駕照？
 有關臨時許可選項，請訪問[這個連結](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

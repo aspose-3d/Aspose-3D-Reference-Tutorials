@@ -59,10 +59,6 @@ schemas:
     answer: Java 8 or newer.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Render 3D in Java with Real-Time Rendering using SWT
 
 ## Introduction
@@ -229,20 +225,12 @@ Aspose.3D delivers high‑performance real‑time rendering by leveraging native
 
 ---
 
-**Last Updated:** 2026-06-08  
-**Tested With:** Aspose.3D Java API (latest release)  
-**Author:** Aspose
+**最后更新：** 2026-06-08  
+**测试环境：** Aspose.3D Java API (latest release)  
+**作者：** Aspose
 
 ## Related Tutorials
 
 - [How to Render 3D Scenes in Java – Basic Rendering Techniques](/3d/java/rendering-3d-scenes/basic-rendering/)
 - [Java 3D Graphics Tutorial - Create a 3D Cube Scene with Aspose.3D](/3d/java/geometry/create-3d-cube-scene/)
 - [How to Position Camera and Initialize 3D Scene Java for 3D Animations | Aspose.3D Tutorial](/3d/java/animations/set-up-target-camera/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

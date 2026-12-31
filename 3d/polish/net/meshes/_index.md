@@ -7,10 +7,6 @@ weight: 26
 url: /pl/net/meshes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Siatki
 
 ## Wstęp
@@ -29,20 +25,17 @@ Umożliwia użytkownikom triangulację wszystkich wielokątów w scenie, usprawn
 
 [Przeczytaj samouczek: Tworzenie danych stycznych i binormalnych](./convert-polygons-to-triangles/)
 
- 
 ## Wygeneruj współrzędne tekstury dla siatki
 
 Aspose.3D ułatwia generowanie współrzędnych tekstur dla siatek, zwiększając ich realizm wizualny i kompatybilność z renderowaniem mapowanych tekstur. Ta funkcja automatyzuje proces przypisywania współrzędnych UV do wierzchołków siatki, zapewniając dokładne odwzorowanie tekstur i lepszą wierność wizualną w scenach i modelach 3D.
 
 [Przeczytaj tutorial: Generowanie współrzędnych tekstury](./generate-uv-coordinates/)
 
-
 ## Konwersja prymitywu na siatkę
 
 Odkryj moc Aspose.3D dla .NET! Dowiedz się, jak bez wysiłku konwertować prymitywne elementy, takie jak Pudełko/Kula/Cylinder, na wszechstronną siatkę, podnosząc poziom swojej gry graficznej 3D. Nasz przewodnik krok po kroku zapewnia bezproblemowy proces integracji.
 
 [Przeczytaj samouczek: Konwersja prymitywu na siatkę](./convert-primitive-to-mesh/)
-
 
 ## Konwertuj siatkę sferyczną na siatkę trójkątną z niestandardowym układem pamięci
 
@@ -75,9 +68,3 @@ Opanuj sztukę dzielenia siatek 3D według materiału dzięki Aspose.3D dla .NET
 [Przeczytaj samouczek: Podziel siatkę według materiału](./split-mesh-by-material/)
 
 Podsumowując, nasze samouczki Aspose.3D dla .NET oferują kompleksowy przewodnik po opanowaniu różnych aspektów modelowania 3D. Zanurz się, udoskonal swoje umiejętności i podnieś poziom swojej gry programistycznej 3D!
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

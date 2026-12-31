@@ -49,10 +49,6 @@ url: /sv/net/3d-modeling/
 weight: 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa 3d cylinder-modeller
 
 ## Introduktion
@@ -157,19 +153,12 @@ A: Nej. Aspose.3D är ett rent .NET‑bibliotek och körs på vilken maskin som 
 
 ---
 
-**Last updated:** 2026-08-07  
-**Tested with:** Aspose.3D 24.11 for .NET  
-**Author:** Aspose
-
-{{< blocks/products/products-backtop-button >}}
+**Senast uppdaterad:** 2026-08-07  
+**Testad med:** Aspose.3D 24.11 for .NET  
+**Författare:** Aspose
 
 ## Relaterade handledningar
 
 - [Ändra planorientering i 3D-scener – Aspose.3D för .NET](/3d/net/3d-modeling/change-plane-orientation/)
 - [Hur man sparar mesh – 3D-scen guide med Aspose.3D för .NET](/3d/net/3d-scene/)
 - [Hur man skapar mesh – Arbeta med mesh-geometri data](/3d/net/geometry-and-hierarchy/mesh-geometry-data/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

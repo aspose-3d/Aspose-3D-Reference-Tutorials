@@ -63,10 +63,6 @@ url: /de/java/cylinders/creating-cylinders-with-sheared-bottom/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man einen schrägen Zylinder in Java mit Aspose.3D erstellt
 
 ## Einleitung
@@ -225,9 +221,3 @@ A: Kaufoptionen sind auf der [Aspose.3D‑Kaufseite](https://purchase.aspose.com
 - [3D‑Szene in Java mit Aspose 3D Java erstellen](/3d/java/3d-scenes-and-models/)
 - [java 3d Grafik‑Tutorial – Matrizen verketten Aspose.3D](/3d/java/geometry/transform-3d-nodes-with-matrices/)
 - [Java 3D Grafik‑Tutorial – 3D‑Würfel‑Szene mit Aspose.3D erstellen](/3d/java/geometry/create-3d-cube-scene/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

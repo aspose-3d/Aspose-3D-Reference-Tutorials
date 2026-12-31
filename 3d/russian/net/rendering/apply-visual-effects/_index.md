@@ -7,10 +7,6 @@ weight: 10
 url: /ru/net/rendering/apply-visual-effects/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Применение визуальных эффектов в 3D-окнах просмотра
 
 ## Введение
@@ -185,9 +181,3 @@ A4: Aspose.3D предоставляет множество встроенных
 ### В5: Могу ли я использовать Aspose.3D для коммерческих проектов?
 
  О5: Да, вы можете использовать Aspose.3D в коммерческих целях. Обратитесь к[страница покупки](https://purchase.aspose.com/buy) для получения подробной информации о лицензировании.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

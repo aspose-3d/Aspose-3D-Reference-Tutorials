@@ -45,10 +45,6 @@ url: /hu/java/linear-extrusion/setting-direction/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 3D modellek extrudálási irányának módosítása – Aspose.3D Java
 
 ## Bevezetés
@@ -173,15 +169,8 @@ Most már tudja, **hogyan módosítsa az extrudálási irányt** egy lineáris e
 **Tesztelve a következővel:** Aspose.3D for Java (latest release)  
 **Szerző:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó oktatóanyagok
 
 - [Hogyan extrudáljunk alakzatot – 3D modellek létrehozása lineáris extrudálással Java‑ban](/3d/java/linear-extrusion/)
 - [3D extrudálás létrehozása Java‑ban az Aspose.3D‑val](/3d/java/linear-extrusion/performing-linear-extrusion/)
 - [Java 3D grafika oktatóanyag – Középpont a lineáris extrudálásban](/3d/java/linear-extrusion/controlling-center/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -52,10 +52,6 @@ url: /pt/java/load-and-save/upgrade-materials-to-pbr/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Atualizar Materiais 3D PBR em Java com Aspose.3D
 
 ## Introdução
@@ -166,24 +162,17 @@ Seguindo os passos acima, você agora sabe **como atualizar materiais 3d pbr** u
 
 ---
 
-**Last Updated:** 2026-07-04  
-**Tested With:** Aspose.3D 24.10 for Java  
-**Author:** Aspose  
+**Última atualização:** 2026-07-04  
+**Testado com:** Aspose.3D 24.10 for Java  
+**Autor:** Aspose  
 
 ---
-
-{{< blocks/products/products-backtop-button >}}
 
 ## Tutoriais Relacionados
 
 - [Create 3D Cube Java and Apply PBR Materials with Aspose.3D](/3d/java/geometry/)
 - [Create 3D Document Java – Working with 3D Files (Create, Load, Save & Convert)](/3d/java/load-and-save/)
 - [Save Rendered 3D Scenes to Image Files with Aspose.3D for Java](/3d/java/rendering-3d-scenes/render-to-file/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```java
 // ExStart:SaveInGLTF

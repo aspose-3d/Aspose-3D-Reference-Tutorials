@@ -78,10 +78,6 @@ url: /hi/java/3d-scenes-and-models/get-scene-information/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java में यूनिट्स को परिभाषित करने और सीन को FBX में एक्सपोर्ट करने का तरीका
 
 ## परिचय
@@ -218,10 +214,3 @@ Aspose.3D **50+ इनपुट और आउटपुट फ़ॉर्मे�
 
 - [3D फ़ाइल आकार कम करें – Aspose.3D for Java के साथ सीन संकुचित करें](/3d/java/3d-scenes-and-models/compress-3d-scenes/)
 - [vector3 रंग सेट करें java: Diffuse Color बदलें और Aspose.3D का उपयोग करके Java सीन में 3D प्रॉपर्टीज़ प्रबंधित करें](/3d/java/3d-scenes-and-models/managing-3d-properties-scenes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

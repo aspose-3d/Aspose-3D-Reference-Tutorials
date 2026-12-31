@@ -38,10 +38,6 @@ url: /hi/java/cylinders/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.3D for Java में सिलेंडर के साथ काम करना
 
 ## परिचय
@@ -130,9 +126,3 @@ A: OBJ के लिए `scene.save("myModel.obj", FileFormat.OBJ)` और FBX �
 - [Aspose.3D for Java के साथ 3D मॉडल बनाना - प्रिमिटिव मॉडल](/3d/java/primitive-3d-models/)
 - [Java में टेक्सचर FBX एम्बेड करें – Aspose.3D के साथ 3D ऑब्जेक्ट्स पर मैटीरियल लागू करें](/3d/java/geometry/apply-materials-to-3d-objects/)
 - [Java में सीन को FBX में एक्सपोर्ट करें और 3D सीन जानकारी प्राप्त करें](/3d/java/3d-scenes-and-models/get-scene-information/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

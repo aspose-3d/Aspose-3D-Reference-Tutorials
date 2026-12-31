@@ -34,10 +34,6 @@ url: /es/java/point-clouds/create-point-clouds-java/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir malla a nube de puntos en Java con Aspose 3D API
 
 En muchos proyectos de gráficos, simulación y visualización de datos necesitas convertir una malla 3D en una **nube de puntos**. Este tutorial te muestra **cómo convertir una malla a una nube de puntos** usando la **Aspose 3D API** para Java, y luego guardar el resultado como un archivo DRACO compacto. Al final tendrás un archivo de nube de puntos listo para usar que podrás alimentar a motores de renderizado, pipelines de IA o aplicaciones de AR/VR con solo unas pocas líneas de código.
@@ -134,14 +130,8 @@ R: La referencia detallada de la API está disponible en [documentation](https
 **Probado con:** Aspose.3D Java 24.12  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriales relacionados
 
 - [aspose 3d point cloud - Exportar escenas 3D como nubes de puntos con Aspose.3D para Java](/3d/java/point-clouds/export-3d-scenes-point-clouds-java/)
 - [Generar nube de puntos Aspose 3D a partir de esferas en Java](/3d/java/point-clouds/generate-point-clouds-spheres-java/)
 - [Importar archivo PLY Java – Cargar nubes de puntos PLY sin problemas](/3d/java/point-clouds/load-ply-point-clouds-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

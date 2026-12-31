@@ -9,10 +9,6 @@ url: /ja/net/3d-modeling/linear-extrusion/performing-linear-extrusion/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 線形押し出しの実行
 
 ## はじめに:
@@ -132,10 +128,3 @@ A5: もちろんです！無料トライアル版は [here](https://releases.asp
 **最終更新日:** 2026-03-23  
 **テスト環境:** Aspose.3D for .NET (最新リリース)  
 **作者:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

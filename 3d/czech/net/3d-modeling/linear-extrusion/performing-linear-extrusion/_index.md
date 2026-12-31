@@ -10,10 +10,6 @@ url: /cs/net/3d-modeling/linear-extrusion/performing-linear-extrusion/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Provádění lineární extruze
 
 ## Úvod:
@@ -133,10 +129,3 @@ A5: Samozřejmě! Stáhněte si bezplatnou zkušební verzi [zde](https://releas
 **Poslední aktualizace:** 2026-03-23  
 **Testováno s:** Aspose.3D pro .NET (nejnovější verze)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

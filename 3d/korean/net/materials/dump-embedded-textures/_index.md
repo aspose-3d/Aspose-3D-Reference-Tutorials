@@ -7,10 +7,6 @@ weight: 11
 url: /ko/net/materials/dump-embedded-textures/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 임베디드 텍스처 덤핑
 
 ## 소개
@@ -77,9 +73,3 @@ A: Aspose.3D는 주로 .NET 언어를 지원하지만 다른 언어에 대한 �
  A: 예, 임시 라이센스를 사용할 수 있습니다.[여기](https://purchase.aspose.com/temporary-license/).
 ### Q: Aspose.3D에 대한 종합 문서는 어디서 찾을 수 있나요?
  A: 문서에 접근할 수 있습니다.[여기](https://reference.aspose.com/3d/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

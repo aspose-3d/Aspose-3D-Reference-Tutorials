@@ -7,10 +7,6 @@ weight: 17
 url: /pt/net/loading-and-saving/pdf/open-scene-protected/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Abrindo cena de PDF protegido
 
 ## Introdução
@@ -103,9 +99,3 @@ A1: Sim, Aspose.3D suporta uma ampla variedade de formatos de arquivo 3D, garant
 ### P5: Preciso de uma licença temporária para testes?
 
  R5: Sim, se você precisar de uma licença temporária para fins de teste, poderá obter uma[aqui](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

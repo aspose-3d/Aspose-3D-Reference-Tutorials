@@ -7,10 +7,6 @@ weight: 26
 url: /ko/net/meshes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 메쉬
 
 ## 소개
@@ -29,20 +25,17 @@ url: /ko/net/meshes/
 
 [튜토리얼 읽기: 접선 및 종법선 데이터 구축](./convert-polygons-to-triangles/)
 
- 
 ## 메시의 텍스처 좌표 생성
 
 Aspose.3D는 메쉬에 대한 텍스처 좌표 생성을 용이하게 하여 시각적 현실성과 텍스처 매핑 렌더링과의 호환성을 향상시킵니다. 이 기능은 메시 정점에 UV 좌표를 할당하는 프로세스를 자동화하여 3D 장면과 모델의 정확한 텍스처 매핑과 향상된 시각적 충실도를 보장합니다.
 
 [튜토리얼 읽기: 텍스처 좌표 생성](./generate-uv-coordinates/)
 
-
 ## 프리미티브를 메시로 변환
 
 .NET용 Aspose.3D의 강력한 기능을 알아보세요! 상자/구/원통과 같은 기본 요소를 다양한 메시로 손쉽게 변환하여 3D 그래픽 게임을 향상시키는 방법을 알아보세요. 당사의 단계별 가이드는 원활한 통합 프로세스를 보장합니다.
 
 [튜토리얼 읽기: 프리미티브를 메시로 변환](./convert-primitive-to-mesh/)
-
 
 ## 사용자 정의 메모리 레이아웃을 사용하여 구형 메시를 삼각형 메시로 변환
 
@@ -75,9 +68,3 @@ Aspose.3D는 메쉬에 대한 텍스처 좌표 생성을 용이하게 하여 시
 [튜토리얼 읽기: 재료별로 메시 분할](./split-mesh-by-material/)
 
 결론적으로, .NET용 Aspose.3D 튜토리얼은 3D 모델링의 다양한 측면을 마스터하기 위한 포괄적인 가이드를 제공합니다. 뛰어들어 기술을 강화하고 3D 개발 게임을 향상시키세요!
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

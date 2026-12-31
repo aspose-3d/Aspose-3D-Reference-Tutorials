@@ -78,10 +78,6 @@ url: /pt/java/3d-mesh-data/compress-meshes-google-draco/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como reduzir o tamanho de modelo 3d com uma malha de esfera Java e Draco
 
 ## Introdução
@@ -229,10 +225,3 @@ Neste guia demonstramos como **reduzir o tamanho de modelo 3d** criando uma malh
 - [Reduzir tamanho de arquivo 3D – Comprimir cenas com Aspose.3D para Java](/3d/java/3d-scenes-and-models/compress-3d-scenes/)
 - [Gerar uma nuvem de pontos Draco a partir de esferas usando Aspose.3D para Java](/3d/java/point-clouds/generate-point-clouds-spheres-java/)
 - [Aprenda a triangular malhas para renderização otimizada em Java usando Aspose.3D](/3d/java/geometry/triangulate-meshes-for-optimized-rendering/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -9,10 +9,6 @@ url: /ko/net/3d-modeling/linear-extrusion/
 weight: 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 선형 압출
 
 ## 소개
@@ -87,13 +83,6 @@ A: 기하 객체를 재사용하고, 슬라이스당 정점 수를 제한하며,
 
 ---
 
-**Last Updated:** 2026-03-21  
-**Tested With:** Aspose.3D for .NET (latest release)  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**마지막 업데이트:** 2026-03-21  
+**테스트 환경:** Aspose.3D for .NET (latest release)  
+**작성자:** Aspose  

@@ -49,10 +49,6 @@ url: /th/java/transforming-3d-meshes/
 weight: 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บทแนะนำกราฟิก 3 มิติ Java – การสร้างและการแปลงเมช 3 มิติ
 
 ## บทนำ
@@ -91,8 +87,6 @@ Aspose.3D รองรับรูปแบบการนำเข้าแล�
 ## วิธีการแปลง Box เป็น Mesh?
 `Box` แทน primitive รูปทรงสี่เหลี่ยมมุมฉาก, และ `toMesh()` แปลงเป็นอ็อบเจกต์เมช.  
 สร้างอินสแตนซ์ของ primitive `Box`, เรียกเมธอด `toMesh()` ของมัน, แล้วส่งออกเมชโดยใช้ `Scene.save()`. การแปลงนี้ทำให้รูปทรงเรขาคณิตง่าย ๆ กลายเป็นเมชเต็มรูปแบบที่คุณสามารถแก้ไข, ใส่เทกเจอร์, หรือทำแอนิเมชันต่อได้. กระบวนการนี้ต้องการเพียงไม่กี่การเรียก API และทำงานกับ primitive มาตรฐานทั้งหมด.
-
-
 
 ## สำรวจโพลิกอน 
 [สร้างโพลิกอนในเมช 3D ด้วย Aspose.3D](./create-polygons-in-meshes/)
@@ -139,17 +133,8 @@ A: เอกสารให้ตัวอย่างเฉพาะแพล�
 **ทดสอบด้วย:** Aspose.3D 24.9 for Java  
 **ผู้เขียน:** Aspose  
 
-
-
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [สร้าง Mesh Aspose Java – แปลงโหนด 3D ด้วยมุมออยเลอร์](/3d/java/geometry/transform-3d-nodes-with-euler-angles/)
 - [บทแนะนำกราฟิก 3 มิติ Java – รวมเมทริกซ์ Aspose.3D](/3d/java/geometry/transform-3d-nodes-with-matrices/)
 - [วิธีสร้างโพลิกอนในเมช 3D – บทแนะนำ Java กับ Aspose.3D](/3d/java/transforming-3d-meshes/create-polygons-in-meshes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

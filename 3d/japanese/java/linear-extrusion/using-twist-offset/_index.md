@@ -44,7 +44,7 @@ schemas:
   - name: Save the 3D Scene (Export 3d scene)
     text: '`save(String, FileFormat)` writes the scene to a file in the specified
       format. Finally, export the assembled scene to an OBJ file so you can view it
-      in any standard 3D viewer or import it into other pipelines. CODE_BLOCK_PLACEHOLDER_6_END
+      in any standard 3D viewer or import it into other pipelines.
       When the code runs successfully, you’ll find `TwistOffsetInLi'
   type: HowTo
 - questions:
@@ -68,10 +68,6 @@ title: Javaで Twist Offset Extrusion に Aspose 3D ライセンスを使用す�
 url: /ja/java/linear-extrusion/using-twist-offset/
 weight: 15
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Aspose 3D ライセンスを使用したツイストオフセット押し出し（Java）
 
@@ -168,8 +164,6 @@ scene.save(MyDir + "TwistOffsetInLinearExtrusion.obj", FileFormat.WAVEFRONTOBJ);
 ### ステップ 6: 3D シーンの保存（3D シーンのエクスポート）
 `save(String, FileFormat)` はシーンを指定された形式のファイルに書き込みます。最後に、組み立てたシーンを OBJ ファイルとしてエクスポートすれば、標準的な 3D ビューアで表示したり、他のパイプラインにインポートしたりできます。
 
-CODE_BLOCK_PLACEHOLDER_6_END
-
 コードが正常に実行されると、指定したディレクトリに `TwistOffsetInLinearExtrusion.obj` が作成され、Blender、MeshLab、または任意の CAD ソフトウェアで開くことができます。
 
 ## よくある問題と解決策
@@ -203,15 +197,8 @@ A: はい、[documentation](https://reference.aspose.com/3d/java/) にさらに�
 **テスト環境:** Aspose.3D for Java 24.11 (latest)  
 **作者:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 関連チュートリアル
 
 - [Aspose.3D を使用した Java の 3D 押し出し作成](/3d/java/linear-extrusion/performing-linear-extrusion/)
 - [線形押し出しでツイスト付き 3D シーンの作成 – Aspose.3D for Java](/3d/java/linear-extrusion/applying-twist/)
 - [Aspose.3D for Java で線形押し出しの方向を設定する方法](/3d/java/linear-extrusion/setting-direction/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

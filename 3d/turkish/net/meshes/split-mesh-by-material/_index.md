@@ -7,10 +7,6 @@ weight: 22
 url: /tr/net/meshes/split-mesh-by-material/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Meshin Malzemeye Göre Bölünmesi
 
 ## giriiş
@@ -77,9 +73,3 @@ Genel olarak CloneData politikası, paylaşılan kontrol noktası bilgileri nede
 Evet, Aspose.3D işleme yeteneklerini kullanarak ortaya çıkan alt ağları işleyebilir ve görselleştirebilirsiniz.
 ### S: Aspose.3D oyun geliştirmeye uygun mu?
 Aspose.3D öncelikli olarak modelleme ve renderleme için kullanılsa da belirli görevler için oyun geliştirme hatlarına entegre edilebilir.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

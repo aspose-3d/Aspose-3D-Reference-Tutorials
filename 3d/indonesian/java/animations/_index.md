@@ -55,10 +55,6 @@ url: /id/java/animations/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menggerakkan objek 3d dengan jalur kamera di Java
 
 ## Pendahuluan
@@ -165,10 +161,3 @@ A: Jaga jumlah key‑frame tetap wajar, gunakan kembali track animasi yang dibag
 - [Cara Menempatkan Kamera dan Menginisialisasi Scene 3D di Java | Tutorial Aspose.3D](/3d/java/animations/set-up-target-camera/)
 - [Interpolasi Linear 3D - Cara Menganimasikan Scene 3D di Java – Tambahkan Properti Animasi dengan Aspose.3D](/3d/java/animations/add-animation-properties-to-scenes/)
 - [Cara Mengekspor Scene ke FBX dan Mengambil Info Scene 3D di Java](/3d/java/3d-scenes-and-models/get-scene-information/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

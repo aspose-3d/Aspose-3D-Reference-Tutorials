@@ -7,10 +7,6 @@ weight: 13
 url: /vi/net/geometry-and-hierarchy/expose-geometric-transformation/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Phơi bày sự biến đổi hình học
 
 ## Giới thiệu
@@ -104,9 +100,3 @@ Câu trả lời 1: Aspose.3D tương thích với nhiều khung .NET, đảm b�
 ### Câu hỏi 5: Làm cách nào để mua Aspose.3D cho .NET?
 
  Câu trả lời 5: Để mua Aspose.3D cho .NET, hãy truy cập[trang mua hàng](https://purchase.aspose.com/buy) trên trang web Aspose.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ url: /tr/java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.3D ile anahtar kare animasyonu oluşturun, ağ verisini sıkıştırın
 
 Eğer Java’da **anahtar kare animasyonu nasıl oluşturulur** konusunda sahnelerinizi hafif tutarken bir çözüm arıyorsanız doğru yerdesiniz. Bu merkez, lisans temellerinden gelişmiş ağ sıkıştırması ve anahtar‑kare animasyonuna kadar en kapsamlı Aspose.3D for Java öğreticilerini bir araya getirir. Gerçek‑zamanlı 3D animasyon, ürün vitrini ya da bilimsel simülasyon oluşturuyor olun, bu adım‑adım rehberler sorunsuz hareket ve hızlı yükleme süreleri sunmanıza yardımcı olur.
@@ -150,10 +146,3 @@ Bir `Scene` örneği oluşturun, bir `Transform` tutan bir `Node` ekleyin, ardı
 **Son Güncelleme:** 2026-12-13  
 **Test Edilen Versiyon:** Aspose.3D for Java 24.12 (latest release)  
 **Yazar:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

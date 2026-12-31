@@ -7,10 +7,6 @@ weight: 11
 url: /vi/net/3d-modeling/linear-extrusion/direction-in-linear-extrusion/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hướng trong đùn tuyến tính
 
 ## Giới thiệu
@@ -116,9 +112,3 @@ Trong hướng dẫn này, chúng ta đã tìm hiểu lĩnh vực mô hình 3D h
 ### Câu hỏi 5: Tôi có thể tìm tài liệu chi tiết về Aspose.3D cho .NET ở đâu?
 
  A5: Tham khảo toàn diện[Tài liệu Aspose.3D .NET](https://reference.aspose.com/3d/net/) để biết thông tin chuyên sâu.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

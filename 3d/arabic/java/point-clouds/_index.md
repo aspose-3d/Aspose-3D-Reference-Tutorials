@@ -40,10 +40,6 @@ url: /ar/java/point-clouds/
 weight: 34
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء سحابة نقاط من شبكة وتحميل PLY في Java
 
 ## المقدمة
@@ -152,8 +148,3 @@ pointCloud.save("cloud.ply", SaveFormat.PLY);
 - [كيفية تصدير PLY - سحابات النقاط باستخدام Aspose.3D for Java](/3d/java/point-clouds/export-point-clouds-ply-java/)
 - [aspose 3d point cloud - تصدير المشاهد ثلاثية الأبعاد كسحابات نقاط باستخدام Aspose.3D for Java](/3d/java/point-clouds/export-3d-scenes-point-clouds-java/)
 - [فك تشفير الشبكات بكفاءة باستخدام Aspose.3D – مكتبة رسومات 3D java](/3d/java/point-clouds/decode-meshes-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

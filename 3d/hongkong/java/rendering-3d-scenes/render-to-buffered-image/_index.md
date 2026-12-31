@@ -7,10 +7,6 @@ weight: 12
 url: /zh-hant/java/rendering-3d-scenes/render-to-buffered-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將 3D 場景渲染為緩衝影像以在 Java 中進行進一步處理
 
 ## 介紹
@@ -112,9 +108,3 @@ A3：造訪Aspose.3D論壇[這裡](https://forum.aspose.com/c/3d/18)如有任何
 ### Q5：是否有其他可用的渲染選項？
 
  A5：是的，探索 Aspose.3D 文檔[這裡](https://reference.aspose.com/3d/java/)有關渲染選項的全面資訊。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

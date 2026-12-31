@@ -7,10 +7,6 @@ weight: 14
 url: /ar/net/geometry-and-hierarchy/material-to-cube/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تطبيق المواد على المكعب
 
 ## مقدمة
@@ -142,9 +138,3 @@ Console.WriteLine("\nMaterial added successfully to cube.\nFile saved at " + out
 ### س5: كيف يمكنني الحصول على الدعم لأية مشكلات أو استفسارات؟
 
  ج5: قم بزيارة[منتدى Aspose.3D](https://forum.aspose.com/c/3d/18) للتواصل مع المجتمع وطلب المساعدة.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 27
 url: /hu/net/loading-and-saving/gltf
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Khronos glTF támogatás
 
 ## Bevezetés
@@ -29,7 +25,6 @@ Az Aspose.3D lehetővé teszi a felhasználók számára, hogy zökkenőmentesen
 
 Az Aspose.3D megkönnyíti a nem PBR (Physically Based Rendering) anyagok PBR anyagokká való átalakítását a glTF exportálás során. Ez a funkció javítja a 3D modellek vizuális hűségét és valósághűségét az anyagok zökkenőmentes átállításával a PBR munkafolyamatba, biztosítva a kompatibilitást a modern renderelő motorokkal és alkalmazásokkal.
 
-
 [Olvassa el az oktatóanyagot: Nem PBR-ből PBR-be való anyagátalakítás](non-pbr-to-pbr-material-conversion)
 
 ## Készen áll a kezdésre?
@@ -37,9 +32,3 @@ Az Aspose.3D megkönnyíti a nem PBR (Physically Based Rendering) anyagok PBR an
 Induljon el a korlátlan lehetőségek utazására az Aspose.3D for .NET segítségével. Akár kezdő, akár tapasztalt fejlesztő, oktatóanyagaink minden készségszintet kielégítenek. Alakítsa át 3D modellezési élményét – fedezze fel, alkosson és újítson az Aspose.3D for .NET segítségével.
 
 Készen állsz 3D modellezési készségeid fejlesztésére? Kezdje el felfedezni az oktatóanyagokat. Engedje szabadjára az Aspose.3D teljes potenciálját .NET-hez, és készítse el 3D remekeit könnyedén.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

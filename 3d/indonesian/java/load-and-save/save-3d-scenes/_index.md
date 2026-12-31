@@ -58,10 +58,6 @@ url: /id/java/load-and-save/save-3d-scenes/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # konversi file 3d java – Simpan Adegan 3D dengan Aspose.3D untuk Java
 
 ## Pendahuluan
@@ -211,15 +207,8 @@ Dalam tutorial ini kami menunjukkan cara **convert 3d file java** proyek dengan 
 **Diuji Dengan:** Aspose.3D for Java 24.12 (terbaru pada saat penulisan)  
 **Penulis:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial Terkait
 
 - [Buat Dokumen 3D Java – Bekerja dengan File 3D (Buat, Muat, Simpan & Konversi)](/3d/java/load-and-save/)
 - [Baca Adegan 3D Java - Muat Adegan 3D yang Ada dengan Mudah menggunakan Aspose.3D](/3d/java/load-and-save/read-existing-3d-scenes/)
 - [Kurangi Ukuran File 3D – Kompres Adegan dengan Aspose.3D untuk Java](/3d/java/3d-scenes-and-models/compress-3d-scenes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

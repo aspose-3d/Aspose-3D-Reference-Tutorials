@@ -7,10 +7,6 @@ weight: 22
 url: /th/net/geometry-and-hierarchy/triangulate-mesh/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตาข่ายสามเหลี่ยม
 
 ## การแนะนำ
@@ -108,10 +104,3 @@ A2: แน่นอน. Aspose.3D สามารถผสานรวมเข�
 ### คำถามที่ 5: ฉันสามารถทดลองใช้ Aspose.3D ฟรีก่อนซื้อได้หรือไม่
 
  A5: แน่นอน! คุณสามารถดาวน์โหลดเวอร์ชันทดลองใช้ฟรีได้[ที่นี่](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

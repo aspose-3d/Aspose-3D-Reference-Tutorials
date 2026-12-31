@@ -7,10 +7,6 @@ weight: 10
 url: /hi/net/rendering/apply-visual-effects/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 3डी व्यूपोर्ट में दृश्य प्रभाव लागू करना
 
 ## परिचय
@@ -185,9 +181,3 @@ A4: Aspose.3D विभिन्न प्रकार के अंतर्न
 ### Q5: क्या मैं व्यावसायिक परियोजनाओं के लिए Aspose.3D का उपयोग कर सकता हूँ?
 
  A5: हां, आप व्यावसायिक उद्देश्यों के लिए Aspose.3D का उपयोग कर सकते हैं। को देखें[खरीद पृष्ठ](https://purchase.aspose.com/buy) लाइसेंसिंग विवरण के लिए.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

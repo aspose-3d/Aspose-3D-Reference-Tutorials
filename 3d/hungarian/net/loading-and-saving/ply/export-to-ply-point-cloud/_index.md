@@ -7,10 +7,6 @@ weight: 16
 url: /hu/net/loading-and-saving/ply/export-to-ply-point-cloud/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exportálás PLY formátumba pontfelhőként
 
 ## Bevezetés
@@ -65,9 +61,3 @@ Az Aspose.3D különféle .NET-keretrendszereket támogat, biztosítva a kompati
  Igen, fedezze fel a funkciókat a[ingyenes próbaverzió](https://releases.aspose.com/) kötelezettségvállalás előtt.
 ### 5. Hogyan szerezhetek ideiglenes engedélyt?
  Ideiglenes engedélyezési lehetőségekért látogasson el a webhelyre[ez a link](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

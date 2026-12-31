@@ -68,10 +68,6 @@ url: /id/java/cylinders/creating-cylinders-with-offset-top/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat silinder offset di Java dengan lisensi sementara Aspose
 
 ## Pendahuluan
@@ -234,10 +230,3 @@ A: Ya, **aspose temporary license** dapat diperoleh untuk evaluasi di **[halaman
 - [Cara Membuat Model Silinder dengan Aspose.3D untuk Java](/3d/java/cylinders/)
 - [Cara membuat bentuk kipas silinder menggunakan Aspose.3D untuk Java](/3d/java/cylinders/creating-fan-cylinders/)
 - [Buat Node Anak dan Ekspor FBX di Java dengan Aspose.3D](/3d/java/geometry/build-node-hierarchies/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

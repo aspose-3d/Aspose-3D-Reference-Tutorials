@@ -10,10 +10,6 @@ url: /el/net/3d-modeling/linear-extrusion/
 weight: 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Γραμμική Εξώθηση
 
 ## Εισαγωγή
@@ -91,10 +87,3 @@ weight: 31
 **Τελευταία ενημέρωση:** 2026-03-21  
 **Δοκιμάστηκε με:** Aspose.3D for .NET (τελευταία έκδοση)  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

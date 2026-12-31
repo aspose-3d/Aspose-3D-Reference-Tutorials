@@ -7,10 +7,6 @@ weight: 30
 url: /zh/net/rendering/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 渲染
 
 ## 介绍
@@ -22,12 +18,10 @@ url: /zh/net/rendering/
 
 [阅读教程：投射和接收阴影教程](./cast-receive-shadows/)
 
-
 ## 捕获 3D 场景中的视口
 在本教程中，我们探索了使用 Aspose.3D for .NET 在 3D 场景中捕获视口的过程。利用其强大的功能，您可以将 3D 图形项目提升到新的高度，提供迷人的视觉体验。
 
 [阅读教程：在 3D 场景中捕获视口](./capture-viewport/)
-
 
 ## 渲染来自相机的 3D 模型图像
 ### [渲染 3D 模型图像教程](./render-3d-model-image/)
@@ -61,9 +55,3 @@ url: /zh/net/rendering/
 了解如何使用 Aspose.3D for .NET 创建令人惊叹的 3D 全景视图。按照我们的沉浸式场景渲染分步指南进行操作。
 ### [将场景渲染为具有六个面的立方体贴图](./render-scene-cubemap/)
 使用 Aspose.3D for .NET 创建令人惊叹的立方体贴图。按照我们的分步指南将 3D 场景渲染为迷人的六面立方体贴图。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 17
 url: /zh-hant/net/loading-and-saving/pdf/open-scene-protected/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從受保護的 PDF 開啟場景
 
 ## 介紹
@@ -103,9 +99,3 @@ A3：是的，您可以透過下載免費試用版來探索Aspose.3D的功能[�
 ### Q5：測試需要臨時許可證嗎？
 
 A5：是的，如果您需要臨時許可證用於測試目的，您可以獲得一個[這裡](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

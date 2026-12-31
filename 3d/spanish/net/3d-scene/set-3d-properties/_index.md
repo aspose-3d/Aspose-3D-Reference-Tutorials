@@ -10,10 +10,6 @@ url: /es/net/3d-scene/set-3d-properties/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Listar propiedades de materiales en escenas 3D con Aspose.3D
 
 ## Introducción
@@ -167,30 +163,21 @@ A4: Consulta la [documentación](https://reference.aspose.com/3d/net/) para una 
 ### P5: ¿Puedo probar Aspose.3D para .NET gratis antes de comprar?
 A5: ¡Claro! Descarga la [versión de prueba gratuita](https://releases.aspose.com/) para explorar sus funciones.
 
-## Preguntas frecuentes
+### P6: ¿Qué representa `Vector3(1, 0, 1)`?
+A6: Establece el color difuso a magenta (rojo = 1, verde = 0, azul = 1) en espacio de color lineal.
 
-**P: ¿Qué representa `Vector3(1, 0, 1)`?**  
-R: Establece el color difuso a magenta (rojo = 1, verde = 0, azul = 1) en espacio de color lineal.
+### P7: ¿Necesito llamar a `scene.Save` después de cambiar propiedades?
+A7: Sí, guardar la escena escribe tus modificaciones en disco; de lo contrario los cambios permanecen solo en memoria.
 
-**P: ¿Necesito llamar a `scene.Save` después de cambiar propiedades?**  
-R: Sí, guardar la escena escribe tus modificaciones en disco; de lo contrario los cambios permanecen solo en memoria.
+### P8: ¿Puedo enumerar atributos FBX personalizados?
+A8: Por supuesto. El `PropertyCollection` incluirá cualquier atributo personalizado, al que puedes acceder mediante `GetProperty("customName")`.
 
-**P: ¿Puedo enumerar atributos FBX personalizados?**  
-R: Por supuesto. El `PropertyCollection` incluirá cualquier atributo personalizado, al que puedes acceder mediante `GetProperty("customName")`.
+### P9: ¿Hay una forma de actualizar por lotes varios materiales?
+A9: Recorre `scene.RootNode.ChildNodes` y repite los pasos de modificación de propiedades para cada material.
 
-**P: ¿Hay una forma de actualizar por lotes varios materiales?**  
-R: Recorre `scene.RootNode.ChildNodes` y repite los pasos de modificación de propiedades para cada material.
-
-**P: ¿Aspose.3D soporta .NET 6?**  
-R: Sí, la biblioteca es totalmente compatible con .NET 6 y versiones posteriores.
+### P10: ¿Aspose.3D soporta .NET 6?
+A10: Sí, la biblioteca es totalmente compatible con .NET 6 y versiones posteriores.
 
 **Última actualización:** 2026-03-28  
 **Probado con:** Aspose.3D 24.11 for .NET  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

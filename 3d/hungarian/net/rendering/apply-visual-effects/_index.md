@@ -7,10 +7,6 @@ weight: 10
 url: /hu/net/rendering/apply-visual-effects/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vizuális effektusok alkalmazása 3D nézetablakban
 
 ## Bevezetés
@@ -185,9 +181,3 @@ V1: Igen, különböző utófeldolgozási effektusokat kombinálhat egyedi és �
 ### 5. kérdés: Használhatom az Aspose.3D-t kereskedelmi projektekhez?
 
  5. válasz: Igen, az Aspose.3D használható kereskedelmi célokra. Utal[vásárlási oldal](https://purchase.aspose.com/buy) az engedélyezési részletekért.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

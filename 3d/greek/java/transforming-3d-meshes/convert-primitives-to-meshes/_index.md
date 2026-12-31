@@ -70,10 +70,6 @@ url: /el/java/transforming-3d-meshes/convert-primitives-to-meshes/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 3D Graphics Tutorial: Μετατροπή Πρωτότυπων σε Πλέγματα
 
 ## Εισαγωγή
@@ -199,8 +195,3 @@ A: Συμμετέχετε σε συζητήσεις στο **[Aspose.3D forum](h
 - [Java 3D Graphics Tutorial - Δημιουργία Σκηνής 3D Κύβου με Aspose.3D](/3d/java/geometry/create-3d-cube-scene/)
 - [Πώς να Δημιουργήσετε Πολύγωνα σε 3D Πλέγματα – Εκπαιδευτικό Java με Aspose.3D](/3d/java/transforming-3d-meshes/create-polygons-in-meshes/)
 - [Πώς να Υπολογίσετε Κανονικές Πλέγματος και να Προσθέσετε Κανονικές σε 3D Πλέγματα σε Java (Χρησιμοποιώντας Aspose.3D)](/3d/java/3d-mesh-data/generate-mesh-data/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

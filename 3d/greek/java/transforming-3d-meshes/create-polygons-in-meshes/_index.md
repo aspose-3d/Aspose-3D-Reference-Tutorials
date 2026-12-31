@@ -71,10 +71,6 @@ url: /el/java/transforming-3d-meshes/create-polygons-in-meshes/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία πολυγώνων java – εκπαιδευτικό για 3D πλέγματα με Aspose.3D
 
 ## Εισαγωγή
@@ -184,15 +180,8 @@ A: Visit the **[Aspose.3D forum](https://forum.aspose.com/c/3d/18)** for communi
 **Δοκιμή με:** Aspose.3D for Java (latest release)  
 **Συγγραφέας:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Σχετικά Μαθήματα
 
 - [Μάθετε πώς να τριγωνοποιήσετε πλέγματα για βελτιστοποιημένη απόδοση σε Java χρησιμοποιώντας Aspose.3D](/3d/java/geometry/triangulate-meshes-for-optimized-rendering/)
 - [Πώς να υπολογίσετε τα κανονικά πλέγματος και να προσθέσετε κανονικά σε 3D πλέγματα σε Java (χρησιμοποιώντας Aspose.3D)](/3d/java/3d-mesh-data/generate-mesh-data/)
 - [Πώς να τριγωνοποιήσετε πλέγμα και να δημιουργήσετε δεδομένα εφαπτομένης και διπλής κανονικής για 3D πλέγματα σε Java](/3d/java/transforming-3d-meshes/generate-tangent-binormal-data/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

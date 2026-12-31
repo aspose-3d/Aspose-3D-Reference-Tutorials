@@ -53,10 +53,6 @@ url: /th/java/animations/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีทำแอนิเมชันวัตถุ 3 มิติด้วยเส้นทางกล้องใน Java
 
 ## บทนำ
@@ -152,19 +148,12 @@ A: รองรับ; คุณสามารถนำเข้าข้อม
 **Q: มีข้อพิจารณาด้านประสิทธิภาพสำหรับฉากแอนิเมชันขนาดใหญ่หรือไม่?**  
 A: ควรจำกัดจำนวน key‑frame ให้เหมาะสม, ใช้แอนิเมชันแทร็กที่ใช้ร่วมกันเมื่อเป็นไปได้, และเรียก `scene.optimize()` ก่อนการเรนเดอร์เพื่อลดภาระหน่วยความจำ  
 
-**Last Updated:** 2026-10-29  
-**Tested With:** Aspose.3D for Java 24.11  
-**Author:** Aspose
+**อัปเดตล่าสุด:** 2026-10-29  
+**ทดสอบด้วย:** Aspose.3D for Java 24.11  
+**ผู้เขียน:** Aspose
 
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [วิธีกำหนดตำแหน่งกล้องและเริ่มต้นฉาก 3D ใน Java | บทแนะนำ Aspose.3D](/3d/java/animations/set-up-target-camera/)  
 - [Linear Interpolation 3D - วิธีแอนิเมชันฉาก 3D ใน Java – เพิ่มคุณสมบัติแอนิเมชันด้วย Aspose.3D](/3d/java/animations/add-animation-properties-to-scenes/)  
 - [วิธีส่งออกฉากเป็น FBX และดึงข้อมูลฉาก 3D ใน Java](/3d/java/3d-scenes-and-models/get-scene-information/)  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

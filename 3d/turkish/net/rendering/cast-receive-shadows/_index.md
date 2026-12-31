@@ -7,10 +7,6 @@ weight: 10
 url: /tr/net/rendering/cast-receive-shadows/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.3D for .NET ile 3D Rendering'de Gölgelerde Ustalaşın
 
 ## giriiş
@@ -75,9 +71,3 @@ C: Evet, Aspose.3D çok çeşitli 3D dosya formatlarını destekler, bu da onu �
  C: Evet, destek bulabilir ve toplulukla etkileşime geçebilirsiniz.[Aspose.3D forumu](https://forum.aspose.com/c/3d/18).
 ### S: Satın almadan önce Aspose.3D'yi deneyebilir miyim?
  C: Kesinlikle! Ücretsiz deneme sürümüyle kütüphaneyi keşfedin[Burada](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

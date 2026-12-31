@@ -7,10 +7,6 @@ weight: 14
 url: /zh/net/geometry-and-hierarchy/material-to-cube/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将材质应用到立方体
 
 ## 介绍
@@ -142,9 +138,3 @@ A4：探索[文档](https://reference.aspose.com/3d/net/)以获得深入的见�
 ### Q5：如果有任何问题或疑问，我如何获得支持？
 
  A5：访问[Aspose.3D 论坛](https://forum.aspose.com/c/3d/18)与社区联系并寻求帮助。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

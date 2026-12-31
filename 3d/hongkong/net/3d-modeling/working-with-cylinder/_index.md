@@ -8,10 +8,6 @@ url: /zh-hant/net/3d-modeling/working-with-cylinder/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Aspose.3D for .NET 中建立帶剪切底面的圓柱體
 
 ## 介紹
@@ -130,26 +126,17 @@ scene.Save("Your Document Directory" + "CustomizedShearBottomCylinder.obj", File
 ### 我該如何取得臨時授權？
 在 **[此處](https://purchase.aspose.com/temporary-license/) ** 取得臨時授權。
 
-**其他問答**
+### 如何將模型匯出為其他格式，例如 STL？
+在 `scene.Save` 呼叫中，將 `FileFormat.WavefrontOBJ` 替換為 `FileFormat.STL`。
 
-**Q: 如何將模型匯出為其他格式，例如 STL？**  
-A: 在 `scene.Save` 呼叫中，將 `FileFormat.WavefrontOBJ` 替換為 `FileFormat.STL`。
+### 建立圓柱體後，我可以為其加入動畫嗎？
+可以，你可以使用 Aspose.3D 提供的 `Animation` 類別，為節點變換加入關鍵影格動畫。
 
-**Q: 建立圓柱體後，我可以為其加入動畫嗎？**  
-A: 可以，你可以使用 Aspose.3D 提供的 `Animation` 類別，為節點變換加入關鍵影格動畫。
-
-**Q: API 是否支援 .NET Core？**  
-A: 此函式庫完全相容於 .NET Core、.NET 5+ 以及 .NET 6+。
+### API 是否支援 .NET Core？
+此函式庫完全相容於 .NET Core、.NET 5+ 以及 .NET 6+。
 
 ---
 
 **最後更新：** 2026-03-26  
 **測試環境：** Aspose.3D for .NET（最新版本）  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

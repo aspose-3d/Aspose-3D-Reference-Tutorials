@@ -7,10 +7,6 @@ weight: 11
 url: /de/net/3d-modeling/linear-extrusion/direction-in-linear-extrusion/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Richtung in der linearen Extrusion
 
 ## Einführung
@@ -116,9 +112,3 @@ In diesem Tutorial haben wir uns mit Aspose.3D für .NET durch die faszinierende
 ### F5: Wo finde ich eine ausführliche Dokumentation für Aspose.3D für .NET?
 
  A5: Sehen Sie sich die umfassende Übersicht an[Aspose.3D .NET-Dokumentation](https://reference.aspose.com/3d/net/) für ausführliche Informationen.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

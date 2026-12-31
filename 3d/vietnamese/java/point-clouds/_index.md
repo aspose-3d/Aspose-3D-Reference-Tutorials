@@ -40,10 +40,6 @@ url: /vi/java/point-clouds/
 weight: 34
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Tạo Điểm Đám Mây Từ Lưới và Tải PLY trong Java
 
 ## Giới thiệu
@@ -165,9 +161,3 @@ A: Bật `LoadOptions.setStreaming(true)` và sử dụng `PointCloudBuilder` đ
 - [Cách Xuất PLY - Điểm Đám Mây với Aspose.3D cho Java](/3d/java/point-clouds/export-point-clouds-ply-java/)
 - [aspose 3d point cloud - Xuất Cảnh 3D dưới dạng Điểm Đám Mây với Aspose.3D cho Java](/3d/java/point-clouds/export-3d-scenes-point-clouds-java/)
 - [Giải mã Lưới một cách hiệu quả với Aspose.3D – thư viện đồ họa 3d java](/3d/java/point-clouds/decode-meshes-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

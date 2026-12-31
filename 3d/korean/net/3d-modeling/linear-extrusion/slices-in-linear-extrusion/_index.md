@@ -9,10 +9,6 @@ url: /ko/net/3d-modeling/linear-extrusion/slices-in-linear-extrusion/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET을 위한 Aspose.3D를 사용한 의류 기반의 확장 방법
 
 ## 소개
@@ -162,10 +158,3 @@ A5: 네, 평가용으로 [여기](https://purchase.aspose.com/temporary-license/
 **최종 업데이트:** 2026-03-23
 **테스트 대상:** .NET용 Aspose.3D 24.11(작성 당시 최신)
 **저자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

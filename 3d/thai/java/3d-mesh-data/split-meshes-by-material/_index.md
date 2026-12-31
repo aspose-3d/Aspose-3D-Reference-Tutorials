@@ -81,10 +81,6 @@ url: /th/java/3d-mesh-data/split-meshes-by-material/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีแยกเมชตามวัสดุใน Java ด้วย Aspose.3D
 
 ## บทนำ
@@ -245,10 +241,3 @@ A: ฟอรั่มชุมชน Aspose ([Aspose.3D forum](https://forum.asp
 - [วิธีคำนวณ Mesh Normals และเพิ่ม Normals ให้กับเมช 3D ใน Java (ใช้ Aspose.3D)](/3d/java/3d-mesh-data/generate-mesh-data/)
 - [เรียนรู้วิธี Triangulate Meshes เพื่อการเรนเดอร์ที่เพิ่มประสิทธิภาพใน Java ด้วย Aspose.3D](/3d/java/geometry/triangulate-meshes-for-optimized-rendering/)
 - [ลดขนาดโมเดล 3D: สร้าง Sphere Mesh ใน Java ด้วย Draco](/3d/java/3d-mesh-data/compress-meshes-google-draco/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

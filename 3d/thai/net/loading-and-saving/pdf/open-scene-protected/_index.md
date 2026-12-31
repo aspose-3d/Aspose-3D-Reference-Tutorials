@@ -7,10 +7,6 @@ weight: 17
 url: /th/net/loading-and-saving/pdf/open-scene-protected/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # กำลังเปิดฉากจาก PDF ที่มีการป้องกัน
 
 ## การแนะนำ
@@ -103,9 +99,3 @@ scene.Open(RunExamples.GetDataFilePath("House_Design.pdf"), opt);
 ### คำถามที่ 5: ฉันจำเป็นต้องมีใบอนุญาตชั่วคราวในการทดสอบหรือไม่
 
  A5: ได้ หากคุณต้องการใบอนุญาตชั่วคราวเพื่อการทดสอบ คุณสามารถขอรับได้[ที่นี่](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

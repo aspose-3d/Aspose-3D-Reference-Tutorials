@@ -69,10 +69,6 @@ url: /tr/java/3d-scenes-and-models/
 weight: 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java ile Aspose 3D kullanarak obj dosyasını dışa aktarma ve 3D sahne oluşturma
 
 ## Giriş
@@ -180,7 +176,7 @@ Aspose 3D Java ile 3D sahneleri verimli bir şekilde sıkıştırmayı öğr
 Aspose 3D Java ile Java’da 3D sahne manipülasyonunun dünyasını keşfedin. Bu öğretici, bilgi alımını adım adım size yönlendirir.
 ### [Java’da Esneklik İçin 3D Mesh'leri Özel İkili Formatlarda Kaydetme](./save-custom-mesh-formats/)
 Aspose 3D Java kullanarak 3D mesh'leri özel ikili formatlarda nasıl kaydedeceğinizi öğrenin. Bu adım adım öğretici ile Java uygulamalarında esnekliği artırın.
-### [Aspose 3D Kullanarak Java Sahnelerinde 3D Özellikler ve Özel Veri ile Çalışma](./manage-3d-properties-scenes/)
+### [Aspose 3D Kullanarak Java Sahnelerinde 3D Özellikler ve Özel Veri ile Çalışma](./managing-3d-properties-scenes/)
 Aspose 3D Java ile Java uygulamalarınızı sorunsuz 3D özellik manipülasyonu için geliştirin. Adım adım rehberimizle ilerleyin.
 
 ---
@@ -211,10 +207,3 @@ Aspose 3D Java ile Java uygulamalarınızı sorunsuz 3D özellik manipülasy
 - [Java’da Düzlem Yönünü Değiştirme ve OBJ Dışa Aktarma](/3d/java/3d-scenes-and-models/change-plane-orientation/)
 - [3D Dosya Boyutunu Azalt – Aspose.3D for Java ile Sahneleri Sıkıştırma](/3d/java/3d-scenes-and-models/compress-3d-scenes/)
 - [3D Sahneyi Java’da Okuma - Aspose.3D ile Mevcut 3D Sahneleri Kolayca Yükleme](/3d/java/load-and-save/read-existing-3d-scenes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

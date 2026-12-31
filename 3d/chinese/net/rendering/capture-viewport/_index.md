@@ -7,10 +7,6 @@ weight: 11
 url: /zh/net/rendering/capture-viewport/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 捕获 3D 场景中的视口
 
 ## 介绍
@@ -130,9 +126,3 @@ A4：是的，您可以免费试用[这里](https://releases.aspose.com/).
 ### Q5：我如何寻求帮助或参与社区？
 
  A5：加入 Aspose.3D 社区[支持论坛](https://forum.aspose.com/c/3d/18)寻求帮助和合作。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

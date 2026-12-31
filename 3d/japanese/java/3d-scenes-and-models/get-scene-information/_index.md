@@ -76,10 +76,6 @@ url: /ja/java/3d-scenes-and-models/get-scene-information/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaでユニットを定義しシーンをFBXにエクスポートする方法
 
 ## はじめに
@@ -208,18 +204,11 @@ A: 可能です。`new Scene("input.fbx")` でファイルをロードし、`sce
 
 ---
 
-**Last Updated:** 2026-12-06  
-**Tested With:** Aspose.3D for Java 24.11  
-**Author:** Aspose
+**最終更新日:** 2026-12-06  
+**テスト環境:** Aspose.3D for Java 24.11  
+**作者:** Aspose
 
 ## 関連チュートリアル
 
 - [3Dファイルサイズの削減 – Aspose.3D for Javaでシーンを圧縮](/3d/java/3d-scenes-and-models/compress-3d-scenes/)
 - [vector3カラー設定 Java: Diffuseカラーの変更とAspose.3Dを使用したJavaシーンの3Dプロパティ管理](/3d/java/3d-scenes-and-models/managing-3d-properties-scenes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

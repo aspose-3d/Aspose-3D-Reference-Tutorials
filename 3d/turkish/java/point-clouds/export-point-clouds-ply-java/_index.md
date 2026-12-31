@@ -66,10 +66,6 @@ url: /tr/java/point-clouds/export-point-clouds-ply-java/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.3D for Java ile Nokta Bulutunu PLY'ye Dönüştürme
 
 ## Giriş
@@ -203,9 +199,3 @@ C5: Aspose.3D for Java'ı [buradan](https://purchase.aspose.com/buy) satın alı
 - [Java'da Aspose.3D ile Mesh'i Nokta Bulutuna Dönüştürme](/3d/java/point-clouds/create-point-clouds-java/)
 - [Java'da Sferlerden Aspose 3D Nokta Bulutu Oluşturma](/3d/java/point-clouds/generate-point-clouds-spheres-java/)
 - [Java – PLY Dosyasını İçe Aktar – PLY Nokta Bulutlarını Sorunsuz Yükle](/3d/java/point-clouds/load-ply-point-clouds-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

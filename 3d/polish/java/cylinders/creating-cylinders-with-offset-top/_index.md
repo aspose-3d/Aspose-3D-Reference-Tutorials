@@ -70,10 +70,6 @@ url: /pl/java/cylinders/creating-cylinders-with-offset-top/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz cylindry z przesunięciem w Javie z tymczasową licencją Aspose
 
 ## Wprowadzenie
@@ -221,10 +217,3 @@ A: Tak, **aspose temporary license** można uzyskać w celu oceny na **[temporar
 - [Jak tworzyć modele cylindrów z Aspose.3D dla Javy](/3d/java/cylinders/)
 - [Jak stworzyć kształt wachlarza cylindrów używając Aspose.3D dla Javy](/3d/java/cylinders/creating-fan-cylinders/)
 - [Tworzenie węzłów potomnych i eksport FBX w Javie z Aspose.3D](/3d/java/geometry/build-node-hierarchies/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

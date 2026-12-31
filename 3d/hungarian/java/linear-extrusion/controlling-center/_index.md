@@ -71,10 +71,6 @@ url: /hu/java/linear-extrusion/controlling-center/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 3D háló létrehozása Java‑ban – Középpont lineáris extrudálásban
 
 ## Bevezetés
@@ -237,10 +233,3 @@ A **java 3d graphics tutorial** befejezésével most már tudja, hogyan **create
 - [3D extrudálás létrehozása Java-val az Aspose.3D segítségével](/3d/java/linear-extrusion/performing-linear-extrusion/)
 - [Hogyan állítsuk be az irányt lineáris extrudálásnál az Aspose.3D for Java segítségével](/3d/java/linear-extrusion/setting-direction/)
 - [3D jelenet létrehozása csavarral lineáris extrudálásban – Aspose.3D for Java](/3d/java/linear-extrusion/applying-twist/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

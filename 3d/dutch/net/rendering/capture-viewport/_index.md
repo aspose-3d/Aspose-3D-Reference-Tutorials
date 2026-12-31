@@ -7,10 +7,6 @@ weight: 11
 url: /nl/net/rendering/capture-viewport/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Viewports vastleggen in 3D-scènes
 
 ## Invoering
@@ -130,9 +126,3 @@ A2: Hoewel Aspose.3D in de eerste plaats is ontworpen voor graphics en visualisa
 ### Vraag 5: Hoe kan ik hulp zoeken of deelnemen aan de gemeenschap?
 
  A5: Sluit u aan bij de Aspose.3D-gemeenschap op de[Helpforum](https://forum.aspose.com/c/3d/18) voor hulp en samenwerking.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

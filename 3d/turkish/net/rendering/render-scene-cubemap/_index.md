@@ -7,10 +7,6 @@ weight: 14
 url: /tr/net/rendering/render-scene-cubemap/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sahneyi Altı Yüzlü Küp Haritasına Dönüştürme
 
 ## giriiş
@@ -92,9 +88,3 @@ Evet, Aspose.3D çeşitli 3D dosya formatlarını destekleyerek projelerinizde e
 Kesinlikle! Aspose.3D, animasyonlu 3D sahnelerin oluşturulmasını destekler.
 ### S: Ayrıntılı belgeleri nerede bulabilirim?
  Bakın[Aspose.3D belgeleri](https://reference.aspose.com/3d/net/) derinlemesine bilgi için.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

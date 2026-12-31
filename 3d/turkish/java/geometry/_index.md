@@ -52,10 +52,6 @@ url: /tr/java/geometry/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 3D küp Java'yı Aspose.3D ile nasıl oluşturulur ve PBR malzemeleri uygulanır
 
 ## 3D küp Java oluşturma ve PBR malzemeleri uygulamaya giriş
@@ -178,10 +174,3 @@ Learn how to boost 3D rendering efficiency in Java using Aspose.3D. Triangulate 
 - [Aspose.3D ile Java'da 3D Malzemeleri PBR'ye Yükseltme](/3d/java/load-and-save/upgrade-materials-to-pbr/)
 - [Java ile FBX'e Doku Gömme – Aspose.3D kullanarak 3D Nesnelere Malzeme Uygulama](/3d/java/geometry/apply-materials-to-3d-objects/)
 - [Java 3D Grafik Öğreticisi - Aspose.3D ile 3D Küp Sahnesi Oluşturma](/3d/java/geometry/create-3d-cube-scene/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

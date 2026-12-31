@@ -70,10 +70,6 @@ url: /fr/java/transforming-3d-meshes/convert-primitives-to-meshes/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutoriel Java 3D Graphics : Convertir des primitives en maillages
 
 ## Introduction
@@ -201,8 +197,3 @@ R : Rejoignez les discussions sur le **[forum Aspose.3D](https://forum.aspose.
 - [Tutoriel Java 3D Graphics - Créer une scène de cube 3D avec Aspose.3D](/3d/java/geometry/create-3d-cube-scene/)
 - [Comment créer des polygones dans les maillages 3D – Tutoriel Java avec Aspose.3D](/3d/java/transforming-3d-meshes/create-polygons-in-meshes/)
 - [Comment calculer les normales de maillage et ajouter des normales aux maillages 3D en Java (avec Aspose.3D)](/3d/java/3d-mesh-data/generate-mesh-data/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

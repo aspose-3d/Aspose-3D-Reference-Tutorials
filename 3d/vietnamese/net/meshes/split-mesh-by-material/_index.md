@@ -7,10 +7,6 @@ weight: 22
 url: /vi/net/meshes/split-mesh-by-material/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chia lưới theo vật liệu
 
 ## Giới thiệu
@@ -77,9 +73,3 @@ Nói chung, chính sách CloneData có thể có hiệu suất tốt hơn một 
 Có, bạn có thể kết xuất và trực quan hóa các lưới con kết quả bằng khả năng kết xuất Aspose.3D.
 ### Hỏi: Aspose.3D có phù hợp để phát triển trò chơi không?
 Mặc dù chủ yếu được sử dụng để lập mô hình và kết xuất, Aspose.3D có thể được tích hợp vào quy trình phát triển trò chơi cho các tác vụ cụ thể.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

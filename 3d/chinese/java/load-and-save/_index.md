@@ -34,10 +34,6 @@ url: /zh/java/load-and-save/
 weight: 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中处理 3D 文件 - 创建、加载、保存与转换
 
 ## 简介
@@ -145,15 +141,8 @@ SaveOptions 配置保存场景时的输出设置，例如格式、压缩和功�
 **测试环境:** Aspose.3D for Java (latest stable release)  
 **作者:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相关教程
 
 - [Java 3D Graphics Tutorial - 创建空的 3D 文档](/3d/java/load-and-save/create-empty-3d-document/)
 - [Java 3D Graphics Tutorial - 使用 Aspose.3D 创建 3D 立方体场景](/3d/java/geometry/create-3d-cube-scene/)
 - [convert 3d file java – 使用 Aspose.3D 保存 3D 场景](/3d/java/load-and-save/save-3d-scenes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

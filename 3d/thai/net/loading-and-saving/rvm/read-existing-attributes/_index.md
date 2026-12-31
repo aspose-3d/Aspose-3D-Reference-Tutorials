@@ -7,10 +7,6 @@ weight: 18
 url: /th/net/loading-and-saving/rvm/read-existing-attributes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ฉากการอ่านที่มีคุณสมบัติ
 
 ## การแนะนำ
@@ -40,8 +36,6 @@ using Aspose.ThreeD;
 
 เนมสเปซเหล่านี้จะจัดเตรียมองค์ประกอบที่จำเป็นสำหรับการจัดการ 3 มิติของเรา
 
-
-
 ## ขั้นตอนที่ 1: โหลดไฟล์ RVM
 ```csharp
 Scene scene = Scene.FromFile("att-test.rvm");
@@ -49,11 +43,10 @@ Scene scene = Scene.FromFile("att-test.rvm");
 
 Aspose.3D จะโหลดไฟล์แอตทริบิวต์ภายนอก`att-test.att` `att-test.attrib` หรือ`att-test.txt` โดยอัตโนมัติหากมีอยู่ในไดเร็กทอรีเดียวกัน
 
-
 ## ขั้นตอนที่ 2: โหลดไฟล์แอตทริบิวต์ด้วยตนเอง
 
-``ชาร์ป
-FileFormat.RvmBinary.LoadAttributes (ฉาก "attribute-file.att");
+```csharp
+FileFormat.RvmBinary.LoadAttributes(scene, "attribute-file.att");
 ```
 
 If the attribute file has different name or in different directory, you can use this way to manually load the attribute file and apply attributes to the scene.
@@ -85,9 +78,3 @@ A4: You can acquire a temporary license [here](https://buy.aspose.com/temporary-
 ### Q5: Where can I purchase Aspose.3D for .NET?
 
 A5: Visit the [purchase page](https://buy.aspose.com/buy) เพื่อรับ Aspose.3D เวอร์ชันเต็ม
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

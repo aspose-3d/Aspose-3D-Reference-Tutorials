@@ -9,10 +9,6 @@ url: /pl/net/3d-modeling/primitive-3d-models/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz modele pudełka i walca 3D przy użyciu Aspose.3D
 
 ## Wprowadzenie
@@ -137,15 +133,8 @@ A5: Tak, przeglądaj więcej samouczków i przykładów w [dokumentacji](https:/
 
 ---
 
-**Last Updated:** 2026-03-26  
-**Tested With:** Aspose.3D 24.11 for .NET  
-**Author:** Aspose  
+**Ostatnia aktualizacja:** 2026-03-26  
+**Testowano z:** Aspose.3D 24.11 for .NET  
+**Autor:** Aspose  
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

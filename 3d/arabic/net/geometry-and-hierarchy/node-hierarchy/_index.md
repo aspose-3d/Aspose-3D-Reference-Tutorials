@@ -7,10 +7,6 @@ weight: 16
 url: /ar/net/geometry-and-hierarchy/node-hierarchy/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # فهم التسلسل الهرمي للعقدة
 
 ## مقدمة
@@ -135,9 +131,3 @@ Console.WriteLine("\nNode hierarchy added successfully to document.\nFile saved 
 ### س5: ما الفرق بين الترخيص المؤقت والترخيص الكامل؟
 
 ج5: يوفر الترخيص المؤقت وصولاً قصير المدى لأغراض التقييم، بينما يوفر الترخيص الكامل استخدامًا غير مقيد.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

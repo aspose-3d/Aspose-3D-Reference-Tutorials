@@ -9,10 +9,6 @@ url: /hi/java/linear-extrusion/performing-linear-extrusion/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.3D के साथ 3D एक्सट्रूज़न जावा बनाएं
 
 ## परिचय
@@ -138,10 +134,3 @@ A5: हाँ, आप फ्री ट्रायल तक पहुंच स
 **अंतिम अपडेट:** 2026-02-25  
 **परीक्षित संस्करण:** Aspose.3D 24.12 for Java  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

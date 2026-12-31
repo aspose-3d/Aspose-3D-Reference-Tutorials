@@ -7,10 +7,6 @@ weight: 11
 url: /th/net/meshes/generate-uv-coordinates/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การสร้างพิกัดรังสียูวี
 
 ## การแนะนำ
@@ -80,9 +76,3 @@ Aspose.3D รองรับภาษา .NET เป็นหลัก แต่
  ใช่ คุณสามารถได้รับ[ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/) เพื่อการทดสอบและประเมินผล
 ### ถาม: ฉันจะหาบทช่วยสอนและแหล่งข้อมูลเพิ่มเติมได้จากที่ไหน
  สำรวจ[เอกสาร Aspose.3D](https://reference.aspose.com/3d/net/) สำหรับคำแนะนำและตัวอย่างที่ครอบคลุม
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

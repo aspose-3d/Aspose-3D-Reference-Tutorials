@@ -7,10 +7,6 @@ weight: 10
 url: /hi/net/3d-modeling/linear-extrusion/center-in-linear-extrusion/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # रैखिक एक्सट्रूज़न में केंद्र
 
 ## परिचय
@@ -115,10 +111,3 @@ A1: Aspose.3D मुख्य रूप से C# और VB.NET जैसी .NE
 ### Q5: मैं .NET लाइसेंस के लिए Aspose.3D कहां से खरीद सकता हूं?
 
  A5: अपना लाइसेंस खरीदें[यहाँ](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

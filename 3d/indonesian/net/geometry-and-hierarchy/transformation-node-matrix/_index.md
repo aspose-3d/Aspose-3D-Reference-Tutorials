@@ -7,10 +7,6 @@ weight: 21
 url: /id/net/geometry-and-hierarchy/transformation-node-matrix/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Transformasi Node dengan Matriks Transformasi
 
 ## Perkenalan
@@ -118,9 +114,3 @@ A2: Ya, Anda dapat menggabungkan beberapa transformasi dengan mengalikan matriks
 ### Q5: Di mana saya bisa mencari bantuan atau terhubung dengan komunitas Aspose.3D?
 
  A5: Kunjungi[Forum Aspose.3D](https://forum.aspose.com/c/3d/18) untuk mengajukan pertanyaan, berbagi pengalaman, dan terhubung dengan pengembang lain menggunakan Aspose.3D.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

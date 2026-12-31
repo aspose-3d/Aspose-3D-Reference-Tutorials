@@ -9,10 +9,6 @@ url: /zh/java/load-and-save/customize-3d-file-loading/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Flip Coordinate System – Customize 3D File Loading in Java with Aspose.3D
 
 在不断演进的 3D 设计与开发领域，**翻转坐标系**在导入模型时是常见需求。无论是将资产从右手坐标系转换为左手坐标系，还是需要使模型与引擎的轴约定保持一致，Aspose.3D for Java 都能提供细粒度的控制。本教程将演示如何使用 Aspose.3D 的 `LoadOptions` **自定义 3D 导入**，涵盖最流行的格式，如 3DS、OBJ、STL、U3D、glTF、PLY、X，以及可选的 FBX。
@@ -186,10 +182,3 @@ A5: 需要，临时许可证可在 [此处](https://purchase.aspose.com/temporar
 **最后更新：** 2026-02-25  
 **测试环境：** Aspose.3D for Java 24.11（最新）  
 **作者：** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

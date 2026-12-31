@@ -80,10 +80,6 @@ url: /ja/java/3d-mesh-data/split-meshes-by-material/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでAspose.3Dを使用してマテリアルでメッシュを分割する方法
 
 ## はじめに
@@ -245,10 +241,3 @@ A: Aspose コミュニティフォーラム（[Aspose.3D forum](https://forum.as
 - [Javaでメッシュ法線を計算し、3Dメッシュに法線を追加する方法（Aspose.3D使用）](/3d/java/3d-mesh-data/generate-mesh-data/)
 - [Aspose.3Dを使用してJavaで最適化レンダリングのためにメッシュを三角形化する方法を学ぶ](/3d/java/geometry/triangulate-meshes-for-optimized-rendering/)
 - [3Dモデルサイズを削減：Dracoを使用してJavaで球体メッシュを作成する](/3d/java/3d-mesh-data/compress-meshes-google-draco/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 13
 url: /es/net/loading-and-saving/pdf/extract-all-3d-scenes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrayendo todas las escenas 3D
 
 ## Introducción
@@ -99,9 +95,3 @@ R2: ¡Absolutamente! Aspose.3D está dirigido a desarrolladores que trabajan en 
 ### P5: ¿Necesita ayuda o desea conectarse con la comunidad Aspose.3D?
 
  A5: Visite nuestro foro de soporte[aquí](https://forum.aspose.com/c/3d/18).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 10
 url: /cs/net/rendering/cast-receive-shadows/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zvládnutí stínů ve 3D vykreslování pomocí Aspose.3D pro .NET
 
 ## Úvod
@@ -75,9 +71,3 @@ Odpověď: Ano, Aspose.3D podporuje širokou škálu 3D formátů souborů, dík
  Odpověď: Ano, můžete najít podporu a zapojit se do komunity na[Aspose.3D fórum](https://forum.aspose.com/c/3d/18).
 ### Otázka: Mohu vyzkoušet Aspose.3D před nákupem?
  A: Rozhodně! Prozkoumejte knihovnu pomocí bezplatné zkušební verze[tady](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

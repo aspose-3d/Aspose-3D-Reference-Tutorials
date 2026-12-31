@@ -66,10 +66,6 @@ url: /nl/java/point-clouds/decode-meshes-java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Point Cloud naar Mesh – Mesh decoderen met Aspose.3D Java
 
 ## Introductie
@@ -190,20 +186,12 @@ A: Rendering wordt afgehandeld door je eigen engine; Aspose.3D richt zich op bes
 
 ---
 
-**Last Updated:** 2026-07-22  
-**Tested With:** Aspose.3D for Java (latest version)  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-07-22  
+**Getest met:** Aspose.3D for Java (latest version)  
+**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 
 - [Hoe Mesh naar Point Cloud te converteren in Java met Aspose.3D](/3d/java/point-clouds/create-point-clouds-java/)
 - [Hoe polygonen te maken in 3D Meshes – Java Tutorial met Aspose.3D](/3d/java/transforming-3d-meshes/create-polygons-in-meshes/)
 - [Hoe Mesh-normals te berekenen en toe te voegen aan 3D Meshes in Java (met Aspose.3D)](/3d/java/3d-mesh-data/generate-mesh-data/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 14
 url: /ko/net/rendering/render-scene-cubemap/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 6개의 면이 있는 큐브맵으로 장면 렌더링
 
 ## 소개
@@ -92,9 +88,3 @@ cubemap.Save(fileNames, ImageFormat.Png);
 전적으로! Aspose.3D는 애니메이션 3D 장면 렌더링을 지원합니다.
 ### Q: 자세한 문서는 어디서 찾을 수 있나요?
  다음을 참조하세요.[Aspose.3D 문서](https://reference.aspose.com/3d/net/) 자세한 정보를 확인하세요.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

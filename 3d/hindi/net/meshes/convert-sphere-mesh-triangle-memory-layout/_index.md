@@ -7,10 +7,6 @@ weight: 15
 url: /hi/net/meshes/convert-sphere-mesh-triangle-memory-layout/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # कस्टम मेमोरी लेआउट के साथ स्फीयर मेश को त्रिकोण मेश में परिवर्तित करना
 
 ## परिचय
@@ -80,9 +76,3 @@ using (MemoryStream ms = new MemoryStream())
  उ: .NET दस्तावेज़ीकरण के लिए Aspose.3D का अन्वेषण करें[गिटहब रिपॉजिटरी](https://github.com/aspose-3d/Aspose.3D-for-.NET) नमूना परियोजनाओं के लिए.
 ### प्रश्न: क्या .NET समर्थन के लिए Aspose.3D के लिए कोई सक्रिय समुदाय है?
  उत्तर: हां, शामिल हों[.NET फोरम के लिए Aspose.3D](https://forum.aspose.com/c/3d/18) समुदाय से सहायता प्राप्त करने के लिए.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

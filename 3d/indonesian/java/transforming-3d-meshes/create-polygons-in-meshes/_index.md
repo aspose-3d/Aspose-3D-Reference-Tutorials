@@ -71,10 +71,6 @@ url: /id/java/transforming-3d-meshes/create-polygons-in-meshes/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat poligon java – tutorial untuk mesh 3D dengan Aspose.3D
 
 ## Pendahuluan
@@ -186,15 +182,8 @@ A: Kunjungi **[Aspose.3D forum](https://forum.aspose.com/c/3d/18)** untuk bantua
 **Diuji Dengan:** Aspose.3D for Java (rilis terbaru)  
 **Penulis:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial Terkait
 
 - [Pelajari Cara Triangulasi Mesh untuk Rendering Dioptimalkan di Java Menggunakan Aspose.3D](/3d/java/geometry/triangulate-meshes-for-optimized-rendering/)
 - [Bagaimana Menghitung Normal Mesh dan Menambahkan Normal ke Mesh 3D di Java (Menggunakan Aspose.3D)](/3d/java/3d-mesh-data/generate-mesh-data/)
 - [Bagaimana Triangulasi Mesh dan Menghasilkan Data Tangent serta Binormal untuk Mesh 3D di Java](/3d/java/transforming-3d-meshes/generate-tangent-binormal-data/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

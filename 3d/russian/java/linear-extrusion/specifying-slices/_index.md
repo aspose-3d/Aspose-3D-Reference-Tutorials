@@ -59,10 +59,6 @@ url: /ru/java/linear-extrusion/specifying-slices/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создать 3D экструдирование с срезами – Aspose.3D for Java
 
 ## Введение
@@ -182,10 +178,3 @@ scene.save(MyDir + "SlicesInLinearExtrusion.obj", FileFormat.WAVEFRONTOBJ);
 **Последнее обновление:** 2026-05-24  
 **Тестировано с:** Aspose.3D for Java 24.11 (latest at time of writing)  
 **Автор:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

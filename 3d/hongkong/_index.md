@@ -45,10 +45,6 @@ url: /zh-hant/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.3D 建立 3D 動畫
 
 歡迎來到沉浸式的 Aspose.3D 教程世界，創意與創新在此交匯。 在本指南中，您將 **使用 Aspose.3D 建立 3D 動畫**，並掌握在 .NET 與 Java 平台上載入、渲染與轉換 3D 資產的關鍵技術。 完成後，您將能編寫動畫 3D 物件腳本，將其匯出為業界標準格式，並將結果整合至產品可視化、AR/VR 體驗或自動化報告流程中。 讓我們一起深入探索，釋放 Aspose.3D 的全部潛能！
@@ -89,9 +85,8 @@ Aspose.3D 支援 **超過 50 種輸入與輸出格式**——包括 OBJ、STL、
 - **AR/VR 預覽：** 先行渲染影格供 AR 體驗使用，免除即時引擎負擔。  
 - **自動化報告：** 建立說明機械模擬或建築導覽的動畫視覺報告。
 
-{{% alert color="primary" %}}
-探索使用我們的 Aspose.3D for .NET 教程進行 3D 設計與開發的可能性。這些指南專為賦能開發者而設，提供深入見解與實作專業，協助您在 .NET 框架中善用 Aspose.3D 的功能。無論您是新手還是資深程式設計師，我們的教程旨在簡化學習曲線，讓您能有效整合並發揮 Aspose.3D for .NET 的全部潛能於專案中。踏入創意、創新與無縫 3D 解決方案的世界，透過我們友善使用者的教程提升您在 Aspose.3D for .NET 的熟練度。
-{{% /alert %}}
+> [!NOTE]
+> 探索使用我們的 Aspose.3D for .NET 教程進行 3D 設計與開發的可能性。這些指南專為賦能開發者而設，提供深入見解與實作專業，協助您在 .NET 框架中善用 Aspose.3D 的功能。無論您是新手還是資深程式設計師，我們的教程旨在簡化學習曲線，讓您能有效整合並發揮 Aspose.3D for .NET 的全部潛能於專案中。踏入創意、創新與無縫 3D 解決方案的世界，透過我們友善使用者的教程提升您在 Aspose.3D for .NET 的熟練度。
 
 以下是一些有用資源的連結：
 
@@ -162,10 +157,3 @@ A: 請將所有紋理檔案與來源模型放在同一目錄，並在呼叫 `sce
 **最後更新：** 2026-11-04  
 **測試環境：** Aspose.3D 24.11 (latest stable)  
 **作者：** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

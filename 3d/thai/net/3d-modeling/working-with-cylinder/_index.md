@@ -9,10 +9,6 @@ url: /th/net/3d-modeling/working-with-cylinder/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างทรงกระบอกพร้อมฐานเชียร์ – Aspose.3D สำหรับ .NET
 
 ## บทนำ
@@ -131,26 +127,17 @@ scene.Save("Your Document Directory" + "CustomizedShearBottomCylinder.obj", File
 ### ฉันจะขอรับไลเซนส์ชั่วคราวได้อย่างไร?
 รับไลเซนส์ชั่วคราวของคุณ **[here](https://purchase.aspose.com/temporary-license/) **.
 
-**Additional Q&A**
+### ฉันจะส่งออกโมเดลในฟอร์แมตอื่น เช่น STL ได้อย่างไร?
+แทนที่ `FileFormat.WavefrontOBJ` ด้วย `FileFormat.STL` ในการเรียก `scene.Save`.
 
-**Q: ฉันจะส่งออกโมเดลในฟอร์แมตอื่น เช่น STL ได้อย่างไร?**  
-A: แทนที่ `FileFormat.WavefrontOBJ` ด้วย `FileFormat.STL` ในการเรียก `scene.Save`.
+### ฉันสามารถทำแอนิเมชันให้กับทรงกระบอกหลังจากสร้างได้หรือไม่?
+ได้, คุณสามารถเพิ่มแอนิเมชันแบบคีย์เฟรมให้กับการแปลงของโหนดโดยใช้คลาส `Animation` ที่ Aspose.3D จัดให้.
 
-**Q: ฉันสามารถทำแอนิเมชันให้กับทรงกระบอกหลังจากสร้างได้หรือไม่?**  
-A: ได้, คุณสามารถเพิ่มแอนิเมชันแบบคีย์เฟรมให้กับการแปลงของโหนดโดยใช้คลาส `Animation` ที่ Aspose.3D จัดให้.
-
-**Q: API รองรับ .NET Core หรือไม่?**  
-A: ไลบรารีนี้เข้ากันได้อย่างเต็มที่กับ .NET Core, .NET 5+, และ .NET 6+.
+### API รองรับ .NET Core หรือไม่?
+ไลบรารีนี้เข้ากันได้อย่างเต็มที่กับ .NET Core, .NET 5+, และ .NET 6+.
 
 ---
 
 **อัปเดตล่าสุด:** 2026-03-26  
 **ทดสอบด้วย:** Aspose.3D for .NET (รุ่นล่าสุด)  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

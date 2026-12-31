@@ -7,10 +7,6 @@ weight: 10
 url: /th/net/rendering/cast-receive-shadows/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การควบคุมเงาในการเรนเดอร์ 3 มิติด้วย Aspose.3D สำหรับ .NET
 
 ## การแนะนำ
@@ -75,9 +71,3 @@ scene.Render(camera, "Your Output Directory" + "CastAndReceiveShadow_out.png", n
  ตอบ: ได้ คุณสามารถหาการสนับสนุนและมีส่วนร่วมกับชุมชนได้ที่[ฟอรั่ม Aspose.3D](https://forum.aspose.com/c/3d/18).
 ### ถาม: ฉันสามารถลองใช้ Aspose.3D ก่อนซื้อได้หรือไม่
  ตอบ: แน่นอน! สำรวจห้องสมุดพร้อมทดลองใช้ฟรี[ที่นี่](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

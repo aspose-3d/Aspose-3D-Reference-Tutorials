@@ -42,10 +42,6 @@ url: /zh/java/point-clouds/export-3d-scenes-point-clouds-java/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 导出 3D 场景为点云，使用 Aspose.3D for Java
 
 ## 介绍
@@ -142,45 +138,36 @@ scene.save("Your Document Directory" + "export3DSceneAsPointCloud.obj", opt);
 
 ## 常见问答
 
-**Q1：在哪里可以找到 Aspose.3D for Java 文档？**  
-A1：完整文档可在[此处](https://reference.aspose.com/3d/java/)获取。
+**Q1: 在哪里可以找到 Aspose.3D for Java 文档？**  
+A1: 完整文档可在[此处](https://reference.aspose.com/3d/java/)获取。
 
-**Q2：如何下载 Aspose.3D for Java？**  
-A2：在[此处](https://releases.aspose.com/3d/java/)下载库。
+**Q2: 如何下载 Aspose.3D for Java？**  
+A2: 在[此处](https://releases.aspose.com/3d/java/)下载库。
 
-**Q3：是否提供免费试用？**  
-A3：是的，可在[此处](https://releases.aspose.com/)体验免费试用。
+**Q3: 是否提供免费试用？**  
+A3: 是的，可在[此处](https://releases.aspose.com/)体验免费试用。
 
-**Q4：需要帮助或有疑问？**  
-A4：请访问 Aspose.3D 社区论坛[此处](https://forum.aspose.com/c/3d/18)。
+**Q4: 需要帮助或有疑问？**  
+A4: 请访问 Aspose.3D 社区论坛[此处](https://forum.aspose.com/c/3d/18)。
 
-**Q5：想购买 Aspose.3D for Java？**  
-A5：在[此处](https://purchase.aspose.com/buy)查看购买选项。
+**Q5: 想购买 Aspose.3D for Java？**  
+A5: 在[此处](https://purchase.aspose.com/buy)查看购买选项。
 
-## 常见问题
+**Q6: 我可以在 Unity 中使用导出的 OBJ 点云吗？**  
+A6: 可以，Unity 的 OBJ 导入器会读取顶点数据，点云会显示为点的集合。
 
-**Q：我可以在 Unity 中使用导出的 OBJ 点云吗？**  
-A：可以，Unity 的 OBJ 导入器会读取顶点数据，点云会显示为点的集合。
+**Q7: 在可视化 OBJ 文件时，有办法控制点的大小吗？**  
+A7: 点大小是渲染设置；导入后可在查看器或图形引擎中调整。
 
-**Q：在可视化 OBJ 文件时，有办法控制点的大小吗？**  
-A：点大小是渲染设置；导入后可在查看器或图形引擎中调整。
-
-**Q：Aspose.3D 是否支持其他点云格式，如 PLY？**  
-A：目前仅支持 OBJ 进行点云导出；如有需要，可使用第三方工具将 OBJ 转换为 PLY。
+**Q8: Aspose.3D 是否支持其他点云格式，如 PLY？**  
+A8: 目前仅支持 OBJ 进行点云导出；如有需要，可使用第三方工具将 OBJ 转换为 PLY。
 
 **最后更新：** 2026-07-09  
 **测试环境：** Aspose.3D for Java 24.12  
 **作者：** Aspose  
-
-{{< blocks/products/products-backtop-button >}}
 
 ## 相关教程
 
 - [如何在 Java 中使用 Aspose.3D 将网格转换为点云](/3d/java/point-clouds/create-point-clouds-java/)
 - [如何使用 Aspose.3D for Java 导出 PLY - 点云](/3d/java/point-clouds/export-point-clouds-ply-java/)
 - [在 Java 中导入 PLY 文件 – 无缝加载 PLY 点云](/3d/java/point-clouds/load-ply-point-clouds-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

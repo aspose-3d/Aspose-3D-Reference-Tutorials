@@ -7,10 +7,6 @@ weight: 20
 url: /zh/net/meshes/generate-data-for-meshes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 生成网格的法线数据
 
 ## 介绍
@@ -72,9 +68,3 @@ Console.WriteLine("\nNormal data generated successfully for all meshes.");
 提供全面的文档[这里](https://reference.aspose.com/3d/net/).
 ### 如果我需要购买 Aspose.3D 许可证怎么办？
 您可以从以下位置购买许可证[购买页面](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

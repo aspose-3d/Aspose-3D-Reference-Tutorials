@@ -70,10 +70,6 @@ url: /fr/java/transforming-3d-meshes/create-polygons-in-meshes/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer des polygones java – tutoriel pour les maillages 3D avec Aspose.3D
 
 ## Introduction
@@ -183,15 +179,8 @@ R : Consultez le **[forum Aspose.3D](https://forum.aspose.com/c/3d/18)** pour 
 **Testé avec :** Aspose.3D for Java (dernière version)  
 **Auteur :** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriels associés
 
 - [Apprenez à trianguler les maillages pour un rendu optimisé en Java avec Aspose.3D](/3d/java/geometry/triangulate-meshes-for-optimized-rendering/)
 - [Comment calculer les normales d’un maillage et ajouter des normales aux maillages 3D en Java (Utilisant Aspose.3D)](/3d/java/3d-mesh-data/generate-mesh-data/)
 - [Comment trianguler un maillage et générer les données de tangente et binormale pour les maillages 3D en Java](/3d/java/transforming-3d-meshes/generate-tangent-binormal-data/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

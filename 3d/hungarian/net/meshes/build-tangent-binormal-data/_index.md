@@ -7,10 +7,6 @@ weight: 10
 url: /hu/net/meshes/build-tangent-binormal-data/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Érintő és binormális adatok felépítése
 
 ## Bevezetés
@@ -91,9 +87,3 @@ Az Aspose.3D számos formátumot támogat, például OBJ, STL és glTF. Csak kon
  Az Aspose.3D átfogó dokumentációs portállal rendelkezik a címen[itt](https://docs.aspose.com/3d/net/) Ezenkívül az Aspose közösségi fórum a címen[itt](https://forum.aspose.com/) mindig nyüzsög a segítőkész fejlesztőktől.
 ### Használhatom az Aspose.3D-t kereskedelmi projektekhez? 
  Igen! Az Aspose.3D különféle licencelési lehetőségeket kínál az Ön igényeinek megfelelően. Tekintse meg árazási oldalukat a címen[itt](https://purchase.aspose.com/buy)
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

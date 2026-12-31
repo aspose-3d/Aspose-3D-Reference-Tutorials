@@ -7,10 +7,6 @@ weight: 17
 url: /el/net/geometry-and-hierarchy/setup-normals-cube/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ρύθμιση Normals στο Cube
 
 ## Εισαγωγή
@@ -106,9 +102,3 @@ A1: Ναι, το Aspose.3D υποστηρίζει διάφορες μορφές 
 ### Ε5: Υπάρχουν πρόσθετοι πόροι για την εκμάθηση του Aspose.3D;
 
  A5: Εξερευνήστε το εκτενές[τεκμηρίωση](https://reference.aspose.com/3d/net/) για να ανακαλύψετε περισσότερες δυνατότητες και συμβουλές.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

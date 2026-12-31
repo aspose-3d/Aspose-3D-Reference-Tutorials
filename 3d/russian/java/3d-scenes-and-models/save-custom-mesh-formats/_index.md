@@ -70,10 +70,6 @@ url: /ru/java/3d-scenes-and-models/save-custom-mesh-formats/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как конвертировать FBX в меш и записывать бинарные файлы в Java
 
 ## Введение
@@ -119,7 +115,9 @@ import com.aspose.threed.*;
 
 import java.io.*;
 import java.util.List;
-```## Шаг 1: загрузить 3D модель (convert fbx to mesh)
+```
+
+## Шаг 1: загрузить 3D модель (convert fbx to mesh)
 
 ```java
 Scene scene = new Scene();
@@ -151,7 +149,9 @@ import java.io.*;
 import java.util.List;
 import com.aspose.threed.*;
 
-````java
+```
+
+```java
 try (DataOutputStream writer = new DataOutputStream(new BufferedOutputStream(new FileOutputStream("Your Document Directory" + "Save3DMeshesInCustomBinaryFormat_out")))) {    scene.getRootNode().accept(new NodeVisitor() {
         @Override
         public boolean call(Node node) {
@@ -237,10 +237,3 @@ A: Расширьте секцию заголовка, добавив номер
 - [Сохранить 3D сцены в Java с Aspose.3D – эффективно конвертировать 3D файлы](/3d/java/load-and-save/save-3d-scenes/)
 - [Узнать, как триангулировать меши для оптимизированного рендеринга в Java с использованием Aspose.3D](/3d/java/geometry/triangulate-meshes-for-optimized-rendering/)
 - [Конвертировать меш в FBX и задать цвет материала в Java 3D с помощью Aspose.3D](/3d/java/geometry/share-mesh-geometry-data/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

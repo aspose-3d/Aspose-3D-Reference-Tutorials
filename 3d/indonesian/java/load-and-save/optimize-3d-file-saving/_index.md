@@ -10,10 +10,6 @@ url: /id/java/load-and-save/optimize-3d-file-saving/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Optimalkan Penyimpanan File 3D di Java dengan Aspose.3D SaveOptions
 
 ## Pendahuluan
@@ -149,19 +145,21 @@ A4: Gunakan metode `setFileSystem(new DummyFileSystem())` dalam kelas `ObjSaveOp
 
 A5: Ya, gunakan metode `setFileSystem(new LocalFileSystem(MyDir))` dalam kelas `ObjSaveOptions` untuk menyimpan dependensi secara lokal.
 
-## Pertanyaan yang Sering Diajukan
+### Q6: Apakah Aspose.3D mendukung konversi batch beberapa file ke FBX?
 
-**Q: Apakah Aspose.3D mendukung konversi batch beberapa file ke FBX?**  
-A: Ya, Anda dapat melakukan loop melalui koleksi objek `Scene` dan memanggil `scene.save(..., new FbxSaveOptions())` untuk setiap file.
+A6: Ya, Anda dapat melakukan loop melalui koleksi objek `Scene` dan memanggil `scene.save(..., new FbxSaveOptions())` untuk setiap file.
 
-**Q: Bisakah saya mengonversi adegan yang berisi animasi ke FBX?**  
-A: Tentu saja. Aspose.3D mempertahankan data animasi ketika Anda menggunakan `FbxSaveOptions`. Pastikan adegan sumber mencakup node yang dianimasikan.
+### Q7: Bisakah saya mengonversi adegan yang berisi animasi ke FBX?
 
-**Q: Apakah ada cara mengurangi ukuran file FBX tanpa kehilangan kualitas geometri?**  
-A: Aktifkan kompresi mesh melalui `FbxSaveOptions.setCompressionLevel(int)` dan pertimbangkan mengkuantisasi posisi vertex dengan `DracoSaveOptions`.
+A7: Tentu saja. Aspose.3D mempertahankan data animasi ketika Anda menggunakan `FbxSaveOptions`. Pastikan adegan sumber mencakup node yang dianimasikan.
 
-**Q: Model lisensi apa yang diperlukan untuk penyebaran komersial?**  
-A: Lisensi Aspose.3D berbayar diperlukan untuk penggunaan produksi. Lisensi evaluasi gratis tersedia untuk pengembangan dan pengujian.
+### Q8: Apakah ada cara mengurangi ukuran file FBX tanpa kehilangan kualitas geometri?
+
+A8: Aktifkan kompresi mesh melalui `FbxSaveOptions.setCompressionLevel(int)` dan pertimbangkan mengkuantisasi posisi vertex dengan `DracoSaveOptions`.
+
+### Q9: Model lisensi apa yang diperlukan untuk penyebaran komersial?
+
+A9: Lisensi Aspose.3D berbayar diperlukan untuk penggunaan produksi. Lisensi evaluasi gratis tersedia untuk pengembangan dan pengujian.
 
 ## Kesimpulan
 
@@ -172,10 +170,3 @@ Dengan mengikuti tutorial komprehensif ini, Anda telah belajar cara **convert 3D
 **Terakhir Diperbarui:** 2026-02-25  
 **Diuji Dengan:** Aspose.3D for Java 24.11 (latest)  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

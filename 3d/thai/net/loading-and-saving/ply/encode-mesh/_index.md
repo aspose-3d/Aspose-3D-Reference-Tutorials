@@ -7,10 +7,6 @@ weight: 13
 url: /th/net/loading-and-saving/ply/encode-mesh/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การเข้ารหัส Mesh เป็นรูปแบบ PLY
 
 ## การแนะนำ
@@ -62,9 +58,3 @@ FileFormat.PLY.Encode(sphere, "sphere.ply");
  เยี่ยมชมฟอรั่ม Aspose.3D[ที่นี่](https://forum.aspose.com/c/3d/18) เพื่อเชื่อมต่อกับชุมชนและขอความช่วยเหลือ
 ### 5. Aspose.3D มีรุ่นทดลองใช้ฟรีหรือไม่
  แน่นอน! สำรวจความสามารถของ Aspose.3D ด้วยการทดลองใช้ฟรี[ที่นี่](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

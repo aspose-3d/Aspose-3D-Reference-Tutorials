@@ -7,10 +7,6 @@ weight: 17
 url: /cs/net/geometry-and-hierarchy/setup-normals-cube/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavení normálů na krychli
 
 ## Úvod
@@ -106,9 +102,3 @@ A2: Rozhodně! Bezplatnou zkušební verzi si můžete stáhnout z[tady](https:/
 ### Q5: Existují nějaké další zdroje pro výuku Aspose.3D?
 
  A5: Prozkoumejte rozsáhlé[dokumentace](https://reference.aspose.com/3d/net/) k objevování dalších funkcí a tipů.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

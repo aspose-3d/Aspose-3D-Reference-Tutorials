@@ -39,10 +39,6 @@ url: /zh/java/geometry/share-mesh-geometry-data/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将网格转换为 FBX 并在 Java 3D 中设置材质颜色
 
 ## 简介
@@ -169,22 +165,20 @@ A4: 是的，您可以在 [here](https://releases.aspose.com/) 获取免费试�
 **Q5: 我如何获取 Aspose.3D 的临时许可证？**  
 A5: 您可以在 [here](https://purchase.aspose.com/temporary-license/) 获取临时许可证。
 
-## 常见问题
+**Q6: 我可以在动画角色中复用相同的网格吗？**  
+A6: 可以，共享的网格可以通过骨骼绑定或形变目标进行动画，而每个节点仍保留自己的材质。
 
-**Q: 我可以在动画角色中复用相同的网格吗？**  
-A: 可以，共享的网格可以通过骨骼绑定或形变目标进行动画，而每个节点仍保留自己的材质。
+**Q7: FBX 导出会保留 UV 坐标吗？**  
+A7: 会，Aspose.3D 完整写入 UV 数据，纹理在下游工具中能够正确映射。
 
-**Q: FBX 导出会保留 UV 坐标吗？**  
-A: 会，Aspose.3D 完整写入 UV 数据，纹理在下游工具中能够正确映射。
+**Q8: Aspose.3D 能处理的最大文件大小是多少？**  
+A8: 该库可以在不将整个文件加载到内存的情况下流式处理超过 2 GB 的网格，适用于大型场景。
 
-**Q: Aspose.3D 能处理的最大文件大小是多少？**  
-A: 该库可以在不将整个文件加载到内存的情况下流式处理超过 2 GB 的网格，适用于大型场景。
+**Q9: 我如何更改 FBX 版本？**  
+A9: 向 `scene.save` 传递不同的 `FileFormat` 枚举值，例如 `FileFormat.FBX201400ASCII`。
 
-**Q: 我如何更改 FBX 版本？**  
-A: 向 `scene.save` 传递不同的 `FileFormat` 枚举值，例如 `FileFormat.FBX201400ASCII`。
-
-**Q: 能否仅导出部分节点？**  
-A: 可以，您可以创建一个新的 `Scene`，添加所需节点，然后将该场景保存为 FBX。
+**Q10: 能否仅导出部分节点？**  
+A10: 可以，您可以创建一个新的 `Scene`，添加所需节点，然后将该场景保存为 FBX。
 
 ## 结论
 
@@ -196,16 +190,8 @@ A: 可以，您可以创建一个新的 `Scene`，添加所需节点，然后将
 **测试环境：** Aspose.3D 24.11 for Java  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相关教程
 
 - [如何在 Java 中使用 Aspose.3D 按材质拆分网格](/3d/java/3d-mesh-data/split-meshes-by-material/)
 - [在 Java 中嵌入纹理 FBX – 使用 Aspose.3D 为 3D 对象应用材质](/3d/java/geometry/apply-materials-to-3d-objects/)
 - [如何在 Java 中导出场景为 FBX 并获取 3D 场景信息](/3d/java/3d-scenes-and-models/get-scene-information/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

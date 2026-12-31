@@ -72,10 +72,6 @@ url: /tr/java/3d-mesh-data/
 weight: 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 3D dosya boyutunu azaltma ve Java'da malzemeye göre ağları bölme
 
 ## Giriş
@@ -171,10 +167,3 @@ C: Evet. Ücretsiz deneme, özellikleri keşfetmenizi sağlar, ancak üretim da�
 - [3D Model Boyutunu Azaltma: Java'da Draco ile Küre Ağı Oluşturma](/3d/java/3d-mesh-data/compress-meshes-google-draco/)
 - [Java'da Mesh Normallerini Hesaplama ve 3D Mesh'lere Normaller Ekleme (Aspose.3D Kullanarak)](/3d/java/3d-mesh-data/generate-mesh-data/)
 - [3D Dosya Boyutunu Azaltma – Aspose.3D for Java ile Sahneleri Sıkıştırma](/3d/java/3d-scenes-and-models/compress-3d-scenes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

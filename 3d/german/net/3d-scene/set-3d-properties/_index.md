@@ -10,10 +10,6 @@ url: /de/net/3d-scene/set-3d-properties/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Materialeigenschaften in 3D‑Szenen mit Aspose.3D auflisten
 
 ## Einführung
@@ -167,30 +163,21 @@ A4: Siehe die [Dokumentation](https://reference.aspose.com/3d/net/) für umfasse
 ### Q5: Kann ich Aspose.3D für .NET kostenlos testen, bevor ich kaufe?
 A5: Natürlich! Laden Sie die [kostenlose Testversion](https://releases.aspose.com/) herunter, um die Funktionen zu erkunden.
 
-## Häufig gestellte Fragen
+### Q6: Was stellt `Vector3(1, 0, 1)` dar?
+A6: Es setzt die Diffusfarbe auf Magenta (rot = 1, grün = 0, blau = 1) im linearen Farbraum.
 
-**Q: Was stellt `Vector3(1, 0, 1)` dar?**  
-A: Es setzt die Diffusfarbe auf Magenta (rot = 1, grün = 0, blau = 1) im linearen Farbraum.
+### Q7: Muss ich `scene.Save` nach dem Ändern von Eigenschaften aufrufen?
+A7: Ja, das Speichern der Szene schreibt Ihre Änderungen auf die Festplatte; andernfalls bleiben die Änderungen nur im Speicher.
 
-**Q: Muss ich `scene.Save` nach dem Ändern von Eigenschaften aufrufen?**  
-A: Ja, das Speichern der Szene schreibt Ihre Änderungen auf die Festplatte; andernfalls bleiben die Änderungen nur im Speicher.
+### Q8: Kann ich benutzerdefinierte FBX‑Attribute aufzählen?
+A8: Absolut. Die `PropertyCollection` enthält alle benutzerdefinierten Attribute, auf die Sie über `GetProperty("customName")` zugreifen können.
 
-**Q: Kann ich benutzerdefinierte FBX‑Attribute aufzählen?**  
-A: Absolut. Die `PropertyCollection` enthält alle benutzerdefinierten Attribute, auf die Sie über `GetProperty("customName")` zugreifen können.
+### Q9: Gibt es eine Möglichkeit, mehrere Materialien stapelweise zu aktualisieren?
+A9: Durchlaufen Sie `scene.RootNode.ChildNodes` und wiederholen Sie die Schritte zur Eigenschaftsänderung für jedes Material.
 
-**Q: Gibt es eine Möglichkeit, mehrere Materialien stapelweise zu aktualisieren?**  
-A: Durchlaufen Sie `scene.RootNode.ChildNodes` und wiederholen Sie die Schritte zur Eigenschaftsänderung für jedes Material.
+### Q10: Unterstützt Aspose.3D .NET 6?
+A10: Ja, die Bibliothek ist vollständig kompatibel mit .NET 6 und späteren Versionen.
 
-**Q: Unterstützt Aspose.3D .NET 6?**  
-A: Ja, die Bibliothek ist vollständig kompatibel mit .NET 6 und späteren Versionen.
-
-**Last Updated:** 2026-03-28  
-**Tested With:** Aspose.3D 24.11 for .NET  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Zuletzt aktualisiert:** 2026-03-28  
+**Getestet mit:** Aspose.3D 24.11 for .NET  
+**Autor:** Aspose  

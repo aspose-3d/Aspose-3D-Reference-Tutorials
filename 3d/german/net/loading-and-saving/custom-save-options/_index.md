@@ -7,10 +7,6 @@ weight: 21
 url: /de/net/loading-and-saving/custom-save-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Benutzerdefinierte Speicheroptionen
 
 ## Einführung
@@ -137,9 +133,3 @@ A1: Ja, Aspose.3D ist mit verschiedenen .NET-Frameworks kompatibel und sorgt so 
 ### F5: Wie kann ich eine temporäre Lizenz für Aspose.3D erhalten?
 
  A5: Besorgen Sie sich eine temporäre Lizenz[Hier](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -14,10 +14,6 @@ url: /ja/net/geometry-and-hierarchy/create-cube-scenes/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.3D for .NET を使用したキューブシーンの作成方法
 
 ## はじめに
@@ -166,10 +162,3 @@ A: 一時ライセンスは [here](https://purchase.aspose.com/temporary-license
 **最終更新日:** 2026-04-12  
 **テスト環境:** Aspose.3D for .NET 24.11 (latest at time of writing)  
 **作者:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

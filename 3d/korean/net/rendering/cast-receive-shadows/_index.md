@@ -7,10 +7,6 @@ weight: 10
 url: /ko/net/rendering/cast-receive-shadows/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET용 Aspose.3D를 사용하여 3D 렌더링의 그림자 마스터하기
 
 ## 소개
@@ -75,9 +71,3 @@ A: 예, Aspose.3D는 광범위한 3D 파일 형식을 지원하므로 다양한 
  A: 예, 다음에서 지원을 찾고 커뮤니티에 참여할 수 있습니다.[Aspose.3D 포럼](https://forum.aspose.com/c/3d/18).
 ### Q: 구매하기 전에 Aspose.3D를 사용해 볼 수 있나요?
  답: 물론이죠! 무료 평가판으로 라이브러리를 탐색해 보세요.[여기](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 22
 url: /pt/net/meshes/split-mesh-by-material/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dividindo malha por material
 
 ## Introdução
@@ -77,9 +73,3 @@ Geralmente, a política CloneData pode ter um desempenho ligeiramente melhor dev
 Sim, você pode renderizar e visualizar as submalhas resultantes usando os recursos de renderização Aspose.3D.
 ### P: O Aspose.3D é adequado para desenvolvimento de jogos?
 Embora seja usado principalmente para modelagem e renderização, o Aspose.3D pode ser integrado a pipelines de desenvolvimento de jogos para tarefas específicas.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

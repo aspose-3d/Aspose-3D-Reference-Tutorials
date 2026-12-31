@@ -57,10 +57,6 @@ url: /ko/java/geometry/apply-uv-coordinates-to-3d-objects/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # UV 매핑 3D 모델 – Java와 Aspose.3D를 사용하여 UV 좌표 생성 및 3D 객체에 UV 적용
 
 ## 소개
@@ -207,20 +203,12 @@ A: 서로 다른 `TextureMapping` 값(예: `NORMAL`, `SPECULAR`)을 가진 추�
 
 ---
 
-**Last Updated:** 2026-06-29  
-**Tested With:** Aspose.3D 최신 릴리스 (Java)  
-**Author:** Aspose
+**마지막 업데이트:** 2026-06-29  
+**테스트 환경:** Aspose.3D 최신 릴리스 (Java)  
+**작성자:** Aspose
 
 ## 관련 튜토리얼
 
 - [Java와 Aspose.3D를 사용하여 FBX에 텍스처 삽입 – 3D 객체에 재질 적용](/3d/java/geometry/apply-materials-to-3d-objects/)
 - [Java와 Aspose.3D를 사용하여 객체에 3D 그래픽 노멀 설정](/3d/java/geometry/set-up-normals-on-3d-objects/)
 - [Java에서 UV 매핑 생성 – Java를 사용한 3D 모델 폴리곤 조작](/3d/java/polygon/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

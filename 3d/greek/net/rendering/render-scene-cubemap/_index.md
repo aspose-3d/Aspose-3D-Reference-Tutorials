@@ -7,10 +7,6 @@ weight: 14
 url: /el/net/rendering/render-scene-cubemap/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Απόδοση σκηνής σε χάρτη κύβων με έξι πρόσωπα
 
 ## Εισαγωγή
@@ -92,9 +88,3 @@ cubemap.Save(fileNames, ImageFormat.Png);
 Απολύτως! Το Aspose.3D υποστηρίζει την απόδοση κινούμενων σκηνών 3D.
 ### Ε: Πού μπορώ να βρω λεπτομερή τεκμηρίωση;
  Αναφέρομαι στο[Aspose.3D τεκμηρίωση](https://reference.aspose.com/3d/net/) για εις βάθος πληροφορίες.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

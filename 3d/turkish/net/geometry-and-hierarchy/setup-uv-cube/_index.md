@@ -7,10 +7,6 @@ weight: 18
 url: /tr/net/geometry-and-hierarchy/setup-uv-cube/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cube'da UV Kurulumu
 
 ## giriiş
@@ -125,9 +121,3 @@ Cevap1: Aspose.3D for .NET, .NET uygulamalarında 3D modelleme ve manipülasyon 
 ### S5: Geçici lisanslar mevcut mu?
 
  Cevap5: Evet, geçici lisans alabilirsiniz[Burada](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

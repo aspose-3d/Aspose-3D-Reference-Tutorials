@@ -57,10 +57,6 @@ schemas:
     answer: 'Yes, a temporary license can be obtained [here](https://purchase.aspose.com/temporary-license/).'
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create 3D Extrusion with Slices – Aspose.3D for Java
 
 ## Introduction
@@ -180,10 +176,3 @@ A: Yes, a temporary license can be obtained [here](https://purchase.aspose.com/t
 **Last Updated:** 2026-05-24  
 **Tested With:** Aspose.3D for Java 24.11 (latest at time of writing)  
 **Author:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -54,10 +54,6 @@ url: /id/java/geometry/expose-geometric-transformations/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Membuat Node di Java 3D dengan Aspose.3D – Transformasi
 
 ## Pendahuluan
@@ -167,9 +163,3 @@ A: Dapatkan [lisensi sementara](https://purchase.aspose.com/temporary-license/) 
 - [Buat Mesh Aspose Java – Transformasi Node 3D dengan Sudut Euler](/3d/java/geometry/transform-3d-nodes-with-euler-angles/)
 - [Buat Scene 3D Java dengan Aspose 3D Java](/3d/java/3d-scenes-and-models/)
 - [Sematkan Tekstur FBX di Java – Terapkan Material ke Objek 3D dengan Aspose.3D](/3d/java/geometry/apply-pbr-materials-to-objects/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

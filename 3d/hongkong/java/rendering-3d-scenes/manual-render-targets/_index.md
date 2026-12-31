@@ -47,10 +47,6 @@ url: /zh-hant/java/rendering-3d-scenes/manual-render-targets/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # aspose 3d render texture – 使用手動渲染目標控制在 Java 中建立 Render Texture
 
 ## 介紹
@@ -256,10 +252,3 @@ ImageIO.write(image, "png", new File(output));
 - [如何在 Java 中渲染 3D 場景 – 基本渲染技術](/3d/java/rendering-3d-scenes/basic-rendering/)
 - [Java 3D 圖形教學 - 使用 Aspose.3D 建立 3D 立方體場景](/3d/java/geometry/create-3d-cube-scene/)
 - [如何在 Java 中將紋理嵌入 FBX – 使用 Aspose.3D 為 3D 物件套用材質](/3d/java/geometry/apply-materials-to-3d-objects/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

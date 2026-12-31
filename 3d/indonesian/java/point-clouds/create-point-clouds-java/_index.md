@@ -34,10 +34,6 @@ url: /id/java/point-clouds/create-point-clouds-java/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengonversi Mesh menjadi Point Cloud di Java dengan Aspose 3D API
 
 Dalam banyak proyek grafis, simulasi, dan visualisasi data, Anda perlu mengubah mesh 3D menjadi **point cloud**. Tutorial ini menunjukkan **cara mengonversi mesh menjadi point cloud** menggunakan **Aspose 3D API** untuk Java, kemudian menyimpan hasilnya sebagai file DRACO yang kompak. Pada akhir tutorial, Anda akan memiliki file point‑cloud siap pakai yang dapat Anda masukkan ke dalam mesin rendering, pipeline AI, atau aplikasi AR/VR dengan hanya beberapa baris kode.
@@ -134,15 +130,8 @@ A: Referensi API detail tersedia di [documentation](https://reference.aspose.c
 **Diuji Dengan:** Aspose.3D Java 24.12  
 **Penulis:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial Terkait
 
 - [aspose 3d point cloud - Ekspor Adegan 3D sebagai Point Cloud dengan Aspose.3D untuk Java](/3d/java/point-clouds/export-3d-scenes-point-clouds-java/)
 - [Hasilkan Aspose 3D Point Cloud dari Bola di Java](/3d/java/point-clouds/generate-point-clouds-spheres-java/)
 - [Impor File PLY Java – Muat Point Cloud PLY dengan Lancar](/3d/java/point-clouds/load-ply-point-clouds-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

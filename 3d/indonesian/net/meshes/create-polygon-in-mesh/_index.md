@@ -7,10 +7,6 @@ weight: 18
 url: /id/net/meshes/create-polygon-in-mesh/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat Poligon di Mesh
 
 ## Perkenalan
@@ -65,9 +61,3 @@ J: Aspose.3D untuk .NET terutama dirancang untuk lingkungan Windows. Namun, Anda
  A: Jelajahi yang luas[dokumentasi](https://reference.aspose.com/3d/net/) tersedia untuk wawasan mendalam.
 ### T: Bagaimana cara membeli Aspose.3D untuk .NET?
  J: Kunjungi[halaman pembelian](https://purchase.aspose.com/buy) untuk mendapatkan lisensi Anda dan membuka potensi penuh Aspose.3D.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

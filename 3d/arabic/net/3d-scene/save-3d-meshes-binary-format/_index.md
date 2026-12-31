@@ -9,10 +9,6 @@ url: /ar/net/3d-scene/save-3d-meshes-binary-format/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ شبكة 3D في تنسيق ثنائي مخصص باستخدام Aspose.3D لـ .NET
 
 ## المقدمة
@@ -179,26 +175,17 @@ A4: زر [هذا الرابط](https://purchase.aspose.com/temporary-license/) �
 ### س5: هل يمكنني شراء Aspose.3D لـ .NET؟
 A5: نعم، يمكنك شراء Aspose.3D من [صفحة الشراء](https://purchase.aspose.com/buy).
 
-## أسئلة شائعة
+### س6: هل يعمل هذا النهج مع الشبكات المتحركة؟
+A6: نعم، يمكنك تصدير رؤوس كل إطار بعد تحويلها عن طريق التجول عبر إطارات مفاتيح الرسوم المتحركة قبل كتابة البيانات الثنائية.
 
-**س: هل يعمل هذا النهج مع الشبكات المتحركة؟**  
-ج: نعم، يمكنك تصدير رؤوس كل إطار بعد تحويلها عن طريق التجول عبر إطارات مفاتيح الرسوم المتحركة قبل كتابة البيانات الثنائية.
+### س7: هل يمكنني إضافة سمات رؤوس مخصصة مثل أوزان العظام؟
+A7: بالتأكيد. قم بتمديد `VertexDeclaration` بإضافة حقول إضافية (مثال: `VertexFieldSemantic.BoneWeight`) واكتب البيانات الإضافية بعد كتلة الرؤوس القياسية.
 
-**س: هل يمكنني إضافة سمات رؤوس مخصصة مثل أوزان العظام؟**  
-ج: بالتأكيد. قم بتمديد `VertexDeclaration` بإضافة حقول إضافية (مثال: `VertexFieldSemantic.BoneWeight`) واكتب البيانات الإضافية بعد كتلة الرؤوس القياسية.
-
-**س: ما هي أفضل طريقة لقراءة الملف الثنائي المخصص مرة أخرى إلى مشهد؟**  
-ج: نفّذ قارئًا ثنائيًا مطابقًا يقرأ مصفوفة التحويل، عدد الرؤوس، عدد المؤشرات، ثم يعيد بناء `TriMesh` باستخدام `TriMesh.FromBinary`.
+### س8: ما هي أفضل طريقة لقراءة الملف الثنائي المخصص مرة أخرى إلى مشهد؟
+A8: نفّذ قارئًا ثنائيًا مطابقًا يقرأ مصفوفة التحويل، عدد الرؤوس، عدد المؤشرات، ثم يعيد بناء `TriMesh` باستخدام `TriMesh.FromBinary`.
 
 ---
 
 **آخر تحديث:** 2026-03-28  
 **تم الاختبار مع:** Aspose.3D 24.11 لـ .NET (latest at time of writing)  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

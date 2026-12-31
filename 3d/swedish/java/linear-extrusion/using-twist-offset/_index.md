@@ -44,7 +44,7 @@ schemas:
   - name: Save the 3D Scene (Export 3d scene)
     text: '`save(String, FileFormat)` writes the scene to a file in the specified
       format. Finally, export the assembled scene to an OBJ file so you can view it
-      in any standard 3D viewer or import it into other pipelines. CODE_BLOCK_PLACEHOLDER_6_END
+      in any standard 3D viewer or import it into other pipelines.
       When the code runs successfully, you’ll find `TwistOffsetInLi'
   type: HowTo
 - questions:
@@ -68,10 +68,6 @@ title: Användning av Aspose 3D-licens för twist offset-extrudering i Java
 url: /sv/java/linear-extrusion/using-twist-offset/
 weight: 15
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Använda Aspose 3D-licens för Twist Offset Extrusion i Java
 
@@ -168,8 +164,6 @@ scene.save(MyDir + "TwistOffsetInLinearExtrusion.obj", FileFormat.WAVEFRONTOBJ);
 ### Steg 6: Spara 3D-scenen (Exportera 3d-scen)
 `save(String, FileFormat)` skriver scenen till en fil i det angivna formatet. Slutligen exporterar du den sammansatta scenen till en OBJ‑fil så att du kan visa den i någon standard 3D‑visare eller importera den i andra pipelines.
 
-CODE_BLOCK_PLACEHOLDER_6_END
-
 När koden körs framgångsrikt hittar du `TwistOffsetInLinearExtrusion.obj` i den angivna katalogen, redo att öppnas i verktyg som Blender, MeshLab eller någon CAD‑programvara.
 
 ## Vanliga problem och lösningar
@@ -203,15 +197,8 @@ A: Ja, se [dokumentationen](https://reference.aspose.com/3d/java/) för fler exe
 **Testad med:** Aspose.3D för Java 24.11 (senaste)  
 **Författare:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Relaterade handledningar
 
 - [Skapa 3D‑extrudering Java med Aspose.3D](/3d/java/linear-extrusion/performing-linear-extrusion/)
 - [Skapa 3D‑scen med twist i linjär extrudering – Aspose.3D för Java](/3d/java/linear-extrusion/applying-twist/)
 - [Hur man ställer in riktning i linjär extrudering med Aspose.3D för Java](/3d/java/linear-extrusion/setting-direction/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

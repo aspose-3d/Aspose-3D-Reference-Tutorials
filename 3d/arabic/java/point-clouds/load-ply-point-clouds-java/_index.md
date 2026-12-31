@@ -72,10 +72,6 @@ url: /ar/java/point-clouds/load-ply-point-clouds-java/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تصوير سحابة نقاط PLY – تحميل ملفات PLY في جافا
 
 ## مقدمة
@@ -192,15 +188,8 @@ Geometry geom = FileFormat.PLY.decode("Your Document Directory" + "sphere.ply");
 **تم الاختبار مع:** Aspose.3D for Java 24.11  
 **المؤلف:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 
 - [كيفية تحويل Mesh إلى سحابة نقاط في جافا باستخدام Aspose.3D](/3d/java/point-clouds/create-point-clouds-java/)
 - [كيفية تصدير PLY - سحابات النقاط باستخدام Aspose.3D لجافا](/3d/java/point-clouds/export-point-clouds-ply-java/)
 - [إنشاء سحابة نقاط Aspose 3D من الكرات في جافا](/3d/java/point-clouds/generate-point-clouds-spheres-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

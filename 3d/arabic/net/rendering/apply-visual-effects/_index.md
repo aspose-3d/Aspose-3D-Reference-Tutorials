@@ -7,10 +7,6 @@ weight: 10
 url: /ar/net/rendering/apply-visual-effects/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تطبيق التأثيرات المرئية في إطارات العرض ثلاثية الأبعاد
 
 ## مقدمة
@@ -185,9 +181,3 @@ renderer.Render(rt);
 ### س5: هل يمكنني استخدام Aspose.3D للمشاريع التجارية؟
 
  ج5: نعم، يمكنك استخدام Aspose.3D لأغراض تجارية. الرجوع إلى[صفحة الشراء](https://purchase.aspose.com/buy) للحصول على تفاصيل الترخيص.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

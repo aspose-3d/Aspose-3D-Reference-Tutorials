@@ -78,10 +78,6 @@ url: /sv/java/3d-scenes-and-models/get-scene-information/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så definierar du enheter och exporterar scen till FBX i Java
 
 ## Introduktion
@@ -209,18 +205,11 @@ A: Absolut. Ladda filen med `new Scene("input.fbx")`, ändra `scene.getAssetInfo
 
 ---
 
-**Last Updated:** 2026-12-06  
-**Tested With:** Aspose.3D for Java 24.11  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-12-06  
+**Testad med:** Aspose.3D for Java 24.11  
+**Författare:** Aspose
 
 ## Relaterade handledningar
 
 - [Minska 3D-filstorlek – Komprimera scener med Aspose.3D för Java](/3d/java/3d-scenes-and-models/compress-3d-scenes/)
 - [Hur man sätter vector3-färg java: Ändra Diffusfärg och hantera 3D-egenskaper i Java-scener med Aspose.3D](/3d/java/3d-scenes-and-models/managing-3d-properties-scenes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

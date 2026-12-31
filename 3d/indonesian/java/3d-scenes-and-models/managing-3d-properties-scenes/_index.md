@@ -53,10 +53,6 @@ url: /id/java/3d-scenes-and-models/managing-3d-properties-scenes/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara mengatur warna difus pada adegan Java menggunakan Aspose 3D Java
 
 ## Pendahuluan
@@ -184,10 +180,3 @@ System.out.println("Property value: " + pdiffuse.getValue());
 **Terakhir Diperbarui:** 2026-12-13  
 **Diuji Dengan:** Aspose.3D for Java 24.11  
 **Penulis:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

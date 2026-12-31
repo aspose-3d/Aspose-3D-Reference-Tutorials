@@ -7,10 +7,6 @@ weight: 18
 url: /cs/net/geometry-and-hierarchy/setup-uv-cube/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavení UV na Cube
 
 ## Úvod
@@ -125,9 +121,3 @@ A1: Aspose.3D for .NET je výkonná knihovna pro 3D modelování a manipulaci v 
 ### Q5: Jsou k dispozici dočasné licence?
 
  A5: Ano, můžete získat dočasnou licenci[tady](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -69,10 +69,6 @@ url: /hu/java/transforming-3d-meshes/convert-primitives-to-meshes/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 3D grafikai útmutató: primitívek átalakítása hálózatokká
 
 ## Bevezetés
@@ -200,8 +196,3 @@ A: Csatlakozz a beszélgetésekhez az **[Aspose.3D fórumon](https://forum.aspos
 - [Java 3D grafikai útmutató – 3D kocka jelenet létrehozása Aspose.3D-vel](/3d/java/geometry/create-3d-cube-scene/)
 - [Hogyan hozzunk létre poligonokat 3D hálózatokban – Java útmutató az Aspose.3D-vel](/3d/java/transforming-3d-meshes/create-polygons-in-meshes/)
 - [Hogyan számítsuk ki a hálózat normálvektorait és adjunk hozzá normálvektorokat 3D hálózatokhoz Java-ban (Aspose.3D használatával)](/3d/java/3d-mesh-data/generate-mesh-data/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

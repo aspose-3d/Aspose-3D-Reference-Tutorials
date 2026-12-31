@@ -71,10 +71,6 @@ url: /pl/java/linear-extrusion/controlling-center/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz siatkę 3D w Javie – Środek w ekstruzji liniowej
 
 ## Wstęp
@@ -237,11 +233,3 @@ Po ukończeniu tego **java 3d graphics tutorial** wiesz już, jak tworzyć obiek
 - [Utwórz ekstruzję 3D w Javie z Aspose.3D](/3d/java/linear-extrusion/performing-linear-extrusion/)
 - [Jak ustawić kierunek w ekstruzji liniowej z Aspose.3D for Java](/3d/java/linear-extrusion/setting-direction/)
 - [Utwórz scenę 3D z obrotem w ekstruzji liniowej – Aspose.3D for Java](/3d/java/linear-extrusion/applying-twist/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

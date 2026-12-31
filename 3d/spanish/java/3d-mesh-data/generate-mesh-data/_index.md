@@ -73,10 +73,6 @@ url: /es/java/3d-mesh-data/generate-mesh-data/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo calcular normales de malla y añadirlas a mallas 3D en Java usando Aspose.3D
 
 ## Introducción  
@@ -221,11 +217,3 @@ A: Sí, Aspose.3D proporciona `PolygonModifier.generateTangentBinormal(mesh)` qu
 - [Cómo establecer normales en objetos 3D en Java usando la API Java de Aspose.3D](/3d/java/geometry/set-up-normals-on-3d-objects/)
 - [Cómo triangular una malla y generar datos de tangente y binormal para mallas 3D en Java](/3d/java/transforming-3d-meshes/generate-tangent-binormal-data/)
 - [Aprende a crear coordenadas UV en Java – Generar UV para modelos 3D con Aspose.3D](/3d/java/polygon/generate-uv-coordinates/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

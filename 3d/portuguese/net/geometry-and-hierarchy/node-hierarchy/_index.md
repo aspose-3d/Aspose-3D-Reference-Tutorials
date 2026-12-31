@@ -7,10 +7,6 @@ weight: 16
 url: /pt/net/geometry-and-hierarchy/node-hierarchy/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Compreendendo a hierarquia de nós
 
 ## Introdução
@@ -135,9 +131,3 @@ A4: Com certeza! Aspose.3D é versátil e pode ser integrado em projetos de dese
 ### P5: Qual é a diferença entre uma licença temporária e uma licença completa?
 
 R5: Uma licença temporária fornece acesso de curto prazo para fins de avaliação, enquanto uma licença completa oferece uso irrestrito.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

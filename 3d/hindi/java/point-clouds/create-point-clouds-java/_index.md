@@ -34,10 +34,6 @@ url: /hi/java/point-clouds/create-point-clouds-java/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में Aspose 3D API के साथ मेष को पॉइंट क्लाउड में बदलें
 
 बहुत से ग्राफ़िक्स, सिमुलेशन, और डेटा‑विज़ुअलाइज़ेशन प्रोजेक्ट्स में आपको 3D मेष को **पॉइंट क्लाउड** में बदलना पड़ता है। यह ट्यूटोरियल आपको **जावा के लिए Aspose 3D API** का उपयोग करके **मेश को पॉइंट क्लाउड में कैसे बदलें** दिखाता है, और फिर परिणाम को एक कॉम्पैक्ट DRACO फ़ाइल के रूप में सहेजता है। अंत में आपके पास एक तैयार‑उपयोग पॉइंट‑क्लाउड फ़ाइल होगी जिसे आप कुछ ही कोड लाइनों के साथ रेंडरिंग इंजन, AI पाइपलाइन, या AR/VR एप्लिकेशन में फीड कर सकते हैं।
@@ -134,15 +130,8 @@ A: विस्तृत API रेफ़रेंस [documentation](https://
 **परीक्षित संस्करण:** Aspose.3D Java 24.12  
 **लेखक:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## संबंधित ट्यूटोरियल
 
 - [aspose 3d पॉइंट क्लाउड - Aspose.3D for Java के साथ 3D सीन को पॉइंट क्लाउड के रूप में निर्यात करें](/3d/java/point-clouds/export-3d-scenes-point-clouds-java/)
 - [जावा में स्फीयर से Aspose 3D पॉइंट क्लाउड उत्पन्न करें](/3d/java/point-clouds/generate-point-clouds-spheres-java/)
 - [Java में PLY फ़ाइल आयात करें – PLY पॉइंट क्लाउड को सहजता से लोड करें](/3d/java/point-clouds/load-ply-point-clouds-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

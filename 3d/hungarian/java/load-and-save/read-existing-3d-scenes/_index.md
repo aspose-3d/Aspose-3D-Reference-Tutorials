@@ -39,10 +39,6 @@ url: /hu/java/load-and-save/read-existing-3d-scenes/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 3D Jelenet Olvasása Java-ban: Létező 3D Jelenetek Egyszerű Betöltése az Aspose.3D-val
 
 ## Bevezetés
@@ -172,11 +168,3 @@ Congratulations! You now know how to **read 3d scene java** files using Aspose.3
 - [convert 3d file java – 3D Jelenetek mentése az Aspose.3D-val](/3d/java/load-and-save/save-3d-scenes/)
 - [Hogyan olvassunk 3D fájlokat Java-ban az Aspose.3D-val](/3d/java/load-and-save/detect-3d-file-formats/)
 - [Renderelt 3D jelenetek mentése képfájlokba az Aspose.3D for Java-val](/3d/java/rendering-3d-scenes/render-to-file/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

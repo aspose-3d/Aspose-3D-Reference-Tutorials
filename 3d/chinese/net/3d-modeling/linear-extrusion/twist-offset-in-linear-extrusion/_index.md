@@ -8,10 +8,6 @@ url: /zh/net/3d-modeling/linear-extrusion/twist-offset-in-linear-extrusion/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.3D for .NET 在线性拉伸中添加扭转
 
 ## 介绍
@@ -155,10 +151,3 @@ A7：扭转是在拉伸长度上逐渐旋转轮廓，而普通旋转则是一次
 **最后更新：** 2026-03-23  
 **测试环境：** Aspose.3D for .NET（最新发布）  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

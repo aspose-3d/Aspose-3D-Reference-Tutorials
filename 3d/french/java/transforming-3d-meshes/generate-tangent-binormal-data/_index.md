@@ -11,10 +11,6 @@ url: /fr/java/transforming-3d-meshes/generate-tangent-binormal-data/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment trianguler un maillage et générer les données de tangente et de binormale pour les maillages 3D en Java
 
 Créer des graphiques 3‑D réalistes dépend souvent de **how to triangulate mesh** et du calcul des tangentes du maillage pour un ombrage correct. Dans ce tutoriel, vous apprendrez pas à pas comment trianguler un maillage, générer les données de tangente et de binormale, et enregistrer la scène mise à jour — le tout en utilisant **Aspose.3D Java**. À la fin, vous disposerez d’un flux de travail solide, prêt pour la production, que vous pourrez intégrer à n’importe quel pipeline 3‑D basé sur Java.
@@ -60,7 +56,6 @@ MyDir = MyDir + "document.fbx";
 Scene scene = new Scene();
 scene.open(MyDir);
 ````
-
 
 > **Astuce :** Remplacez `"Your Document Directory"` par le chemin absolu sur votre machine, et assurez‑vous que le nom du fichier correspond au fichier FBX réel que vous souhaitez modifier.
 
@@ -113,10 +108,3 @@ Après la génération des données de tangente et de binormale, le fichier enre
 **Dernière mise à jour :** 2026-03-18  
 **Testé avec :** Aspose.3D for Java 24.11  
 **Auteur :** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

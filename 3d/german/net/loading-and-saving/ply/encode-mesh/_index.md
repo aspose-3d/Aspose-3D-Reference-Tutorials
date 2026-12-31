@@ -7,10 +7,6 @@ weight: 13
 url: /de/net/loading-and-saving/ply/encode-mesh/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kodierung von Mesh in das PLY-Format
 
 ## Einführung
@@ -62,9 +58,3 @@ Absolut! Aspose.3D unterstützt die Kodierung einer Vielzahl von 3D-Formen, soda
  Besuchen Sie das Aspose.3D-Forum[Hier](https://forum.aspose.com/c/3d/18) um mit der Community in Kontakt zu treten und Hilfe zu suchen.
 ### 5. Gibt es eine kostenlose Testversion für Aspose.3D?
  Sicherlich! Entdecken Sie die Funktionen von Aspose.3D mit einer kostenlosen Testversion[Hier](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

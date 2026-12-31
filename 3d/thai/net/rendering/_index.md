@@ -7,10 +7,6 @@ weight: 30
 url: /th/net/rendering/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # กำลังเรนเดอร์
 
 ## การแนะนำ
@@ -22,12 +18,10 @@ url: /th/net/rendering/
 
 [อ่านบทช่วยสอน: บทช่วยสอนการร่ายและรับเงา](./cast-receive-shadows/)
 
-
 ## การบันทึกวิวพอร์ตในฉาก 3 มิติ
 ในบทช่วยสอนนี้ เราได้สำรวจกระบวนการจับภาพวิวพอร์ตในฉาก 3 มิติโดยใช้ Aspose.3D สำหรับ .NET ด้วยการใช้ประโยชน์จากคุณสมบัติอันทรงพลัง คุณสามารถยกระดับโปรเจ็กต์กราฟิก 3D ของคุณให้สูงขึ้นอีกขั้น โดยมอบประสบการณ์ทางภาพที่น่าดึงดูดใจ
 
 [อ่านบทช่วยสอน: การบันทึกวิวพอร์ตในฉาก 3 มิติ](./capture-viewport/)
-
 
 ## การแสดงภาพโมเดล 3 มิติจากกล้อง
 ### [การสอนสร้างภาพโมเดล 3 มิติ](./render-3d-model-image/)
@@ -61,9 +55,3 @@ url: /th/net/rendering/
 เรียนรู้วิธีสร้างมุมมองพาโนรามา 3 มิติที่น่าทึ่งโดยใช้ Aspose.3D สำหรับ .NET ปฏิบัติตามคำแนะนำทีละขั้นตอนของเราสำหรับการเรนเดอร์ฉากที่สมจริง
 ### [การเรนเดอร์ฉากลงใน Cubemap ด้วย Six Faces](./render-scene-cubemap/)
 สร้างคิวบ์แมปที่น่าทึ่งด้วย Aspose.3D สำหรับ .NET ปฏิบัติตามคำแนะนำทีละขั้นตอนของเราในการเรนเดอร์ฉาก 3 มิติให้เป็นคิวบ์แมปหกหน้าที่น่าหลงใหล
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 19
 url: /hi/net/loading-and-saving/draco/encode-mesh/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Google ड्रेको प्रारूप में 3डी मेश एन्कोडिंग
 
 ## परिचय
@@ -64,9 +60,3 @@ Aspose.3D मुख्य रूप से .NET के लिए डिज़ा
 एक अस्थायी लाइसेंस आपको सीमित समय के लिए Aspose.3D के पूर्ण संस्करण का मूल्यांकन करने की अनुमति देता है।
 ### मुझे .NET के लिए Aspose.3D के लिए विस्तृत दस्तावेज़ कहाँ मिल सकते हैं?
  को देखें[प्रलेखन](https://reference.aspose.com/3d/net/) विस्तृत जानकारी के लिए.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

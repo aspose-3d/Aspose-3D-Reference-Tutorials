@@ -7,10 +7,6 @@ weight: 20
 url: /net/meshes/generate-data-for-meshes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Generating Normal Data for Meshes
 
 ## Introduction
@@ -72,10 +68,3 @@ Visit the [temporary license page](https://purchase.aspose.com/temporary-license
 The comprehensive documentation is available [here](https://reference.aspose.com/3d/net/).
 ### What if I need to purchase a license for Aspose.3D?
 You can buy a license from the [purchase page](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

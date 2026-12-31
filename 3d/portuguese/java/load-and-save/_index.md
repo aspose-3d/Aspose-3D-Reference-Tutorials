@@ -36,10 +36,6 @@ url: /pt/java/load-and-save/
 weight: 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trabalhando com Arquivos 3D em Java - Criar, Carregar, Salvar e Converter
 
 ## Introdução
@@ -141,19 +137,12 @@ SaveOptions configura as definições de saída como formato, compressão e incl
 **Q:** *Do I need any additional dependencies to work with Aspose.3D?*  
 **A:** Only the Aspose.3D for Java JAR is required; all other dependencies are bundled.
 
-**Last Updated:** 2026-06-29  
-**Tested With:** Aspose.3D for Java (latest stable release)  
-**Author:** Aspose  
-
-{{< blocks/products/products-backtop-button >}}
+**Última atualização:** 2026-06-29  
+**Testado com:** Aspose.3D for Java (latest stable release)  
+**Autor:** Aspose  
 
 ## Tutoriais Relacionados
 
 - [Tutorial de Gráficos 3D Java - Criar Documento 3D Vazio](/3d/java/load-and-save/create-empty-3d-document/)
 - [Tutorial de Gráficos 3D Java - Criar uma Cena de Cubo 3D com Aspose.3D](/3d/java/geometry/create-3d-cube-scene/)
 - [converter arquivo 3d java – Salvar Cenas 3D com Aspose.3D](/3d/java/load-and-save/save-3d-scenes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

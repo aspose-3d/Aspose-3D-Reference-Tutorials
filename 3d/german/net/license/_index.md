@@ -7,10 +7,6 @@ weight: 36
 url: /de/net/license/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lizenz
 
 ## Einführung
@@ -28,9 +24,3 @@ Die Erschließung des vollen Potenzials von Aspose.3D für .NET durch eine ordnu
 ## Lizenz-Tutorials
 ### [Anwenden der Lizenz auf Aspose.3D für .NET](./apply-license/)
 Nutzen Sie die Leistungsfähigkeit von Aspose.3D für .NET, indem Sie nahtlos eine Lizenz anwenden. Befolgen Sie unsere Schritt-für-Schritt-Anleitung für eine reibungslose Integration.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

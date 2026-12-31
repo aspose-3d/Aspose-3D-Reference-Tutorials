@@ -53,10 +53,6 @@ url: /tr/java/3d-scenes-and-models/managing-3d-properties-scenes/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java sahnelerinde aspose 3d java kullanarak difüz rengi nasıl ayarlarsınız
 
 ## Giriş
@@ -187,10 +183,3 @@ System.out.println("Property value: " + pdiffuse.getValue());
 **Son Güncelleme:** 2026-12-13  
 **Test Edilen Versiyon:** Aspose.3D for Java 24.11  
 **Yazar:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

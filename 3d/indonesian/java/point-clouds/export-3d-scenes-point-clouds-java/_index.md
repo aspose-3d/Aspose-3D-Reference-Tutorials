@@ -44,10 +44,6 @@ url: /id/java/point-clouds/export-3d-scenes-point-clouds-java/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekspor Adegan 3D sebagai Awan Titik dengan Aspose.3D untuk Java
 
 ## Pendahuluan
@@ -159,16 +155,14 @@ A4: Kunjungi forum komunitas Aspose.3D [here](https://forum.aspose.com/c/3d/18).
 **Q5: Ingin membeli Aspose.3D untuk Java?**  
 A5: Jelajahi opsi pembelian [here](https://purchase.aspose.com/buy).
 
-## Pertanyaan yang Sering Diajukan
+**Q6: Bisakah saya menggunakan OBJ awan titik yang diekspor di Unity?**  
+A6: Ya, pengimpor OBJ Unity membaca data vertex, sehingga awan titik akan muncul sebagai kumpulan titik.
 
-**Q: Bisakah saya menggunakan OBJ awan titik yang diekspor di Unity?**  
-A: Ya, pengimpor OBJ Unity membaca data vertex, sehingga awan titik akan muncul sebagai kumpulan titik.
+**Q7: Apakah ada cara mengontrol ukuran titik saat memvisualisasikan file OBJ?**  
+A7: Ukuran titik adalah pengaturan render; Anda dapat menyesuaikannya di penampil atau mesin grafis setelah impor.
 
-**Q: Apakah ada cara mengontrol ukuran titik saat memvisualisasikan file OBJ?**  
-A: Ukuran titik adalah pengaturan render; Anda dapat menyesuaikannya di penampil atau mesin grafis setelah impor.
-
-**Q: Apakah Aspose.3D mendukung format awan titik lain seperti PLY?**  
-A: Saat ini hanya OBJ yang didukung untuk ekspor awan titik; Anda dapat mengonversi OBJ ke PLY menggunakan alat pihak ketiga jika diperlukan.
+**Q8: Apakah Aspose.3D mendukung format awan titik lain seperti PLY?**  
+A8: Saat ini hanya OBJ yang didukung untuk ekspor awan titik; Anda dapat mengonversi OBJ ke PLY menggunakan alat pihak ketiga jika diperlukan.
 
 ---
 
@@ -176,15 +170,8 @@ A: Saat ini hanya OBJ yang didukung untuk ekspor awan titik; Anda dapat mengonve
 **Diuji Dengan:** Aspose.3D untuk Java 24.12  
 **Penulis:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial Terkait
 
 - [How to Convert Mesh to Point Cloud in Java with Aspose.3D](/3d/java/point-clouds/create-point-clouds-java/)
 - [How to Export PLY - Point Clouds with Aspose.3D for Java](/3d/java/point-clouds/export-point-clouds-ply-java/)
 - [Import PLY File Java – Load PLY Point Clouds Seamlessly](/3d/java/point-clouds/load-ply-point-clouds-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

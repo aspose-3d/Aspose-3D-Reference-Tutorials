@@ -10,10 +10,6 @@ url: /id/net/geometry-and-hierarchy/concatenate-quaternions/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menggabungkan Quaternion dengan Aspose.3D untuk .NET
 
 ## Introduction
@@ -142,20 +138,20 @@ Console.WriteLine("\nQuaternions concatenated successfully.\nFile saved at " + o
 
 ### Pertanyaan yang Sering Diajukan
 
-**Q: Apa itu quaternion dalam grafis 3D?**  
-A: Quaternion adalah bilangan empat‑dimensi yang mewakili rotasi tanpa mengalami gimbal lock, menjadikannya ideal untuk transformasi 3D yang halus.
+### Apa itu quaternion dalam grafis 3D?
+Quaternion adalah bilangan empat‑dimensi yang mewakili rotasi tanpa mengalami gimbal lock, menjadikannya ideal untuk transformasi 3D yang halus.
 
-**Q: Bisakah saya menggunakan Aspose.3D untuk .NET dengan perpustakaan .NET lain?**  
-A: Ya, Aspose.3D terintegrasi dengan mulus ke semua perpustakaan .NET, termasuk Unity, XNA, atau pipeline rendering khusus.
+### Bisakah saya menggunakan Aspose.3D untuk .NET dengan perpustakaan .NET lain?
+Ya, Aspose.3D terintegrasi dengan mulus ke semua perpustakaan .NET, termasuk Unity, XNA, atau pipeline rendering khusus.
 
-**Q: Apakah tersedia percobaan gratis untuk Aspose.3D untuk .NET?**  
-A: Ya, Anda dapat mengakses percobaan gratis [di sini](https://releases.aspose.com/).
+### Apakah tersedia percobaan gratis untuk Aspose.3D untuk .NET?
+Ya, Anda dapat mengakses percobaan gratis [di sini](https://releases.aspose.com/).
 
-**Q: Bagaimana saya dapat mendapatkan dukungan untuk Aspose.3D untuk .NET?**  
-A: Kunjungi [forum Aspose.3D](https://forum.aspose.com/c/3d/18) untuk dukungan komunitas dan diskusi.
+### Bagaimana saya dapat mendapatkan dukungan untuk Aspose.3D untuk .NET?
+Kunjungi [forum Aspose.3D](https://forum.aspose.com/c/3d/18) untuk dukungan komunitas dan diskusi.
 
-**Q: Bisakah saya menggunakan lisensi sementara untuk Aspose.3D untuk .NET?**  
-A: Ya, Anda dapat memperoleh lisensi sementara [di sini](https://purchase.aspose.com/temporary-license/).
+### Bisakah saya menggunakan lisensi sementara untuk Aspose.3D untuk .NET?
+Ya, Anda dapat memperoleh lisensi sementara [di sini](https://purchase.aspose.com/temporary-license/).
 
 ## Conclusion
 
@@ -168,10 +164,3 @@ Anda sekarang tahu **cara menggabungkan quaternion** menggunakan Aspose.3D untuk
 **Terakhir Diperbarui:** 2026-01-17  
 **Diuji Dengan:** Aspose.3D 24.11 untuk .NET  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -9,10 +9,6 @@ url: /de/net/3d-modeling/primitive-3d-models/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erstellen Sie 3D-Box- und Zylindermodelle mit Aspose.3D
 
 ## Einführung
@@ -142,10 +138,3 @@ A5: Ja, erkunden Sie weitere Tutorials und Beispiele in der [documentation](http
 **Autor:** Aspose  
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

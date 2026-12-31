@@ -61,10 +61,6 @@ url: /ja/java/vrml-files/open-vrml-files-java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでAspose.3Dを使用してVRMLファイルを開く – 3Dシーンを作成
 
 ## はじめに
@@ -190,11 +186,3 @@ A: 完全ライセンスはここから購入できます: [ここ](https://purc
 - [JavaでAspose 3D Javaを使用して3Dシーンを作成する](/3d/java/3d-scenes-and-models/)
 - [JavaでシーンをFBXにエクスポートし、3Dシーン情報を取得する方法](/3d/java/3d-scenes-and-models/get-scene-information/)
 - [3Dファイルサイズを削減 – Aspose.3D for Javaでシーンを圧縮する](/3d/java/3d-scenes-and-models/compress-3d-scenes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

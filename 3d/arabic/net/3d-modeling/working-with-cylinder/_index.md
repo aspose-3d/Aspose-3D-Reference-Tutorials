@@ -9,10 +9,6 @@ url: /ar/net/3d-modeling/working-with-cylinder/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء أسطوانة مع قاعدة قص – Aspose.3D for .NET
 
 ## المقدمة
@@ -133,26 +129,17 @@ scene.Save("Your Document Directory" + "CustomizedShearBottomCylinder.obj", File
 ### كيف يمكنني الحصول على ترخيص مؤقت؟
 احصل على ترخيصك المؤقت **[هنا](https://purchase.aspose.com/temporary-license/) **.
 
-**أسئلة وإجابات إضافية**
+### كيف يمكنني تصدير النموذج بصيغة مختلفة، مثل STL؟
+استبدل `FileFormat.WavefrontOBJ` بـ `FileFormat.STL` في استدعاء `scene.Save`.
 
-**س: كيف يمكنني تصدير النموذج بصيغة مختلفة، مثل STL؟**  
-ج: استبدل `FileFormat.WavefrontOBJ` بـ `FileFormat.STL` في استدعاء `scene.Save`.
+### هل يمكنني تحريك الأسطوانات بعد إنشائها؟
+نعم، يمكنك إضافة رسومات متحركة بإطارات مفتاحية إلى تحويلات العقد باستخدام فئات `Animation` التي توفرها Aspose.3D.
 
-**س: هل يمكنني تحريك الأسطوانات بعد إنشائها؟**  
-ج: نعم، يمكنك إضافة رسومات متحركة بإطارات مفتاحية إلى تحويلات العقد باستخدام فئات `Animation` التي توفرها Aspose.3D.
-
-**س: هل يدعم الـ API .NET Core؟**  
-ج: المكتبة متوافقة بالكامل مع .NET Core، .NET 5+، و .NET 6+.
+### هل يدعم الـ API .NET Core؟
+المكتبة متوافقة بالكامل مع .NET Core، .NET 5+، و .NET 6+.
 
 ---
 
 **آخر تحديث:** 2026-03-26  
 **تم الاختبار مع:** Aspose.3D for .NET (latest release)  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

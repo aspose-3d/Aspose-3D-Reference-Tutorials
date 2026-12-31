@@ -82,10 +82,6 @@ url: /id/java/3d-mesh-data/split-meshes-by-material/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara memisahkan mesh berdasarkan material di Java menggunakan Aspose.3D
 
 ## Pendahuluan
@@ -237,19 +233,12 @@ Anda kini memiliki metode lengkap dan siap produksi untuk **memisahkan mesh berd
 
 ---
 
-**Last Updated:** 2026-11-04  
-**Tested With:** Aspose.3D for Java 24.11  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-11-04  
+**Diuji Dengan:** Aspose.3D for Java 24.11  
+**Penulis:** Aspose
 
 ## Tutorial terkait
 
 - [Cara Menghitung Normal Mesh dan Menambahkan Normal ke Mesh 3D di Java (Menggunakan Aspose.3D)](/3d/java/3d-mesh-data/generate-mesh-data/)
 - [Pelajari Cara Menyusun Mesh menjadi Triangulasi untuk Rendering Dioptimalkan di Java Menggunakan Aspose.3D](/3d/java/geometry/triangulate-meshes-for-optimized-rendering/)
 - [Kurangi Ukuran Model 3D: Buat Mesh Bola di Java dengan Draco](/3d/java/3d-mesh-data/compress-meshes-google-draco/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

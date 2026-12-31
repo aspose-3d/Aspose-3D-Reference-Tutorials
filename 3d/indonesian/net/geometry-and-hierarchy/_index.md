@@ -9,10 +9,6 @@ url: /id/net/geometry-and-hierarchy/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Geometri dan Hirarki
 
 ## Pendahuluan
@@ -150,13 +146,6 @@ A: Pastikan normal telah diatur dengan benar (lihat “Setting Up Normals on Cub
 **Q: Apakah ada pertimbangan performa saat menggunakan banyak matriks transformasi?**  
 A: Lakukan batch transformasi bila memungkinkan dan gunakan kembali objek matriks untuk mengurangi alokasi; panduan “Transforming Node by Transformation Matrix” mencakup tip praktik terbaik.
 
-**Last Updated:** 2026-03-31  
-**Tested With:** Aspose.3D for .NET (latest)  
-**Author:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Terakhir Diperbarui:** 2026-03-31  
+**Diuji Dengan:** Aspose.3D for .NET (latest)  
+**Penulis:** Aspose

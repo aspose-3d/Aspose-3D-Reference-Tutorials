@@ -68,10 +68,6 @@ url: /th/java/3d-scenes-and-models/
 weight: 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีการส่งออก obj และสร้างฉาก 3D ใน Java ด้วย Aspose 3D
 
 ## บทนำ
@@ -213,10 +209,3 @@ Aspose 3D Java รองรับ **50+ รูปแบบการนำเ
 - [วิธีเปลี่ยนทิศทางระนาบและส่งออก OBJ ใน Java](/3d/java/3d-scenes-and-models/change-plane-orientation/)
 - [ลดขนาดไฟล์ 3D – บีบอัดฉากด้วย Aspose.3D สำหรับ Java](/3d/java/3d-scenes-and-models/compress-3d-scenes/)
 - [อ่านฉาก 3D Java - โหลดฉาก 3D ที่มีอยู่ได้อย่างง่ายดายด้วย Aspose.3D](/3d/java/load-and-save/read-existing-3d-scenes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

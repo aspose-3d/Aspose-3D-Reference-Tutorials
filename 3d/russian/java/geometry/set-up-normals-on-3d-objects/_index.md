@@ -57,10 +57,6 @@ url: /ru/java/geometry/set-up-normals-on-3d-objects/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Настройка нормалей 3D-графики на объектах в Java с Aspose.3D
 
 ## Введение
@@ -180,15 +176,9 @@ A5: Посетите [форум Aspose.3D](https://forum.aspose.com/c/3d/18) д
 ```java
 System.out.println("\nNormals have been set up successfully on the cube.");
 ```
-{{< blocks/products/products-backtop-button >}}
 
 ## Связанные руководства
 
 - [Встраивание текстур FBX в Java – Применение материалов к 3D‑объектам с Aspose.3D](/3d/java/geometry/apply-materials-to-3d-objects/)
 - [Как создать UV – Применение UV‑координат к 3D‑объектам в Java с Aspose.3D](/3d/java/geometry/apply-uv-coordinates-to-3d-objects/)
 - [Как триангулировать меш для оптимизированного рендеринга в Java с Aspose.3D](/3d/java/geometry/triangulate-meshes-for-optimized-rendering/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

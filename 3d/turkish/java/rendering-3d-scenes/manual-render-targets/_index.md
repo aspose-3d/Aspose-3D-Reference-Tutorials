@@ -51,10 +51,6 @@ url: /tr/java/rendering-3d-scenes/manual-render-targets/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # aspose 3d render texture – Manuel Render Hedef Kontrolü ile Java Render Dokusunu Oluşturma
 
 ## Giriş
@@ -262,11 +258,3 @@ ImageIO.write(image, "png", new File(output));
 - [Java’da 3D Sahneleri Nasıl Render Edilir – Temel Render Teknikleri](/3d/java/rendering-3d-scenes/basic-rendering/)
 - [Java 3D Grafik Öğreticisi - Aspose.3D ile 3D Küp Sahnesi Oluşturma](/3d/java/geometry/create-3d-cube-scene/)
 - [Java ile FBX’e Doku Nasıl Gömülür – Aspose.3D Kullanarak 3D Nesnelere Malzeme Uygulama](/3d/java/geometry/apply-materials-to-3d-objects/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

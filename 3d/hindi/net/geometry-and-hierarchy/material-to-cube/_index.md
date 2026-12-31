@@ -7,10 +7,6 @@ weight: 14
 url: /hi/net/geometry-and-hierarchy/material-to-cube/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # घन पर सामग्री लगाना
 
 ## परिचय
@@ -142,9 +138,3 @@ A3: हां, Aspose.3D 3D दृश्यों में एनिमेश�
 ### Q5: मैं किसी भी मुद्दे या प्रश्न के लिए समर्थन कैसे प्राप्त कर सकता हूं?
 
  A5: पर जाएँ[Aspose.3D फोरम](https://forum.aspose.com/c/3d/18) समुदाय से जुड़ने और सहायता प्राप्त करने के लिए।
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

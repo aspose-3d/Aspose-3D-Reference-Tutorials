@@ -10,10 +10,6 @@ url: /id/net/3d-scene/save-3d-meshes-binary-format/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Simpan mesh 3D dalam format biner khusus menggunakan Aspose.3D untuk .NET
 
 ## Pendahuluan
@@ -185,26 +181,20 @@ A4: Kunjungi [this link](https://purchase.aspose.com/temporary-license/) untuk m
 
 A5: Ya, Anda dapat membeli Aspose.3D dari [purchase page](https://purchase.aspose.com/buy).
 
-## Pertanyaan yang Sering Diajukan
+### Q6: Apakah pendekatan ini bekerja dengan mesh beranimasi?
 
-**Q: Apakah pendekatan ini bekerja dengan mesh beranimasi?**  
-A: Ya, Anda dapat mengekspor vertex yang ditransformasi setiap frame dengan mengiterasi keyframe animasi sebelum menulis data biner.
+A6: Ya, Anda dapat mengekspor vertex yang ditransformasi setiap frame dengan mengiterasi keyframe animasi sebelum menulis data biner.
 
-**Q: Bisakah saya menambahkan atribut vertex khusus seperti bobot tulang?**  
-A: Tentu saja. Perluas `VertexDeclaration` dengan bidang tambahan (mis., `VertexFieldSemantic.BoneWeight`) dan tulis data ekstra setelah blok vertex standar.
+### Q7: Bisakah saya menambahkan atribut vertex khusus seperti bobot tulang?
 
-**Q: Apa cara terbaik untuk membaca kembali file biner khusus ke dalam scene?**  
-A: Implementasikan pembaca biner yang cocok yang membaca matriks transformasi, jumlah vertex, jumlah indeks, kemudian membangun kembali `TriMesh` menggunakan `TriMesh.FromBinary`.
+A7: Tentu saja. Perluas `VertexDeclaration` dengan bidang tambahan (mis., `VertexFieldSemantic.BoneWeight`) dan tulis data ekstra setelah blok vertex standar.
+
+### Q8: Apa cara terbaik untuk membaca kembali file biner khusus ke dalam scene?
+
+A8: Implementasikan pembaca biner yang cocok yang membaca matriks transformasi, jumlah vertex, jumlah indeks, kemudian membangun kembali `TriMesh` menggunakan `TriMesh.FromBinary`.
 
 ---
 
 **Terakhir Diperbarui:** 2026-03-28  
 **Diuji Dengan:** Aspose.3D 24.11 for .NET (latest at time of writing)  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

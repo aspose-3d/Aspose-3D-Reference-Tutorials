@@ -15,10 +15,6 @@ url: /nl/net/geometry-and-hierarchy/create-cube-scenes/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe maak je kubus scènes met Aspose.3D voor .NET
 
 ## Introductie
@@ -168,10 +164,3 @@ In deze gids hebben we stap voor stap **hoe een kubus te maken** scènes gedemon
 **Laatst bijgewerkt:** 2026-04-12  
 **Getest met:** Aspose.3D for .NET 24.11 (latest at time of writing)  
 **Auteur:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

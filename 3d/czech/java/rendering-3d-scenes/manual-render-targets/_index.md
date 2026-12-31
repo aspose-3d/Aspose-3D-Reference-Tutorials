@@ -50,10 +50,6 @@ url: /cs/java/rendering-3d-scenes/manual-render-targets/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # aspose 3d render texture – Vytvoření renderovací textury v Javě s ručním řízením renderovacího cíle
 
 ## Úvod
@@ -207,9 +203,9 @@ Ovládnutím **aspose 3d render texture** odemknete výkonnou techniku pro vlast
 
 ---
 
-**Last Updated:** 2026-07-27  
-**Tested With:** Aspose.3D for Java 24.11 (latest at time of writing)  
-**Author:** Aspose
+**Poslední aktualizace:** 2026-07-27  
+**Testováno s:** Aspose.3D for Java 24.11 (latest at time of writing)  
+**Autor:** Aspose
 
 ```java
 import com.aspose.threed.*;
@@ -259,11 +255,3 @@ ImageIO.write(image, "png", new File(output));
 - [Jak renderovat 3D scény v Javě – Základní techniky renderování](/3d/java/rendering-3d-scenes/basic-rendering/)
 - [Java 3D grafika tutoriál – Vytvoření 3D kostky scény s Aspose.3D](/3d/java/geometry/create-3d-cube-scene/)
 - [Jak vložit texturu do FBX pomocí Javy – Aplikace materiálů na 3D objekty s Aspose.3D](/3d/java/geometry/apply-materials-to-3d-objects/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -66,10 +66,6 @@ url: /ar/java/cylinders/creating-cylinders-with-offset-top/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء أسطوانات ذات إزاحة في Java باستخدام ترخيص Aspose مؤقت
 
 ## مقدمة
@@ -239,10 +235,3 @@ scene.save("Your Document Directory" + "CustomizedOffsetTopCylinder.obj", FileFo
 - [كيفية إنشاء نماذج أسطوانية باستخدام Aspose.3D for Java](/3d/java/cylinders/)
 - [كيفية إنشاء شكل مروحة أسطوانية باستخدام Aspose.3D for Java](/3d/java/cylinders/creating-fan-cylinders/)
 - [إنشاء عقد فرعية وتصدير FBX في Java باستخدام Aspose.3D](/3d/java/geometry/build-node-hierarchies/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

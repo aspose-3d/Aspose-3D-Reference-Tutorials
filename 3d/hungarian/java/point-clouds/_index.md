@@ -40,10 +40,6 @@ url: /hu/java/point-clouds/
 weight: 34
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozzunk létre pontfelhőt hálóból és töltsünk be PLY-t Java-ban
 
 ## Bevezetés
@@ -142,17 +138,12 @@ A: A könyvtár akár 2 GB-ig terjedő fájlokat is streaming módon feldolgoz
 **Q: Van-e teljesítménybeli tipp a hatalmas pontfelhők kezeléséhez?**  
 A: Engedélyezd a `LoadOptions.setStreaming(true)` beállítást, és használd a `PointCloudBuilder`‑t a pontok kötegelt feldolgozásához, amely a csúcspontok számától függetlenül 300 MB alatti csúcs memóriahasználatot biztosít még 1 millió pont esetén is.
 
-**Last Updated:** 2026-07-04  
-**Tested With:** Aspose.3D for Java 24.11  
-**Author:** Aspose
+**Utolsó frissítés:** 2026-07-04  
+**Tesztelve:** Aspose.3D for Java 24.11  
+**Szerző:** Aspose
 
 ## Kapcsolódó oktatóanyagok
 
 - [Hogyan exportáljunk PLY - Pontfelhők az Aspose.3D for Java-val](/3d/java/point-clouds/export-point-clouds-ply-java/)
 - [aspose 3d pontfelhő - 3D jelenetek exportálása pontfelhőként az Aspose.3D for Java-val](/3d/java/point-clouds/export-3d-scenes-point-clouds-java/)
 - [Hálókat hatékonyan dekódolni Aspose.3D – java 3d grafikai könyvtár](/3d/java/point-clouds/decode-meshes-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

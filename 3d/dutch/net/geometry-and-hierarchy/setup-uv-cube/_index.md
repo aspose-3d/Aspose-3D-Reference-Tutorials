@@ -7,10 +7,6 @@ weight: 18
 url: /nl/net/geometry-and-hierarchy/setup-uv-cube/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # UV instellen op Cube
 
 ## Invoering
@@ -125,9 +121,3 @@ A1: Aspose.3D voor .NET is een krachtige bibliotheek voor 3D-modellering en -man
 ### Vraag 5: Zijn er tijdelijke licenties beschikbaar?
 
  A5: Ja, u kunt een tijdelijke licentie verkrijgen[hier](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

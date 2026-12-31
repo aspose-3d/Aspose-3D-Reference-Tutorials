@@ -10,10 +10,6 @@ url: /tr/net/geometry-and-hierarchy/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Geometri ve Hiyerarşi
 
 ## Giriş
@@ -158,10 +154,3 @@ A: Mümkün olduğunda toplu dönüşümler yapın ve tahsisleri azaltmak için 
 **Yazar:** Aspose
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

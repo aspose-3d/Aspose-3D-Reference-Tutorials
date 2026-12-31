@@ -10,10 +10,6 @@ url: /fr/net/3d-scene/set-3d-properties/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lister les propriétés des matériaux dans les scènes 3D avec Aspose.3D
 
 ## Introduction
@@ -152,45 +148,36 @@ Vous avez maintenant appris à **lister les propriétés des matériaux**, **ré
 
 ## FAQ
 
-### Q1 : Puis‑je utiliser Aspose.3D for .NET avec d'autres formats de fichiers 3D ?
-R1 : Oui, Aspose.3D prend en charge divers formats de fichiers 3D, y compris FBX, STL et bien d'autres.
+### Q1: Puis‑je utiliser Aspose.3D for .NET avec d'autres formats de fichiers 3D ?
+R1: Oui, Aspose.3D prend en charge divers formats de fichiers 3D, y compris FBX, STL et bien d'autres.
 
-### Q2 : Comment obtenir une licence temporaire pour Aspose.3D for .NET ?
-R2 : Visitez [ici](https://purchase.aspose.com/temporary-license/) pour obtenir une licence temporaire.
+### Q2: Comment obtenir une licence temporaire pour Aspose.3D for .NET ?
+R2: Visitez [ici](https://purchase.aspose.com/temporary-license/) pour obtenir une licence temporaire.
 
-### Q3 : Existe‑t‑il un forum communautaire pour les utilisateurs d'Aspose.3D ?
-R3 : Oui, vous pouvez trouver du support et des discussions sur le [forum Aspose.3D](https://forum.aspose.com/c/3d/18).
+### Q3: Existe‑t‑il un forum communautaire pour les utilisateurs d'Aspose.3D ?
+R3: Oui, vous pouvez trouver du support et des discussions sur le [forum Aspose.3D](https://forum.aspose.com/c/3d/18).
 
-### Q4 : Où puis‑je trouver la documentation détaillée d'Aspose.3D for .NET ?
-R4 : Consultez la [documentation](https://reference.aspose.com/3d/net/) pour des instructions complètes.
+### Q4: Où puis‑je trouver la documentation détaillée d'Aspose.3D for .NET ?
+R4: Consultez la [documentation](https://reference.aspose.com/3d/net/) pour des instructions complètes.
 
-### Q5 : Puis‑je essayer Aspose.3D for .NET gratuitement avant d'acheter ?
-R5 : Bien sûr ! Téléchargez la [version d'essai gratuite](https://releases.aspose.com/) pour explorer ses fonctionnalités.
+### Q5: Puis‑je essayer Aspose.3D for .NET gratuitement avant d'acheter ?
+R5: Bien sûr ! Téléchargez la [version d'essai gratuite](https://releases.aspose.com/) pour explorer ses fonctionnalités.
 
-## Questions fréquemment posées
+### Q6: Que représente le `Vector3(1, 0, 1)` ?
+R6: Il définit la couleur diffuse en magenta (rouge = 1, vert = 0, bleu = 1) dans l'espace couleur linéaire.
 
-**Q : Que représente le `Vector3(1, 0, 1)` ?**  
-R : Il définit la couleur diffuse en magenta (rouge = 1, vert = 0, bleu = 1) dans l'espace couleur linéaire.
+### Q7: Dois‑je appeler `scene.Save` après avoir modifié les propriétés ?
+R7: Oui, enregistrer la scène écrit vos modifications sur le disque ; sinon les changements restent uniquement en mémoire.
 
-**Q : Dois‑je appeler `scene.Save` après avoir modifié les propriétés ?**  
-R : Oui, enregistrer la scène écrit vos modifications sur le disque ; sinon les changements restent uniquement en mémoire.
+### Q8: Puis‑je énumérer les attributs FBX personnalisés ?
+R8: Absolument. Le `PropertyCollection` inclura tous les attributs personnalisés, que vous pouvez accéder via `GetProperty("customName")`.
 
-**Q : Puis‑je énumérer les attributs FBX personnalisés ?**  
-R : Absolument. Le `PropertyCollection` inclura tous les attributs personnalisés, que vous pouvez accéder via `GetProperty("customName")`.
+### Q9: Existe‑t‑il un moyen de mettre à jour plusieurs matériaux en lot ?
+R9: Parcourez `scene.RootNode.ChildNodes` et répétez les étapes de modification de propriété pour chaque matériau.
 
-**Q : Existe‑t‑il un moyen de mettre à jour plusieurs matériaux en lot ?**  
-R : Parcourez `scene.RootNode.ChildNodes` et répétez les étapes de modification de propriété pour chaque matériau.
-
-**Q : Aspose.3D prend‑il en charge .NET 6 ?**  
-R : Oui, la bibliothèque est entièrement compatible avec .NET 6 et les versions ultérieures.
+### Q10: Aspose.3D prend‑il en charge .NET 6 ?
+R10: Oui, la bibliothèque est entièrement compatible avec .NET 6 et les versions ultérieures.
 
 **Dernière mise à jour :** 2026-03-28  
 **Testé avec :** Aspose.3D 24.11 for .NET  
 **Auteur :** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

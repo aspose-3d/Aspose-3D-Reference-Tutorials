@@ -9,10 +9,6 @@ url: /vi/net/3d-modeling/linear-extrusion/twist-offset-in-linear-extrusion/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Thêm Xoắn trong Đùn Đường Thẳng bằng Aspose.3D cho .NET
 
 ## Giới thiệu
@@ -156,10 +152,3 @@ A7: Một twist quay dần dần profile dọc theo chiều dài extrusion, tron
 **Cập nhật lần cuối:** 2026-03-23  
 **Kiểm tra với:** Aspose.3D cho .NET (phiên bản mới nhất)  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -70,10 +70,6 @@ url: /ko/java/3d-mesh-data/
 weight: 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 3D 파일 크기 감소 및 재질별 메시 분할
 
 ## 소개
@@ -160,7 +156,7 @@ A: 예. 무료 체험으로 기능을 살펴볼 수 있지만, 실제 배포에�
 
 ---
 
-**Last updated:** 2026-09-03  
+**마지막 업데이트:** 2026-09-03  
 **테스트 환경:** Aspose.3D for Java 24.11  
 **작성자:** Aspose
 
@@ -169,10 +165,3 @@ A: 예. 무료 체험으로 기능을 살펴볼 수 있지만, 실제 배포에�
 - [3D 모델 크기 감소: Java에서 Draco로 구형 메쉬 생성](/3d/java/3d-mesh-data/compress-meshes-google-draco/)
 - [Java에서 메쉬 노멀 계산 및 3D 메쉬에 노멀 추가 방법 (Aspose.3D 사용)](/3d/java/3d-mesh-data/generate-mesh-data/)
 - [3D 파일 크기 감소 – Aspose.3D for Java로 씬 압축](/3d/java/3d-scenes-and-models/compress-3d-scenes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

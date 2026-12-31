@@ -52,10 +52,6 @@ url: /ja/java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.3D でキーフレームアニメーションを作成し、メッシュデータを圧縮する
 
 If you’re looking for **how to create keyframe animation** in Java while keeping your scenes lightweight, you’ve landed in the right place. This hub gathers the most complete Aspose.3D for Java tutorials, from licensing basics to advanced mesh compression and key‑frame animation. Whether you’re building a real‑time 3D animation, a product showcase, or a scientific simulation, these step‑by‑step guides will help you deliver smooth motion and fast load times.
@@ -150,10 +146,3 @@ A: Apply mesh simplification, remove unused vertices, and enable Draco compressi
 **最終更新日:** 2026-12-13  
 **テスト対象:** Aspose.3D for Java 24.12 (latest release)  
 **作者:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -14,10 +14,6 @@ url: /zh/net/geometry-and-hierarchy/create-cube-scenes/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.3D for .NET 创建立方体场景
 
 ## 介绍
@@ -163,13 +159,6 @@ A: 请在 [此处](https://purchase.aspose.com/temporary-license/) 获取临时�
 
 ---
 
-**Last Updated:** 2026-04-12  
-**Tested With:** Aspose.3D for .NET 24.11 (latest at time of writing)  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**最后更新：** 2026-04-12  
+**测试环境：** Aspose.3D for .NET 24.11 (latest at time of writing)  
+**作者：** Aspose  

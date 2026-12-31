@@ -54,10 +54,6 @@ url: /el/java/geometry/apply-materials-to-3d-objects/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να εξάγετε FBX με υφές σε Java χρησιμοποιώντας το Aspose.3D
 
 ## Εισαγωγή
@@ -277,10 +273,3 @@ scene.save(MyDir, FileFormat.FBX7400ASCII);
 - [Δημιουργία αρχείου FBX με Aspose.3D for Java – 3D Graphics Tutorial](/3d/java/load-and-save/create-empty-3d-document/)
 - [Δημιουργία παιδικών κόμβων και εξαγωγή FBX σε Java με Aspose.3D](/3d/java/geometry/build-node-hierarchies/)
 - [Αποθήκευση 3D σκηνών σε Java με Aspose.3D – Αποτελεσματική μετατροπή αρχείων 3D](/3d/java/load-and-save/save-3d-scenes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -9,10 +9,6 @@ url: /vi/net/3d-modeling/working-with-cylinder/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Tạo Hình Trụ với Đáy Cắt Xén – Aspose.3D cho .NET
 
 ## Giới thiệu
@@ -133,26 +129,17 @@ Truy cập **[diễn đàn Aspose.3D](https://forum.aspose.com/c/3d/18) ** để
 ### Làm thế nào để tôi có được giấy phép tạm thời?
 Nhận giấy phép tạm thời **[tại đây](https://purchase.aspose.com/temporary-license/) **.
 
-**Câu hỏi & Trả lời bổ sung**
+### Làm sao để xuất mô hình sang định dạng khác, như STL?
+Thay `FileFormat.WavefrontOBJ` bằng `FileFormat.STL` trong lời gọi `scene.Save`.
 
-**H: Làm sao để xuất mô hình sang định dạng khác, như STL?**  
-Đ: Thay `FileFormat.WavefrontOBJ` bằng `FileFormat.STL` trong lời gọi `scene.Save`.
+### Tôi có thể tạo hoạt ảnh cho các hình trụ sau khi tạo không?
+Có, bạn có thể thêm hoạt ảnh khung key cho các biến đổi node bằng các lớp `Animation` do Aspose.3D cung cấp.
 
-**H: Tôi có thể tạo hoạt ảnh cho các hình trụ sau khi tạo không?**  
-Đ: Có, bạn có thể thêm hoạt ảnh khung key cho các biến đổi node bằng các lớp `Animation` do Aspose.3D cung cấp.
-
-**H: API có hỗ trợ .NET Core không?**  
-Đ: Thư viện hoàn toàn tương thích với .NET Core, .NET 5+ và .NET 6+.
+### API có hỗ trợ .NET Core không?
+Thư viện hoàn toàn tương thích với .NET Core, .NET 5+ và .NET 6+.
 
 ---
 
 **Cập nhật lần cuối:** 2026-03-26  
 **Đã kiểm tra với:** Aspose.3D cho .NET (phiên bản mới nhất)  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

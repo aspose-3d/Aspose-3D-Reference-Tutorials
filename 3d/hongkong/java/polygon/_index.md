@@ -49,10 +49,6 @@ url: /zh-hant/java/polygon/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中的 3D 模型多邊形操作
 
 ## 介紹
@@ -131,20 +127,12 @@ A: OBJ、FBX、glTF 以及 STL（使用擴充 STL 格式時）皆會保留 Aspos
 
 ---
 
-**Last Updated:** 2026-07-17  
-**Tested With:** Aspose.3D for Java 23.10  
-**Author:** Aspose
+**最後更新：** 2026-07-17  
+**測試環境：** Aspose.3D for Java 23.10  
+**作者：** Aspose
 
 ## 相關教學
 
 - [如何為 Java 3D 模型建立 UV 座標](/3d/java/polygon/generate-uv-coordinates/)
 - [如何產生 UV 座標 – 在 Java 中使用 Aspose.3D 為 3D 物件套用 UV](/3d/java/geometry/apply-uv-coordinates-to-3d-objects/)
 - [如何使用 Aspose – 在 Java 3D 中將多邊形轉換為三角形](/3d/java/polygon/convert-polygons-triangles/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

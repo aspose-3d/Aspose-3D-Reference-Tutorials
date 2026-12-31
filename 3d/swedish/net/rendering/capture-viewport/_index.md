@@ -7,10 +7,6 @@ weight: 11
 url: /sv/net/rendering/capture-viewport/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Fånga visningsportar i 3D-scener
 
 ## Introduktion
@@ -130,9 +126,3 @@ S2: Även om Aspose.3D främst är designad för grafik och visualisering, kan d
 ### F5: Hur kan jag söka hjälp eller delta i samhället?
 
  S5: Gå med i Aspose.3D-communityt på[supportforum](https://forum.aspose.com/c/3d/18) för hjälp och samarbete.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

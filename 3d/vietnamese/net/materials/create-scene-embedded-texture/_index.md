@@ -7,10 +7,6 @@ weight: 10
 url: /vi/net/materials/create-scene-embedded-texture/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo cảnh với kết cấu nhúng
 
 ## Giới thiệu
@@ -115,9 +111,3 @@ Trả lời: Aspose.3D được thiết kế chủ yếu cho .NET, nhưng cũng 
  Đáp: Hãy ghé thăm[Diễn đàn Aspose.3D](https://forum.aspose.com/c/3d/18) để được cộng đồng hỗ trợ và thảo luận.
 ### Câu hỏi: Tôi có thể sử dụng Aspose.3D cho các dự án thương mại không?
  Đ: Có, bạn có thể mua giấy phép[đây](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

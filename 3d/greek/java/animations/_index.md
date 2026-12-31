@@ -55,10 +55,6 @@ url: /el/java/animations/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε κίνηση 3d αντικειμένων με διαδρομή κάμερας σε Java
 
 ## Εισαγωγή
@@ -165,10 +161,3 @@ A: Διατηρήστε λογικό αριθμό key‑frames, επαναχρη
 - [Πώς να τοποθετήσετε την κάμερα και να αρχικοποιήσετε 3D σκηνή σε Java | Aspose.3D Tutorial](/3d/java/animations/set-up-target-camera/)
 - [Linear Interpolation 3D - Πώς να Animate 3D Σκηνές σε Java – Προσθήκη Ιδιοτήτων Animation με Aspose.3D](/3d/java/animations/add-animation-properties-to-scenes/)
 - [Πώς να Εξάγετε Σκηνή σε FBX και να Ανακτήσετε Πληροφορίες 3D Σκηνής σε Java](/3d/java/3d-scenes-and-models/get-scene-information/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

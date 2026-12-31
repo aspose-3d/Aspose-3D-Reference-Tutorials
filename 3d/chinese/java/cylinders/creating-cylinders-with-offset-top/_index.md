@@ -66,10 +66,6 @@ url: /zh/java/cylinders/creating-cylinders-with-offset-top/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中使用 Aspose 临时许可证创建偏移圆柱体
 
 ## 介绍
@@ -232,10 +228,3 @@ A: 是的，可通过 **aspose temporary license** 在 **[temporary license requ
 - [如何使用 Aspose.3D for Java 创建圆柱模型](/3d/java/cylinders/)
 - [如何使用 Aspose.3D for Java 创建圆柱风扇形状](/3d/java/cylinders/creating-fan-cylinders/)
 - [在 Java 中使用 Aspose.3D 创建子节点并导出 FBX](/3d/java/geometry/build-node-hierarchies/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

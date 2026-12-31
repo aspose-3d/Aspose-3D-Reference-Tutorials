@@ -82,10 +82,6 @@ url: /pt/java/3d-objects-and-scenes/modify-sphere-radius/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar esfera 3d e exportar para OBJ
 
 ## Introdução
@@ -225,9 +221,3 @@ O método `save(String, FileFormat)` grava toda a cena no arquivo especificado u
 - [Como definir normais em objetos 3D em Java usando Aspose.3D Java API](/3d/java/geometry/set-up-normals-on-3d-objects/)
 - [Como incorporar textura em FBX com Java – Aplicar materiais a objetos 3D usando Aspose.3D](/3d/java/geometry/apply-materials-to-3d-objects/)
 - [Como mudar a orientação do plano e exportar OBJ em Java](/3d/java/3d-scenes-and-models/change-plane-orientation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

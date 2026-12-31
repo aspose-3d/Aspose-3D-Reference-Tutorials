@@ -7,10 +7,6 @@ weight: 13
 url: /vi/net/rendering/render-panorama-view/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dễ dàng kết xuất ảnh toàn cảnh 3D với Aspose.3D cho .NET
 
 ## Giới thiệu
@@ -94,9 +90,3 @@ Aspose.3D for .NET cung cấp nhiều hiệu ứng xử lý hậu kỳ khác nha
 Có, bằng cách kết hợp Aspose.3D cho .NET vào dự án web .NET của bạn.
 ### Câu hỏi: Có diễn đàn cộng đồng nào hỗ trợ Aspose.3D không?
  Vâng, hãy ghé thăm[Diễn đàn Aspose.3D](https://forum.aspose.com/c/3d/18) để hỗ trợ cộng đồng.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

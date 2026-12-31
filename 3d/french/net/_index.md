@@ -10,10 +10,6 @@ url: /fr/net/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment appliquer le PBR – Convertir du texte en maillage avec Aspose.3D pour .NET
 
 ## Introduction
@@ -115,10 +111,3 @@ Set up **camera animation**, animate mesh properties, and orchestrate dynamic sc
 **Dernière mise à jour :** 2026-03-28  
 **Testé avec :** Aspose.3D 24.12 for .NET  
 **Auteur :** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 10
 url: /hi/net/meshes/build-tangent-binormal-data/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # स्पर्शरेखा और द्विसामान्य डेटा का निर्माण
 
 ## परिचय
@@ -91,9 +87,3 @@ Aspose.3D OBJ, STL और glTF जैसे कई प्रारूपों �
  Aspose.3D में एक व्यापक दस्तावेज़ीकरण पोर्टल है[यहाँ](https://docs.aspose.com/3d/net/) इसके अतिरिक्त, Aspose सामुदायिक मंच पर[यहाँ](https://forum.aspose.com/) हमेशा मददगार डेवलपर्स से गुलजार रहता है।
 ### क्या मैं व्यावसायिक परियोजनाओं के लिए Aspose.3D का उपयोग कर सकता हूँ? 
  हाँ! Aspose.3D आपकी आवश्यकताओं के अनुरूप विभिन्न लाइसेंसिंग विकल्प प्रदान करता है। यहां उनका मूल्य निर्धारण पृष्ठ देखें[यहाँ](https://purchase.aspose.com/buy)
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

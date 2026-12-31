@@ -7,10 +7,6 @@ weight: 10
 url: /fr/net/loading-and-saving/cancellation-token/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utilisation du jeton d'annulation
 
 ## Introduction
@@ -126,9 +122,3 @@ Toutes nos félicitations! Vous avez réussi à parcourir le processus d'utilisa
 ### Q5 : Quelle est la dernière version d’Aspose.3D pour .NET ?
 
  A5 : Restez à jour en consultant le[page de téléchargement](https://releases.aspose.com/3d/net/) pour la dernière version.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

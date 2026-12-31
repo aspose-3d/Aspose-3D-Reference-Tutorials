@@ -82,10 +82,6 @@ url: /hi/java/3d-objects-and-scenes/modify-sphere-radius/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 3d गोला बनाएँ और OBJ में निर्यात करें
 
 ## परिचय
@@ -225,9 +221,3 @@ A: बिल्कुल – `scene.save` कॉल करते समय `File
 - [Java में Aspose.3D Java API का उपयोग करके 3D ऑब्जेक्ट्स पर Normals सेट करना](/3d/java/geometry/set-up-normals-on-3d-objects/)
 - [Java के साथ FBX में टेक्सचर एम्बेड करना – Aspose.3D का उपयोग करके 3D ऑब्जेक्ट्स पर मैटेरियल लागू करना](/3d/java/geometry/apply-materials-to-3d-objects/)
 - [Java में प्लेन ओरिएंटेशन बदलें और OBJ निर्यात करें](/3d/java/3d-scenes-and-models/change-plane-orientation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 14
 url: /id/net/loading-and-saving/pdf/extract-raw-3d-contents/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengekstrak Konten 3D Mentah dari PDF
 
 ## Perkenalan
@@ -96,9 +92,3 @@ A1: Ya, Aspose.3D mendukung berbagai format file 3D, sehingga serbaguna untuk be
 ### Q5: Apakah ada dokumentasi yang tersedia untuk Aspose.3D?
 
  A5: Ya, dokumentasinya dapat ditemukan[Di Sini](https://reference.aspose.com/3d/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

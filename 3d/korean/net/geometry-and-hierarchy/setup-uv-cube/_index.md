@@ -9,10 +9,6 @@ url: /ko/net/geometry-and-hierarchy/setup-uv-cube/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 큐브에 UV 설정하기
 
 ## 소개
@@ -119,39 +115,25 @@ A: 예, 재질 설정에 따라 `TextureMapping.Diffuse`를 `TextureMapping.Spec
 A: 물론 가능합니다. `elementUV.Data` 또는 `elementUV.Indices`Q하면 메시를 다시 생성해야 하나요?**  
 A: 아니요, UV 요소를 업데이트하면 충분합니다; 기하습니다.한운 3D 장면을 만들 수 있는 가능성이 열립니다.
 
-## FAQ
+**Aspose.3D for .NET이란?**  
+A: Aspose.3D for .NET은 .NET 애플리케이션에서 3D 모델링 및 조작을 위한 강력한 라이브러리입니다.
 
-### Q1: Aspose.3D for .NET이란?
+**Aspose.3D 문서는 어디에서 찾을 수 있나요?**  
+A: 문서는 [여기](https://reference.aspose.com/3d/net/)에서 확인할 수 있습니다.
 
-A1: Aspose.3D for .NET은 .NET 애플리케이션에서 3D 모델링 및 조작을 위한 강력한 라이브러리입니다.
+**무료 체험판이 있나요?**  
+A: 예, 무료 체험판은 [여기](https://releases.aspose.com/)에서 이용할 수 있습니다.
 
-### Q2: Aspose.3D 문서는 어디에서 찾을 수 있나요?
+**Aspose.3D 지원을 받으려면 어떻게 해야 하나요?**  
+A: 지원 포럼은 [여기](https://forum.aspose.com/c/3d/18)에서 확인하십시오.
 
-A2: 문서는 [여기](https://reference.aspose.com/3d/net/)에서 확인할 수 있습니다.
-
-### Q3: 무료 체험판이 있나요?
-
-A3: 예, 무료 체험판은 [여기](https://releases.aspose.com/)에서 이용할 수 있습니다.
-
-### Q4: Aspose.3D 지원을 받으려면 어떻게 해야 하나요?
-
-A4: 지원 포럼은 [여기](https://forum.aspose.com/c/3d/18)에서 확인하십시오.
-
-### Q5: 임시 라이선스를 받을 수 있나요?
-
-A5: 예, 임시 라이선스는 [여기](https://purchase.aspose.com/temporary-license/)에서 얻을 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**임시 라이선스를 받을 수 있나요?**  
+A: 예, 임시 라이선스는 [여기](https://purchase.aspose.com/temporary-license/)에서 얻을 수 있습니다.
 
 ---
 
-**Last Updated:** 2026-01-22  
-**Tested With:** Aspose.3D for .NET (latest stable release)  
-**Author:** Aspose  
+**마지막 업데이트:** 2026-01-22  
+**테스트 환경:** Aspose.3D for .NET (latest stable release)  
+**작성자:** Aspose  
 
 ---

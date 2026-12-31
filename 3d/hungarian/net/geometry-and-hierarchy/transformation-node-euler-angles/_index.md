@@ -7,10 +7,6 @@ weight: 19
 url: /hu/net/geometry-and-hierarchy/transformation-node-euler-angles/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Csomópont átalakítása Euler-szögekkel
 
 ## Bevezetés
@@ -49,7 +45,6 @@ Scene scene = new Scene();
 ```
 
  Kezdje új 3D-s jelenet létrehozásával a`Scene` osztály.
-
 
 ## 2. lépés: Háló létrehozása primitív doboz használatával
 
@@ -119,9 +114,3 @@ Gratulálunk! Sikeresen megtanulta, hogyan lehet egy csomópontot Euler-szögekk
 ### 5. kérdés: Segítségre van szüksége, vagy konkrét kérdései vannak?
 
  A5: Látogassa meg a[Aspose.3D fórum](https://forum.aspose.com/c/3d/18) közösségi támogatásért.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

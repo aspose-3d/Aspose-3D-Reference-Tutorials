@@ -7,10 +7,6 @@ weight: 16
 url: /tr/net/geometry-and-hierarchy/node-hierarchy/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Düğüm Hiyerarşisini Anlamak
 
 ## giriiş
@@ -135,9 +131,3 @@ Cevap4: Kesinlikle! Aspose.3D çok yönlüdür ve oyun geliştirme projelerine e
 ### S5: Geçici lisans ile tam lisans arasındaki fark nedir?
 
 Cevap5: Geçici lisans, değerlendirme amacıyla kısa süreli erişim sağlarken, tam lisans sınırsız kullanım sunar.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

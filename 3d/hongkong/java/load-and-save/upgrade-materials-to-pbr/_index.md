@@ -51,10 +51,6 @@ url: /zh-hant/java/load-and-save/upgrade-materials-to-pbr/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 升級 Java 中的 3D 材質 PBR（使用 Aspose.3D）
 
 ## 介紹
@@ -171,18 +167,11 @@ A: 請造訪[此連結](https://purchase.aspose.com/temporary-license/)了解臨
 **測試版本：** Aspose.3D 24.10 for Java  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相關教學
 
 - [使用 Aspose.3D 建立 3D 方塊 Java 並套用 PBR 材質](/3d/java/geometry/)
 - [使用 Java 建立 3D 文件 – 處理 3D 檔案（建立、載入、儲存與轉換）](/3d/java/load-and-save/)
 - [使用 Aspose.3D for Java 將渲染的 3D 場景儲存為影像檔案](/3d/java/rendering-3d-scenes/render-to-file/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```java
 // ExStart:SaveInGLTF

@@ -9,10 +9,6 @@ url: /cs/net/geometry-and-hierarchy/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Geometrie a hierarchie
 
 ## Úvod
@@ -153,10 +149,3 @@ A: Hromadně provádějte transformace, kde je to možné, a znovu používejte 
 **Poslední aktualizace:** 2026-03-31  
 **Testováno s:** Aspose.3D for .NET (latest)  
 **Autor:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -45,10 +45,6 @@ url: /hu/java/point-clouds/export-3d-scenes-point-clouds-java/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 3D jelenetek exportálása pontfelhőként az Aspose.3D for Java segítségével
 
 ## Bevezetés
@@ -160,16 +156,14 @@ A4: Látogassa meg az Aspose.3D közösségi fórumot [here](https://forum.aspos
 **Q5: Aspose.3D for Java megvásárlását tervezi?**  
 A5: Tekintse meg a vásárlási lehetőségeket [here](https://purchase.aspose.com/buy).
 
-## Gyakran Ismételt Kérdések
+**Q6: Használhatom az exportált OBJ pontfelhőt Unity-ben?**  
+A6: Igen, a Unity OBJ importálója olvassa a csúcsadatokat, így a pontfelhő pontok gyűjteményeként jelenik meg.
 
-**Q: Használhatom az exportált OBJ pontfelhőt Unity-ben?**  
-A: Igen, a Unity OBJ importálója olvassa a csúcsadatokat, így a pontfelhő pontok gyűjteményeként jelenik meg.
+**Q7: Van mód a pontméret szabályozására az OBJ fájl megjelenítésekor?**  
+A7: A pontméret egy renderelési beállítás; import után a megjelenítőben vagy a grafikus motorban állítható.
 
-**Q: Van mód a pontméret szabályozására az OBJ fájl megjelenítésekor?**  
-A: A pontméret egy renderelési beállítás; import után a megjelenítőben vagy a grafikus motorban állítható.
-
-**Q: Támogatja az Aspose.3D más pontfelhő formátumokat, például a PLY-t?**  
-A: Jelenleg csak az OBJ támogatott a pontfelhő exporthoz; szükség esetén konvertálhat OBJ-t PLY-re harmadik fél eszközeivel.
+**Q8: Támogatja az Aspose.3D más pontfelhő formátumokat, például a PLY-t?**  
+A8: Jelenleg csak az OBJ támogatott a pontfelhő exporthoz; szükség esetén konvertálhat OBJ-t PLY-re harmadik fél eszközeivel.
 
 ---
 
@@ -177,15 +171,8 @@ A: Jelenleg csak az OBJ támogatott a pontfelhő exporthoz; szükség esetén ko
 **Tesztelve:** Aspose.3D for Java 24.12  
 **Szerző:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó útmutatók
 
 - [Hogyan konvertáljon hálót pontfelhővé Java-ban az Aspose.3D segítségével](/3d/java/point-clouds/create-point-clouds-java/)
 - [Hogyan exportáljon PLY - Pontfelhőket az Aspose.3D for Java segítségével](/3d/java/point-clouds/export-point-clouds-ply-java/)
 - [PLY fájl importálása Java-ban – PLY pontfelhők zökkenőmentes betöltése](/3d/java/point-clouds/load-ply-point-clouds-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

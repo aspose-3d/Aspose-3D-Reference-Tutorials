@@ -8,10 +8,6 @@ url: /net/geometry-and-hierarchy/
 date: 2026-03-31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Geometry and Hierarchy
 
 ## Introduction
@@ -156,10 +152,3 @@ A: Batch transformations where possible and reuse matrix objects to reduce alloc
 **Author:** Aspose
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

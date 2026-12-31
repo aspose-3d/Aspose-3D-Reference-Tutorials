@@ -7,10 +7,6 @@ weight: 18
 url: /id/net/loading-and-saving/rvm/read-existing-attributes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membaca adegan dengan atribut
 
 ## Perkenalan
@@ -40,8 +36,6 @@ using Aspose.ThreeD;
 
 Namespace ini akan menyediakan blok bangunan penting untuk manipulasi 3D kita.
 
-
-
 ## Langkah 1: Muat File RVM
 ```csharp
 Scene scene = Scene.FromFile("att-test.rvm");
@@ -49,11 +43,10 @@ Scene scene = Scene.FromFile("att-test.rvm");
 
 Aspose.3D akan memuat file atribut eksternal`att-test.att` `att-test.attrib` atau`att-test.txt` secara otomatis jika ada di direktori yang sama.
 
-
 ## Langkah 2: Muat file atribut secara manual
 
-`` tajam
-FileFormat.RvmBinary.LoadAttributes(adegan, "attribute-file.att");
+```csharp
+FileFormat.RvmBinary.LoadAttributes(scene, "attribute-file.att");
 ```
 
 If the attribute file has different name or in different directory, you can use this way to manually load the attribute file and apply attributes to the scene.
@@ -85,9 +78,3 @@ A4: You can acquire a temporary license [here](https://pembelian.aspose.com/temp
 ### Q5: Where can I purchase Aspose.3D for .NET?
 
 A5: Visit the [purchase page](https://purchase.aspose.com/buy) untuk mendapatkan versi lengkap Aspose.3D.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

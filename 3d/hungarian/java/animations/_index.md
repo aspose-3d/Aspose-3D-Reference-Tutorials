@@ -55,10 +55,6 @@ url: /hu/java/animations/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan animáljunk 3d objektumokat kameraúttal Java-ban
 
 ## Bevezetés
@@ -165,10 +161,3 @@ A: Tartsd a kulcskockák számát ésszerűen, amennyiben lehetséges használd 
 - [Hogyan helyezzük el a kamerát és inicializáljuk a 3D jelenetet Java‑ban | Aspose.3D útmutató](/3d/java/animations/set-up-target-camera/)
 - [Lineáris interpoláció 3D – Hogyan animáljunk 3D jeleneteket Java‑ban – Animációs tulajdonságok hozzáadása az Aspose.3D‑vel](/3d/java/animations/add-animation-properties-to-scenes/)
 - [Hogyan exportáljunk jelenetet FBX‑be és szerezzünk 3D jelenet információkat Java‑ban](/3d/java/3d-scenes-and-models/get-scene-information/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

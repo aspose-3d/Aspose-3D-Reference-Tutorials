@@ -10,10 +10,6 @@ url: /el/net/3d-modeling/linear-extrusion/performing-linear-extrusion/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εκτέλεση Γραμμικής Εξώθησης
 
 ## Εισαγωγή:
@@ -133,10 +129,3 @@ A5: Φυσικά! Κατεβάστε τη δωρεάν δοκιμαστική έ
 **Τελευταία Ενημέρωση:** 2026-03-23  
 **Δοκιμάστηκε Με:** Aspose.3D for .NET (τελευταία έκδοση)  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

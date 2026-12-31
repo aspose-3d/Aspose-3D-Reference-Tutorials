@@ -9,10 +9,6 @@ url: /nl/net/3d-modeling/primitive-3d-models/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak 3D Box- en Cilinder-modellen met Aspose.3D
 
 ## Introductie
@@ -142,10 +138,3 @@ A5: Ja, verken meer tutorials en voorbeelden in de [documentation](https://refer
 **Auteur:** Aspose  
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

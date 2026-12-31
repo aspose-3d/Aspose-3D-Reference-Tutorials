@@ -69,10 +69,6 @@ url: /pl/java/transforming-3d-meshes/convert-primitives-to-meshes/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 3D Graphics Samouczek: Konwersja prymitywów na siatki
 
 ## Wprowadzenie
@@ -200,9 +196,3 @@ A: Dołącz do dyskusji na **[Aspose.3D forum](https://forum.aspose.com/c/3d/18)
 - [Java 3D Graphics Samouczek - Tworzenie sceny z sześcianem 3D przy użyciu Aspose.3D](/3d/java/geometry/create-3d-cube-scene/)
 - [Jak tworzyć wielokąty w siatkach 3D – Samouczek Java z Aspose.3D](/3d/java/transforming-3d-meshes/create-polygons-in-meshes/)
 - [Jak obliczyć normalne siatki i dodać normalne do siatek 3D w Javie (z użyciem Aspose.3D)](/3d/java/3d-mesh-data/generate-mesh-data/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -7,10 +7,6 @@ weight: 16
 url: /ja/net/loading-and-saving/gltf/non-pbr-to-pbr-material-conversion/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 非 PBR から PBR 材料への変換
 
 ## 導入
@@ -111,9 +107,3 @@ A1: はい、Aspose.3D は幅広い 3D ファイル形式をサポートして�
 ### Q5: 無料トライアルはありますか?
 
  A5: はい、無料試用版を試すことができます。[ここ](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

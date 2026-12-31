@@ -7,10 +7,6 @@ weight: 12
 url: /hu/net/rendering/fisheye-lens-effect-3d-scene/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Halszem lencse effektus alkalmazása az Aspose.3D segítségével .NET-hez
 
 ## Bevezetés
@@ -83,9 +79,3 @@ A kívánt fényhatások elérése érdekében beállíthatja a lámpák tulajdo
 A 3D-s jelenet méretét elsősorban a rendszer erőforrásai korlátozzák. Győződjön meg arról, hogy a hardver képes kezelni a jelenet méretét.
 ### Használhatok más kimeneti formátumot a PNG helyett a halszem effektus eredményéhez?
 Igen, módosíthatja a kódot, hogy a kimenetet az igényeinek megfelelően különböző képformátumokba mentse.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

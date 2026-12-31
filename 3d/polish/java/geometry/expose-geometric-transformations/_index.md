@@ -54,10 +54,6 @@ url: /pl/java/geometry/expose-geometric-transformations/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak utworzyć węzeł w Java 3D przy użyciu Aspose.3D – Transformacje
 
 ## Wprowadzenie
@@ -167,9 +163,3 @@ O: Uzyskaj [tymczasową licencję](https://purchase.aspose.com/temporary-license
 - [Utwórz siatkę Aspose Java – Transformuj węzły 3D za pomocą kątów Eulera](/3d/java/geometry/transform-3d-nodes-with-euler-angles/)
 - [Utwórz scenę 3D w Javie z Aspose 3D Java](/3d/java/3d-scenes-and-models/)
 - [Osadź teksturę FBX w Javie – Zastosuj materiały do obiektów 3D z Aspose.3D](/3d/java/geometry/apply-pbr-materials-to-objects/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

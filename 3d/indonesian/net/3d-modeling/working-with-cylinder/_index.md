@@ -9,10 +9,6 @@ url: /id/net/3d-modeling/working-with-cylinder/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Membuat Silinder dengan Shear Bottom – Aspose.3D untuk .NET
 
 ## Perkenalan
@@ -133,26 +129,17 @@ Kunjungi **[forum Aspose.3D](https://forum.aspose.com/c/3d/18) ** untuk bantuan 
 ### Bagaimana cara mendapatkan lisensi sementara?
 Dapatkan lisensi sementara Anda **[di sini](https://purchase.aspose.com/temporary-license/) **.
 
-**Tanya Jawab Tambahan**
+### Bagaimana cara mengekspor model dalam format yang berbeda, seperti STL?
+Ganti `FileFormat.WavefrontOBJ` dengan `FileFormat.STL` pada pemanggilan `scene.Save`.
 
-**Q: Bagaimana cara mengekspor model dalam format yang berbeda, seperti STL?**
-A: Ganti `FileFormat.WavefrontOBJ` dengan `FileFormat.STL` pada pemanggilan `scene.Save`.
+### Bisakah saya menganimasikan silinder setelah dibuat?
+Ya, Anda dapat menambahkan animasi key‑frame ke transformasi node menggunakan kelas `Animation` yang disediakan oleh Aspose.3D.
 
-**Q: Bisakah saya menganimasikan silinder setelah dibuat?**
-A: Ya, Anda dapat menambahkan animasi key‑frame ke transformasi node menggunakan kelas `Animation` yang disediakan oleh Aspose.3D.
-
-**Q: Apakah API mendukung .NET Core?**
-A: Perpustakaan ini sepenuhnya kompatibel dengan .NET Core, .NET 5+, dan .NET 6+.
+### Apakah API mendukung .NET Core?
+Perpustakaan ini sepenuhnya kompatibel dengan .NET Core, .NET 5+, dan .NET 6+.
 
 ---
 
 **Terakhir Diperbarui:** 26-03-2026
 **Diuji Dengan:** Aspose.3D untuk .NET (rilis terbaru)
 **Penulis:** Beranggapan  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

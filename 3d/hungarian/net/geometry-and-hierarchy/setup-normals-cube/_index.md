@@ -7,10 +7,6 @@ weight: 17
 url: /hu/net/geometry-and-hierarchy/setup-normals-cube/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Normálok beállítása a Cube-on
 
 ## Bevezetés
@@ -106,9 +102,3 @@ A2: Abszolút! Ingyenes próbaverziót letölthet a webhelyről[itt](https://rel
 ### 5. kérdés: Vannak további források az Aspose.3D tanulásához?
 
  A5: Fedezze fel a kiterjedt[dokumentáció](https://reference.aspose.com/3d/net/) további funkciók és tippek felfedezéséhez.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

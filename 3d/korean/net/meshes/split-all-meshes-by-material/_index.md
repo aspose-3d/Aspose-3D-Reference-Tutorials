@@ -7,10 +7,6 @@ weight: 21
 url: /ko/net/meshes/split-all-meshes-by-material/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 장면의 모든 메시를 재료별로 분할하기
 
 ## 소개
@@ -72,9 +68,3 @@ Aspose.3D는 기본적으로 .NET용으로 설계되었지만 .NET 언어 바인
  방문하다[Aspose.3D 포럼](https://forum.aspose.com/c/3d/18) 커뮤니티 지원 및 토론을 위해.
 ### 5. 임시면허를 취득할 수 있나요?
  네, 임시면허증을 받으실 수 있습니다[여기](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

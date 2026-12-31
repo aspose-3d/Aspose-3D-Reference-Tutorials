@@ -52,10 +52,6 @@ url: /zh/java/geometry/apply-materials-to-3d-objects/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中使用 Aspose.3D 导出带纹理的 FBX
 
 ## 介绍
@@ -277,10 +273,3 @@ A: 可以，您可以创建多个 `Material` 实例，并通过 `MeshPart` API �
 - [使用 Aspose.3D for Java 创建 FBX 文件 – 3D 图形教程](/3d/java/load-and-save/create-empty-3d-document/)
 - [使用 Aspose.3D 在 Java 中创建子节点并导出 FBX](/3d/java/geometry/build-node-hierarchies/)
 - [使用 Aspose.3D 在 Java 中保存 3D 场景 – 高效转换 3D 文件](/3d/java/load-and-save/save-3d-scenes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

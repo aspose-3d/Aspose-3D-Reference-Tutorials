@@ -7,10 +7,6 @@ weight: 11
 url: /th/net/3d-modeling/linear-extrusion/direction-in-linear-extrusion/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ทิศทางในการอัดขึ้นรูปเชิงเส้น
 
 ## การแนะนำ
@@ -116,9 +112,3 @@ scene.Save("Your Output Directory" + "DirectionInLinearExtrusion.obj", FileForma
 ### คำถามที่ 5: ฉันจะหาเอกสารโดยละเอียดสำหรับ Aspose.3D สำหรับ .NET ได้ที่ไหน
 
  A5: อ้างถึงเนื้อหาที่ครอบคลุม[เอกสาร Aspose.3D .NET](https://reference.aspose.com/3d/net/) เพื่อข้อมูลเชิงลึก
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -44,10 +44,6 @@ url: /vi/java/linear-extrusion/setting-direction/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thay đổi hướng extrude trong mô hình 3D – Aspose.3D Java
 
 ## Giới thiệu
@@ -168,19 +164,12 @@ Bạn giờ đã biết **cách thay đổi hướng extrude** trong linear extr
 **Q:** Có giấy phép tạm thời cho việc thử nghiệm không?  
 **A:** Có — giấy phép tạm thời có thể được lấy [here](https://purchase.aspose.com/temporary-license/).
 
-**Last Updated:** 2026-08-02  
-**Tested With:** Aspose.3D for Java (latest release)  
-**Author:** Aspose
-
-{{< blocks/products/products-backtop-button >}}
+**Cập nhật lần cuối:** 2026-08-02  
+**Kiểm tra với:** Aspose.3D for Java (latest release)  
+**Tác giả:** Aspose
 
 ## Các hướng dẫn liên quan
 
 - [Cách Extrude Hình dạng - Tạo mô hình 3D với Linear Extrusion trong Java](/3d/java/linear-extrusion/)
 - [Tạo Extrusion 3D Java với Aspose.3D](/3d/java/linear-extrusion/performing-linear-extrusion/)
 - [Hướng dẫn đồ họa 3D Java – Trung tâm trong Linear Extrusion](/3d/java/linear-extrusion/controlling-center/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

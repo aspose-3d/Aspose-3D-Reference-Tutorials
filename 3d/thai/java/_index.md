@@ -52,10 +52,6 @@ url: /th/java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างการเคลื่อนไหวแบบคีย์เฟรม, บีบอัดข้อมูลเมชด้วย Aspose.3D
 
 หากคุณกำลังมองหา **วิธีสร้างการเคลื่อนไหวแบบคีย์เฟรม** ใน Java พร้อมกับทำให้ฉากของคุณมีน้ำหนักเบา คุณมาถูกที่แล้ว ศูนย์นี้รวบรวมบทแนะนำ Aspose.3D for Java ที่ครบถ้วนที่สุด ตั้งแต่พื้นฐานการให้สิทธิ์จนถึงการบีบอัดเมชขั้นสูงและการเคลื่อนไหวแบบคีย์เฟรม ไม่ว่าคุณจะสร้างการเคลื่อนไหว 3D แบบเรียลไทม์, การแสดงสินค้าหรือการจำลองทางวิทยาศาสตร์ คู่มือแบบขั้นตอนนี้จะช่วยให้คุณส่งมอบการเคลื่อนไหวที่ราบรื่นและเวลาโหลดที่เร็ว
@@ -149,10 +145,3 @@ A: ใช้การทำให้เมชง่ายลง, ลบเวอ
 **อัปเดตล่าสุด:** 2026-12-13  
 **ทดสอบกับ:** Aspose.3D for Java 24.12 (latest release)  
 **ผู้เขียน:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

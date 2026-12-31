@@ -61,10 +61,6 @@ url: /ar/java/cylinders/creating-cylinders-with-sheared-bottom/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء أسطوانة مائلة في Java باستخدام Aspose.3D
 
 ## مقدمة
@@ -214,18 +210,12 @@ scene.save("Your Document Directory" + "CustomizedShearBottomCylinder.obj", File
 
 ---
 
-**Last Updated:** 2026-10-13  
-**Tested With:** Aspose.3D 24.11 for Java  
-**Author:** Aspose
+**آخر تحديث:** 2026-10-13  
+**تم الاختبار مع:** Aspose.3D 24.11 for Java  
+**المؤلف:** Aspose
 
 ## دروس ذات صلة
 
 - [إنشاء مشهد 3D Java باستخدام Aspose 3D Java](/3d/java/3d-scenes-and-models/)
 - [دروس رسومات Java 3D – دمج المصفوفات Aspose.3D](/3d/java/geometry/transform-3d-nodes-with-matrices/)
 - [دروس رسومات Java 3D - إنشاء مشهد مكعب 3D باستخدام Aspose.3D](/3d/java/geometry/create-3d-cube-scene/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

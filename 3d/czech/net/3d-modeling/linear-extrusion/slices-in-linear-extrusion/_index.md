@@ -9,10 +9,6 @@ url: /cs/net/3d-modeling/linear-extrusion/slices-in-linear-extrusion/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak provést Linear Extrusion s řezy pomocí Aspose.3D pro .NET
 
 ## Úvod
@@ -162,10 +158,3 @@ Nyní jste viděli **jak provést Linear Extrusion** s řezy pomocí Aspose.3D p
 **Poslední aktualizace:** 2026-03-23  
 **Testováno s:** Aspose.3D 24.11 for .NET (latest at time of writing)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

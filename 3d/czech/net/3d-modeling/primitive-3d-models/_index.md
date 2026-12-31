@@ -9,10 +9,6 @@ url: /cs/net/3d-modeling/primitive-3d-models/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořte 3D modely krabice a válce pomocí Aspose.3D
 
 ## Úvod
@@ -140,10 +136,3 @@ A5: Ano, prozkoumejte další tutoriály a příklady v [documentation](https://
 **Poslední aktualizace:** 2026-03-26  
 **Testováno s:** Aspose.3D 24.11 for .NET  
 **Autor:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

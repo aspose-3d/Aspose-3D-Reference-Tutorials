@@ -44,10 +44,6 @@ url: /id/java/linear-extrusion/setting-direction/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ubah Arah Ekstrusi pada Model 3D – Aspose.3D Java
 
 ## Pendahuluan
@@ -172,19 +168,12 @@ Anda kini mengetahui **cara mengubah arah ekstrusi** dalam ekstrusi linear, cara
 
 ---
 
-**Last Updated:** 2026-08-02  
-**Tested With:** Aspose.3D for Java (latest release)  
-**Author:** Aspose
-
-{{< blocks/products/products-backtop-button >}}
+**Terakhir Diperbarui:** 2026-08-02  
+**Diuji Dengan:** Aspose.3D for Java (latest release)  
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 
 - [Cara Mengekstrusi Bentuk - Membuat Model 3D dengan Ekstrusi Linear di Java](/3d/java/linear-extrusion/)
 - [Buat Ekstrusi 3D Java dengan Aspose.3D](/3d/java/linear-extrusion/performing-linear-extrusion/)
 - [Tutorial Grafik 3D Java – Pusat dalam Ekstrusi Linear](/3d/java/linear-extrusion/controlling-center/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

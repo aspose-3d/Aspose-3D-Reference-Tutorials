@@ -76,10 +76,6 @@ url: /java/linear-extrusion/applying-twist/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose 3D Java: create 3D scene with twist extrusion
 
 In this **java 3d scene** tutorial you’ll learn how to **create a 3D scene**, apply a *linear extrusion twist*, and finally **export OBJ Java** files using **Aspose 3D Java**. Whether you’re building a game asset, a CAD prototype, or a visual effect, adding a twist during extrusion gives your models a dynamic, spiral‑like appearance that is impossible with plain extrusion.
@@ -170,36 +166,41 @@ A4: Get a temporary license from the [temporary license page](https://purchase.a
 
 A5: Purchase Aspose 3D for Java from the [buying page](https://purchase.aspose.com/buy).
 
-## Additional FAQ (AI‑optimized)
+### Q6: Can I change the twist direction?
 
-**Q: Can I change the twist direction?**  
-A: Yes – pass a negative angle to `setTwist()` to rotate in the opposite direction.
+A6: Yes – pass a negative angle to `setTwist()` to rotate in the opposite direction.
 
-**Q: Is it possible to apply different twist values along the extrusion?**  
-A: Aspose 3D Java applies a uniform twist; for variable twist you would need to generate multiple segments manually.
+### Q7: Is it possible to apply different twist values along the extrusion?
 
-**Q: How do I view the exported OBJ file?**  
-A: Any standard 3‑D viewer (e.g., Blender, MeshLab) can open OBJ files.
+A7: Aspose 3D Java applies a uniform twist; for variable twist you would need to generate multiple segments manually.
 
-**Q: Does the library support texture mapping on twisted extrusions?**  
-A: Yes – after extrusion you can assign materials or UV coordinates to the node’s mesh.
+### Q8: How do I view the exported OBJ file?
 
-## Quick reference FAQ (new)
+A8: Any standard 3‑D viewer (e.g., Blender, MeshLab) can open OBJ files.
 
-**Q: How do I export OBJ with Aspose 3D Java?**  
-A: Call `scene.save("output.obj", FileFormat.WAVEFRONTOBJ);` after building the scene.
+### Q9: Does the library support texture mapping on twisted extrusions?
 
-**Q: What is the recommended slice count for smooth twists?**  
-A: 100 slices provide a good trade‑off between smoothness and performance for most models.
+A9: Yes – after extrusion you can assign materials or UV coordinates to the node’s mesh.
 
-**Q: Can I use this code in a Maven project?**  
-A: Yes – add the Aspose 3D Java dependency to your `pom.xml` and the same code works unchanged.
+### Q10: How do I export OBJ with Aspose 3D Java?
 
-**Q: Do I need a license for development builds?**  
-A: A temporary license is sufficient for evaluation; a full license is required for commercial deployment.
+A10: Call `scene.save("output.obj", FileFormat.WAVEFRONTOBJ);` after building the scene.
 
-**Q: Is Java 11 supported?**  
-A: Absolutely – Aspose 3D Java is compatible with Java 8 through Java 17.
+### Q11: What is the recommended slice count for smooth twists?
+
+A11: 100 slices provide a good trade‑off between smoothness and performance for most models.
+
+### Q12: Can I use this code in a Maven project?
+
+A12: Yes – add the Aspose 3D Java dependency to your `pom.xml` and the same code works unchanged.
+
+### Q13: Do I need a license for development builds?
+
+A13: A temporary license is sufficient for evaluation; a full license is required for commercial deployment.
+
+### Q14: Is Java 11 supported?
+
+A14: Absolutely – Aspose 3D Java is compatible with Java 8 through Java 17.
 
 ## Conclusion
 
@@ -263,11 +264,3 @@ scene.save(MyDir + "TwistInLinearExtrusion.obj", FileFormat.WAVEFRONTOBJ);
 - [How to create 3d scene with Twist Offset in Linear Extrusion using Aspose.3D for Java](/3d/java/linear-extrusion/using-twist-offset/)
 - [How to Set Direction in Linear Extrusion with Aspose.3D for Java](/3d/java/linear-extrusion/setting-direction/)
 - [Create 3D Extrusion Java with Aspose.3D](/3d/java/linear-extrusion/performing-linear-extrusion/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

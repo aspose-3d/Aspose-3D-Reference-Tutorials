@@ -48,10 +48,6 @@ url: /th/java/animations/set-up-target-camera/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีกำหนดตำแหน่งกล้องและเริ่มต้นฉาก 3D ใน Java | บทแนะนำ Aspose.3D
 
 ## บทนำ
@@ -138,9 +134,9 @@ A: คุณสามารถรับใบอนุญาตชั่วค�
 
 ---
 
-**Last Updated:** 2026-10-29  
-**Tested With:** Aspose.3D for Java 24.11  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-10-29  
+**ทดสอบด้วย:** Aspose.3D for Java 24.11  
+**ผู้เขียน:** Aspose  
 
 ```java
 import com.aspose.threed.*;
@@ -176,11 +172,3 @@ scene.save(MyDir, FileFormat.DISCREET3DS);
 
 - [สร้างฉาก 3D Java ด้วย Aspose 3D Java](/3d/java/3d-scenes-and-models/)
 - [บทแนะนำการแอนิเมชันคีย์เฟรม – ฉาก 3D แบบเคลื่อนไหวใน Java](/3d/java/animations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

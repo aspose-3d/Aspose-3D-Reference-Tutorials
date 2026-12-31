@@ -40,10 +40,6 @@ url: /es/java/geometry/triangulate-meshes-for-optimized-rendering/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo triangular malla para renderizado optimizado en Java con Aspose.3D
 
 La triangulación de malla es la técnica fundamental para convertir geometría poligonal compleja en triángulos simples, que los navegadores y motores de renderizado manejan de manera más eficiente. En este tutorial aprenderás **cómo triangular malla** usando Aspose.3D para Java, un paso que **mejora directamente el rendimiento de renderizado** y te permite **guardar la escena como FBX** para pipelines posteriores.
@@ -155,10 +151,3 @@ Al seguir los pasos anteriores ahora sabes **cómo triangular malla** en Java co
 **Última actualización:** 2026-05-24  
 **Probado con:** Aspose.3D for Java 24.11  
 **Autor:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

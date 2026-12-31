@@ -67,10 +67,6 @@ url: /pl/java/linear-extrusion/applying-twist/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose 3D Java: utwórz scenę 3D z wykręceniem podczas ekstruzji
 
 W tym samouczku **java 3d scene** nauczysz się jak **utworzyć scenę 3D**, zastosować *wykręcenie liniowej ekstruzji* i w końcu **wyeksportować pliki OBJ Java** przy użyciu **Aspose 3D Java**. Niezależnie od tego, czy tworzysz zasób do gry, prototyp CAD, czy efekt wizualny, dodanie wykręcenia podczas ekstruzji nadaje twoim modelom dynamiczny, spiralny wygląd, który jest niemożliwy przy zwykłej ekstruzji.
@@ -156,36 +152,32 @@ A4: Uzyskaj tymczasową licencję na [stronie tymczasowej licencji](https://purc
 ### P5: Gdzie mogę kupić Aspose 3D for Java?
 A5: Kup Aspose 3D for Java na [stronie zakupu](https://purchase.aspose.com/buy).
 
-## Dodatkowe FAQ (optymalizowane AI)
+### P6: Czy mogę zmienić kierunek twist?
+A6: Tak – przekaż ujemny kąt do `setTwist()`, aby obrócić w przeciwnym kierunku.
 
-**P: Czy mogę zmienić kierunek twist?**  
-O: Tak – przekaż ujemny kąt do `setTwist()`, aby obrócić w przeciwnym kierunku.
+### P7: Czy można zastosować różne wartości twist wzdłuż ekstruzji?
+A7: Aspose 3D Java stosuje jednolity twist; aby uzyskać zmienny twist, trzeba ręcznie wygenerować wiele segmentów.
 
-**P: Czy można zastosować różne wartości twist wzdłuż ekstruzji?**  
-O: Aspose 3D Java stosuje jednolity twist; aby uzyskać zmienny twist, trzeba ręcznie wygenerować wiele segmentów.
+### P8: Jak mogę wyświetlić wyeksportowany plik OBJ?
+A8: Każdy standardowy przeglądarka 3‑D (np. Blender, MeshLab) może otworzyć pliki OBJ.
 
-**P: Jak mogę wyświetlić wyeksportowany plik OBJ?**  
-O: Każdy standardowy przeglądarka 3‑D (np. Blender, MeshLab) może otworzyć pliki OBJ.
+### P9: Czy biblioteka obsługuje mapowanie tekstur na wykręconych ekstruzjach?
+A9: Tak – po ekstruzji możesz przypisać materiały lub współrzędne UV do siatki węzła.
 
-**P: Czy biblioteka obsługuje mapowanie tekstur na wykręconych ekstruzjach?**  
-O: Tak – po ekstruzji możesz przypisać materiały lub współrzędne UV do siatki węzła.
+### P10: Jak wyeksportować OBJ przy użyciu Aspose 3D Java?
+A10: Wywołaj `scene.save("output.obj", FileFormat.WAVEFRONTOBJ);` po zbudowaniu sceny.
 
-## Szybkie FAQ referencyjne (nowe)
+### P11: Jaka jest zalecana liczba przekrojów dla płynnych twist?
+A11: 100 przekrojów zapewnia dobry kompromis między gładkością a wydajnością dla większości modeli.
 
-**P: Jak wyeksportować OBJ przy użyciu Aspose 3D Java?**  
-O: Wywołaj `scene.save("output.obj", FileFormat.WAVEFRONTOBJ);` po zbudowaniu sceny.
+### P12: Czy mogę używać tego kodu w projekcie Maven?
+A12: Tak – dodaj zależność Aspose 3D Java do swojego `pom.xml`, a ten sam kod będzie działał bez zmian.
 
-**P: Jaka jest zalecana liczba przekrojów dla płynnych twist?**  
-O: 100 przekrojów zapewnia dobry kompromis między gładkością a wydajnością dla większości modeli.
+### P13: Czy potrzebuję licencji do wersji deweloperskich?
+A13: Tymczasowa licencja wystarczy do oceny; pełna licencja jest wymagana przy komercyjnym wdrożeniu.
 
-**P: Czy mogę używać tego kodu w projekcie Maven?**  
-O: Tak – dodaj zależność Aspose 3D Java do swojego `pom.xml`, a ten sam kod będzie działał bez zmian.
-
-**P: Czy potrzebuję licencji do wersji deweloperskich?**  
-O: Tymczasowa licencja wystarczy do oceny; pełna licencja jest wymagana przy komercyjnym wdrożeniu.
-
-**P: Czy Java 11 jest obsługiwana?**  
-O: Zdecydowanie – Aspose 3D Java jest kompatybilna z Java 8 aż do Java 17.
+### P14: Czy Java 11 jest obsługiwana?
+A14: Zdecydowanie – Aspose 3D Java jest kompatybilna z Java 8 aż do Java 17.
 
 ## Podsumowanie
 
@@ -249,10 +241,3 @@ scene.save(MyDir + "TwistInLinearExtrusion.obj", FileFormat.WAVEFRONTOBJ);
 - [Jak utworzyć scenę 3d z przesunięciem twist w liniowej ekstruzji przy użyciu Aspose.3D for Java](/3d/java/linear-extrusion/using-twist-offset/)
 - [Jak ustawić kierunek w liniowej ekstruzji przy użyciu Aspose.3D for Java](/3d/java/linear-extrusion/setting-direction/)
 - [Utwórz ekstruzję 3D w Javie z Aspose.3D](/3d/java/linear-extrusion/performing-linear-extrusion/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

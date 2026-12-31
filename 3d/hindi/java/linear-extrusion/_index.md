@@ -58,10 +58,6 @@ url: /hi/java/linear-extrusion/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # आकार को एक्सट्रूड कैसे करें – जावा में रैखिक एक्सट्रूज़न के साथ 3D मॉडल बनाना
 
 यदि आपने कभी जावा एप्लिकेशन में **आकार को एक्सट्रूड कैसे करें** के बारे में सोचा है, तो आप सही जगह पर हैं। इस ट्यूटोरियल में हम Aspose.3D for Java की रैखिक एक्सट्रूज़न सुविधाओं को देखेंगे, जिससे आप सरल 2‑D प्रोफ़ाइल को पूर्ण 3‑D मॉडल में बदल सकते हैं। चाहे आप CAD‑स्टाइल व्यूअर, गेम एसेट पाइपलाइन बना रहे हों, या केवल ज्योमेट्री के साथ प्रयोग कर रहे हों, रैखिक एक्सट्रूज़न में महारत हासिल करने से आप कुछ ही कोड लाइनों से जटिल आकार बना पाएँगे।
@@ -162,12 +158,6 @@ A: बिल्कुल – आप कई एक्सट्रूज़न ऑ
 **Q: क्या ट्विस्ट और ट्विस्ट ऑफ़सेट को एक साथ लागू करने का नमूना कोड है?**  
 A: हाँ, “Applying Twist” और “Using Twist Offset” ट्यूटोरियल दोनों में एक ही एक्सट्रूज़न ऑब्जेक्ट पर दोनों प्रॉपर्टीज़ सेट करने का उदाहरण दिखाया गया है।
 
-**Last Updated:** 2026-05-24  
-**Tested With:** Aspose.3D for Java 24.11  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**अंतिम अपडेट:** 2026-05-24  
+**परीक्षण किया गया:** Aspose.3D for Java 24.11  
+**लेखक:** Aspose  

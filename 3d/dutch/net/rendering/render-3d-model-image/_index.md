@@ -7,10 +7,6 @@ weight: 11
 url: /nl/net/rendering/render-3d-model-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rendering van 3D-modelafbeelding van camera
 
 ## Invoering
@@ -95,9 +91,3 @@ A: Ja, u kunt de functies van Aspose.3D verkennen door een[gratis proefperiode](
  A: Raadpleeg de[documentatie](https://reference.aspose.com/3d/net/) voor diepgaande begeleiding over Aspose.3D voor .NET.
 ### Vraag: Hoe koop ik Aspose.3D voor .NET?
  A: Bezoek de[aankooppagina](https://purchase.aspose.com/buy) om de licentie te verkrijgen die het beste bij uw behoeften past.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

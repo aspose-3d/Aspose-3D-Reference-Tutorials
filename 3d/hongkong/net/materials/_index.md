@@ -7,10 +7,6 @@ weight: 28
 url: /zh-hant/net/materials/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 材料
 
 ## 介紹
@@ -37,9 +33,3 @@ url: /zh-hant/net/materials/
 使用 Aspose.3D for .NET 創建具有嵌入紋理的迷人 3D 場景。按照我們的逐步指南獲得令人驚嘆的結果。
 ### [轉儲嵌入紋理](./dump-embedded-textures/)
 使用 Aspose.3D for .NET 解開 3D 模型中嵌入紋理的秘密。深入了解我們的無縫集成分步指南。立即下載免費試用版！
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

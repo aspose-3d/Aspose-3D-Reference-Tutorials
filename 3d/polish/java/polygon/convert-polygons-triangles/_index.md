@@ -39,10 +39,6 @@ url: /pl/java/polygon/convert-polygons-triangles/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak triangulować siatkę – konwertowanie wielokątów na trójkąty w Java 3D przy użyciu Aspose
 
 ## Wprowadzenie
@@ -161,10 +157,3 @@ Teraz wiesz **jak triangulować siatkę** przy użyciu Aspose.3D dla Javy, przek
 - [Jak obliczyć normalne siatki i dodać normalne do siatek 3D w Javie (używając Aspose.3D)](/3d/java/3d-mesh-data/generate-mesh-data/)
 - [Jak podzielić siatkę według materiału w Javie przy użyciu Aspose.3D](/3d/java/3d-mesh-data/split-meshes-by-material/)
 - [Jak triangulować siatkę i generować dane tangensu oraz binormali dla siatek 3D w Javie](/3d/java/transforming-3d-meshes/generate-tangent-binormal-data/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -72,10 +72,6 @@ url: /ar/java/3d-mesh-data/
 weight: 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تقليل حجم ملف 3D وتقسيم الشبكة حسب المادة في Java
 
 ## مقدمة
@@ -171,10 +167,3 @@ Aspose.3D هي مكتبة Java توفر أدوات عالية الأداء لإ�
 - [تقليل حجم نموذج 3D: إنشاء شبكة كروية في Java باستخدام Draco](/3d/java/3d-mesh-data/compress-meshes-google-draco/)
 - [كيفية حساب الـ normals وإضافة الـ normals إلى شبكات 3D في Java (باستخدام Aspose.3D)](/3d/java/3d-mesh-data/generate-mesh-data/)
 - [تقليل حجم ملف 3D – ضغط المشاهد باستخدام Aspose.3D لـ Java](/3d/java/3d-scenes-and-models/compress-3d-scenes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

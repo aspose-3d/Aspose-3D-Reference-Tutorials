@@ -51,10 +51,6 @@ url: /hu/java/animations/set-up-target-camera/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan helyezzük el a kamerát és inicializáljuk a 3D jelenetet Java-ban | Aspose.3D útmutató
 
 ## Bevezetés
@@ -167,11 +163,3 @@ scene.save(MyDir, FileFormat.DISCREET3DS);
 
 - [Create 3D Scene Java with Aspose 3D Java](/3d/java/3d-scenes-and-models/)
 - [Keyframe Animation Tutorial – Animated 3D Scene in Java](/3d/java/animations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

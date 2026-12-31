@@ -7,10 +7,6 @@ weight: 17
 url: /el/net/loading-and-saving/pdf/open-scene-protected/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Άνοιγμα σκηνής από προστατευμένο PDF
 
 ## Εισαγωγή
@@ -103,9 +99,3 @@ A1: Ναι, το Aspose.3D υποστηρίζει ένα ευρύ φάσμα μ�
 ### Ε5: Χρειάζομαι μια προσωρινή άδεια για δοκιμή;
 
  A5: Ναι, εάν χρειάζεστε μια προσωρινή άδεια για σκοπούς δοκιμής, μπορείτε να αποκτήσετε μια[εδώ](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

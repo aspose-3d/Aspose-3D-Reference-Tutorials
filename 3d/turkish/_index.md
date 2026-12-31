@@ -49,10 +49,6 @@ url: /tr/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.3D ile 3B animasyon oluşturun
 
 Aspose.3D eğitimlerinin sürükleyici dünyasına hoş geldiniz; yaratıcılığın yenilikle buluştuğu bir yer. Bu rehberde **Aspose.3D ile 3B animasyon oluşturacak** ve .NET ve Java platformlarında 3B varlıkları yükleme, render etme ve dönüştürme için gerekli teknikleri öğreneceksiniz. Sonunda animasyonlu 3B nesneleri kodlayabilecek, bunları endüstri standardı formatlara dışa aktarabilecek ve sonuçları ürün görselleştiricilere, AR/VR deneyimlerine veya otomatik raporlama boru hatlarına entegre edebileceksiniz. Hadi başlayalım ve Aspose.3D'nin tam potansiyelini birlikte ortaya çıkaralım!
@@ -93,9 +89,8 @@ Aspose.3D, **50'den fazla giriş ve çıkış formatını** destekler — OBJ, S
 - **AR/VR ön izlemeleri:** Gerçek zamanlı motor yükü olmadan AR deneyimlerine beslenen ön‑render edilmiş çerçeveler.  
 - **Otomatik raporlama:** Mekanik simülasyonları veya mimari gezintileri gösteren animasyonlu görsel raporlar oluşturur.
 
-{{% alert color="primary" %}}
-Aspose.3D for .NET eğitimlerimizle 3B tasarım ve geliştirme olanaklarını keşfedin. Bu rehberler, geliştiricileri güçlendirmek için özelleştirilmiştir; .NET çerçevesinde Aspose.3D'nin yeteneklerini kullanma konusunda içgörüler ve uygulamalı uzmanlık sağlar. İster yeni başlayan ister deneyimli bir kodlayıcı olun, eğitimlerimiz öğrenme eğrinizi hızlandırmayı, projelerinizde Aspose.3D for .NET'yi verimli bir şekilde entegre edip tam potansiyelini kullanmanızı hedefler. Kullanıcı dostu eğitimlerimizle yaratıcılık, yenilik ve sorunsuz 3B çözümler dünyasına dalın ve Aspose.3D for .NET konusundaki yetkinliğinizi artırın.
-{{% /alert %}}
+> [!NOTE]
+> Aspose.3D for .NET eğitimlerimizle 3B tasarım ve geliştirme olanaklarını keşfedin. Bu rehberler, geliştiricileri güçlendirmek için özelleştirilmiştir; .NET çerçevesinde Aspose.3D'nin yeteneklerini kullanma konusunda içgörüler ve uygulamalı uzmanlık sağlar. İster yeni başlayan ister deneyimli bir kodlayıcı olun, eğitimlerimiz öğrenme eğrinizi hızlandırmayı, projelerinizde Aspose.3D for .NET'yi verimli bir şekilde entegre edip tam potansiyelini kullanmanızı hedefler. Kullanıcı dostu eğitimlerimizle yaratıcılık, yenilik ve sorunsuz 3B çözümler dünyasına dalın ve Aspose.3D for .NET konusundaki yetkinliğinizi artırın.
 
 Bunlar bazı yararlı kaynaklara bağlantılardır:
 
@@ -166,10 +161,3 @@ C: Tüm doku dosyalarını kaynak modelin yanında tutun ve `scene.Save` çağı
 **Son Güncelleme:** 2026-11-04  
 **Test Edilen Sürüm:** Aspose.3D 24.11 (en son kararlı)  
 **Yazar:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

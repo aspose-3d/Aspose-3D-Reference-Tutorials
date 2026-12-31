@@ -7,10 +7,6 @@ weight: 10
 url: /pl/net/meshes/build-tangent-binormal-data/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Budowanie danych stycznych i binormalnych
 
 ## Wstęp
@@ -91,9 +87,3 @@ Aspose.3D obsługuje wiele formatów, takich jak OBJ, STL i glTF. Przed kontynuo
  Aspose.3D posiada kompleksowy portal dokumentacji pod adresem[Tutaj](https://docs.aspose.com/3d/net/) Dodatkowo forum społeczności Aspose pod adresem[Tutaj](https://forum.aspose.com/) zawsze tętni życiem pomocnych programistów.
 ### Czy mogę używać Aspose.3D w projektach komercyjnych? 
  Tak! Aspose.3D oferuje różne opcje licencjonowania dostosowane do Twoich potrzeb. Sprawdź ich stronę z cenami pod adresem[Tutaj](https://purchase.aspose.com/buy)
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -56,10 +56,6 @@ url: /ja/java/geometry/set-up-normals-on-3d-objects/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでAspose.3Dを使用してオブジェクトの3Dグラフィックス法線を設定する
 
 ## はじめに
@@ -181,15 +177,9 @@ A5: サポートや議論は [Aspose.3D forum](https://forum.aspose.com/c/3d/18)
 ```java
 System.out.println("\nNormals have been set up successfully on the cube.");
 ```
-{{< blocks/products/products-backtop-button >}}
 
 ## 関連チュートリアル
 
 - [JavaでテクスチャFBXを埋め込む – Aspose.3Dで3Dオブジェクトにマテリアルを適用する](/3d/java/geometry/apply-materials-to-3d-objects/)
 - [UVを作成する方法 – Aspose.3DでJavaの3DオブジェクトにUV座標を適用する](/3d/java/geometry/apply-uv-coordinates-to-3d-objects/)
 - [最適化レンダリングのためにメッシュを三角形化する方法 – Aspose.3DでJavaの3Dオブジェクトを処理する](/3d/java/geometry/triangulate-meshes-for-optimized-rendering/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

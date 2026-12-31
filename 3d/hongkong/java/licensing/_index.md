@@ -118,10 +118,6 @@ url: /zh-hant/java/licensing/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 開始使用 Aspose.3D for Java
 
 ## 簡介
@@ -203,10 +199,3 @@ A: 呼叫 `setLicense()` 後，嘗試執行高解析度渲染等高級操作；�
 - [Java 3D 圖形教學 - 使用 Aspose.3D 建立 3D 立方體場景](/3d/java/geometry/create-3d-cube-scene/)
 - [轉換 3D 檔案 Java – 使用 Aspose.3D 儲存 3D 場景](/3d/java/load-and-save/save-3d-scenes/)
 - [縮減 3D 檔案大小 – 使用 Aspose.3D for Java 壓縮場景](/3d/java/3d-scenes-and-models/compress-3d-scenes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

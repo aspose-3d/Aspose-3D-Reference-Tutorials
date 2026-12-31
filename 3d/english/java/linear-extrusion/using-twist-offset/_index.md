@@ -48,7 +48,7 @@ schemas:
   - name: Save the 3D Scene (Export 3d scene)
     text: '`save(String, FileFormat)` writes the scene to a file in the specified
       format. Finally, export the assembled scene to an OBJ file so you can view it
-      in any standard 3D viewer or import it into other pipelines. CODE_BLOCK_PLACEHOLDER_6_END
+      in any standard 3D viewer or import it into other pipelines.
       When the code runs successfully, you’ll find `TwistOffsetInLi'
 - type: FAQPage
   questions:
@@ -67,10 +67,6 @@ schemas:
     answer: Yes, refer to the [documentation](https://reference.aspose.com/3d/java/)
       for more examples and in‑depth tutorials.
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Using Aspose 3D License for Twist Offset Extrusion in Java
 
@@ -167,8 +163,6 @@ scene.save(MyDir + "TwistOffsetInLinearExtrusion.obj", FileFormat.WAVEFRONTOBJ);
 ### Step 6: Save the 3D Scene (Export 3d scene)
 `save(String, FileFormat)` writes the scene to a file in the specified format. Finally, export the assembled scene to an OBJ file so you can view it in any standard 3D viewer or import it into other pipelines.
 
-CODE_BLOCK_PLACEHOLDER_6_END
-
 When the code runs successfully, you’ll find `TwistOffsetInLinearExtrusion.obj` in the specified directory, ready to be opened in tools like Blender, MeshLab, or any CAD software.
 
 ## Common Issues and Solutions
@@ -201,15 +195,8 @@ A: Yes, refer to the [documentation](https://reference.aspose.com/3d/java/) for 
 **Tested With:** Aspose.3D for Java 24.11 (latest)  
 **Author:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Related Tutorials
 
 - [Create 3D Extrusion Java with Aspose.3D](/3d/java/linear-extrusion/performing-linear-extrusion/)
 - [Create 3D Scene with Twist in Linear Extrusion – Aspose.3D for Java](/3d/java/linear-extrusion/applying-twist/)
 - [How to Set Direction in Linear Extrusion with Aspose.3D for Java](/3d/java/linear-extrusion/setting-direction/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

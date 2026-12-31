@@ -10,10 +10,6 @@ url: /fr/net/3d-modeling/working-with-cylinder/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment créer un cylindre avec une base en cisaillement – ​​Aspose.3D pour .NET
 
 ## Introduction
@@ -134,26 +130,17 @@ Visitez le **[forum Aspose.3D](https://forum.aspose.com/c/3d/18)** pour obtenir 
 ### Comment obtenir une licence temporaire ?
 Obtenez votre licence temporaire **[ici](https://purchase.aspose.com/temporary-license/)**.
 
-**Questions et réponses supplémentaires**
+### Comment exporter le modèle dans un autre format, comme STL ?
+Remplacez `FileFormat.WavefrontOBJ` par `FileFormat.STL` dans l'appel `scene.Save`.
 
-**Q : Comment exporter le modèle dans un autre format, comme STL ?**
-R : Remplacez `FileFormat.WavefrontOBJ` par `FileFormat.STL` dans l'appel `scene.Save`.
+### Puis‑je animer les cylindres après leur création ?
+Oui, vous pouvez ajouter des animations image‑par‑image aux transformations des nœuds en utilisant les classes `Animation` fournies par Aspose.3D.
 
-**Q : Puis‑je animer les cylindres après leur création ?**
-R : Oui, vous pouvez ajouter des animations image‑par‑image aux transformations des nœuds en utilisant les classes `Animation` fournies par Aspose.3D.
-
-**Q : L'API prend‑elle en charge .NET Core ?**
-R : La bibliothèque est entièrement compatible avec .NET Core, .NET5+ et .NET6+.
+### L'API prend‑elle en charge .NET Core ?
+La bibliothèque est entièrement compatible avec .NET Core, .NET5+ et .NET6+.
 
 ---
 
 **Dernière mise à jour :** 26/03/2026
 **Testé avec :** Aspose.3D pour .NET (dernière version)
 **Auteur :** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

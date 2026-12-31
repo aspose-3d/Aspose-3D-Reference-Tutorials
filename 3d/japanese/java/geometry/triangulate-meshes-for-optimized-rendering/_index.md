@@ -38,10 +38,6 @@ url: /ja/java/geometry/triangulate-meshes-for-optimized-rendering/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java と Aspose.3D を使用した最適化レンダリングのためのメッシュ三角形化方法
 
 メッシュの三角形化は、複雑な多角形ジオメトリをシンプルな三角形に変換する基礎的な技術であり、ブラウザやレンダリングエンジンが最も効率的に処理できます。このチュートリアルでは、Aspose.3D for Java を使用して **メッシュを三角形化する方法** を学びます。この手順は **レンダリング性能を直接向上させ**、**シーンを FBX として保存** できるようにします。
@@ -156,10 +152,3 @@ A: サポートや議論は Aspose.3D コミュニティフォーラム [here](h
 **最終更新日:** 2026-05-24  
 **テスト環境:** Aspose.3D for Java 24.11  
 **作者:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

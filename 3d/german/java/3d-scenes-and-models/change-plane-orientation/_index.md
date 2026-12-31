@@ -75,10 +75,6 @@ url: /de/java/3d-scenes-and-models/change-plane-orientation/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man eine geneigte Ebene in Java erstellt und eine OBJ-Datei exportiert
 
 ## Einführung
@@ -205,19 +201,12 @@ Durch das Setzen eines benutzerdefinierten Up‑Vektors können Sie **create slo
 
 ---
 
-**Last Updated:** 2026-12-29  
-**Tested With:** Aspose.3D for Java 24.11  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-12-29  
+**Getestet mit:** Aspose.3D for Java 24.11  
+**Autor:** Aspose
 
 ## Verwandte Tutorials
 
 - [Modell zu FBX mit Quaternionen in Java exportieren mit Aspose.3D](/3d/java/geometry/transform-3d-nodes-with-quaternions/)
 - [Erfahren Sie, wie Sie PLY-Dateien in Java mit Aspose.3D exportieren – how to export ply](/3d/java/point-clouds/ply-export-point-clouds-java/)
 - [3D‑Szenen in Java mit Aspose.3D speichern – 3D‑Dateien effizient konvertieren](/3d/java/load-and-save/save-3d-scenes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

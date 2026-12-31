@@ -10,10 +10,6 @@ url: /nl/net/3d-scene/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe Mesh op te slaan in 3D‑scènes met Aspose.3D
 
 ## Introductie
@@ -93,10 +89,3 @@ A: Aspose biedt eeuwigdurende en abonnementslicenties; een gratis ontwikkelaars�
 **Laatst bijgewerkt:** 2026-03-26  
 **Getest met:** Aspose.3D for .NET 24.11  
 **Auteur:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

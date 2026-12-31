@@ -7,10 +7,6 @@ weight: 13
 url: /pl/java/rendering-3d-scenes/render-to-file/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zapisz wyrenderowane sceny 3D w plikach obrazów za pomocą Aspose.3D dla Java
 
 ## Wstęp
@@ -97,9 +93,3 @@ Gratulacje! Pomyślnie zapisałeś wyrenderowaną scenę 3D do pliku obrazu przy
 ### P5: Czy mogę wypróbować Aspose.3D dla Java przed zakupem?
 
  A5: Oczywiście! Pobierz bezpłatną wersję próbną[Tutaj](https://releases.aspose.com/) aby doświadczyć możliwości na własnej skórze.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

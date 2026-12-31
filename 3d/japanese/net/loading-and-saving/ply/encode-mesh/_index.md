@@ -7,10 +7,6 @@ weight: 13
 url: /ja/net/loading-and-saving/ply/encode-mesh/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # メッシュを PLY 形式にエンコードする
 
 ## 導入
@@ -62,9 +58,3 @@ Aspose.3D for .NET を使用して 3D プログラミングに挑戦すると、
 Aspose.3D フォーラムにアクセスしてください[ここ](https://forum.aspose.com/c/3d/18)コミュニティとつながり、支援を求めます。
 ### 5. Aspose.3D に利用できる無料トライアルはありますか?
 確かに！無料トライアルで Aspose.3D の機能を試してください[ここ](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

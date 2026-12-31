@@ -7,10 +7,6 @@ weight: 10
 url: /el/net/rendering/apply-visual-effects/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εφαρμογή οπτικών εφέ σε θύρες προβολής 3D
 
 ## Εισαγωγή
@@ -185,9 +181,3 @@ A4: Το Aspose.3D παρέχει μια ποικιλία από ενσωματ�
 ### Ε5: Μπορώ να χρησιμοποιήσω το Aspose.3D για εμπορικά έργα;
 
  A5: Ναι, μπορείτε να χρησιμοποιήσετε το Aspose.3D για εμπορικούς σκοπούς. Αναφέρομαι στο[σελίδα αγοράς](https://purchase.aspose.com/buy) για λεπτομέρειες αδειοδότησης.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

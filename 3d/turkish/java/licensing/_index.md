@@ -122,10 +122,6 @@ url: /tr/java/licensing/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.3D for Java ile Başlarken
 
 ## Giriş
@@ -203,10 +199,3 @@ A: `setLicense()` çağrısından sonra yüksek çözünürlüklü render gibi b
 - [Java 3D Grafik Öğreticisi - Aspose.3D ile 3D Küp Sahnesi Oluşturma](/3d/java/geometry/create-3d-cube-scene/)
 - [3D dosyasını java ile dönüştür – Aspose.3D ile 3D Sahne Kaydet](/3d/java/load-and-save/save-3d-scenes/)
 - [3D Dosya Boyutunu Küçült – Aspose.3D for Java ile Sahneleri Sıkıştır](/3d/java/3d-scenes-and-models/compress-3d-scenes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

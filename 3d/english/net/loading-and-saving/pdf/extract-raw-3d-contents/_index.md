@@ -7,10 +7,6 @@ weight: 14
 url: /net/loading-and-saving/pdf/extract-raw-3d-contents/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extracting Raw 3D Contents from PDF
 
 ## Introduction
@@ -96,10 +92,3 @@ A4: Visit the Aspose.3D forum [here](https://forum.aspose.com/c/3d/18) for any s
 ### Q5: Is there any documentation available for Aspose.3D?
 
 A5: Yes, the documentation can be found [here](https://reference.aspose.com/3d/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

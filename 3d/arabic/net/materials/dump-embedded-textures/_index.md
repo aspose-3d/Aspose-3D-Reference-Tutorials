@@ -7,10 +7,6 @@ weight: 11
 url: /ar/net/materials/dump-embedded-textures/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إلقاء القوام المضمنة
 
 ## مقدمة
@@ -77,9 +73,3 @@ if(tex.Content != null)
  ج: نعم، يوجد ترخيص مؤقت[هنا](https://purchase.aspose.com/temporary-license/).
 ### س: أين يمكنني العثور على وثائق شاملة لـ Aspose.3D؟
  ج: الوثائق يمكن الوصول إليها[هنا](https://reference.aspose.com/3d/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

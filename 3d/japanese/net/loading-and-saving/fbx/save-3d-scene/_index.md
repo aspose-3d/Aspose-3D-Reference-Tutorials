@@ -7,10 +7,6 @@ weight: 20
 url: /ja/net/loading-and-saving/fbx/save-3d-scene/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 3D シーンを FBX ファイルに保存する
 
 ## 導入
@@ -55,7 +51,6 @@ scene.Save(dstStream, FileFormat.FBX7500ASCII);
 ```
 
 ロードした 3D シーンをメモリ ストリームに保存します。`Save`メソッドを使用して、目的のファイル形式 (この場合は FBX7500ASCII) を指定します。
-
 
 ### ステップ 3: シーンをローカル パスに保存する
 
@@ -110,9 +105,3 @@ A2: もちろんです！ Aspose.3D は他の .NET ライブラリとシーム�
 ### Q5: Aspose.3D の無料トライアルはありますか?
 
  A5: はい、Aspose.3D の機能を調べてください。[無料トライアル](https://releases.aspose.com/)今日！
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

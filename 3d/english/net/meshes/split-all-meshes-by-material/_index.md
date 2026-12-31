@@ -7,10 +7,6 @@ weight: 21
 url: /net/meshes/split-all-meshes-by-material/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Splitting All Meshes of Scene by Material
 
 ## Introduction
@@ -72,10 +68,3 @@ Explore the comprehensive documentation at [Aspose.3D Documentation](https://ref
 Visit the [Aspose.3D forum](https://forum.aspose.com/c/3d/18) for community support and discussions.
 ### 5. Can I obtain a temporary license?
 Yes, you can get a temporary license [here](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

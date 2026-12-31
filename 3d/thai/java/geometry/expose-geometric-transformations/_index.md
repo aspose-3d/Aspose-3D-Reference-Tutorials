@@ -54,10 +54,6 @@ url: /th/java/geometry/expose-geometric-transformations/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้าง Node ใน Java 3D ด้วย Aspose.3D – การแปลง
 
 ## บทนำ
@@ -167,9 +163,3 @@ A: รับ [temporary license](https://purchase.aspose.com/temporary-license/)
 - [สร้าง Mesh Aspose Java – แปลง Node 3D ด้วยมุมออยเลอร์](/3d/java/geometry/transform-3d-nodes-with-euler-angles/)
 - [สร้างฉาก 3D Java ด้วย Aspose 3D Java](/3d/java/3d-scenes-and-models/)
 - [ฝัง Texture FBX ใน Java – ใช้วัสดุกับวัตถุ 3D ด้วย Aspose.3D](/3d/java/geometry/apply-pbr-materials-to-objects/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

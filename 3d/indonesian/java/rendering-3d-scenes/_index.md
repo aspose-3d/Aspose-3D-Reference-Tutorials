@@ -55,10 +55,6 @@ schemas:
       JPEG, BMP).
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rendering 3D Scenes in Java Applications
 
 Are you ready to **create 3d graphics java** and bring immersive visual experiences to your desktop or web‑based Java applications? With **Aspose.3D for Java** you can render, manipulate, and export 3‑dimensional content without writing a graphics engine from scratch. This guide walks you through the full learning path—from manual render‑target control to real‑time rendering with SWT—so you can start building stunning 3D scenes today.
@@ -178,19 +174,12 @@ A: Verify that texture file paths are absolute or correctly resolved relative to
 
 ---
 
-**Last Updated:** 2026-06-08  
-**Tested With:** Aspose.3D 23.12 for Java  
-**Author:** Aspose  
-
-{{< blocks/products/products-backtop-button >}}
+**Terakhir Diperbarui:** 2026-06-08  
+**Diuji Dengan:** Aspose.3D 23.12 for Java  
+**Penulis:** Aspose  
 
 ## Related Tutorials
 
 - [Java 3D Graphics Tutorial - Create a 3D Cube Scene with Aspose.3D](/3d/java/geometry/create-3d-cube-scene/)
 - [Save Rendered 3D Scenes to Image Files with Aspose.3D for Java](/3d/java/rendering-3d-scenes/render-to-file/)
 - [How to Render 3D in Java with Real-Time Rendering using SWT](/3d/java/rendering-3d-scenes/real-time-rendering-swt/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

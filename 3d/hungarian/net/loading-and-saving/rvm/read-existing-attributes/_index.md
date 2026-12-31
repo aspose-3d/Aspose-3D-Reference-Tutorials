@@ -7,10 +7,6 @@ weight: 18
 url: /hu/net/loading-and-saving/rvm/read-existing-attributes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Olvasási jelenet attribútumokkal
 
 ## Bevezetés
@@ -40,8 +36,6 @@ using Aspose.ThreeD;
 
 Ezek a névterek biztosítják a 3D-s manipuláció alapvető építőköveit.
 
-
-
 ## 1. lépés: Töltse be az RVM fájlt
 ```csharp
 Scene scene = Scene.FromFile("att-test.rvm");
@@ -49,10 +43,9 @@ Scene scene = Scene.FromFile("att-test.rvm");
 
 Az Aspose.3D betölti a külső attribútumfájlt`att-test.att` `att-test.attrib` vagy`att-test.txt` automatikusan, ha ugyanabban a könyvtárban van.
 
-
 ## 2. lépés: Az attribútumfájl manuális betöltése
 
-`` éles
+```csharp
 FileFormat.RvmBinary.LoadAttributes(scene, "attribute-file.att");
 ```
 
@@ -85,9 +78,3 @@ A4: You can acquire a temporary license [here](https://buy.aspose.com/temporary-
 ### Q5: Where can I purchase Aspose.3D for .NET?
 
 A5: Visit the [purchase page](https://buy.aspose.com/buy) az Aspose.3D teljes verziójának beszerzéséhez.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

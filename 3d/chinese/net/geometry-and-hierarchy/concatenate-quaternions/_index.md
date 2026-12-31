@@ -8,10 +8,6 @@ url: /zh/net/geometry-and-hierarchy/concatenate-quaternions/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.3D for .NET 连接四元数
 
 ## 介绍
@@ -142,10 +138,3 @@ A: 可以，临时许可证可在 [此处](https://purchase.aspose.com/temporary
 **最后更新：** 2026-01-17  
 **测试环境：** Aspose.3D 24.11 for .NET  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

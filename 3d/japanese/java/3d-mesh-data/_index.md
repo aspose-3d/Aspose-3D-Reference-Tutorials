@@ -69,10 +69,6 @@ url: /ja/java/3d-mesh-data/
 weight: 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaで3Dファイルサイズを削減し、マテリアルでメッシュを分割する
 
 ## はじめに
@@ -168,10 +164,3 @@ A: はい。無料トライアルで機能を試すことはできますが、�
 - [3D モデルサイズの削減：Draco を使用した Java の球体メッシュ作成](/3d/java/3d-mesh-data/compress-meshes-google-draco/)
 - [Java でメッシュ法線を計算し、3D メッシュに法線を追加する方法（Aspose.3D 使用）](/3d/java/3d-mesh-data/generate-mesh-data/)
 - [3D ファイルサイズの削減 – Aspose.3D for Java でシーンを圧縮](/3d/java/3d-scenes-and-models/compress-3d-scenes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

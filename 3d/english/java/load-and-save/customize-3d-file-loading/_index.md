@@ -14,10 +14,6 @@ keywords:
 - 3D file loading
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Flip Coordinate System – Customize 3D File Loading in Java with Aspose.3D
 
 In the ever‑evolving landscape of 3D design and development, **flipping the coordinate system from right to left handed** when importing models is a common requirement. Whether you’re converting assets from a right‑handed to a left‑handed system or need to align models with your engine’s axis conventions, Aspose.3D for Java gives you fine‑grained control. This tutorial walks you through how to **customize 3D import** using Aspose.3D’s `LoadOptions`, covering the most popular formats such as 3DS, OBJ, STL, U3D, glTF, PLY, X, and the optional FBX.
@@ -208,12 +204,3 @@ A5: Yes, obtain a temporary license from the **temporary license request page**.
 - [Read 3D Scene Java - Load Existing 3D Scenes Effortlessly with Aspose.3D](/3d/java/load-and-save/read-existing-3d-scenes/)
 - [convert 3d file java – Save 3D Scenes with Aspose.3D](/3d/java/load-and-save/save-3d-scenes/)
 - [How to Upgrade 3D Materials to PBR in Java with Aspose.3D](/3d/java/load-and-save/upgrade-materials-to-pbr/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -63,10 +63,6 @@ schemas:
     answer: Create a scene, build a mesh, generate UV, attach it, and save.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Create UV Coordinates Java – Generate UV for 3D Models
 
 ## Introduction
@@ -222,10 +218,3 @@ A5: Yes, you can obtain a temporary license [temporary license purchase page](ht
 - [How to Create UVs – Apply UV Coordinates to 3D Objects in Java with Aspose.3D](/3d/java/geometry/apply-uv-coordinates-to-3d-objects/)
 - [Create UV Mapping Java – Polygon Manipulation in 3D Models with Java](/3d/java/polygon/)
 - [How to Export OBJ - Modifying Plane Orientation for Precise 3D Scene Positioning in Java](/3d/java/3d-scenes-and-models/change-plane-orientation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

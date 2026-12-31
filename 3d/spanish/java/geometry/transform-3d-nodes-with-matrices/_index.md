@@ -73,10 +73,6 @@ schemas:
     answer: You can get a temporary license [here](https://purchase.aspose.com/temporary-license/).
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Transform 3D Nodes with Transformation Matrices using Aspose.3D
 
 ## Introduction
@@ -211,17 +207,19 @@ System.out.println("\nTransformation added successfully to node.\nFile saved at 
 ## Frequently Asked Questions
 
 **Q: Can I apply multiple transformations to a single 3D node?**  
-A: Yes. Create separate matrices for each transformation (translation, rotation, scaling) and **concatenate transformation matrices** using multiplication before assigning the final matrix.
+Yes. Create separate matrices for each transformation (translation, rotation, scaling) and **concatenate transformation matrices** using multiplication before assigning the final matrix.
 
-**Q: How can I rotate a 3D object in Aspose.3D?**  **Q: How can I rotate a 3D object in Aspose.3D?**  \nA: Build a rotation matrix (e.g., around the Y-axis) by creating a `Matrix4` with the appropriate values, and concatenate it with any existing matrix.
+**Q: How can I rotate a 3D object in Aspose.3D?**  
+How can I rotate a 3D object in Aspose.3D?**  \nA: Build a rotation matrix (e.g., around the Y-axis) by creating a `Matrix4` with the appropriate values, and concatenate it with any existing matrix.
+
 **Q: Is there a limit to the size of the 3D scenes I can create?**  
-A: The practical limit is dictated by your system’s memory and CPU. Aspose.3D is designed to handle large scenes efficiently, but monitor resource usage for extremely complex models.
+The practical limit is dictated by your system’s memory and CPU. Aspose.3D is designed to handle large scenes efficiently, but monitor resource usage for extremely complex models.
 
 **Q: Where can I find additional examples and documentation?**  
-A: Visit the [Aspose.3D documentation](https://reference.aspose.com/3d/java/) for a full list of APIs, code samples, and best‑practice guides.
+Visit the [Aspose.3D documentation](https://reference.aspose.com/3d/java/) for a full list of APIs, code samples, and best‑practice guides.
 
 **Q: How do I obtain a temporary license for Aspose.3D?**  
-A: You can get a temporary license [here](https://purchase.aspose.com/temporary-license/).
+You can get a temporary license [here](https://purchase.aspose.com/temporary-license/).
 
 ## Conclusion
 
@@ -229,20 +227,12 @@ You’ve now mastered **how to concatenate matrices** to manipulate 3D nodes in 
 
 ---
 
-**Last Updated:** 2026-06-13  
-**Tested With:** Aspose.3D 24.11 for Java  
-**Author:** Aspose
+**Última actualización:** 2026-06-13  
+**Probado con:** Aspose.3D 24.11 for Java  
+**Autor:** Aspose
 
 ## Related Tutorials
 
 - [Create Node Aspose 3D in Java – Expose Transformations](/3d/java/geometry/expose-geometric-transformations/)
 - [How to Export FBX and Build Node Hierarchies in Java](/3d/java/geometry/build-node-hierarchies/)
 - [Java 3D Graphics Tutorial - Create a 3D Cube Scene with Aspose.3D](/3d/java/geometry/create-3d-cube-scene/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

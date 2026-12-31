@@ -54,10 +54,6 @@ url: /ru/java/3d-scenes-and-models/managing-3d-properties-scenes/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как установить диффузный цвет в Java‑сценах с использованием aspose 3d java
 
 ## Введение
@@ -188,10 +184,3 @@ System.out.println("Property value: " + pdiffuse.getValue());
 **Последнее обновление:** 2026-12-13  
 **Тестировано с:** Aspose.3D for Java 24.11  
 **Автор:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -42,10 +42,6 @@ url: /hi/java/point-clouds/generate-point-clouds-spheres-java/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में गोले से Aspose 3D पॉइंट क्लाउड बनाना
 
 ## परिचय
@@ -163,27 +159,20 @@ A: बिल्कुल। three.js में एक Draco लोडर शा�
 **Q: बेहतर परिणामों के लिए क्या मुझे `opt.setCompressionLevel()` कॉल करना चाहिए?**  
 A: डिफ़ॉल्ट स्तर (5) अधिकांश मामलों में काम करता है। यदि फ़ाइल आकार महत्वपूर्ण है, तो **0** (सबसे तेज) से **10** (अधिकतम संपीड़न) के बीच मानों के साथ प्रयोग करके गति और आकार के बीच संतुलन बनाएं।
 
-## FAQ's
+**Q: क्या मैं Aspose.3D मुफ्त में उपयोग कर सकता हूँ?**  
+A: हाँ, आप Aspose.3D को एक मुफ्त ट्रायल के साथ एक्सप्लोर कर सकते हैं। शुरू करने के लिए [here](https://releases.aspose.com/) पर जाएँ।
 
-### प्रश्न 1: क्या मैं Aspose.3D मुफ्त में उपयोग कर सकता हूँ?
+**Q: Aspose.3D के लिए समर्थन कहाँ मिल सकता है?**  
+A: आप समर्थन पा सकते हैं और समुदाय से जुड़ सकते हैं [Aspose.3D forum](https://forum.aspose.com/c/3d/18) पर।
 
-A1: हाँ, आप Aspose.3D को एक मुफ्त ट्रायल के साथ एक्सप्लोर कर सकते हैं। शुरू करने के लिए [here](https://releases.aspose.com/) पर जाएँ।
+**Q: मैं Aspose.3D कैसे खरीद सकता हूँ?**  
+A: Aspose.3D खरीदने और उसकी पूरी क्षमता अनलॉक करने के लिए [purchase page](https://purchase.aspose.com/buy) पर जाएँ।
 
-### प्रश्न 2: Aspose.3D के लिए समर्थन कहाँ मिल सकता है?
+**Q: क्या कोई अस्थायी लाइसेंस उपलब्ध है?**  
+A: हाँ, आप अपने विकास आवश्यकताओं के लिए एक अस्थायी लाइसेंस [here](https://purchase.aspose.com/temporary-license/) प्राप्त कर सकते हैं।
 
-A2: आप समर्थन पा सकते हैं और समुदाय से जुड़ सकते हैं [Aspose.3D forum](https://forum.aspose.com/c/3d/18) पर।
-
-### प्रश्न 3: मैं Aspose.3D कैसे खरीद सकता हूँ?
-
-A3: Aspose.3D खरीदने और उसकी पूरी क्षमता अनलॉक करने के लिए [purchase page](https://purchase.aspose.com/buy) पर जाएँ।
-
-### प्रश्न 4: क्या कोई अस्थायी लाइसेंस उपलब्ध है?
-
-A4: हाँ, आप अपने विकास आवश्यकताओं के लिए एक अस्थायी लाइसेंस [here](https://purchase.aspose.com/temporary-license/) प्राप्त कर सकते हैं।
-
-### प्रश्न 5: दस्तावेज़ कहाँ मिल सकता है?
-
-A5: विस्तृत जानकारी के लिए [Aspose.3D Java documentation](https://reference.aspose.com/3d/java/) देखें।
+**Q: दस्तावेज़ कहाँ मिल सकता है?**  
+A: विस्तृत जानकारी के लिए [Aspose.3D Java documentation](https://reference.aspose.com/3d/java/) देखें।
 
 ## निष्कर्ष
 
@@ -191,9 +180,9 @@ A5: विस्तृत जानकारी के लिए [Aspose.3D Java
 
 ---
 
-**Last Updated:** 2026-05-29  
-**Tested With:** Aspose.3D for Java 24.10  
-**Author:** Aspose  
+**अंतिम अपडेट:** 2026-05-29  
+**परीक्षण किया गया:** Aspose.3D for Java 24.10  
+**लेखक:** Aspose  
 
 ```java
 import com.aspose.threed.DracoSaveOptions;
@@ -223,15 +212,8 @@ FileFormat.DRACO.encode(sphere, "Your Document Directory" + "sphere.drc", opt);
 // ExEnd:5
 ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## संबंधित ट्यूटोरियल
 
 - [जावा में Aspose.3D के साथ मेष को पॉइंट क्लाउड में कैसे बदलें](/3d/java/point-clouds/create-point-clouds-java/)
 - [Aspose.3D for Java के साथ PLY - पॉइंट क्लाउड निर्यात कैसे करें](/3d/java/point-clouds/export-point-clouds-ply-java/)
 - [जावा में गोला मेष कैसे बनाएं – Google Draco के साथ 3D मेष संपीड़न](/3d/java/3d-mesh-data/compress-meshes-google-draco/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

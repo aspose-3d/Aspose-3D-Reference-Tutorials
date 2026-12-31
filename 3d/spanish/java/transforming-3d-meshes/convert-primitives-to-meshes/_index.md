@@ -69,10 +69,6 @@ url: /es/java/transforming-3d-meshes/convert-primitives-to-meshes/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutorial de gráficos 3D en Java: Convertir primitivas a mallas
 
 ## Introducción
@@ -200,8 +196,3 @@ A: Únete a las discusiones en el **[foro de Aspose.3D](https://forum.aspose.com
 - [Tutorial de gráficos 3D en Java - Crear una escena de cubo 3D con Aspose.3D](/3d/java/geometry/create-3d-cube-scene/)
 - [Cómo crear polígonos en mallas 3D – Tutorial Java con Aspose.3D](/3d/java/transforming-3d-meshes/create-polygons-in-meshes/)
 - [Cómo calcular normales de malla y añadir normales a mallas 3D en Java (usando Aspose.3D)](/3d/java/3d-mesh-data/generate-mesh-data/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

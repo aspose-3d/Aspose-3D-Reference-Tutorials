@@ -8,10 +8,6 @@ url: /ja/net/license/apply-license/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.3D for .NET のライセンス適用
 
 3D for .NET のフルポテンシャルを解放したいですか？このチュートリアルソースから方法、さらには一時的な Aspose ライセンスやメーター# プロジェクトで Aspose を正しく適用する手順が把握できます。
@@ -150,10 +146,3 @@ A5: ライセンスは [こちら](https://purchase.aspose.com/buy) から購入
 **最終更新日:** 2026-01-25  
 **テスト環境:** Aspose.3D 24.11 for .NET  
 **作成者:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

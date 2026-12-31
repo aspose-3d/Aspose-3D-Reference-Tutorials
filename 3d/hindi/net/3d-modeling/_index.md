@@ -49,10 +49,6 @@ url: /hi/net/3d-modeling/
 weight: 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 3d सिलिंडर मॉडल बनाएं
 
 ## परिचय
@@ -161,15 +157,8 @@ A: नहीं। Aspose.3D एक शुद्ध .NET लाइब्रे�
 **परीक्षित संस्करण:** Aspose.3D 24.11 for .NET  
 **लेखक:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## संबंधित ट्यूटोरियल
 
 - [3D सीन में प्लेन अभिविन्यास बदलना – Aspose.3D for .NET](/3d/net/3d-modeling/change-plane-orientation/)
 - [मेश कैसे सहेजें – Aspose.3D for .NET के साथ 3D सीन गाइड](/3d/net/3d-scene/)
 - [मेश कैसे बनाएं – Mesh Geometry Data के साथ काम करना](/3d/net/geometry-and-hierarchy/mesh-geometry-data/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

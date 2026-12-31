@@ -34,10 +34,6 @@ url: /el/java/point-clouds/create-point-clouds-java/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή Πλέγματος σε Σύννεφο Σημείων σε Java με το Aspose 3D API
 
 Σε πολλά έργα γραφικών, προσομοίωσης και οπτικοποίησης δεδομένων χρειάζεται να μετατρέψετε ένα 3D πλέγμα σε **σύννεφο σημείων**. Αυτό το εκπαιδευτικό δείχνει **πώς να μετατρέψετε το πλέγμα σε σύννεφο σημείων** χρησιμοποιώντας το **Aspose 3D API** για Java, και στη συνέχεια να αποθηκεύσετε το αποτέλεσμα ως ένα συμπαγές αρχείο DRACO. Στο τέλος θα έχετε ένα έτοιμο προς χρήση αρχείο σύννεφου σημείων που μπορείτε να τροφοδοτήσετε σε μηχανές απόδοσης, αγωγούς AI ή εφαρμογές AR/VR με μόνο μερικές γραμμές κώδικα.
@@ -134,15 +130,8 @@ FileFormat.DRACO.encode(new Sphere(), "Your Document Directory" + "sphere.drc");
 **Δοκιμή Με:** Aspose.3D Java 24.12  
 **Συγγραφέας:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Σχετικά Μαθήματα
 
 - [aspose 3d point cloud - Εξαγωγή 3D Σκηνών ως Σύννεφα Σημείων με Aspose.3D για Java](/3d/java/point-clouds/export-3d-scenes-point-clouds-java/)
 - [Δημιουργία Aspose 3D Σύννεφου Σημείων από Σφαίρες σε Java](/3d/java/point-clouds/generate-point-clouds-spheres-java/)
 - [Εισαγωγή Αρχείου PLY Java – Φόρτωση Σύννεφων Σημείων PLY Απρόσκοπτα](/3d/java/point-clouds/load-ply-point-clouds-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

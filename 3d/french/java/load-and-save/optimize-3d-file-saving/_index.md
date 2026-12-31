@@ -10,11 +10,6 @@ url: /fr/java/load-and-save/optimize-3d-file-saving/
 weight: 16
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Optimiser l'enregistrement de fichiers 3D en Java avec Aspose.3D SaveOptions
 
 ## Introduction
@@ -133,39 +128,41 @@ Poursuivez avec des découpages similaires pour les autres méthodes SaveOptions
 
 ## FAQ
 
-### Q1 : Comment puis‑je incorporer des ressources dans un fichier glTF ?
+### Q1: Comment puis‑je incorporer des ressources dans un fichier glTF ?
 
-R1 : Pour incorporer les ressources, utilisez la méthode `setEmbedAssets(true)` dans la classe `GltfSaveOptions`.
+R1: Pour incorporer les ressources, utilisez la méthode `setEmbedAssets(true)` dans la classe `GltfSaveOptions`.
 
-### Q2 : Quel est le but de la méthode `setPositionBits` dans `DracoSaveOptions` ?
+### Q2: Quel est le but de la méthode `setPositionBits` dans `DracoSaveOptions` ?
 
-R2 : La méthode `setPositionBits` définit le nombre de bits de quantification pour la position dans l'algorithme de compression Draco.
+R2: La méthode `setPositionBits` définit le nombre de bits de quantification pour la position dans l'algorithme de compression Draco.
 
-### Q3 : Puis‑je exporter les données de normales dans un fichier U3D ?
+### Q3: Puis‑je exporter les données de normales dans un fichier U3D ?
 
-R3 : Oui, vous pouvez exporter les données de normales en définissant `setExportNormals(true)` dans la classe `U3dSaveOptions`.
+R3: Oui, vous pouvez exporter les données de normales en définissant `setExportNormals(true)` dans la classe `U3dSaveOptions`.
 
-### Q4 : Comment ignorer l'enregistrement des fichiers de matériaux lors d'une exportation OBJ ?
+### Q4: Comment ignorer l'enregistrement des fichiers de matériaux lors d'une exportation OBJ ?
 
-R4 : Utilisez la méthode `setFileSystem(new DummyFileSystem())` dans la classe `ObjSaveOptions` pour ignorer les fichiers de matériaux.
+R4: Utilisez la méthode `setFileSystem(new DummyFileSystem())` dans la classe `ObjSaveOptions` pour ignorer les fichiers de matériaux.
 
-### Q5 : Existe‑t‑il un moyen d'enregistrer les dépendances dans un répertoire local dans un fichier OBJ ?
+### Q5: Existe‑t‑il un moyen d'enregistrer les dépendances dans un répertoire local dans un fichier OBJ ?
 
-R5 : Oui, utilisez la méthode `setFileSystem(new LocalFileSystem(MyDir))` dans la classe `ObjSaveOptions` pour enregistrer les dépendances localement.
+R5: Oui, utilisez la méthode `setFileSystem(new LocalFileSystem(MyDir))` dans la classe `ObjSaveOptions` pour enregistrer les dépendances localement.
 
-## Questions fréquemment posées
+### Q6: Aspose.3D prend‑il en charge la conversion par lots de plusieurs fichiers en FBX ?
 
-**Q : Aspose.3D prend‑il en charge la conversion par lots de plusieurs fichiers en FBX ?**  
-R : Oui, vous pouvez parcourir une collection d'objets `Scene` et appeler `scene.save(..., new FbxSaveOptions())` pour chaque fichier.
+R6: Oui, vous pouvez parcourir une collection d'objets `Scene` et appeler `scene.save(..., new FbxSaveOptions())` pour chaque fichier.
 
-**Q : Puis‑je convertir une scène contenant des animations en FBX ?**  
-R : Absolument. Aspose.3D préserve les données d'animation lorsque vous utilisez `FbxSaveOptions`. Assurez‑vous simplement que la scène source comprend des nœuds animés.
+### Q7: Puis‑je convertir une scène contenant des animations en FBX ?
 
-**Q : Existe‑t‑il un moyen de réduire la taille du fichier FBX sans perdre la qualité de la géométrie ?**  
-R : Activez la compression des maillages via `FbxSaveOptions.setCompressionLevel(int)` et envisagez de quantifier les positions des sommets avec `DracoSaveOptions`.
+R7: Absolument. Aspose.3D préserve les données d'animation lorsque vous utilisez `FbxSaveOptions`. Assurez‑vous simplement que la scène source comprend des nœuds animés.
 
-**Q : Quel modèle de licence est requis pour un déploiement commercial ?**  
-R : Une licence Aspose.3D payante est requise pour une utilisation en production. Une licence d'évaluation gratuite est disponible pour le développement et les tests.
+### Q8: Existe‑t‑il un moyen de réduire la taille du fichier FBX sans perdre la qualité de la géométrie ?
+
+R8: Activez la compression des maillages via `FbxSaveOptions.setCompressionLevel(int)` et envisagez de quantifier les positions des sommets avec `DracoSaveOptions`.
+
+### Q9: Quel modèle de licence est requis pour un déploiement commercial ?
+
+R9: Une licence Aspose.3D payante est requise pour une utilisation en production. Une licence d'évaluation gratuite est disponible pour le développement et les tests.
 
 ## Conclusion
 
@@ -176,10 +173,3 @@ En suivant ce tutoriel complet, vous avez appris comment **convertir 3D en FBX**
 **Dernière mise à jour :** 2026-02-25  
 **Testé avec :** Aspose.3D for Java 24.11 (latest)  
 **Auteur :** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

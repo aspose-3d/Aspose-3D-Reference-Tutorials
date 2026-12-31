@@ -40,10 +40,6 @@ url: /id/java/point-clouds/
 weight: 34
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Membuat Point Cloud dari Mesh dan Memuat PLY di Java
 
 ## Pendahuluan
@@ -153,9 +149,3 @@ A: Aktifkan `LoadOptions.setStreaming(true)` dan gunakan `PointCloudBuilder` unt
 - [Cara Mengekspor PLY - Point Clouds dengan Aspose.3D untuk Java](/3d/java/point-clouds/export-point-clouds-ply-java/)
 - [aspose 3d point cloud - Ekspor 3D Scenes sebagai Point Clouds dengan Aspose.3D untuk Java](/3d/java/point-clouds/export-3d-scenes-point-clouds-java/)
 - [Dekode Mesh Secara Efisien dengan Aspose.3D – pustaka grafis 3d java](/3d/java/point-clouds/decode-meshes-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

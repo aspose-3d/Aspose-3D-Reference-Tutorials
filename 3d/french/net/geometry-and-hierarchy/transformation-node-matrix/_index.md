@@ -7,10 +7,6 @@ weight: 21
 url: /fr/net/geometry-and-hierarchy/transformation-node-matrix/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Transformation du nœud par matrice de transformation
 
 ## Introduction
@@ -118,9 +114,3 @@ A2 : Oui, vous pouvez combiner plusieurs transformations en multipliant leurs ma
 ### Q5 : Où puis-je demander de l'aide ou me connecter à la communauté Aspose.3D ?
 
  A5 : Visitez le[Forum Aspose.3D](https://forum.aspose.com/c/3d/18) pour poser des questions, partager des expériences et vous connecter avec d'autres développeurs utilisant Aspose.3D.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

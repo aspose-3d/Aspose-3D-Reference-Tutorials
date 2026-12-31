@@ -7,10 +7,6 @@ weight: 13
 url: /tr/java/rendering-3d-scenes/render-to-file/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.3D for Java ile Oluşturulan 3D Sahneleri Görüntü Dosyalarına Kaydetme
 
 ## giriiş
@@ -97,9 +93,3 @@ Tebrikler! İşlenmiş bir 3D sahneyi Aspose.3D for Java kullanarak başarıyla 
 ### S5: Satın almadan önce Aspose.3D for Java'yı deneyebilir miyim?
 
  A5: Kesinlikle! Ücretsiz deneme sürümünü indirin[Burada](https://releases.aspose.com/) yetenekleri ilk elden deneyimlemek.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

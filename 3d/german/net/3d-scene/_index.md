@@ -10,10 +10,6 @@ url: /de/net/3d-scene/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Mesh in 3D‑Szenen mit Aspose.3D speichert
 
 ## Einleitung
@@ -91,10 +87,3 @@ Tauchen Sie ein in das Aspose.3D für .NET‑Tutorial zum Festlegen dreidimensio
 **Zuletzt aktualisiert:** 2026-03-26  
 **Getestet mit:** Aspose.3D für .NET 24.11  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

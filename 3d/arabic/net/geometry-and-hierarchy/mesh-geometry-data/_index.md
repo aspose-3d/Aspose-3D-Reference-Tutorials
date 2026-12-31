@@ -7,10 +7,6 @@ weight: 15
 url: /ar/net/geometry-and-hierarchy/mesh-geometry-data/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # العمل مع بيانات هندسة الشبكة
 
 ## مقدمة
@@ -132,9 +128,3 @@ scene.Save(output, FileFormat.FBX7400ASCII);
 ### س5: ما هي تنسيقات الملفات المدعومة لحفظ المشاهد ثلاثية الأبعاد؟
 
  ج5: يدعم Aspose.3D تنسيقات الملفات المختلفة، بما في ذلك FBX وSTL والمزيد. الرجوع إلى[توثيق](https://reference.aspose.com/3d/net/) للحصول على قائمة كاملة.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

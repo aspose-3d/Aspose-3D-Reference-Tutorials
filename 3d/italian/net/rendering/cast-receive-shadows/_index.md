@@ -7,10 +7,6 @@ weight: 10
 url: /it/net/rendering/cast-receive-shadows/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Padroneggiare le ombre nel rendering 3D con Aspose.3D per .NET
 
 ## introduzione
@@ -75,9 +71,3 @@ R: Sì, Aspose.3D supporta un'ampia gamma di formati di file 3D, rendendolo vers
  R: Sì, puoi trovare supporto e interagire con la community su[Forum Aspose.3D](https://forum.aspose.com/c/3d/18).
 ### D: Posso provare Aspose.3D prima dell'acquisto?
  R: Assolutamente! Esplora la libreria con una prova gratuita disponibile[Qui](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -9,10 +9,6 @@ url: /sv/net/animation/
 weight: 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man animerar 3D‑scener med Aspose.3D för .NET
 
 ## Introduktion
@@ -97,13 +93,6 @@ Lås upp magin med 3D‑animation med Aspose.3D för .NET. Konfigurera enkelt m�
 
 ---
 
-**Last Updated:** 2026-03-28  
-**Tested With:** Aspose.3D 24.11 for .NET  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Senast uppdaterad:** 2026-03-28  
+**Testad med:** Aspose.3D 24.11 for .NET  
+**Författare:** Aspose  

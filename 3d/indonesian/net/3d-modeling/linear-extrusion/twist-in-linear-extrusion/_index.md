@@ -9,10 +9,6 @@ url: /id/net/3d-modeling/linear-extrusion/twist-in-linear-extrusion/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Membuat Ekstrusi dengan Putaran pada Ekstrusi Linear
 
 ## Perkenalan
@@ -146,10 +142,3 @@ A: bersinggungan dengan komunitas Aspose.3D di **[Aspose Forum](https://forum.as
 **Terakhir Diperbarui:** 23-03-2026
 **Diuji Dengan:** Aspose.3D 24.11 untuk .NET
 **Penulis:** Beranggapan 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

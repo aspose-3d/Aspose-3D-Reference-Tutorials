@@ -78,10 +78,6 @@ url: /el/java/3d-scenes-and-models/get-scene-information/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να ορίσετε μονάδες και να εξάγετε τη σκηνή σε FBX με Java
 
 ## Εισαγωγή
@@ -217,10 +213,3 @@ System.out.println("\nAsset information added successfully to Scene.\nFile saved
 
 - [Μείωση μεγέθους αρχείου 3D – Συμπίεση σκηνών με Aspose.3D for Java](/3d/java/3d-scenes-and-models/compress-3d-scenes/)
 - [Πώς να ορίσετε χρώμα vector3 java: Αλλαγή Diffuse Color και Διαχείριση 3D Ιδιοτήτων σε Σκηνές Java χρησιμοποιώντας Aspose.3D](/3d/java/3d-scenes-and-models/managing-3d-properties-scenes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

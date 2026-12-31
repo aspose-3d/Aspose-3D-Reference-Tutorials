@@ -38,10 +38,6 @@ url: /th/java/geometry/transform-3d-nodes-with-quaternions/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลงโมเดลเป็น FBX ด้วยควอร์เทอร์เนียนใน Java โดยใช้ Aspose.3D
 
 ## บทนำ
@@ -170,11 +166,3 @@ A: ใช่. สร้างอ็อบเจ็กต์ `Animation`, เพ�
 - [วิธีส่งออกฉากเป็น FBX และดึงข้อมูลฉาก 3D ใน Java](/3d/java/3d-scenes-and-models/get-scene-information/)
 - [แปลง 3D เป็น FBX และเพิ่มประสิทธิภาพการบันทึกใน Java ด้วย Aspose.3D](/3d/java/load-and-save/optimize-3d-file-saving/)
 - [สร้าง Mesh ด้วย Aspose Java – แปลงโหนด 3D ด้วยมุมออยเลอร์](/3d/java/geometry/transform-3d-nodes-with-euler-angles/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

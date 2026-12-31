@@ -7,10 +7,6 @@ weight: 13
 url: /sv/net/geometry-and-hierarchy/expose-geometric-transformation/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exponera geometrisk transformation
 
 ## Introduktion
@@ -104,9 +100,3 @@ S1: Aspose.3D är kompatibel med ett brett utbud av .NET-ramverk, vilket säkers
 ### F5: Hur köper jag Aspose.3D för .NET?
 
  S5: För att köpa Aspose.3D för .NET, besök[köpsidan](https://purchase.aspose.com/buy) på Asposes hemsida.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -49,10 +49,6 @@ url: /fr/java/transforming-3d-meshes/
 weight: 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutoriel Java 3D Graphics – Création et transformation de maillages 3D
 
 ## Introduction
@@ -93,8 +89,6 @@ Load an existing mesh, apply scaling, rotation, or translation via the `Mesh` ob
 ## Comment convertir une Box en maillage ?
 `Box` represents a rectangular‑prism primitive, and `toMesh()` converts it into a mesh object.  
 Instantiate a `Box` primitive, call its `toMesh()` method, and then export the mesh using `Scene.save()`. This conversion turns a simple geometric shape into a fully fledged mesh that you can further edit, texture, or animate. The process requires only a few API calls and works for all standard primitive types.
-
-
 
 ## Plongez dans les polygones 
 [Créer des polygones dans des maillages 3D avec Aspose.3D](./create-polygons-in-meshes/)
@@ -137,21 +131,12 @@ A : The documentation provides platform‑specific examples for JavaFX, Swing,
 
 ---
 
-**Last Updated:** 2026-08-02  
-**Tested With:** Aspose.3D 24.9 for Java  
-**Author:** Aspose  
-
-
+**Dernière mise à jour :** 2026-08-02  
+**Testé avec :** Aspose.3D 24.9 for Java  
+**Auteur :** Aspose  
 
 ## Tutoriels associés
 
 - [Créer un maillage Aspose Java – Transformer les nœuds 3D avec des angles d’Euler](/3d/java/geometry/transform-3d-nodes-with-euler-angles/)
 - [tutoriel java 3d graphics – Concaténer les matrices Aspose.3D](/3d/java/geometry/transform-3d-nodes-with-matrices/)
 - [Comment créer des polygones dans des maillages 3D – Tutoriel Java avec Aspose.3D](/3d/java/transforming-3d-meshes/create-polygons-in-meshes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

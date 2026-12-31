@@ -7,10 +7,6 @@ weight: 10
 url: /th/net/license/apply-license/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การใช้ใบอนุญาตกับ Aspose.3D สำหรับ .NET
 
 ## การแนะนำ
@@ -124,9 +120,3 @@ metered.SetMeteredKey("your-public-key", "your-private-key");
 ### คำถามที่ 5: ฉันจะซื้อใบอนุญาตได้อย่างไร
 
  A5: ซื้อใบอนุญาตของคุณ[ที่นี่](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -78,10 +78,6 @@ url: /zh-hant/java/3d-mesh-data/split-meshes-by-material/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中使用 Aspose.3D 按材質分割網格
 
 ## 介紹
@@ -242,10 +238,3 @@ A: Aspose 社群論壇 ([Aspose.3D forum](https://forum.aspose.com/c/3d/18)) 是
 - [如何在 Java 中計算網格法線並將法線加入 3D 網格（使用 Aspose.3D）](/3d/java/3d-mesh-data/generate-mesh-data/)
 - [學習如何在 Java 中使用 Aspose.3D 對網格進行三角化以優化渲染](/3d/java/geometry/triangulate-meshes-for-optimized-rendering/)
 - [縮小 3D 模型尺寸：使用 Draco 在 Java 中建立球體網格](/3d/java/3d-mesh-data/compress-meshes-google-draco/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

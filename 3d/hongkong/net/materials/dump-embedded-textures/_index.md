@@ -7,10 +7,6 @@ weight: 11
 url: /zh-hant/net/materials/dump-embedded-textures/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 轉儲嵌入紋理
 
 ## 介紹
@@ -77,9 +73,3 @@ if(tex.Content != null)
 答：是的，可以使用臨時許可證[這裡](https://purchase.aspose.com/temporary-license/).
 ### Q：在哪裡可以找到 Aspose.3D 的綜合文件？
 答：文檔是可存取的[這裡](https://reference.aspose.com/3d/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

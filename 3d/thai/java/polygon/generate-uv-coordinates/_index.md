@@ -64,10 +64,6 @@ url: /th/java/polygon/generate-uv-coordinates/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้าง UV Coordinates Java – สร้าง UV สำหรับโมเดล 3 มิติ
 
 ## บทนำ
@@ -213,10 +209,3 @@ A5: มี, คุณสามารถรับไลเซนส์ชั่�
 - [วิธีสร้าง UV – การใช้ UV Coordinates กับวัตถุ 3D ใน Java ด้วย Aspose.3D](/3d/java/geometry/apply-uv-coordinates-to-3d-objects/)
 - [สร้าง UV Mapping Java – การจัดการ Polygon ในโมเดล 3D ด้วย Java](/3d/java/polygon/)
 - [วิธีส่งออก OBJ - การปรับทิศทางของ Plane เพื่อกำหนดตำแหน่งฉาก 3D อย่างแม่นยำใน Java](/3d/java/3d-scenes-and-models/change-plane-orientation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

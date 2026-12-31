@@ -8,10 +8,6 @@ url: /net/3d-modeling/primitive-3d-models/
 date: 2026-03-26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create 3D Box and Cylinder Models with Aspose.3D
 
 ## Introduction
@@ -141,10 +137,3 @@ A5: Yes, explore more tutorials and examples in the [documentation](https://refe
 **Author:** Aspose  
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

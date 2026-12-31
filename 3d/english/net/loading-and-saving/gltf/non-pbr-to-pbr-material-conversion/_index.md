@@ -7,10 +7,6 @@ weight: 16
 url: /net/loading-and-saving/gltf/non-pbr-to-pbr-material-conversion/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Non-PBR to PBR Material Conversion
 
 ## Introduction
@@ -111,10 +107,3 @@ A4: Visit the [Aspose.3D forum](https://forum.aspose.com/c/3d/18) for community 
 ### Q5: Is there a free trial available?
 
 A5: Yes, you can explore a free trial version [here](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

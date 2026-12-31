@@ -7,10 +7,6 @@ weight: 10
 url: /id/net/rendering/cast-receive-shadows/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menguasai Bayangan dalam Rendering 3D dengan Aspose.3D untuk .NET
 
 ## Perkenalan
@@ -75,9 +71,3 @@ J: Ya, Aspose.3D mendukung berbagai format file 3D, sehingga serbaguna untuk ber
  J: Ya, Anda dapat memperoleh dukungan dan terlibat dengan komunitas di[Forum Aspose.3D](https://forum.aspose.com/c/3d/18).
 ### T: Dapatkah saya mencoba Aspose.3D sebelum membeli?
  J: Tentu saja! Jelajahi perpustakaan dengan uji coba gratis yang tersedia[Di Sini](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 27
 url: /id/net/loading-and-saving/draco
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dukungan Google Draco
 
 ## Perkenalan
@@ -29,15 +25,8 @@ Aspose.3D memungkinkan Anda mendekode jerat 3D langsung dari format Draco, memun
 
 Aspose.3D memungkinkan Anda mengkodekan jerat 3D ke dalam format Draco sebagai titik awan, memberikan kompresi yang efisien untuk kumpulan data besar sambil menjaga detail rumit dan informasi spasial.
 
-
 ## Siap Memulai?
 
 Mulailah perjalanan dengan kemungkinan tak terbatas dengan Aspose.3D untuk .NET. Baik Anda seorang pemula atau pengembang berpengalaman, tutorial kami melayani semua tingkat keahlian. Ubah pengalaman pemodelan 3D Anda - jelajahi, buat, dan berinovasi dengan Aspose.3D untuk .NET.
 
 Siap untuk meningkatkan keterampilan pemodelan 3D Anda? Mulailah menjelajahi tutorialnya. Keluarkan potensi penuh Aspose.3D untuk .NET dan ciptakan karya 3D Anda dengan mudah.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

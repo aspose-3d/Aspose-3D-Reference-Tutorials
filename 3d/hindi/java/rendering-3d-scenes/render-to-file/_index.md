@@ -7,10 +7,6 @@ weight: 13
 url: /hi/java/rendering-3d-scenes/render-to-file/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा के लिए Aspose.3D के साथ रेंडर किए गए 3D दृश्यों को छवि फ़ाइलों में सहेजें
 
 ## परिचय
@@ -97,9 +93,3 @@ scene.render(camera, output, new Dimension(1024, 1024), "png");
 ### Q5: क्या मैं खरीदने से पहले जावा के लिए Aspose.3D आज़मा सकता हूँ?
 
  ए5: निश्चित रूप से! नि: शुल्क ट्रायल प्रारूप डाउनलोड करें[यहाँ](https://releases.aspose.com/) क्षमताओं का प्रत्यक्ष अनुभव करना।
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

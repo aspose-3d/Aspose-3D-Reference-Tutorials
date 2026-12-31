@@ -7,10 +7,6 @@ weight: 19
 url: /fr/net/loading-and-saving/draco/encode-mesh/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Encodage du maillage 3D au format Google Draco
 
 ## Introduction
@@ -64,9 +60,3 @@ Aspose.3D est principalement conçu pour .NET, mais Aspose fournit des biblioth�
 Une licence temporaire vous permet d'évaluer la version complète d'Aspose.3D pour une durée limitée.
 ### Où puis-je trouver une documentation détaillée pour Aspose.3D pour .NET ?
  Se référer au[Documentation](https://reference.aspose.com/3d/net/) pour des informations complètes.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

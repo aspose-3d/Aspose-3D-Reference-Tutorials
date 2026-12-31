@@ -32,10 +32,6 @@ url: /hu/java/load-and-save/create-empty-3d-document/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozzunk létre FBX-et: Java 3D grafikai útmutató az Aspose.3D-vel
 
 ## Bevezetés
@@ -162,10 +158,3 @@ Most megtanultad, hogyan hozhatsz létre **fbx** fájlokat programozottan egy **
 - [3D dokumentum létrehozása Java – 3D fájlok kezelése (Létrehozás, Betöltés, Mentés & Konvertálás)](/3d/java/load-and-save/)
 - [Java 3D grafikai útmutató – 3D kocka jelenet létrehozása az Aspose.3D-val](/3d/java/geometry/create-3d-cube-scene/)
 - [Hogyan konvertáljunk FBX-et hálóvá és írjunk bináris fájlokat Java-ban](/3d/java/3d-scenes-and-models/save-custom-mesh-formats/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -7,10 +7,6 @@ weight: 19
 url: /es/net/loading-and-saving/draco/encode-mesh/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Codificación de malla 3D en formato Google Draco
 
 ## Introducción
@@ -64,9 +60,3 @@ Aspose.3D está diseñado principalmente para .NET, pero Aspose proporciona bibl
 Una licencia temporal le permite evaluar la versión completa de Aspose.3D por un tiempo limitado.
 ### ¿Dónde puedo encontrar documentación detallada de Aspose.3D para .NET?
  Referirse a[documentación](https://reference.aspose.com/3d/net/) para obtener información completa.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

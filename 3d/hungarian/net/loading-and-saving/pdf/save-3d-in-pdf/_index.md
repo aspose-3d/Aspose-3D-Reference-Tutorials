@@ -7,10 +7,6 @@ weight: 19
 url: /hu/net/loading-and-saving/pdf/save-3d-in-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 3D mentése PDF-be
 
 ## Bevezetés
@@ -104,9 +100,3 @@ A2: Abszolút! Ahogy az oktatóanyagban is látható, beállíthatja a renderel�
 ### 5. kérdés: Hogyan szerezhetek ideiglenes licencet az Aspose.3D for .NET számára?
 
  5. válasz: Ideiglenes engedély megszerzéséhez látogasson el a webhelyre[ez a link](https://purchase.aspose.com/temporary-license/) és kövesse a kapott utasításokat.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

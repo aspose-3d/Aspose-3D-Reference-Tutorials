@@ -9,10 +9,6 @@ url: /ar/net/geometry-and-hierarchy/transformation-node-matrix/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تطبيق مصفوفة التحويل على عقدة
 
 ## مقدمة
@@ -141,10 +137,3 @@ Console.WriteLine("\nTransformation added successfully to node.\nFile saved at "
 **آخر تحديث:** 2026-01-22  
 **تم الاختبار مع:** Aspose.3D 24.11 for .NET  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

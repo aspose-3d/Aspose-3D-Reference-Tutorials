@@ -7,10 +7,6 @@ weight: 13
 url: /hi/net/rendering/render-panorama-view/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET के लिए Aspose.3D के साथ आसानी से 3D पैनोरमा प्रस्तुत करें
 
 ## परिचय
@@ -94,9 +90,3 @@ renderer.Execute(equirectangular, final);
 हाँ, अपने .NET वेब प्रोजेक्ट में .NET के लिए Aspose.3D को शामिल करके।
 ### प्रश्न: क्या Aspose.3D समर्थन के लिए कोई सामुदायिक मंच है?
  हाँ, पर जाएँ[Aspose.3D फोरम](https://forum.aspose.com/c/3d/18) सामुदायिक समर्थन के लिए.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

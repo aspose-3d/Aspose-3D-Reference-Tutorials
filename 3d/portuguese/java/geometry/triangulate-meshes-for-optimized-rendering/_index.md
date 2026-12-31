@@ -40,10 +40,6 @@ url: /pt/java/geometry/triangulate-meshes-for-optimized-rendering/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Triangular Malha para Renderização Otimizada em Java com Aspose.3D
 
 A triangulação de malha é a técnica fundamental para converter geometria poligonal complexa em triângulos simples, que os navegadores e motores de renderização tratam de forma mais eficiente. Neste tutorial você aprenderá **como triangular malha** usando Aspose.3D para Java, um passo que **melhora o desempenho de renderização** e permite **salvar a cena como FBX** para pipelines subsequentes.
@@ -156,10 +152,3 @@ Seguindo as etapas acima, você agora sabe **como triangular malha** em Java com
 **Última Atualização:** 2026-05-24  
 **Testado com:** Aspose.3D for Java 24.11  
 **Autor:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

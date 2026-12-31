@@ -70,10 +70,6 @@ url: /zh/java/point-clouds/load-ply-point-clouds-java/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 可视化 ply 点云 – 在 Java 中加载 PLY 文件
 
 ## 介绍
@@ -190,15 +186,8 @@ Geometry geom = FileFormat.PLY.decode("Your Document Directory" + "sphere.ply");
 **测试环境：** Aspose.3D for Java 24.11  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相关教程
 
 - [如何使用 Aspose.3D 将网格转换为点云（Java）](/3d/java/point-clouds/create-point-clouds-java/)
 - [如何使用 Aspose.3D for Java 导出 PLY - 点云](/3d/java/point-clouds/export-point-clouds-ply-java/)
 - [在 Java 中使用球体生成 Aspose 3D 点云](/3d/java/point-clouds/generate-point-clouds-spheres-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -11,10 +11,6 @@ url: /es/java/load-and-save/customize-3d-file-loading/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sistema de Coordenadas Invertido – Personaliza la Carga de Archivos 3D en Java con Aspose.3D
 
 En el panorama siempre cambiante del diseño y desarrollo 3D, **invertir el sistema de coordenadas** al importar modelos es un requisito común. Ya sea que estés convirtiendo activos de un sistema derecho a uno izquierdo o necesites alinear los modelos con las convenciones de ejes de tu motor, Aspose.3D para Java te brinda un control granular. Este tutorial te guía sobre cómo **personalizar la importación 3D** usando `LoadOptions` de Aspose.3D, cubriendo los formatos más populares como 3DS, OBJ, STL, U3D, glTF, PLY, X y el opcional FBX.
@@ -187,10 +183,3 @@ A5: Sí, obtén una licencia temporal [aquí](https://purchase.aspose.com/tempor
 **Última actualización:** 2026-02-25  
 **Probado con:** Aspose.3D for Java 24.11 (latest)  
 **Autor:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

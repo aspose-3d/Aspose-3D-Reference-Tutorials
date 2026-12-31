@@ -75,10 +75,6 @@ url: /es/java/3d-scenes-and-models/change-plane-orientation/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo crear un plano inclinado en Java y exportar archivo OBJ
 
 ## Introducción
@@ -205,19 +201,12 @@ Al establecer un vector up personalizado, puedes **crear plano inclinado java** 
 
 ---
 
-**Last Updated:** 2026-12-29  
-**Tested With:** Aspose.3D for Java 24.11  
-**Author:** Aspose
+**Última actualización:** 2026-12-29  
+**Probado con:** Aspose.3D for Java 24.11  
+**Autor:** Aspose
 
 ## Tutoriales relacionados
 
 - [Exportar modelo a FBX con cuaterniones en Java usando Aspose.3D](/3d/java/geometry/transform-3d-nodes-with-quaternions/)
 - [Aprender a exportar archivos PLY en Java con Aspose.3D – cómo exportar ply](/3d/java/point-clouds/ply-export-point-clouds-java/)
 - [Guardar escenas 3D en Java con Aspose.3D – Convertir archivos 3D eficientemente](/3d/java/load-and-save/save-3d-scenes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

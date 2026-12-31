@@ -10,10 +10,6 @@ url: /vi/net/3d-scene/information-to-scene/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Thêm Thông Tin Nhà Cung Cấp và Lưu Cảnh FBX Sử Dụng Aspose.3D
 
 ## Giới thiệu
@@ -128,10 +124,3 @@ Một thông báo console thân thiện xác nhận rằng cảnh, đã bao gồ
 **Cập nhật lần cuối:** 2026-03-26  
 **Đã kiểm tra với:** Aspose.3D 24.11 cho .NET  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

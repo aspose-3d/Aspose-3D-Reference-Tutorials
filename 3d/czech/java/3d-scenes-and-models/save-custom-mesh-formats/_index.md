@@ -70,10 +70,6 @@ url: /cs/java/3d-scenes-and-models/save-custom-mesh-formats/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak převést FBX na mesh a zapisovat binární soubory v Javě
 
 ## Úvod
@@ -121,7 +117,9 @@ import com.aspose.threed.*;
 
 import java.io.*;
 import java.util.List;
-```## Krok 1: načíst 3D model (převést fbx na mesh)
+```
+
+## Krok 1: načíst 3D model (převést fbx na mesh)
 
 ```java
 Scene scene = new Scene();
@@ -153,7 +151,9 @@ import java.io.*;
 import java.util.List;
 import com.aspose.threed.*;
 
-````java
+```
+
+```java
 try (DataOutputStream writer = new DataOutputStream(new BufferedOutputStream(new FileOutputStream("Your Document Directory" + "Save3DMeshesInCustomBinaryFormat_out")))) {    scene.getRootNode().accept(new NodeVisitor() {
         @Override
         public boolean call(Node node) {
@@ -239,11 +239,3 @@ Nyní máte pevný, připravený pro produkci vzor pro **jak zapisovat binárně
 - [Uložit 3D scény v Javě s Aspose.3D – Efektivně převádět 3D soubory](/3d/java/load-and-save/save-3d-scenes/)
 - [Naučte se, jak triangulovat mesh pro optimalizované renderování v Javě pomocí Aspose.3D](/3d/java/geometry/triangulate-meshes-for-optimized-rendering/)
 - [Převést mesh na FBX a nastavit barvu materiálu v Java 3D pomocí Aspose.3D](/3d/java/geometry/share-mesh-geometry-data/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

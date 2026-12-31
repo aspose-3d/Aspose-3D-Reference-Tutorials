@@ -38,10 +38,6 @@ url: /ko/java/cylinders/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.3D for Java에서 실린더 작업
 
 ## 소개
@@ -130,10 +126,3 @@ A: OBJ의 경우 `scene.save("myModel.obj", FileFormat.OBJ)`를, FBX의 경우 `
 - [Aspose.3D for Java로 3D 모델링 - 기본 모델](/3d/java/primitive-3d-models/)
 - [Java에서 FBX 텍스처 삽입 – Aspose.3D로 3D 객체에 재질 적용](/3d/java/geometry/apply-materials-to-3d-objects/)
 - [Java에서 씬을 FBX로 내보내고 3D 씬 정보를 가져오는 방법](/3d/java/3d-scenes-and-models/get-scene-information/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

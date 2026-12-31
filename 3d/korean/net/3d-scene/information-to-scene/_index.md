@@ -9,10 +9,6 @@ url: /ko/net/3d-scene/information-to-scene/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.3D를 사용하여 벤더 정보 추가 및 FBX 씬 저장 방법
 
 ## 소개
@@ -129,10 +125,3 @@ A: 자세한 내용은 [문서](https://reference.aspose.com/3d/net/)를 참고�
 **마지막 업데이트:** 2026-03-26  
 **테스트 환경:** Aspose.3D 24.11 for .NET  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

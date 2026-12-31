@@ -7,10 +7,6 @@ weight: 10
 url: /zh-hant/net/3d-modeling/linear-extrusion/center-in-linear-extrusion/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 線性擠壓中心
 
 ## 介紹
@@ -115,10 +111,3 @@ A4：您可以獲得臨時許可證[這裡](https://purchase.aspose.com/temporar
 ### Q5: 在哪裡可以購買 Aspose.3D for .NET 授權？
 
  A5：購買您的許可證[這裡](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

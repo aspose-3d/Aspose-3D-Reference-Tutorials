@@ -7,10 +7,6 @@ weight: 14
 url: /hi/net/rendering/render-scene-cubemap/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # छह चेहरों के साथ क्यूबमैप में दृश्य प्रस्तुत करना
 
 ## परिचय
@@ -92,9 +88,3 @@ cubemap.Save(fileNames, ImageFormat.Png);
 बिल्कुल! Aspose.3D एनिमेटेड 3D दृश्यों को प्रस्तुत करने का समर्थन करता है।
 ### प्रश्न: मुझे विस्तृत दस्तावेज कहां मिल सकते हैं?
  को देखें[Aspose.3D दस्तावेज़ीकरण](https://reference.aspose.com/3d/net/) गहन जानकारी के लिए.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

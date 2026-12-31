@@ -7,10 +7,6 @@ weight: 13
 url: /fr/net/loading-and-saving/ply/encode-mesh/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Encodage du maillage au format PLY
 
 ## Introduction
@@ -62,9 +58,3 @@ Absolument! Aspose.3D prend en charge l'encodage d'une variété de formes 3D, v
  Visitez le forum Aspose.3D[ici](https://forum.aspose.com/c/3d/18) pour entrer en contact avec la communauté et demander de l'aide.
 ### 5. Existe-t-il un essai gratuit disponible pour Aspose.3D ?
  Certainement! Explorez les capacités d'Aspose.3D avec un essai gratuit[ici](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

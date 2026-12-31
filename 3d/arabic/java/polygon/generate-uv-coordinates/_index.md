@@ -64,10 +64,6 @@ url: /ar/java/polygon/generate-uv-coordinates/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء إحداثيات UV في Java – توليد UV لنماذج ثلاثية الأبعاد
 
 ## مقدمة
@@ -222,9 +218,3 @@ A5: نعم، يمكنك الحصول على ترخيص مؤقت [here](https://p
 - [كيفية إنشاء UVs – تطبيق إحداثيات UV على كائنات 3D في Java باستخدام Aspose.3D](/3d/java/geometry/apply-uv-coordinates-to-3d-objects/)
 - [إنشاء تخطيط UV في Java – معالجة المضلعات في نماذج 3D باستخدام Java](/3d/java/polygon/)
 - [كيفية تصدير OBJ - تعديل اتجاه السطح لتحديد موضع المشهد ثلاثي الأبعاد بدقة في Java](/3d/java/3d-scenes-and-models/change-plane-orientation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

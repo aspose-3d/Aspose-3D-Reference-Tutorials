@@ -7,10 +7,6 @@ weight: 14
 url: /ja/net/rendering/render-scene-cubemap/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # シーンを 6 つの面を持つキューブマップにレンダリングする
 
 ## 導入
@@ -92,9 +88,3 @@ cubemap.Save(fileNames, ImageFormat.Png);
 絶対に！ Aspose.3D は、アニメーション 3D シーンのレンダリングをサポートしています。
 ### Q: 詳細なドキュメントはどこで入手できますか?
 を参照してください。[Aspose.3D ドキュメント](https://reference.aspose.com/3d/net/)詳細な情報については。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

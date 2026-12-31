@@ -7,10 +7,6 @@ weight: 19
 url: /it/net/geometry-and-hierarchy/transformation-node-euler-angles/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trasformazione del nodo mediante angoli di Eulero
 
 ## introduzione
@@ -49,7 +45,6 @@ Scene scene = new Scene();
 ```
 
  Inizia creando una nuova scena 3D utilizzando`Scene` classe.
-
 
 ## Passaggio 2: crea mesh utilizzando la scatola primitiva
 
@@ -119,9 +114,3 @@ R2: Sì, puoi combinare e applicare più trasformazioni per ottenere effetti com
 ### Q5: Hai bisogno di assistenza o hai domande specifiche?
 
  A5: Visita il[Forum Aspose.3D](https://forum.aspose.com/c/3d/18) per il sostegno della comunità.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

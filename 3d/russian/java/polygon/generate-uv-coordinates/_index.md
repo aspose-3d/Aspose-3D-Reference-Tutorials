@@ -65,10 +65,6 @@ url: /ru/java/polygon/generate-uv-coordinates/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать UV‑координаты Java – Генерация UV для 3D‑моделей
 
 ## Введение
@@ -222,9 +218,3 @@ A5: Да, временную лицензию можно получить [зд�
 - [Как создать UV – Применение UV‑координат к 3D‑объектам в Java с Aspose.3D](/3d/java/geometry/apply-uv-coordinates-to-3d-objects/)
 - [Создание UV‑развертки Java – Манипуляция полигонами в 3D‑моделях с Java](/3d/java/polygon/)
 - [Как экспортировать OBJ — Изменение ориентации плоскости для точного позиционирования 3D‑сцены в Java](/3d/java/3d-scenes-and-models/change-plane-orientation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

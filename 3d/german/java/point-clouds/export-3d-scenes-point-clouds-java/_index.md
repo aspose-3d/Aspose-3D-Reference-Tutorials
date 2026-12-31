@@ -44,10 +44,6 @@ url: /de/java/point-clouds/export-3d-scenes-point-clouds-java/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exportieren von 3D‑Szenen als Punktwolken mit Aspose.3D für Java
 
 ## Einführung
@@ -159,16 +155,14 @@ A4: Besuchen Sie das Aspose.3D‑Community‑Forum [hier](https://forum.aspose.c
 **Q5: Möchten Sie Aspose.3D für Java erwerben?**  
 A5: Erkunden Sie die Kaufoptionen [hier](https://purchase.aspose.com/buy).
 
-## Häufig gestellte Fragen
+**Q6: Kann ich die exportierte OBJ‑Punktwolke in Unity verwenden?**  
+A6: Ja, Unitys OBJ‑Importer liest Scheitelpunktdaten, sodass die Punktwolke als Sammlung von Punkten erscheint.
 
-**Q: Kann ich die exportierte OBJ‑Punktwolke in Unity verwenden?**  
-A: Ja, Unitys OBJ‑Importer liest Scheitelpunktdaten, sodass die Punktwolke als Sammlung von Punkten erscheint.
+**Q7: Gibt es eine Möglichkeit, die Punktgröße beim Visualisieren der OBJ‑Datei zu steuern?**  
+A7: Die Punktgröße ist eine Rendering‑Einstellung; Sie können sie in Ihrem Viewer oder Ihrer Grafik‑Engine nach dem Import anpassen.
 
-**Q: Gibt es eine Möglichkeit, die Punktgröße beim Visualisieren der OBJ‑Datei zu steuern?**  
-A: Die Punktgröße ist eine Rendering‑Einstellung; Sie können sie in Ihrem Viewer oder Ihrer Grafik‑Engine nach dem Import anpassen.
-
-**Q: Unterstützt Aspose.3D andere Punktwolken‑Formate wie PLY?**  
-A: Derzeit wird nur OBJ für den Punktwolken‑Export unterstützt; Sie können OBJ bei Bedarf mit Drittanbieter‑Tools in PLY konvertieren.
+**Q8: Unterstützt Aspose.3D andere Punktwolken‑Formate wie PLY?**  
+A8: Derzeit wird nur OBJ für den Punktwolken‑Export unterstützt; Sie können OBJ bei Bedarf mit Drittanbieter‑Tools in PLY konvertieren.
 
 ---
 
@@ -176,15 +170,8 @@ A: Derzeit wird nur OBJ für den Punktwolken‑Export unterstützt; Sie können 
 **Getestet mit:** Aspose.3D für Java 24.12  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Verwandte Tutorials
 
 - [Wie man Mesh in Punktwolke in Java mit Aspose.3D konvertiert](/3d/java/point-clouds/create-point-clouds-java/)
 - [Wie man PLY – Punktwolken mit Aspose.3D für Java exportiert](/3d/java/point-clouds/export-point-clouds-ply-java/)
 - [PLY‑Datei in Java importieren – PLY‑Punktwolken nahtlos laden](/3d/java/point-clouds/load-ply-point-clouds-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

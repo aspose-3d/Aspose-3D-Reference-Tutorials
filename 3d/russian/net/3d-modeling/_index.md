@@ -50,10 +50,6 @@ url: /ru/net/3d-modeling/
 weight: 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание 3d цилиндрических моделей
 
 ## Введение
@@ -162,15 +158,8 @@ Aspose.3D облегчает создание параметрической 3D 
 **Тестировано с:** Aspose.3D 24.11 for .NET  
 **Автор:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Связанные руководства
 
 - [Изменение ориентации плоскости в 3D сценах – Aspose.3D for .NET](/3d/net/3d-modeling/change-plane-orientation/)
 - [Как сохранить сетку – Руководство по 3D сцене с Aspose.3D for .NET](/3d/net/3d-scene/)
 - [Как создать сетку – Работа с данными геометрии сетки](/3d/net/geometry-and-hierarchy/mesh-geometry-data/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

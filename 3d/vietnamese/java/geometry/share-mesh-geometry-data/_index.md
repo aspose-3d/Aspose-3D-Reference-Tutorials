@@ -39,10 +39,6 @@ url: /vi/java/geometry/share-mesh-geometry-data/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển Đổi Lưới Sang FBX và Đặt Màu Vật Liệu trong Java 3D
 
 ## Giới thiệu
@@ -171,22 +167,20 @@ A4: Có, bạn có thể nhận bản dùng thử miễn phí [here](https://rel
 **Q5: Làm sao tôi có thể nhận giấy phép tạm thời cho Aspose.3D?**  
 A5: Bạn có thể nhận giấy phép tạm thời [here](https://purchase.aspose.com/temporary-license/).
 
-## Câu Hỏi Thường Gặp
+**Q6: Tôi có thể tái sử dụng cùng một mesh cho các nhân vật hoạt hình không?**  
+A6: Có, mesh được chia sẻ có thể được hoạt hình hoá qua rig xương hoặc morph target trong khi mỗi node vẫn giữ material riêng.
 
-**Q: Tôi có thể tái sử dụng cùng một mesh cho các nhân vật hoạt hình không?**  
-A: Có, mesh được chia sẻ có thể được hoạt hình hoá qua rig xương hoặc morph target trong khi mỗi node vẫn giữ material riêng.
+**Q7: Việc xuất FBX có giữ nguyên tọa độ UV không?**  
+A7: Chắc chắn, Aspose.3D ghi đầy đủ dữ liệu UV, vì vậy texture sẽ được ánh xạ đúng trong các công cụ downstream.
 
-**Q: Việc xuất FBX có giữ nguyên tọa độ UV không?**  
-A: Chắc chắn, Aspose.3D ghi đầy đủ dữ liệu UV, vì vậy texture sẽ được ánh xạ đúng trong các công cụ downstream.
+**Q8: Kích thước tệp tối đa mà Aspose.3D có thể xử lý là bao nhiêu?**  
+A8: Thư viện có thể stream các mesh vượt quá 2 GB mà không cần tải toàn bộ tệp vào bộ nhớ, phù hợp cho các cảnh lớn.
 
-**Q: Kích thước tệp tối đa mà Aspose.3D có thể xử lý là bao nhiêu?**  
-A: Thư viện có thể stream các mesh vượt quá 2 GB mà không cần tải toàn bộ tệp vào bộ nhớ, phù hợp cho các cảnh lớn.
+**Q9: Làm sao tôi thay đổi phiên bản FBX?**  
+A9: Truyền một giá trị enum `FileFormat` khác, chẳng hạn `FileFormat.FBX201400ASCII`, vào `scene.save`.
 
-**Q: Làm sao tôi thay đổi phiên bản FBX?**  
-A: Truyền một giá trị enum `FileFormat` khác, chẳng hạn `FileFormat.FBX201400ASCII`, vào `scene.save`.
-
-**Q: Có thể xuất chỉ một phần của các node không?**  
-A: Có, bạn có thể tạo một `Scene` mới, thêm các node mong muốn, và sau đó lưu cảnh đó thành FBX.
+**Q10: Có thể xuất chỉ một phần của các node không?**  
+A10: Có, bạn có thể tạo một `Scene` mới, thêm các node mong muốn, và sau đó lưu cảnh đó thành FBX.
 
 ## Kết luận
 
@@ -194,20 +188,12 @@ Chúc mừng! Bạn đã thành công **chuyển đổi mesh to FBX**, chia sẻ
 
 ---
 
-**Last Updated:** 2026-05-19  
-**Tested With:** Aspose.3D 24.11 for Java  
-**Author:** Aspose  
-
-{{< blocks/products/products-backtop-button >}}
+**Cập nhật lần cuối:** 2026-05-19  
+**Kiểm tra với:** Aspose.3D 24.11 for Java  
+**Tác giả:** Aspose  
 
 ## Hướng Dẫn Liên Quan
 
 - [Cách Tách Mesh Theo Vật Liệu trong Java Sử dụng Aspose.3D](/3d/java/3d-mesh-data/split-meshes-by-material/)
 - [Nhúng Texture FBX trong Java – Áp Dụng Vật Liệu cho Đối Tượng 3D với Aspose.3D](/3d/java/geometry/apply-materials-to-3d-objects/)
 - [Cách Xuất Cảnh sang FBX và Lấy Thông Tin Cảnh 3D trong Java](/3d/java/3d-scenes-and-models/get-scene-information/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

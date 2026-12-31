@@ -11,10 +11,6 @@ url: /hu/net/animation/property-to-document/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan animáljunk kockát 3D jelenetekben az Aspose.3D for .NET segítségével
 
 ## Bevezetés
@@ -177,19 +173,21 @@ Látogasd meg az [Aspose.3D fórumot](https://forum.aspose.com/c/3d/18) támogat
 
 Igen, ideiglenes licenc [itt](https://purchase.aspose.com/temporary-license/).
 
-## További GYIK (AI‑optimalizált)
+### Q6: Animálhatok más tulajdonságokat, például forgást vagy méretezést?
 
-**Q: Animálhatok más tulajdonságokat, például forgást vagy méretezést?**  
-A: Természetesen. Használd a `cube1.Transform.FindProperty("Rotation")` vagy `"Scale"` metódusokat, és köss kulcskocka‑sorozatot ugyanúgy.
+Természetesen. Használd a `cube1.Transform.FindProperty("Rotation")` vagy `"Scale"` metódusokat, és köss kulcskocka‑sorozatot ugyanúgy.
 
-**Q: Az Aspose.3D támogat-e más kulcskocka‑interpolációs típusokat a Bezier és Linear mellett?**  
-A: Igen, támogatja az `Interpolation.Step` és `Interpolation.Cubic` típusokat is a nagyobb kontroll érdekében.
+### Q7: Az Aspose.3D támogat-e más kulcskocka‑interpolációs típusokat a Bezier és Linear mellett?
 
-**Q: Hogyan tekinthetem előre az animációt exportálás előtt?**  
-A: Az Aspose.3D egyszerű nézőt biztosít az API‑jában; alternatívaként betöltheted az exportált FBX‑et egy 3D nézőbe, például az Autodesk FBX Review‑ba.
+Igen, támogatja az `Interpolation.Step` és `Interpolation.Cubic` típusokat is a nagyobb kontroll érdekében.
 
-**Q: Lehetséges egyszerre több kockát animálni?**  
-A: Hozz létre külön node‑okat minden kockához, szerezd meg a megfelelő tulajdonságokat, és köss független kulcskocka‑sorozatokat.
+### Q8: Hogyan tekinthetem előre az animációt exportálás előtt?
+
+Az Aspose.3D egyszerű nézőt biztosít az API‑jában; alternatívaként betöltheted az exportált FBX‑et egy 3D nézőbe, például az Autodesk FBX Review‑ba.
+
+### Q9: Lehetséges egyszerre több kockát animálni?
+
+Hozz létre külön node‑okat minden kockához, szerezd meg a megfelelő tulajdonságokat, és köss független kulcskocka‑sorozatokat.
 
 ## Összegzés
 
@@ -197,13 +195,6 @@ Gratulálunk! Most már **tudod, hogyan animálj kockát** egy 3D jelenetben az 
 
 ---
 
-**Last Updated:** 2026-03-28  
-**Tested With:** Aspose.3D 24.11 for .NET  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Utolsó frissítés:** 2026-03-28  
+**Tesztelve:** Aspose.3D 24.11 for .NET  
+**Szerző:** Aspose  

@@ -7,10 +7,6 @@ weight: 14
 url: /ar/net/loading-and-saving/draco/encode-scene-as-point-cloud/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # مشهد الترميز كـ Point Cloud
 
 ## مقدمة
@@ -66,9 +62,3 @@ FileFormat.Draco.Encode(sphere, outputPath + outputFileName, saveOptions);
  قم بزيارة منتدى Aspose.3D[هنا](https://forum.aspose.com/c/3d/18) لدعم المجتمع والمناقشات.
 ### هل أحتاج إلى ترخيص مؤقت للاختبار؟
  نعم، إذا كنت تقوم باختبار المكتبة، فيمكنك الحصول على ترخيص مؤقت[هنا](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

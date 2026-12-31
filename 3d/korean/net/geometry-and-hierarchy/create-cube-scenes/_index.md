@@ -15,10 +15,6 @@ url: /ko/net/geometry-and-hierarchy/create-cube-scenes/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.3D for .NET으로 큐브 씬 만들기
 
 ## 소개
@@ -164,13 +160,6 @@ A: [여기](https://purchase.aspose.com/temporary-license/)에서 임시 라이�
 
 ---
 
-**Last Updated:** 2026-04-12  
-**Tested With:** Aspose.3D for .NET 24.11 (latest at time of writing)  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**마지막 업데이트:** 2026-04-12  
+**테스트 환경:** Aspose.3D for .NET 24.11 (latest at time of writing)  
+**작성자:** Aspose  

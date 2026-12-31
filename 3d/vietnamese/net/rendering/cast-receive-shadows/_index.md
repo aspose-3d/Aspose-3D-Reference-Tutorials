@@ -7,10 +7,6 @@ weight: 10
 url: /vi/net/rendering/cast-receive-shadows/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Làm chủ bóng trong kết xuất 3D với Aspose.3D cho .NET
 
 ## Giới thiệu
@@ -75,9 +71,3 @@ Trả lời: Có, Aspose.3D hỗ trợ nhiều định dạng tệp 3D, khiến 
  Đáp: Có, bạn có thể tìm sự hỗ trợ và tương tác với cộng đồng trên[Diễn đàn Aspose.3D](https://forum.aspose.com/c/3d/18).
 ### Hỏi: Tôi có thể dùng thử Aspose.3D trước khi mua không?
  Đ: Chắc chắn rồi! Khám phá thư viện với bản dùng thử miễn phí có sẵn[đây](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

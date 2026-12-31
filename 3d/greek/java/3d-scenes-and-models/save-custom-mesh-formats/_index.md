@@ -70,10 +70,6 @@ url: /el/java/3d-scenes-and-models/save-custom-mesh-formats/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να μετατρέψετε το FBX σε mesh και να γράψετε δυαδικά αρχεία σε Java
 
 ## Εισαγωγή
@@ -119,7 +115,9 @@ import com.aspose.threed.*;
 
 import java.io.*;
 import java.util.List;
-```## Βήμα 1: φόρτωση του 3D μοντέλου (convert fbx to mesh)
+```
+
+## Βήμα 1: φόρτωση του 3D μοντέλου (convert fbx to mesh)
 
 ```java
 Scene scene = new Scene();
@@ -151,7 +149,9 @@ import java.io.*;
 import java.util.List;
 import com.aspose.threed.*;
 
-````java
+```
+
+```java
 try (DataOutputStream writer = new DataOutputStream(new BufferedOutputStream(new FileOutputStream("Your Document Directory" + "Save3DMeshesInCustomBinaryFormat_out")))) {    scene.getRootNode().accept(new NodeVisitor() {
         @Override
         public boolean call(Node node) {
@@ -237,10 +237,3 @@ A: Επεκτείνετε την ενότητα κεφαλίδας με αριθ
 - [Αποθήκευση 3D Σκηνών σε Java με Aspose.3D – Μετατροπή 3D Αρχείων Αποτελεσματικά](/3d/java/load-and-save/save-3d-scenes/)
 - [Μάθετε Πώς να Τριγωνοποιήσετε Meshes για Βελτιστοποιημένη Απόδοση σε Java Χρησιμοποιώντας Aspose.3D](/3d/java/geometry/triangulate-meshes-for-optimized-rendering/)
 - [Μετατροπή Mesh σε FBX και Ορισμός Χρώματος Υλικού σε Java 3D χρησιμοποιώντας Aspose.3D](/3d/java/geometry/share-mesh-geometry-data/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

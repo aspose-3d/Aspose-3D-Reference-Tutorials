@@ -8,10 +8,6 @@ url: /net/geometry-and-hierarchy/setup-normals-cube/
 date: 2026-01-22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Setting Up Normals on Cube
 
 ## Introduction
@@ -131,10 +127,3 @@ A5: Explore the extensive [documentation](https://reference.aspose.com/3d/net/) 
 **Last Updated:** 2026-01-22  
 **Tested With:** Aspose.3D for .NET (latest stable release)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

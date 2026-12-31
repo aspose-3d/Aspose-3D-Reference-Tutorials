@@ -34,10 +34,6 @@ url: /ko/java/point-clouds/create-point-clouds-java/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java와 Aspose 3D API를 사용하여 메쉬를 포인트 클라우드로 변환하기
 
 많은 그래픽, 시뮬레이션 및 데이터 시각화 프로젝트에서 3D 메쉬를 **포인트 클라우드**로 변환해야 합니다. 이 튜토리얼에서는 Java용 **Aspose 3D API**를 사용하여 **메쉬를 포인트 클라우드로 변환하는 방법**을 보여주고, 결과를 압축된 DRACO 파일로 저장합니다. 끝까지 따라오면 몇 줄의 코드만으로 렌더링 엔진, AI 파이프라인 또는 AR/VR 애플리케이션에 사용할 수 있는 준비된 포인트 클라우드 파일을 얻을 수 있습니다.
@@ -135,15 +131,8 @@ A: 자세한 API 레퍼런스는 [documentation](https://reference.aspose.com/3d
 **테스트 환경:** Aspose.3D Java 24.12  
 **작성자:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 
 - [aspose 3d 포인트 클라우드 - Aspose.3D for Java를 사용하여 3D 씬을 포인트 클라우드로 내보내기](/3d/java/point-clouds/export-3d-scenes-point-clouds-java/)
 - [Java에서 구체를 사용해 Aspose 3D 포인트 클라우드 생성](/3d/java/point-clouds/generate-point-clouds-spheres-java/)
 - [PLY 파일 Java 가져오기 – PLY 포인트 클라우드 무결점 로드](/3d/java/point-clouds/load-ply-point-clouds-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -54,10 +54,6 @@ url: /es/java/animations/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo animar objetos 3d con ruta de cámara en Java
 
 ## Introducción
@@ -164,10 +160,3 @@ R: Mantén un número razonable de fotogramas clave, reutiliza pistas de animaci
 - [Cómo posicionar la cámara e inicializar la escena 3D en Java | Tutorial de Aspose.3D](/3d/java/animations/set-up-target-camera/)
 - [Interpolación lineal 3D - Cómo animar escenas 3D en Java – Añadir propiedades de animación con Aspose.3D](/3d/java/animations/add-animation-properties-to-scenes/)
 - [Cómo exportar la escena a FBX y obtener información de la escena 3D en Java](/3d/java/3d-scenes-and-models/get-scene-information/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

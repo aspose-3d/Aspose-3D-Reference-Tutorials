@@ -7,10 +7,6 @@ weight: 11
 url: /cs/net/meshes/generate-uv-coordinates/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Generování UV souřadnic
 
 ## Úvod
@@ -80,9 +76,3 @@ Bezplatná zkušební verze má určitá omezení funkcí, ale můžete si vyzko
  Ano, můžete získat a[dočasná licence](https://purchase.aspose.com/temporary-license/) pro testování a hodnocení.
 ### Otázka: Kde najdu další návody a zdroje?
  Prozkoumat[Aspose.3D dokumentace](https://reference.aspose.com/3d/net/) pro komplexní návody a příklady.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

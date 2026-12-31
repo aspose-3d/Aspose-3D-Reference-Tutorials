@@ -7,10 +7,6 @@ weight: 11
 url: /id/net/materials/dump-embedded-textures/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuang Tekstur Tersemat
 
 ## Perkenalan
@@ -77,9 +73,3 @@ J: Aspose.3D terutama mendukung bahasa .NET, namun Anda dapat menjelajahi wrappe
  A: Ya, lisensi sementara tersedia[Di Sini](https://purchase.aspose.com/temporary-license/).
 ### T: Di mana saya dapat menemukan dokumentasi komprehensif untuk Aspose.3D?
  J: Dokumentasinya dapat diakses[Di Sini](https://reference.aspose.com/3d/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

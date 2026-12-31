@@ -53,10 +53,6 @@ url: /ru/java/geometry/apply-pbr-materials-to-objects/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как экспортировать STL в Java – Создать 3D сцену с Aspose.3D
 
 ## Введение
@@ -195,10 +191,3 @@ scene.save(MyDir + "PBR_Material_Box_Out.stl", FileFormat.STLASCII);
 - [Создать 3D сцену Java с Aspose 3D Java](/3d/java/3d-scenes-and-models/)
 - [Как экспортировать сцену в FBX и получить информацию о 3D сцене в Java](/3d/java/3d-scenes-and-models/get-scene-information/)
 - [Как экспортировать OBJ — изменение ориентации плоскости для точного позиционирования 3D сцены в Java](/3d/java/3d-scenes-and-models/change-plane-orientation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

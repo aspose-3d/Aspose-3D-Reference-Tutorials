@@ -56,10 +56,6 @@ url: /ja/java/linear-extrusion/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 形状を押し出す方法 – Javaで線形押し出しによる3Dモデルの作成
 
 Java アプリケーションで **形状を押し出す方法** に興味があるなら、ここが適切な場所です。このチュートリアルでは Aspose.3D for Java の線形押し出し機能を順に解説し、シンプルな 2‑D プロファイルを完全な 3‑D モデルに変換する方法を示します。CAD スタイルのビューアやゲームアセットパイプラインの構築、あるいはジオメトリの実験であれ、線形押し出しをマスターすれば、数行のコードで複雑な形状を作成する自信が得られます。
@@ -163,9 +159,3 @@ A: はい、「ねじれの適用」と「ツイストオフセットの使用�
 **最終更新日:** 2026-05-24  
 **テスト環境:** Aspose.3D for Java 24.11  
 **作者:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

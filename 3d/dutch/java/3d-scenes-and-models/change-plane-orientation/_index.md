@@ -75,10 +75,6 @@ url: /nl/java/3d-scenes-and-models/change-plane-orientation/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe maak je een hellend vlak in Java en exporteer een OBJ-bestand
 
 ## Introductie
@@ -205,19 +201,12 @@ Door een aangepaste up‑vector in te stellen, kun je **create sloped plane java
 
 ---
 
-**Last Updated:** 2026-12-29  
-**Tested With:** Aspose.3D for Java 24.11  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-12-29  
+**Getest met:** Aspose.3D for Java 24.11  
+**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 
 - [Model exporteren naar FBX met quaternionen in Java met Aspose.3D](/3d/java/geometry/transform-3d-nodes-with-quaternions/)
 - [Leer PLY-bestanden exporteren in Java met Aspose.3D – hoe PLY exporteren](/3d/java/point-clouds/ply-export-point-clouds-java/)
 - [3D‑scènes opslaan in Java met Aspose.3D – 3D‑bestanden efficiënt converteren](/3d/java/load-and-save/save-3d-scenes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

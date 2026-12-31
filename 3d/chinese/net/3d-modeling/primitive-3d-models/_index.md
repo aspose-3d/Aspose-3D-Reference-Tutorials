@@ -8,10 +8,6 @@ url: /zh/net/3d-modeling/primitive-3d-models/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.3D 创建 3D 盒子和圆柱体模型
 
 ## 介绍
@@ -136,15 +132,8 @@ A5: 有，您可以在 [documentation](https://reference.aspose.com/3d/net/) 中
 
 ---
 
-**Last Updated:** 2026-03-26  
-**Tested With:** Aspose.3D 24.11 for .NET  
-**Author:** Aspose  
+**最后更新：** 2026-03-26  
+**测试环境：** Aspose.3D 24.11 for .NET  
+**作者：** Aspose  
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

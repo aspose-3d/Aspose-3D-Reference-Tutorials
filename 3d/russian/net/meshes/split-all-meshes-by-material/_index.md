@@ -7,10 +7,6 @@ weight: 21
 url: /ru/net/meshes/split-all-meshes-by-material/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Разделение всех сеток сцены по материалу
 
 ## Введение
@@ -72,9 +68,3 @@ Aspose.3D в первую очередь разработан для .NET, но 
  Посетить[Форум Aspose.3D](https://forum.aspose.com/c/3d/18) за поддержку сообщества и обсуждения.
 ### 5. Могу ли я получить временную лицензию?
  Да, вы можете получить временную лицензию[здесь](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -10,10 +10,6 @@ url: /cs/net/3d-scene/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak uložit mesh v 3D scénách s Aspose.3D
 
 ## Úvod
@@ -89,10 +85,3 @@ A: Aspose nabízí trvalé i předplatné licence; pro vyhodnocení je k dispozi
 **Poslední aktualizace:** 2026-03-26  
 **Testováno s:** Aspose.3D for .NET 24.11  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

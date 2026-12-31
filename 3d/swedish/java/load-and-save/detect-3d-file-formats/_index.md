@@ -9,10 +9,6 @@ url: /sv/java/load-and-save/detect-3d-file-formats/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så läser du 3D-filer i Java med Aspose.3D
 
 ## Introduktion
@@ -111,12 +107,10 @@ A4: Ja, du kan utforska funktionerna i Aspose.3D genom att skaffa en gratis prov
 
 A5: Besök [Aspose.3D forum](https://forum.aspose.com/c/3d/18) för att få hjälp från communityn och experter.
 
-**Additional Q&A**
-
-**Q: Fungerar detekterings‑API:t med krypterade eller lösenordsskyddade filer?**  
+### Q6: Fungerar detekterings‑API:t med krypterade eller lösenordsskyddade filer?
 A: API:t läser bara filens header, så kryptering som döljer headern kommer att göra att detektering returnerar `UNKNOWN`. Dekryptera filen först.
 
-**Q: Kan jag detektera formatet på en fil som lagras i en byte‑array?**  
+### Q7: Kan jag detektera formatet på en fil som lagras i en byte‑array?
 A: Ja, använd överlagringen `FileFormat.detect(byte[] data)` för att skicka de råa bytena direkt.
 
 ## Slutsats
@@ -128,10 +122,3 @@ I den här handledningen gick vi igenom **how to read 3d** filer i Java genom at
 **Senast uppdaterad:** 2026-03-02  
 **Testad med:** Aspose.3D 24.11 for Java  
 **Författare:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

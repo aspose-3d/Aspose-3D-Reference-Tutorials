@@ -7,10 +7,6 @@ weight: 19
 url: /hi/net/geometry-and-hierarchy/transformation-node-euler-angles/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # यूलर एंगल्स द्वारा ट्रांसफॉर्मिंग नोड
 
 ## परिचय
@@ -49,7 +45,6 @@ Scene scene = new Scene();
 ```
 
  का उपयोग करके एक नया 3D दृश्य बनाकर प्रारंभ करें`Scene` कक्षा।
-
 
 ## चरण 2: आदिम बॉक्स का उपयोग करके जाल बनाएं
 
@@ -119,9 +114,3 @@ A1: Aspose.3D विभिन्न 3D फ़ाइल स्वरूपों 
 ### Q5: सहायता की आवश्यकता है या विशिष्ट प्रश्न हैं?
 
  A5: पर जाएँ[Aspose.3D फोरम](https://forum.aspose.com/c/3d/18) सामुदायिक समर्थन के लिए.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

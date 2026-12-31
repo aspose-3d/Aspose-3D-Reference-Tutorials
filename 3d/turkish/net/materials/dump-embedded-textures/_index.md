@@ -7,10 +7,6 @@ weight: 11
 url: /tr/net/materials/dump-embedded-textures/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gömülü Dokuları Atma
 
 ## giriiş
@@ -77,9 +73,3 @@ C: Aspose.3D öncelikle .NET dillerini destekler ancak diğer diller için sarma
  C: Evet, geçici lisans mevcut[Burada](https://purchase.aspose.com/temporary-license/).
 ### S: Aspose.3D için kapsamlı belgeleri nerede bulabilirim?
  C: Dokümantasyona erişilebilir[Burada](https://reference.aspose.com/3d/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

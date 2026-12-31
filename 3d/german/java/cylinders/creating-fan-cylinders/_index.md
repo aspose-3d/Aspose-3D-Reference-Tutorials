@@ -50,10 +50,6 @@ url: /de/java/cylinders/creating-fan-cylinders/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man eine zylindrische Ventilatorform mit Aspose.3D für Java erstellt
 
 ## Einführung
@@ -198,11 +194,3 @@ A: Erwerben Sie eine [hier](https://purchase.aspose.com/temporary-license/), um 
 - [Wie man Zylinder‑Modelle mit Aspose.3D für Java erstellt](/3d/java/cylinders/)
 - [Aspose Temporäre Lizenz – Zylinder mit versetztem Oberteil erstellen (Java)](/3d/java/cylinders/creating-cylinders-with-offset-top/)
 - [Wie man die Ebenen‑Orientierung ändert und OBJ in Java exportiert](/3d/java/3d-scenes-and-models/change-plane-orientation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

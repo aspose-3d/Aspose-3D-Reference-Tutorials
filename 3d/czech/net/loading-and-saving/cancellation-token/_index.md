@@ -7,10 +7,6 @@ weight: 10
 url: /cs/net/loading-and-saving/cancellation-token/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Použití CancellationToken
 
 ## Úvod
@@ -126,9 +122,3 @@ Gratulujeme! Úspěšně jste prošli procesem používání Aspose.3D for .NET 
 ### Q5: Jaká je nejnovější verze Aspose.3D pro .NET?
 
  A5: Zůstaňte v aktuálním stavu kontrolou[stránka ke stažení](https://releases.aspose.com/3d/net/) pro nejnovější vydání.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

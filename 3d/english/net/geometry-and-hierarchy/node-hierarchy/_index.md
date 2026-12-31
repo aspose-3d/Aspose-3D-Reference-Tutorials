@@ -8,10 +8,6 @@ url: /net/geometry-and-hierarchy/node-hierarchy/
 date: 2026-01-20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Add Child Nodes and Understand Node Hierarchy
 
 ## Introduction
@@ -165,10 +161,3 @@ You’ve now learned how to **add child nodes**, create a robust node hierarchy,
 **Last Updated:** 2026-01-20  
 **Tested With:** Aspose.3D 24.11 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -11,10 +11,6 @@ url: /el/java/transforming-3d-meshes/generate-tangent-binormal-data/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να τριγωνοποιήσετε το πλέγμα και να δημιουργήσετε δεδομένα εφαπτομένης και δυϊδικής για 3D πλέγματα σε Java
 
 Η δημιουργία ρεαλιστικών 3‑Δ γραφικών συχνά εξαρτάται από **πώς να τριγωνοποιήσετε το πλέγμα** και στη συνέχεια τον υπολογισμό των εφαπτομένων του πλέγματος για σωστή σκίαση. Σε αυτό το σεμινάριο θα μάθετε βήμα‑βήμα πώς να τριγωνοποιήσετε ένα πλέγμα, να δημιουργήσετε δεδομένα εφαπτομένης και δυϊδικής, και να αποθηκεύσετε τη ενημερωμένη σκηνή — όλα χρησιμοποιώντας **Aspose.3D Java**. Στο τέλος, θα έχετε μια σταθερή, έτοιμη για παραγωγή ροή εργασίας που μπορείτε να ενσωματώσετε σε οποιοδήποτε pipeline 3‑Δ βασισμένο σε Java.
@@ -62,7 +58,6 @@ MyDir = MyDir + "document.fbx";
 Scene scene = new Scene();
 scene.open(MyDir);
 ````
-
 
 > **Συμβουλή:** Αντικαταστήστε το `"Your Document Directory"` με την απόλυτη διαδρομή στον υπολογιστή σας και βεβαιωθείτε ότι το όνομα αρχείου ταιριάζει με το πραγματικό αρχείο FBX που θέλετε να επεξεργαστείτε.
 
@@ -115,10 +110,3 @@ scene.save("BuildTangentAndBinormalData_out.fbx", FileFormat.FBX7400ASCII);
 **Τελευταία Ενημέρωση:** 2026-03-18  
 **Δοκιμάστηκε Με:** Aspose.3D for Java 24.11  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

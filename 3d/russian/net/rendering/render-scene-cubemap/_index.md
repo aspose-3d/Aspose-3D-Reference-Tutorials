@@ -7,10 +7,6 @@ weight: 14
 url: /ru/net/rendering/render-scene-cubemap/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Рендеринг сцены в кубическую карту с шестью гранями
 
 ## Введение
@@ -92,9 +88,3 @@ cubemap.Save(fileNames, ImageFormat.Png);
 Абсолютно! Aspose.3D поддерживает рендеринг анимированных 3D-сцен.
 ### Вопрос: Где я могу найти подробную документацию?
  Обратитесь к[Документация Aspose.3D](https://reference.aspose.com/3d/net/) для более подробной информации.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

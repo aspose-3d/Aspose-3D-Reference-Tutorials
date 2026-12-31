@@ -9,10 +9,6 @@ url: /id/net/license/
 weight: 36
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # License
 
 ## Introduction
@@ -81,19 +77,12 @@ A: Tentu – sematkan file `.lic` sebagai embedded resource dan muat melalui str
 
 ---
 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
-
 ## License Tutorials
 ### [Applying License to Aspose.3D for .NET](./apply-license/)
 Unlock the power of Aspose.3D for .NET by applying a license seamlessly. Follow our step-by-step guide for a smooth integration experience.
 
 ---
 
-**Last Updated:** 2026-01-25  
-**Tested With:** Aspose.3D 24.11 for .NET  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-01-25  
+**Diuji Dengan:** Aspose.3D 24.11 for .NET  
+**Penulis:** Aspose

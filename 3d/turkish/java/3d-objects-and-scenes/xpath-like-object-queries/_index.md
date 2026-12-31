@@ -59,10 +59,6 @@ url: /tr/java/3d-objects-and-scenes/xpath-like-object-queries/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 3D sahnesinde isimle nesneleri seçme – Aspose.3D ile XPath‑benzeri sorgular
 
 ## Giriş  
@@ -225,16 +221,9 @@ Artık Java 3D sahnelerinde XPath‑benzeri sorgularla **isimle nesneleri seçme
 
 ---
 
-**Last Updated:** 2026-10-03  
-**Tested With:** Aspose.3D for Java 24.11  
-**Author:** Aspose  
-
-
-
-
-
-
-
+**Son Güncelleme:** 2026-10-03  
+**Test Edilen Versiyon:** Aspose.3D for Java 24.11  
+**Yazar:** Aspose  
 
 ```java
 import com.aspose.threed.*;
@@ -248,11 +237,3 @@ import java.util.List;
 - [Aspose.3D ile Java'da XPath Kullanarak Küre Yarıçapını Değiştirme](/3d/java/3d-objects-and-scenes/)
 - [Aspose.3D ile Java'da 3D Sahne Okuma](/3d/java/load-and-save/read-existing-3d-scenes/)
 - [Aspose.3D Java API Kullanarak Bir Düğüm Üzerine Geometrik Dönüşümler Uygulama](/3d/java/geometry/expose-geometric-transformations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

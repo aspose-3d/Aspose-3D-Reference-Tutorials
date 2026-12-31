@@ -7,10 +7,6 @@ weight: 15
 url: /vi/net/geometry-and-hierarchy/mesh-geometry-data/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Làm việc với dữ liệu hình học lưới
 
 ## Giới thiệu
@@ -132,9 +128,3 @@ Câu trả lời 1: Aspose.3D được thiết kế chủ yếu cho .NET, nhưng
 ### Câu hỏi 5: Định dạng tệp nào được hỗ trợ để lưu cảnh 3D?
 
  Câu trả lời 5: Aspose.3D hỗ trợ nhiều định dạng tệp khác nhau, bao gồm FBX, STL, v.v. Tham khảo đến[tài liệu](https://reference.aspose.com/3d/net/) để có danh sách đầy đủ.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

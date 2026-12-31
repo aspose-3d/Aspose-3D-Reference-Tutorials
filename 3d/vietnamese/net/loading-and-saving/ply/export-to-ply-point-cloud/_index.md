@@ -7,10 +7,6 @@ weight: 16
 url: /vi/net/loading-and-saving/ply/export-to-ply-point-cloud/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xuất sang định dạng PLY dưới dạng Point Cloud
 
 ## Giới thiệu
@@ -65,9 +61,3 @@ Aspose.3D hỗ trợ nhiều khung .NET khác nhau, đảm bảo khả năng tư
  Có, hãy khám phá các tính năng bằng[dùng thử miễn phí](https://releases.aspose.com/) trước khi đưa ra cam kết.
 ### 5. Làm cách nào để có được giấy phép tạm thời?
  Để biết các tùy chọn cấp phép tạm thời, hãy truy cập[liên kết này](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

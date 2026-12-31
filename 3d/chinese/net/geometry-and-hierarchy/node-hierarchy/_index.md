@@ -7,10 +7,6 @@ weight: 16
 url: /zh/net/geometry-and-hierarchy/node-hierarchy/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 了解节点层次结构
 
 ## 介绍
@@ -135,9 +131,3 @@ A4：当然！ Aspose.3D 用途广泛，可以集成到游戏开发项目中。
 ### Q5: 临时许可证和正式许可证有什么区别？
 
 A5：临时许可证提供用于评估目的的短期访问，而完整许可证则提供无限制的使用。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

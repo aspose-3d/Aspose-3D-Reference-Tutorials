@@ -9,10 +9,6 @@ url: /th/net/3d-modeling/linear-extrusion/twist-offset-in-linear-extrusion/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีเพิ่มการบิด (Twist) ใน Linear Extrusion ด้วย Aspose.3D สำหรับ .NET
 
 ## การแนะนำ
@@ -154,10 +150,3 @@ A7: การบิด (บิด) จะหมุนโปรไฟล์อย
 **อัปเดตล่าสุด:** 23 มีนาคม 2026
 **ทดสอบกับ:** Aspose.3D สำหรับ .NET (เวอร์ชันล่าสุด)
 **ผู้พัฒนา:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -54,10 +54,6 @@ url: /cs/java/geometry/create-3d-cube-scene/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 3D Graphics Tutorial: Vytvořte 3D scénu s kostkou pomocí Aspose.3D
 
 ## Úvod
@@ -184,20 +180,12 @@ A: Dočasnou licenci můžete získat [here](https://purchase.aspose.com/tempora
 
 ---
 
-**Last Updated:** 2026-05-14  
-**Tested With:** Aspose.3D for Java 24.11  
-**Author:** Aspose  
+**Poslední aktualizace:** 2026-05-14  
+**Testováno s:** Aspose.3D for Java 24.11  
+**Autor:** Aspose  
 
 ## Související tutoriály
 
 - [Vytvořit 3D scénu v Java - Použít PBR materiály s Aspose.3D](/3d/java/geometry/apply-pbr-materials-to-objects/)
 - [java 3d graphics tutorial – Spojit matice Aspose.3D](/3d/java/geometry/transform-3d-nodes-with-matrices/)
 - [Vytvořit animovanou 3D scénu v Java – Aspose.3D tutoriál](/3d/java/animations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

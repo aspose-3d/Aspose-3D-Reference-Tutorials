@@ -7,10 +7,6 @@ weight: 22
 url: /vi/net/geometry-and-hierarchy/triangulate-mesh/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưới tam giác
 
 ## Giới thiệu
@@ -108,10 +104,3 @@ A2: Chắc chắn rồi. Aspose.3D có thể được tích hợp liền mạch 
 ### Câu hỏi 5: Tôi có thể dùng thử Aspose.3D miễn phí trước khi mua không?
 
  A5: Chắc chắn rồi! Bạn có thể tải xuống phiên bản dùng thử miễn phí[đây](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

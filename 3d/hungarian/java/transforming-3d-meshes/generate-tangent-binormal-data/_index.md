@@ -11,10 +11,6 @@ url: /hu/java/transforming-3d-meshes/generate-tangent-binormal-data/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan trianguláljunk hálót és generáljunk tangent‑ és binormális adatokat 3D hálókhoz Java‑ban
 
 A valósághű 3‑D grafika gyakran azon múlik, **hogyan trianguláljunk hálót**, majd a megfelelő árnyaláshoz kiszámítsuk a háló tangenseit. Ebben az útmutatóban lépésről‑lépésre megtanulod, hogyan triangulálj egy hálót, generálj tangent‑ és binormális adatokat, és mentsd el a frissített jelenetet – mindezt **Aspose.3D Java** segítségével. A végére egy stabil, termelés‑kész munkafolyamatod lesz, amelyet bármely Java‑alapú 3‑D pipeline‑ba beilleszthetsz.
@@ -112,10 +108,3 @@ A: Nyisd meg az exportált fájlt egy olyan 3‑D nézőben, amely megjeleníti 
 **Utoljára frissítve:** 2026-03-18  
 **Tesztelve:** Aspose.3D for Java 24.11  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

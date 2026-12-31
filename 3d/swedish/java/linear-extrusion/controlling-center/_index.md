@@ -71,10 +71,6 @@ url: /sv/java/linear-extrusion/controlling-center/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa 3D-mesh Java – Centrerad i linjär extrudering
 
 ## Introduktion
@@ -228,20 +224,12 @@ Genom att slutföra denna **java 3d graphics tutorial** vet du nu hur du **creat
 
 ---
 
-**Last Updated:** 2026-06-13  
-**Tested With:** Aspose.3D for Java 24.11  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-06-13  
+**Testad med:** Aspose.3D for Java 24.11  
+**Författare:** Aspose
 
 ## Relaterade handledningar
 
 - [Skapa 3D‑extrudering Java med Aspose.3D](/3d/java/linear-extrusion/performing-linear-extrusion/)
 - [Hur man ställer in riktning i linjär extrudering med Aspose.3D för Java](/3d/java/linear-extrusion/setting-direction/)
 - [Skapa 3D‑scen med twist i linjär extrudering – Aspose.3D för Java](/3d/java/linear-extrusion/applying-twist/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

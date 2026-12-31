@@ -7,10 +7,6 @@ weight: 27
 url: /id/net/loading-and-saving/rvm
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dukungan PDMS RVM
 
 ## Perkenalan
@@ -23,15 +19,8 @@ Aspose.3D memungkinkan membaca atribut dari file eksternal dan mengintegrasikann
 
 [Baca tutorialnya: Membaca adegan dengan atribut](read-existing-attributes)
 
-
 ## Siap Memulai?
 
 Mulailah perjalanan dengan kemungkinan tak terbatas dengan Aspose.3D untuk .NET. Baik Anda seorang pemula atau pengembang berpengalaman, tutorial kami melayani semua tingkat keahlian. Ubah pengalaman pemodelan 3D Anda - jelajahi, buat, dan berinovasi dengan Aspose.3D untuk .NET.
 
 Siap untuk meningkatkan keterampilan pemodelan 3D Anda? Mulailah menjelajahi tutorialnya. Keluarkan potensi penuh Aspose.3D untuk .NET dan ciptakan karya 3D Anda dengan mudah.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

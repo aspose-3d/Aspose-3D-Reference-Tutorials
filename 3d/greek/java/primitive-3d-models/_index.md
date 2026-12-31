@@ -69,10 +69,6 @@ url: /el/java/primitive-3d-models/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή 3D σε FBX – Πρωτόγονη Μοντελοποίηση με Aspose.3D για Java  
 
 ## Εισαγωγή  
@@ -167,10 +163,3 @@ A: Λεπτομερή έγγραφα διατίθενται στην επίση�
 - [Δημιουργία Παιδικών Κόμβων και Εξαγωγή FBX σε Java με Aspose.3D](/3d/java/geometry/build-node-hierarchies/)
 - [Μετατροπή Πλέγματος σε FBX και Ορισμός Χρώματος Υλικού σε Java 3D](/3d/java/geometry/share-mesh-geometry-data/)
 - [Μετατροπή 3D σε FBX και Βελτιστοποίηση Αποθήκευσης σε Java με Aspose.3D](/3d/java/load-and-save/optimize-3d-file-saving/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

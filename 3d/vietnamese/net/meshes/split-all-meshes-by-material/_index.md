@@ -7,10 +7,6 @@ weight: 21
 url: /vi/net/meshes/split-all-meshes-by-material/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tách tất cả các mắt lưới của cảnh theo vật liệu
 
 ## Giới thiệu
@@ -72,9 +68,3 @@ Aspose.3D được thiết kế chủ yếu cho .NET, nhưng nó cung cấp kh�
  Tham quan[Diễn đàn Aspose.3D](https://forum.aspose.com/c/3d/18) để được cộng đồng hỗ trợ và thảo luận.
 ### 5. Tôi có thể xin giấy phép tạm thời không?
  Có, bạn có thể nhận được giấy phép tạm thời[đây](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

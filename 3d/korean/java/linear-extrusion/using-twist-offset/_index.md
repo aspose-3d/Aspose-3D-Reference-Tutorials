@@ -44,7 +44,7 @@ schemas:
   - name: Save the 3D Scene (Export 3d scene)
     text: '`save(String, FileFormat)` writes the scene to a file in the specified
       format. Finally, export the assembled scene to an OBJ file so you can view it
-      in any standard 3D viewer or import it into other pipelines. CODE_BLOCK_PLACEHOLDER_6_END
+      in any standard 3D viewer or import it into other pipelines.
       When the code runs successfully, you’ll find `TwistOffsetInLi'
   type: HowTo
 - questions:
@@ -68,10 +68,6 @@ title: Java에서 트위스트 오프셋 압출을 위한 Aspose 3D 라이선스
 url: /ko/java/linear-extrusion/using-twist-offset/
 weight: 15
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Java에서 트위스트 오프셋 압출을 위한 Aspose 3D 라이선스 사용
 
@@ -168,8 +164,6 @@ scene.save(MyDir + "TwistOffsetInLinearExtrusion.obj", FileFormat.WAVEFRONTOBJ);
 ### 단계 6: 3D 씬 저장 (3d 씬 내보내기)
 `save(String, FileFormat)`은 지정된 형식으로 씬을 파일에 기록합니다. 마지막으로, 조립된 씬을 OBJ 파일로 내보내어 표준 3D 뷰어에서 확인하거나 다른 파이프라인으로 가져올 수 있습니다.
 
-CODE_BLOCK_PLACEHOLDER_6_END
-
 코드가 성공적으로 실행되면 지정된 디렉터리에서 `TwistOffsetInLinearExtrusion.obj` 파일을 찾을 수 있으며, Blender, MeshLab 또는 기타 CAD 소프트웨어와 같은 도구에서 열 수 있습니다.
 
 ## 일반적인 문제 및 해결책
@@ -203,15 +197,8 @@ A: 예, 더 많은 예제와 심층 튜토리얼은 [documentation](https://refe
 **테스트 환경:** Aspose.3D for Java 24.11 (latest)  
 **작성자:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 
 - [Aspose.3D를 사용한 Java 3D 압출 만들기](/3d/java/linear-extrusion/performing-linear-extrusion/)
 - [선형 압출에서 트위스트를 사용한 3D 씬 만들기 – Aspose.3D for Java](/3d/java/linear-extrusion/applying-twist/)
 - [Aspose.3D for Java로 선형 압출 방향 설정 방법](/3d/java/linear-extrusion/setting-direction/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

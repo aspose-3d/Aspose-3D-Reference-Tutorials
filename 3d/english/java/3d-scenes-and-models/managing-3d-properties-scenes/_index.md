@@ -52,10 +52,6 @@ url: /java/3d-scenes-and-models/managing-3d-properties-scenes/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to set diffuse color in Java scenes using aspose 3d java
 
 ## Introduction
@@ -186,10 +182,3 @@ System.out.println("Property value: " + pdiffuse.getValue());
 **Last Updated:** 2026-12-13  
 **Tested With:** Aspose.3D for Java 24.11  
 **Author:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

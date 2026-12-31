@@ -52,10 +52,6 @@ url: /pl/java/geometry/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak stworzyć sześcian 3D w Javie z Aspose.3D i zastosować materiały PBR
 
 ## Wprowadzenie do tworzenia sześcianu 3D w Javie i stosowania materiałów PBR
@@ -169,20 +165,12 @@ A: The Aspose.3D GitHub repository and the official documentation site provide r
 
 ---
 
-**Last Updated:** 2026-08-17  
-**Tested With:** Aspose.3D for Java 24.12  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-08-17  
+**Testowano z:** Aspose.3D for Java 24.12  
+**Autor:** Aspose
 
 ## Powiązane samouczki
 
 - [How to Upgrade 3D Materials to PBR in Java with Aspose.3D](/3d/java/load-and-save/upgrade-materials-to-pbr/)
 - [How to Embed Texture in FBX with Java – Apply Materials to 3D Objects using Aspose.3D](/3d/java/geometry/apply-materials-to-3d-objects/)
 - [Java 3D Graphics Tutorial - Create a 3D Cube Scene with Aspose.3D](/3d/java/geometry/create-3d-cube-scene/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

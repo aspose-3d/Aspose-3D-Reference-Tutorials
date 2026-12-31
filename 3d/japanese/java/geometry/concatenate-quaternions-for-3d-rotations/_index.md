@@ -9,10 +9,6 @@ url: /ja/java/geometry/concatenate-quaternions-for-3d-rotations/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでAspose.3Dを使用して回転クォータニオンを設定する
 
 ## はじめに
@@ -159,10 +155,3 @@ A6: もちろんです。各フレームでクォータニオンを更新し、`
 **最終更新日:** 2026-02-12  
 **テスト済み:** Aspose.3D for Java 24.11（執筆時点での最新）  
 **作者:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 21
 url: /sv/net/geometry-and-hierarchy/transformation-node-matrix/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Transformering av nod genom transformationsmatris
 
 ## Introduktion
@@ -118,9 +114,3 @@ S2: Ja, du kan kombinera flera transformationer genom att multiplicera deras res
 ### F5: Var kan jag söka hjälp eller få kontakt med Aspose.3D-communityt?
 
  A5: Besök[Aspose.3D-forum](https://forum.aspose.com/c/3d/18) att ställa frågor, dela erfarenheter och få kontakt med andra utvecklare som använder Aspose.3D.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

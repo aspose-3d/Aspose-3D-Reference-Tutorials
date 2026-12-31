@@ -52,10 +52,6 @@ url: /hi/java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # कीफ़्रेम एनीमेशन बनाएं, Aspose.3D के साथ मेष डेटा संपीड़ित करें
 
 यदि आप जावा में **कीफ़्रेम एनीमेशन कैसे बनाएं** खोज रहे हैं जबकि अपने दृश्यों को हल्का रखें, तो आप सही जगह पर आए हैं। यह केंद्र Aspose.3D for Java के सबसे पूर्ण ट्यूटोरियल एकत्र करता है, लाइसेंसिंग मूल बातें से लेकर उन्नत मेष संपीड़न और की‑फ़्रेम एनीमेशन तक। चाहे आप रियल‑टाइम 3D एनीमेशन, प्रोडक्ट शोकेस, या वैज्ञानिक सिमुलेशन बना रहे हों, ये चरण‑दर‑चरण गाइड आपको सुगम गति और तेज़ लोड समय प्रदान करने में मदद करेंगे।
@@ -150,10 +146,3 @@ A: मेष सरलीकरण लागू करें, अनउपयो
 **अंतिम अपडेट:** 2026-12-13  
 **परीक्षण किया गया:** Aspose.3D for Java 24.12 (latest release)  
 **लेखक:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

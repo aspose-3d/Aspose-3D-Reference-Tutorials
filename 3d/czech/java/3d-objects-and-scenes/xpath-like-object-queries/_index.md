@@ -59,10 +59,6 @@ url: /cs/java/3d-objects-and-scenes/xpath-like-object-queries/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vyberte objekty podle názvu ve scéně Java 3D – dotazy podobné XPath s Aspose.3D
 
 ## Úvod  
@@ -229,13 +225,6 @@ Nyní víte, jak **vybrat objekty podle názvu** ve scénách Java 3D pomocí do
 **Testováno s:** Aspose.3D for Java 24.11  
 **Autor:** Aspose  
 
-
-
-
-
-
-
-
 ```java
 import com.aspose.threed.*;
 
@@ -248,11 +237,3 @@ import java.util.List;
 - [Jak použít XPath pro úpravu poloměru koule v Javě s Aspose.3D](/3d/java/3d-objects-and-scenes/)
 - [Číst 3D scény v Javě s Aspose.3D](/3d/java/load-and-save/read-existing-3d-scenes/)
 - [Použít geometrické transformace na uzel pomocí Aspose.3D Java API](/3d/java/geometry/expose-geometric-transformations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

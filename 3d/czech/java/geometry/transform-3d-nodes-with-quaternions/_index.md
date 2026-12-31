@@ -38,10 +38,6 @@ url: /cs/java/geometry/transform-3d-nodes-with-quaternions/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod modelu do FBX s kvaterniony v Javě pomocí Aspose.3D
 
 ## Úvod
@@ -188,11 +184,3 @@ A: Ano. Vytvořte objekt `Animation`, přidejte klíčové snímky do transforma
 - [Jak exportovat scénu do FBX a získat informace o 3D scéně v Javě](/3d/java/3d-scenes-and-models/get-scene-information/)
 - [Převod 3D do FBX a optimalizace ukládání v Javě s Aspose.3D](/3d/java/load-and-save/optimize-3d-file-saving/)
 - [Vytvoření Mesh Aspose Java – Transformace 3D uzlů pomocí Eulerových úhlů](/3d/java/geometry/transform-3d-nodes-with-euler-angles/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

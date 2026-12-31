@@ -40,10 +40,6 @@ url: /nl/java/point-clouds/
 weight: 34
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe maak je een puntwolk van een mesh en laad PLY in Java
 
 ## Introductie
@@ -150,8 +146,3 @@ A: Schakel `LoadOptions.setStreaming(true)` in en gebruik `PointCloudBuilder` om
 - [Hoe PLY exporteren - Puntwolken met Aspose.3D voor Java](/3d/java/point-clouds/export-point-clouds-ply-java/)
 - [aspose 3d puntwolk - Exporteer 3D‑scènes als puntwolken met Aspose.3D voor Java](/3d/java/point-clouds/export-3d-scenes-point-clouds-java/)
 - [Decodeer meshes efficiënt met Aspose.3D – java 3d graphics library](/3d/java/point-clouds/decode-meshes-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

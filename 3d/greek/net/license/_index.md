@@ -10,10 +10,6 @@ url: /el/net/license/
 weight: 36
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Άδεια
 
 ## Εισαγωγή
@@ -67,19 +63,12 @@ weight: 36
 
 ---
 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
-
 ## Μαθήματα Άδειας
 ### [Εφαρμογή Άδειας στο Aspose.3D για .NET](./apply-license/)
 Αποκτήστε τη δύναμη του Aspose.3D για .NET εφαρμόζοντας μια άδεια απρόσκοπτα. Ακολουθήστε τον βήμα‑βήμα οδηγό μας για μια ομαλή ενσωμάτωση.
 
 ---
 
-**Last Updated:** 2026-01-25  
-**Tested With:** Aspose.3D 24.11 for .NET  
-**Author:** Aspose
+**Τελευταία ενημέρωση:** 2026-01-25  
+**Δοκιμή με:** Aspose.3D 24.11 for .NET  
+**Συγγραφέας:** Aspose

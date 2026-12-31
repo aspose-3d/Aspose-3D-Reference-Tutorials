@@ -39,10 +39,6 @@ url: /ko/java/geometry/triangulate-meshes-for-optimized-rendering/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java와 Aspose.3D를 사용한 최적화된 렌더링을 위한 메쉬 삼각분할 방법
 
 메쉬 삼각분할은 복잡한 다각형 형상을 단순한 삼각형으로 변환하는 핵심 기술이며, 브라우저와 렌더링 엔진이 가장 효율적으로 처리합니다. 이 튜토리얼에서는 Aspose.3D for Java를 사용하여 **메쉬를 삼각분할하는 방법**을 배우게 되며, 이는 **렌더링 성능을 직접 향상**시키고 **장면을 FBX로 저장**하여 후속 파이프라인에 활용할 수 있습니다.
@@ -155,10 +151,3 @@ A: 지원 및 토론을 위해 Aspose.3D 커뮤니티 포럼을 [여기](https:/
 **마지막 업데이트:** 2026-05-24  
 **테스트 환경:** Aspose.3D for Java 24.11  
 **작성자:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

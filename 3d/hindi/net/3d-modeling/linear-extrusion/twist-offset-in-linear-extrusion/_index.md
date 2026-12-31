@@ -9,10 +9,6 @@ url: /hi/net/3d-modeling/linear-extrusion/twist-offset-in-linear-extrusion/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.3D for .NET का उपयोग करके Linear Extrusion में Twist कैसे जोड़ें
 
 ## परिचय
@@ -153,13 +149,6 @@ A7: एक twist extrusion की लंबाई के साथ प्रो�
 
 ---
 
-**Last Updated:** 2026-03-23  
-**Tested With:** Aspose.3D for .NET (latest release)  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**अंतिम अपडेट:** 2026-03-23  
+**परीक्षण किया गया:** Aspose.3D for .NET (latest release)  
+**लेखक:** Aspose  

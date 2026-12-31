@@ -10,10 +10,6 @@ url: /tr/java/geometry/concatenate-quaternions-for-3d-rotations/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java'da Aspose.3D Kullanarak Rotasyon Kuaterniyeni Ayarlama
 
 ## Giriiş
@@ -160,10 +156,3 @@ kesinlikle. Kuaterniyeni her karede güncelleyip `setRotation' ile yeniden çal�
 **Son Güncelleme:** 2026-02-12
 **Test Edilen:** Aspose.3D for Java 24.11 (yazım zamanındaki en son sürüm)
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

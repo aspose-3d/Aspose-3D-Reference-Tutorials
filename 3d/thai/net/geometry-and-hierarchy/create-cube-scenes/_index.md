@@ -15,10 +15,6 @@ url: /th/net/geometry-and-hierarchy/create-cube-scenes/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างฉากลูกบาศก์ด้วย Aspose.3D สำหรับ .NET
 
 ## บทนำ
@@ -168,10 +164,3 @@ A: รับลิขสิทธิ์ชั่วคราวได้ [ที
 **อัปเดตล่าสุด:** 2026-04-12  
 **ทดสอบด้วย:** Aspose.3D for .NET 24.11 (ล่าสุด ณ เวลาที่เขียน)  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

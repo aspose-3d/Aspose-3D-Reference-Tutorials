@@ -45,10 +45,6 @@ url: /zh-hant/java/transforming-3d-meshes/customize-mesh-memory-layout/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中將 mesh 轉換為三角形並自訂佈局
 
 ## 介紹
@@ -178,9 +174,3 @@ A: 可以，您可透過 [temporary license purchase](https://purchase.aspose.co
 - [學習如何使用 Aspose.3D 在 Java 中對 Mesh 進行三角化以優化渲染](/3d/java/geometry/triangulate-meshes-for-optimized-rendering/)
 - [如何在 Java 中計算 Mesh 法線並將法線加入 3D Mesh（使用 Aspose.3D）](/3d/java/3d-mesh-data/generate-mesh-data/)
 - [如何在 Java 中使用 Aspose.3D 按材質分割 Mesh](/3d/java/3d-mesh-data/split-meshes-by-material/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

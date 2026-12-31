@@ -7,10 +7,6 @@ weight: 10
 url: /vi/net/3d-modeling/linear-extrusion/center-in-linear-extrusion/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trung tâm đùn tuyến tính
 
 ## Giới thiệu
@@ -115,10 +111,3 @@ Trả lời 1: Aspose.3D chủ yếu hỗ trợ các ngôn ngữ .NET như C# v�
 ### Câu hỏi 5: Tôi có thể mua giấy phép Aspose.3D cho .NET ở đâu?
 
  A5: Mua giấy phép của bạn[đây](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -16,10 +16,6 @@ url: /hu/net/geometry-and-hierarchy/apply-pbr-material-to-box/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan alkalmazzunk PBR anyagot egy dobozra
 
 ## Bevezetés
@@ -152,8 +148,3 @@ A 3D grafika felfedezése az Aspose.3D for .NET segítségével végtelen kreat�
 **Utoljára frissítve:** 2026-04-12  
 **Tesztelve a következővel:** Aspose.3D 24.11 for .NET  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -43,7 +43,7 @@ schemas:
   - name: Save the 3D Scene (Export 3d scene)
     text: '`save(String, FileFormat)` writes the scene to a file in the specified
       format. Finally, export the assembled scene to an OBJ file so you can view it
-      in any standard 3D viewer or import it into other pipelines. CODE_BLOCK_PLACEHOLDER_6_END
+      in any standard 3D viewer or import it into other pipelines.
       When the code runs successfully, you’ll find `TwistOffsetInLi'
   type: HowTo
 - questions:
@@ -67,10 +67,6 @@ title: 在 Java 中使用 Aspose 3D 授權進行扭轉偏移擠出
 url: /zh-hant/java/linear-extrusion/using-twist-offset/
 weight: 15
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # 使用 Aspose 3D 授權於 Java 中的扭轉偏移擠出
 
@@ -167,8 +163,6 @@ scene.save(MyDir + "TwistOffsetInLinearExtrusion.obj", FileFormat.WAVEFRONTOBJ);
 ### 步驟 6：儲存 3D 場景（匯出 3D 場景）
 `save(String, FileFormat)` 會將場景寫入指定格式的檔案。最後，將組合好的場景匯出為 OBJ 檔，以便於任何標準 3D 檢視器檢視或匯入其他工作流程。
 
-CODE_BLOCK_PLACEHOLDER_6_END
-
 程式執行成功後，您會在指定目錄中找到 `TwistOffsetInLinearExtrusion.obj`，可直接於 Blender、MeshLab 或任何 CAD 軟體中開啟。
 
 ## 常見問題與解決方案
@@ -202,15 +196,8 @@ CODE_BLOCK_PLACEHOLDER_6_END
 **測試環境：** Aspose.3D for Java 24.11 (latest)  
 **作者：** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相關教學
 
 - [使用 Aspose.3D 建立 3D 擠出 (Java)](/3d/java/linear-extrusion/performing-linear-extrusion/)
 - [使用扭轉於線性擠出建立 3D 場景 – Aspose.3D for Java](/3d/java/linear-extrusion/applying-twist/)
 - [如何在 Aspose.3D for Java 中設定線性擠出的方向](/3d/java/linear-extrusion/setting-direction/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

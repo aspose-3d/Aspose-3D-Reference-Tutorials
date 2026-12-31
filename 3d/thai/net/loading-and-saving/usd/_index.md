@@ -7,10 +7,6 @@ weight: 27
 url: /th/net/loading-and-saving/usd
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # รองรับ OpenUSD
 
 ## การแนะนำ
@@ -30,9 +26,3 @@ Aspose.3D ช่วยให้เข้าถึงข้อมูลพื้�
 เริ่มต้นการเดินทางแห่งความเป็นไปได้ไร้ขีดจำกัดด้วย Aspose.3D สำหรับ .NET ไม่ว่าคุณจะเป็นมือใหม่หรือนักพัฒนาที่มีประสบการณ์ บทช่วยสอนของเรารองรับทุกระดับทักษะ พลิกโฉมประสบการณ์การสร้างแบบจำลอง 3 มิติของคุณ - สำรวจ สร้างสรรค์ และสร้างนวัตกรรมด้วย Aspose.3D สำหรับ .NET
 
 พร้อมที่จะยกระดับทักษะการสร้างแบบจำลอง 3 มิติของคุณแล้วหรือยัง? เริ่มสำรวจบทช่วยสอน ปลดปล่อยศักยภาพสูงสุดของ Aspose.3D สำหรับ .NET และปั้นผลงานชิ้นเอก 3D ของคุณได้อย่างง่ายดาย
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

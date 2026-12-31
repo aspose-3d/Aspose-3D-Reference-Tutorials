@@ -10,10 +10,6 @@ url: /ru/net/3d-scene/flip-coordinate-system/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как преобразовывать координаты в 3D‑сценах с помощью Aspose.3D для .NET
 
 ## Введение
@@ -128,10 +124,3 @@ A: Форум сообщества Aspose [здесь](https://forum.aspose.com/
 **Последнее обновление:** 26 марта 2026 г.
 **Протестировано с:** Aspose.3D для .NET (последняя версия)
 **Автор:** Aspose 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

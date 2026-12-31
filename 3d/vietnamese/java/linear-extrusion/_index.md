@@ -57,10 +57,6 @@ url: /vi/java/linear-extrusion/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Đùn Hình – Tạo Mô Hình 3D với Đùn Tuyến Tính trong Java
 
 Nếu bạn từng tự hỏi **cách đùn hình** trong một ứng dụng Java, bạn đang ở đúng nơi. Trong hướng dẫn này, chúng tôi sẽ khám phá các tính năng đùn tuyến tính của Aspose.3D for Java, cho bạn thấy cách biến các hồ sơ 2‑D đơn giản thành các mô hình 3‑D hoàn chỉnh. Dù bạn đang xây dựng một trình xem kiểu CAD, một quy trình tạo tài sản cho trò chơi, hay chỉ thử nghiệm với hình học, việc thành thạo đùn tuyến tính sẽ giúp bạn tự tin tạo ra các hình dạng phức tạp chỉ với vài dòng mã.
@@ -163,9 +159,3 @@ A: Có, các hướng dẫn “Applying Twist” và “Using Twist Offset” tr
 **Cập nhật lần cuối:** 2026-05-24  
 **Kiểm tra với:** Aspose.3D for Java 24.11  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

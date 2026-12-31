@@ -7,10 +7,6 @@ weight: 13
 url: /pl/net/loading-and-saving/ply/encode-mesh/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kodowanie siatki do formatu PLY
 
 ## Wstęp
@@ -62,9 +58,3 @@ Absolutnie! Aspose.3D obsługuje kodowanie różnych kształtów 3D, pozwalając
  Odwiedź forum Aspose.3D[Tutaj](https://forum.aspose.com/c/3d/18) nawiązać kontakt ze społecznością i poprosić o pomoc.
 ### 5. Czy dostępna jest bezpłatna wersja próbna Aspose.3D?
  Z pewnością! Poznaj możliwości Aspose.3D dzięki bezpłatnej wersji próbnej[Tutaj](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

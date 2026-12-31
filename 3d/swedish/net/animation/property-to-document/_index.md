@@ -10,10 +10,6 @@ url: /sv/net/animation/property-to-document/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så animera en kub i 3D‑scener med Aspose.3D för .NET
 
 ## Introduktion
@@ -171,19 +167,17 @@ Besök [Aspose.3D‑forumet](https://forum.aspose.com/c/3d/18) för support.
 ### Q5: Kan jag få en tillfällig licens?
 Ja, du kan få en tillfällig licens [här](https://purchase.aspose.com/temporary-license/).
 
-## Ytterligare FAQ (AI‑optimerad)
+### Q6: Kan jag animera andra egenskaper som rotation eller skala?
+Absolut. Använd `cube1.Transform.FindProperty("Rotation")` eller `"Scale"` och bind nyckelramsekvenser på samma sätt.
 
-**Q: Kan jag animera andra egenskaper som rotation eller skala?**  
-A: Absolut. Använd `cube1.Transform.FindProperty("Rotation")` eller `"Scale"` och bind nyckelramsekvenser på samma sätt.
+### Q7: Stöder Aspose.3D nyckelraminterpoleringstyper förutom Bezier och Linear?
+Ja, den stöder även `Interpolation.Step` och `Interpolation.Cubic` för mer kontroll.
 
-**Q: Stöder Aspose.3D nyckelraminterpoleringstyper förutom Bezier och Linear?**  
-A: Ja, den stöder även `Interpolation.Step` och `Interpolation.Cubic` för mer kontroll.
+### Q8: Hur kan jag förhandsgranska animationen innan export?
+Aspose.3D erbjuder en enkel visare i sitt API; alternativt kan du ladda den exporterade FBX‑filen i en 3D‑visare som Autodesk FBX Review.
 
-**Q: Hur kan jag förhandsgranska animationen innan export?**  
-A: Aspose.3D erbjuder en enkel visare i sitt API; alternativt kan du ladda den exporterade FBX‑filen i en 3D‑visare som Autodesk FBX Review.
-
-**Q: Är det möjligt att animera flera kuber samtidigt?**  
-A: Skapa separata noder för varje kub, hämta deras respektive egenskaper och bind oberoende nyckelramsekvenser.
+### Q9: Är det möjligt att animera flera kuber samtidigt?
+Skapa separata noder för varje kub, hämta deras respektive egenskaper och bind oberoende nyckelramsekvenser.
 
 ## Slutsats
 
@@ -194,10 +188,3 @@ Grattis! Du har just bemästrat **how to animate cube** i en 3D‑scen med Aspos
 **Senast uppdaterad:** 2026-03-28  
 **Testad med:** Aspose.3D 24.11 för .NET  
 **Författare:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

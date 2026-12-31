@@ -9,10 +9,6 @@ url: /es/net/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo aplicar PBR – Convertir texto a malla con Aspose.3D para .NET
 
 ## Introducción
@@ -116,10 +112,3 @@ Configura **animación de cámara**, anima propiedades de la malla y orquesta es
 **Última actualización:** 2026-03-28  
 **Probado con:** Aspose.3D 24.12 para .NET  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

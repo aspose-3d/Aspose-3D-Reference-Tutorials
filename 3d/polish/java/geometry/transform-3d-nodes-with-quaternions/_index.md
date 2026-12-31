@@ -39,10 +39,6 @@ url: /pl/java/geometry/transform-3d-nodes-with-quaternions/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konwertuj model do FBX z użyciem kwaternionów w Javie przy użyciu Aspose.3D
 
 ## Wprowadzenie
@@ -187,11 +183,3 @@ A: Tak. Utwórz obiekt `Animation`, dodaj klatki kluczowe do transformacji węz�
 - [Jak wyeksportować scenę do FBX i pobrać informacje o scenie 3D w Javie](/3d/java/3d-scenes-and-models/get-scene-information/)
 - [Konwertuj 3D do FBX i zoptymalizuj zapisywanie w Javie przy użyciu Aspose.3D](/3d/java/load-and-save/optimize-3d-file-saving/)
 - [Utwórz siatkę Aspose Java – Transformuj węzły 3D za pomocą kątów Eulera](/3d/java/geometry/transform-3d-nodes-with-euler-angles/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

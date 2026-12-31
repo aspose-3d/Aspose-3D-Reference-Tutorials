@@ -7,10 +7,6 @@ weight: 16
 url: /el/net/loading-and-saving/ply/export-to-ply-point-cloud/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εξαγωγή σε μορφή PLY ως Point Cloud
 
 ## Εισαγωγή
@@ -65,9 +61,3 @@ FileFormat.PLY.Encode(sphere, exportPath, saveOptions);
  Ναι, εξερευνήστε τις δυνατότητες με α[δωρεάν δοκιμή](https://releases.aspose.com/) πριν αναλάβετε δέσμευση.
 ### 5. Πώς μπορώ να αποκτήσω προσωρινή άδεια;
  Για προσωρινές επιλογές αδειοδότησης, επισκεφθείτε[αυτός ο σύνδεσμος](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 13
 url: /hu/java/rendering-3d-scenes/render-to-file/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mentse a renderelt 3D jeleneteket képfájlokba az Aspose.3D for Java segítségével
 
 ## Bevezetés
@@ -97,9 +93,3 @@ Gratulálunk! Sikeresen elmentett egy renderelt 3D jelenetet képfájlba az Aspo
 ### 5. kérdés: Kipróbálhatom az Aspose.3D for Java programot vásárlás előtt?
 
  A5: Természetesen! Töltse le az ingyenes próbaverziót[itt](https://releases.aspose.com/) hogy első kézből tapasztalja meg a képességeket.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ url: /de/java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erstellen von Keyframe-Animationen, Mesh-Daten komprimieren mit Aspose.3D
 
 Wenn Sie nach **wie man Keyframe-Animation erstellt** in Java suchen und dabei Ihre Szenen leichtgewichtig halten möchten, sind Sie hier genau richtig. Dieses Hub sammelt die umfassendsten Aspose.3D für Java‑Tutorials, von Lizenzgrundlagen bis hin zu fortgeschrittener Mesh‑Kompression und Key‑frame‑Animation. Egal, ob Sie eine Echtzeit‑3D‑Animation, eine Produktpräsentation oder eine wissenschaftliche Simulation erstellen, diese Schritt‑für‑Schritt‑Anleitungen helfen Ihnen, flüssige Bewegungen und schnelle Ladezeiten zu erzielen.
@@ -150,10 +146,3 @@ A: Wenden Sie Mesh‑Vereinfachung an, entfernen Sie ungenutzte Vertices und akt
 **Zuletzt aktualisiert:** 2026-12-13  
 **Getestet mit:** Aspose.3D for Java 24.12 (latest release)  
 **Autor:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

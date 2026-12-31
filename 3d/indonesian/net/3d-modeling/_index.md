@@ -50,10 +50,6 @@ url: /id/net/3d-modeling/
 weight: 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Model Silinder 3D
 
 ## Pendahuluan
@@ -162,15 +158,8 @@ A: Tidak. Aspose.3D adalah perpustakaan .NET murni dan berjalan di mesin apa pun
 **Diuji dengan:** Aspose.3D 24.11 for .NET  
 **Penulis:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial Terkait
 
 - [Ubah Orientasi Bidang dalam Adegan 3D – Aspose.3D untuk .NET](/3d/net/3d-modeling/change-plane-orientation/)
 - [Cara Menyimpan Mesh – Panduan Adegan 3D dengan Aspose.3D untuk .NET](/3d/net/3d-scene/)
 - [Cara Membuat Mesh – Bekerja dengan Data Geometri Mesh](/3d/net/geometry-and-hierarchy/mesh-geometry-data/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

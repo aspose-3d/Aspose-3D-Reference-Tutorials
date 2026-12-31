@@ -71,10 +71,6 @@ url: /el/java/linear-extrusion/controlling-center/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία 3D Mesh Java – Κέντρο σε Γραμμική Εξώθηση
 
 ## Εισαγωγή
@@ -237,11 +233,3 @@ A5: Η τεκμηρίωση για το Aspose.3D for Java είναι διαθέ
 - [Δημιουργία 3D Εξώθησης Java με Aspose.3D](/3d/java/linear-extrusion/performing-linear-extrusion/)
 - [Πώς να Ορίσετε Κατεύθυνση στη Γραμμική Εξώθηση με Aspose.3D for Java](/3d/java/linear-extrusion/setting-direction/)
 - [Δημιουργία 3D Σκηνής με Περιστροφή στη Γραμμική Εξώθηση – Aspose.3D for Java](/3d/java/linear-extrusion/applying-twist/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

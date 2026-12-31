@@ -7,10 +7,6 @@ weight: 21
 url: /nl/net/meshes/split-all-meshes-by-material/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Alle netten van scène op materiaal splitsen
 
 ## Invoering
@@ -72,9 +68,3 @@ Aspose.3D is in de eerste plaats ontworpen voor .NET, maar biedt interoperabilit
  Bezoek de[Aspose.3D-forum](https://forum.aspose.com/c/3d/18) voor gemeenschapsondersteuning en discussies.
 ### 5. Kan ik een tijdelijke licentie krijgen?
  Ja, u kunt een tijdelijke licentie krijgen[hier](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

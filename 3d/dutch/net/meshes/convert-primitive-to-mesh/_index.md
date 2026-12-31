@@ -7,10 +7,6 @@ weight: 12
 url: /nl/net/meshes/convert-primitive-to-mesh/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Parametrische primitief naar mesh converteren
 
 ## Invoering
@@ -26,7 +22,6 @@ De primitieve vormen van Aspose.3D dienen als bouwstenen voor procedurele modell
 Of u nu 3D-visualisaties, simulaties of game-items maakt, de primitieven van Aspose.3D bieden een solide basis voor procedurele modellering. Met de mogelijkheid om primitieven programmatisch te definiëren en te manipuleren, kunt u uw pijplijn voor het maken van 3D-inhoud stroomlijnen en op efficiënte wijze indrukwekkende 3D-modellen bouwen.
 
 In deze zelfstudie leert u hoe u primitieve vormen zoals dozen, bollen, cilinders en piramides kunt omzetten in 3D-mazen met behulp van Aspose.3D, waardoor u programmatisch complexe 3D-modellen kunt maken.
-
 
 ## Vereisten
 Voordat u in de zelfstudie duikt, moet u ervoor zorgen dat u aan de volgende vereisten voldoet:
@@ -79,9 +74,3 @@ Ja, Aspose.3D ondersteunt een breed scala aan .NET-frameworks, waardoor compatib
  Ja, verken Aspose.3D met de[gratis proefperiode](https://releases.aspose.com/) om de mogelijkheden ervan te ervaren alvorens een verbintenis aan te gaan.
 ### Kan ik een tijdelijke licentie verkrijgen voor testdoeleinden?
  Ja, beveilig a[tijdelijke licentie](https://purchase.aspose.com/temporary-license/) om Aspose.3D uitgebreid te evalueren.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

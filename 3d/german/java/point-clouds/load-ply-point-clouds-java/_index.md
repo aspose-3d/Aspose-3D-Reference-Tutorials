@@ -72,10 +72,6 @@ url: /de/java/point-clouds/load-ply-point-clouds-java/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PLY-Punktwolke visualisieren – PLY-Dateien in Java laden
 
 ## Einleitung
@@ -192,15 +188,8 @@ A: Ja – beantragen Sie eine temporäre Lizenz **[hier](https://purchase.aspose
 **Getestet mit:** Aspose.3D für Java 24.11  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Verwandte Tutorials
 
 - [Wie man Mesh in Punktwolke in Java mit Aspose.3D konvertiert](/3d/java/point-clouds/create-point-clouds-java/)
 - [Wie man PLY – Punktwolken mit Aspose.3D für Java exportiert](/3d/java/point-clouds/export-point-clouds-ply-java/)
 - [Aspose 3D Punktwolke aus Kugeln in Java erzeugen](/3d/java/point-clouds/generate-point-clouds-spheres-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

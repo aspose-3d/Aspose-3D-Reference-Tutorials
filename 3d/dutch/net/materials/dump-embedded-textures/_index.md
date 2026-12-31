@@ -7,10 +7,6 @@ weight: 11
 url: /nl/net/materials/dump-embedded-textures/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ingebedde texturen dumpen
 
 ## Invoering
@@ -77,9 +73,3 @@ A: Aspose.3D ondersteunt voornamelijk .NET-talen, maar u kunt wrappers of altern
  A: Ja, er is een tijdelijke licentie beschikbaar[hier](https://purchase.aspose.com/temporary-license/).
 ### Vraag: Waar kan ik uitgebreide documentatie voor Aspose.3D vinden?
  A: De documentatie is toegankelijk[hier](https://reference.aspose.com/3d/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

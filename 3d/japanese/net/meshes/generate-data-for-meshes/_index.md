@@ -7,10 +7,6 @@ weight: 20
 url: /ja/net/meshes/generate-data-for-meshes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # メッシュの法線データの生成
 
 ## 導入
@@ -72,9 +68,3 @@ Console.WriteLine("\nNormal data generated successfully for all meshes.");
 包括的なドキュメントが利用可能です[ここ](https://reference.aspose.com/3d/net/).
 ### Aspose.3D のライセンスを購入する必要がある場合はどうすればよいですか?
 からライセンスを購入できます。[購入ページ](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

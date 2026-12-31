@@ -7,10 +7,6 @@ weight: 22
 url: /pl/net/geometry-and-hierarchy/triangulate-mesh/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Siatka triangulacyjna
 
 ## Wstęp
@@ -108,10 +104,3 @@ A2: Absolutnie. Aspose.3D można bezproblemowo zintegrować zarówno z aplikacja
 ### P5: Czy mogę wypróbować Aspose.3D za darmo przed zakupem?
 
  A5: Oczywiście! Możesz pobrać bezpłatną wersję próbną[Tutaj](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

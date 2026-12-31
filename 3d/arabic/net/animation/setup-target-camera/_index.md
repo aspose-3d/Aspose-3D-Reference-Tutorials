@@ -15,10 +15,6 @@ url: /ar/net/animation/setup-target-camera/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة كاميرا إلى المشهد وإعداد الأهداف للرسوم المتحركة ثلاثية الأبعاد
 
 ## مقدمة
@@ -148,10 +144,3 @@ scene.Save(output);
 **آخر تحديث:** 2026-04-08  
 **تم الاختبار مع:** Aspose.3D 24.11 for .NET (أحدث نسخة وقت الكتابة)  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

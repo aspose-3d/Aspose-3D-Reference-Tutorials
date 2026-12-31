@@ -53,10 +53,6 @@ url: /cs/java/animations/add-animation-properties-to-scenes/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak animovat 3D scény v Javě s Aspose.3D
 
 ## Úvod
@@ -234,10 +230,3 @@ Teď už víte **jak animovat 3D** objekty v Javě s Aspose.3D: vytvořit scénu
 - [Vytvořit FBX soubor s Aspose.3D pro Java – 3D grafický tutoriál](/3d/java/load-and-save/create-empty-3d-document/)
 - [Uložit 3D scény v Javě s Aspose.3D – Efektivní konverze 3D souborů](/3d/java/load-and-save/save-3d-scenes/)
 - [Export modelu do FBX s kvaterniony v Javě pomocí Aspose.3D](/3d/java/geometry/transform-3d-nodes-with-quaternions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

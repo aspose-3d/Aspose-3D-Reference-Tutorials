@@ -49,10 +49,6 @@ url: /id/java/transforming-3d-meshes/
 weight: 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutorial Grafik 3D Java – Membuat dan Mengubah Mesh 3D
 
 ## Pendahuluan
@@ -91,8 +87,6 @@ Muat mesh yang sudah ada, terapkan skala, rotasi, atau translasi melalui metode 
 ## Cara Mengubah Box menjadi Mesh?
 `Box` mewakili primitive prisma‑persegi panjang, dan `toMesh()` mengubahnya menjadi objek mesh.  
 Buat instance primitive `Box`, panggil metode `toMesh()`‑nya, lalu ekspor mesh menggunakan `Scene.save()`. Konversi ini mengubah bentuk geometris sederhana menjadi mesh lengkap yang dapat Anda edit, beri tekstur, atau animasikan lebih lanjut. Proses ini hanya memerlukan beberapa panggilan API dan bekerja untuk semua tipe primitive standar.
-
-
 
 ## Menyelami Poligon 
 [Buat Poligon dalam Mesh 3D dengan Aspose.3D](./create-polygons-in-meshes/)
@@ -139,17 +133,8 @@ A: Dokumentasi menyediakan contoh khusus platform untuk JavaFX, Swing, dan Andro
 **Diuji Dengan:** Aspose.3D 24.9 for Java  
 **Penulis:** Aspose  
 
-
-
 ## Tutorial Terkait
 
 - [Buat Mesh Aspose Java – Transformasi Node 3D dengan Sudut Euler](/3d/java/geometry/transform-3d-nodes-with-euler-angles/)
 - [tutorial grafik 3d java – Menggabungkan Matriks Aspose.3D](/3d/java/geometry/transform-3d-nodes-with-matrices/)
 - [Cara Membuat Poligon dalam Mesh 3D – Tutorial Java dengan Aspose.3D](/3d/java/transforming-3d-meshes/create-polygons-in-meshes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

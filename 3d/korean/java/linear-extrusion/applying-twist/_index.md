@@ -65,10 +65,6 @@ url: /ko/java/linear-extrusion/applying-twist/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose 3D Java: 트위스트 압출로 3D 씬 만들기
 
 이 **java 3d scene** 튜토리얼에서는 **3D 씬을 만들고**, *선형 압출 트위스트*를 적용한 다음 **Aspose 3D Java**를 사용하여 **OBJ Java** 파일을 내보내는 방법을 배웁니다. 게임 에셋, CAD 프로토타입, 혹은 시각 효과를 만들든, 압출 중에 트위스트를 추가하면 평범한 압출로는 불가능한 동적인 나선형 외관을 모델에 부여할 수 있습니다.
@@ -152,36 +148,32 @@ A4: [temporary license page](https://purchase.aspose.com/temporary-license/)에�
 ### Q5: Aspose 3D for Java를 어디서 구매할 수 있나요?
 A5: [buying page](https://purchase.aspose.com/buy)에서 Aspose 3D for Java를 구매하십시오.
 
-## 추가 FAQ (AI‑최적화)
+### Q6: 트위스트 방향을 바꿀 수 있나요?
+A6: 예 – `setTwist()`에 음수 각도를 전달하면 반대 방향으로 회전합니다.
 
-**Q: 트위스트 방향을 바꿀 수 있나요?**  
-A: 예 – `setTwist()`에 음수 각도를 전달하면 반대 방향으로 회전합니다.
+### Q7: 압출 과정에서 서로 다른 트위스트 값을 적용할 수 있나요?
+A7: Aspose 3D Java는 균일한 트위스트만 적용합니다; 가변 트위스트를 원한다면 여러 세그먼트를 수동으로 생성해야 합니다.
 
-**Q: 압출 과정에서 서로 다른 트위스트 값을 적용할 수 있나요?**  
-A: Aspose 3D Java는 균일한 트위스트만 적용합니다; 가변 트위스트를 원한다면 여러 세그먼트를 수동으로 생성해야 합니다.
+### Q8: 내보낸 OBJ 파일을 어떻게 확인하나요?
+A8: Blender, MeshLab 등 표준 3‑D 뷰어라면 OBJ 파일을 열 수 있습니다.
 
-**Q: 내보낸 OBJ 파일을 어떻게 확인하나요?**  
-A: Blender, MeshLab 등 표준 3‑D 뷰어라면 OBJ 파일을 열 수 있습니다.
+### Q9: 라이브러리가 트위스트된 압출에 텍스처 매핑을 지원하나요?
+A9: 예 – 압출 후 노드의 메쉬에 재질이나 UV 좌표를 할당할 수 있습니다.
 
-**Q: 라이브러리가 트위스트된 압출에 텍스처 매핑을 지원하나요?**  
-A: 예 – 압출 후 노드의 메쉬에 재질이나 UV 좌표를 할당할 수 있습니다.
+### Q10: Aspose 3D Java로 OBJ를 어떻게 내보내나요?
+A10: 씬을 만든 후 `scene.save("output.obj", FileFormat.WAVEFRONTOBJ);`를 호출하십시오.
 
-## 빠른 참고 FAQ (새로운)
+### Q11: 부드러운 트위스트를 위한 권장 슬라이스 수는 얼마인가요?
+A11: 대부분의 모델에서 부드러움과 성능 사이의 좋은 균형을 위해 100 slices를 권장합니다.
 
-**Q: Aspose 3D Java로 OBJ를 어떻게 내보내나요?**  
-A: 씬을 만든 후 `scene.save("output.obj", FileFormat.WAVEFRONTOBJ);`를 호출하십시오.
+### Q12: 이 코드를 Maven 프로젝트에서 사용할 수 있나요?
+A12: 예 – `pom.xml`에 Aspose 3D Java 의존성을 추가하면 동일한 코드를 그대로 사용할 수 있습니다.
 
-**Q: 부드러운 트위스트를 위한 권장 슬라이스 수는 얼마인가요?**  
-A: 대부분의 모델에서 부드러움과 성능 사이의 좋은 균형을 위해 100 slices를 권장합니다.
+### Q13: 개발 빌드에 라이선스가 필요합니까?
+A13: 평가용으로는 임시 라이선스면 충분하지만, 상용 배포에는 정식 라이선스가 필요합니다.
 
-**Q: 이 코드를 Maven 프로젝트에서 사용할 수 있나요?**  
-A: 예 – `pom.xml`에 Aspose 3D Java 의존성을 추가하면 동일한 코드를 그대로 사용할 수 있습니다.
-
-**Q: 개발 빌드에 라이선스가 필요합니까?**  
-A: 평가용으로는 임시 라이선스면 충분하지만, 상용 배포에는 정식 라이선스가 필요합니다.
-
-**Q: Java 11을 지원하나요?**  
-A: 물론입니다 – Aspose 3D Java는 Java 8부터 Java 17까지 호환됩니다.
+### Q14: Java 11을 지원하나요?
+A14: 물론입니다 – Aspose 3D Java는 Java 8부터 Java 17까지 호환됩니다.
 
 ## 결론
 
@@ -245,11 +237,3 @@ scene.save(MyDir + "TwistInLinearExtrusion.obj", FileFormat.WAVEFRONTOBJ);
 - [Aspose.3D for Java를 사용한 선형 압출에서 트위스트 오프셋으로 3D 씬 만들기](/3d/java/linear-extrusion/using-twist-offset/)
 - [Aspose.3D for Java로 선형 압출 방향 설정하기](/3d/java/linear-extrusion/setting-direction/)
 - [Aspose.3D로 Java 3D 압출 만들기](/3d/java/linear-extrusion/performing-linear-extrusion/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

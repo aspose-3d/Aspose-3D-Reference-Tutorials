@@ -7,10 +7,6 @@ weight: 11
 url: /vi/net/loading-and-saving/amf/export-scene-compressed-amf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xuất cảnh 3D sang định dạng AMF nén
 
 ## Giới thiệu
@@ -104,9 +100,3 @@ Câu trả lời 4: Aspose.3D được thiết kế để xử lý các cảnh c
 ### Câu hỏi 5: Tôi có thể tìm thêm hỗ trợ và thảo luận cộng đồng ở đâu?
 
  A5: Tham quan[Diễn đàn Aspose.3D](https://forum.aspose.com/c/3d/18) để được hỗ trợ và thảo luận.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

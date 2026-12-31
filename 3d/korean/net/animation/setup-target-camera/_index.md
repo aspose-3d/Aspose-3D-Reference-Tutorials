@@ -15,10 +15,6 @@ url: /ko/net/animation/setup-target-camera/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 장면에 카메라 추가 및 3D 애니메이션을 위한 타깃 설정
 
 ## 소개
@@ -148,10 +144,3 @@ You’ve now learned how to **add camera to scene**, set its target, and export 
 **마지막 업데이트:** 2026-04-08  
 **테스트 환경:** Aspose.3D 24.11 for .NET (latest at time of writing)  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

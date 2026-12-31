@@ -59,10 +59,6 @@ url: /nl/java/linear-extrusion/specifying-slices/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak 3D-extrusie met slices – Aspose.3D voor Java
 
 ## Inleiding
@@ -182,10 +178,3 @@ A: Ja, een tijdelijke licentie kan worden verkregen [here](https://purchase.aspo
 **Laatst bijgewerkt:** 2026-05-24  
 **Getest met:** Aspose.3D for Java 24.11 (latest at time of writing)  
 **Auteur:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

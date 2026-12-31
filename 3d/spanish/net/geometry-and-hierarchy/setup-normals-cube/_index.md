@@ -10,10 +10,6 @@ url: /es/net/geometry-and-hierarchy/setup-normals-cube/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Configurando Normales en un Cubo
 
 ## Introducción
@@ -132,10 +128,3 @@ Al ejecutar el programa, debería ver el mensaje de confirmación, y cualquier v
 **Última actualización:** 2026-01-22  
 **Probado con:** Aspose.3D para .NET (última versión estable)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

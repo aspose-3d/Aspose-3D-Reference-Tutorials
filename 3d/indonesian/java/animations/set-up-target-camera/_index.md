@@ -50,10 +50,6 @@ url: /id/java/animations/set-up-target-camera/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara memposisikan kamera dan menginisialisasi adegan 3D di Java | Tutorial Aspose.3D
 
 ## Pendahuluan
@@ -176,11 +172,3 @@ scene.save(MyDir, FileFormat.DISCREET3DS);
 
 - [Buat Adegan 3D Java dengan Aspose 3D Java](/3d/java/3d-scenes-and-models/)
 - [Tutorial Animasi Keyframe – Adegan 3D Animasi di Java](/3d/java/animations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

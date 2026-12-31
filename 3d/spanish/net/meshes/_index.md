@@ -7,10 +7,6 @@ weight: 26
 url: /es/net/meshes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mallas
 
 ## Introducción
@@ -29,20 +25,17 @@ Permite a los usuarios triangular todos los polígonos dentro de una escena, opt
 
 [Lea el tutorial: Creación de datos tangentes y binormales](./convert-polygons-to-triangles/)
 
- 
 ## Generar coordenadas de textura para malla.
 
 Aspose.3D facilita la generación de coordenadas de textura para mallas, mejorando su realismo visual y su compatibilidad con la representación de mapas de texturas. Esta característica automatiza el proceso de asignación de coordenadas UV a los vértices de la malla, lo que garantiza un mapeo de texturas preciso y una fidelidad visual mejorada en escenas y modelos 3D.
 
 [Lea el tutorial: Generar coordenadas de textura](./generate-uv-coordinates/)
 
-
 ## Conversión de primitivo a malla
 
 ¡Descubra el poder de Aspose.3D para .NET! Aprenda a convertir sin esfuerzo primitivos como Caja/Esfera/Cilindro en Malla versátil, elevando su juego de gráficos 3D. Nuestra guía paso a paso garantiza un proceso de integración perfecto.
 
 [Lea el tutorial: Conversión de primitivo a malla](./convert-primitive-to-mesh/)
-
 
 ## Convierta Sphere Mesh en Triangle Mesh con diseño de memoria personalizado
 
@@ -75,9 +68,3 @@ Domina el arte de dividir mallas 3D por material con Aspose.3D para .NET. Mejore
 [Lea el tutorial: Dividir malla por material](./split-mesh-by-material/)
 
 En conclusión, nuestros tutoriales de Aspose.3D para .NET ofrecen una guía completa para dominar varios aspectos del modelado 3D. ¡Sumérgete, mejora tus habilidades y mejora tu juego de desarrollo 3D!
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

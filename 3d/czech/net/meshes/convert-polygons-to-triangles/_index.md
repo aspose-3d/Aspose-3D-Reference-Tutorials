@@ -7,10 +7,6 @@ weight: 10
 url: /cs/net/meshes/convert-polygons-to-triangles/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod mnohoúhelníků na trojúhelníky
 
 ## Úvod
@@ -58,9 +54,3 @@ Na závěr, Aspose.3D for .NET poskytuje bezproblémové řešení pro převod p
  Můžete získat dočasnou licenci[tady](https://purchase.aspose.com/temporary-license/).
 ### 5. Kde mohu zakoupit Aspose.3D pro .NET?
  Můžete si zakoupit Aspose.3D[tady](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -10,10 +10,6 @@ url: /vi/net/3d-scene/save-3d-meshes-binary-format/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu lưới 3D dưới dạng nhị phân tùy chỉnh bằng Aspose.3D cho .NET
 
 ## Giới thiệu
@@ -186,26 +182,20 @@ A4: Truy cập [this link](https://purchase.aspose.com/temporary-license/) để
 
 A5: Có, bạn có thể mua Aspose.3D từ [purchase page](https://purchase.aspose.com/buy).
 
-## Câu hỏi thường gặp
+### Q6: Phương pháp này có hoạt động với lưới có hoạt ảnh không?
 
-**Q: Phương pháp này có hoạt động với lưới có hoạt ảnh không?**  
-A: Có, bạn có thể xuất các đỉnh đã biến đổi của mỗi khung hình bằng cách duyệt qua các keyframe hoạt ảnh trước khi ghi dữ liệu nhị phân.
+A6: Có, bạn có thể xuất các đỉnh đã biến đổi của mỗi khung hình bằng cách duyệt qua các keyframe hoạt ảnh trước khi ghi dữ liệu nhị phân.
 
-**Q: Tôi có thể thêm các thuộc tính đỉnh tùy chỉnh như trọng lượng xương không?**  
-A: Chắc chắn. Mở rộng `VertexDeclaration` với các trường bổ sung (ví dụ: `VertexFieldSemantic.BoneWeight`) và ghi dữ liệu bổ sung sau khối đỉnh chuẩn.
+### Q7: Tôi có thể thêm các thuộc tính đỉnh tùy chỉnh như trọng lượng xương không?
 
-**Q: Cách tốt nhất để đọc lại tệp nhị phân tùy chỉnh vào một cảnh là gì?**  
-A: Triển khai một trình đọc nhị phân tương ứng để đọc ma trận biến đổi, số lượng đỉnh, số lượng chỉ số, sau đó tái tạo một `TriMesh` bằng cách sử dụng `TriMesh.FromBinary`.
+A7: Chắc chắn. Mở rộng `VertexDeclaration` với các trường bổ sung (ví dụ: `VertexFieldSemantic.BoneWeight`) và ghi dữ liệu bổ sung sau khối đỉnh chuẩn.
+
+### Q8: Cách tốt nhất để đọc lại tệp nhị phân tùy chỉnh vào một cảnh là gì?
+
+A8: Triển khai một trình đọc nhị phân tương ứng để đọc ma trận biến đổi, số lượng đỉnh, số lượng chỉ số, sau đó tái tạo một `TriMesh` bằng cách sử dụng `TriMesh.FromBinary`.
 
 ---
 
 **Cập nhật lần cuối:** 2026-03-28  
 **Đã kiểm tra với:** Aspose.3D 24.11 for .NET (latest at time of writing)  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

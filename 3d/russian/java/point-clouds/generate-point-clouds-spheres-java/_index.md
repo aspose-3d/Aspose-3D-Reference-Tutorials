@@ -42,10 +42,6 @@ url: /ru/java/point-clouds/generate-point-clouds-spheres-java/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Генерация облака точек Aspose 3D из сфер в Java
 
 ## Введение
@@ -166,27 +162,20 @@ Aspose.3D поддерживает **30+** 3‑D форматов файлов (
 **Q:** Нужно ли вызывать `opt.setCompressionLevel()` для лучшего результата?  
 **A:** Уровень по умолчанию (5) подходит для большинства случаев. Если критичен размер файла, экспериментируйте со значениями от **0** (самый быстрый) до **10** (максимальное сжатие), чтобы найти баланс между скоростью и размером.
 
-## FAQ
+**Q: Могу ли я использовать Aspose.3D бесплатно?**  
+**A:** Да, вы можете изучать Aspose.3D с бесплатной пробной версией. Посетите [here](https://releases.aspose.com/) для начала.
 
-### Q1: Могу ли я использовать Aspose.3D бесплатно?
+**Q: Где я могу найти поддержку Aspose.3D?**  
+**A:** Поддержку и сообщество можно найти на [Aspose.3D forum](https://forum.aspose.com/c/3d/18).
 
-A1: Да, вы можете изучать Aspose.3D с бесплатной пробной версией. Посетите [here](https://releases.aspose.com/) для начала.
+**Q: Как приобрести Aspose.3D?**  
+**A:** Перейдите на страницу [purchase page](https://purchase.aspose.com/buy), чтобы купить Aspose.3D и открыть весь её потенциал.
 
-### Q2: Где я могу найти поддержку Aspose.3D?
+**Q: Есть ли временная лицензия?**  
+**A:** Да, временную лицензию можно получить [here](https://purchase.aspose.com/temporary-license/) для ваших потребностей разработки.
 
-A2: Поддержку и сообщество можно найти на [Aspose.3D forum](https://forum.aspose.com/c/3d/18).
-
-### Q3: Как приобрести Aspose.3D?
-
-A3: Перейдите на страницу [purchase page](https://purchase.aspose.com/buy), чтобы купить Aspose.3D и открыть весь её потенциал.
-
-### Q4: Есть ли временная лицензия?
-
-A4: Да, временную лицензию можно получить [here](https://purchase.aspose.com/temporary-license/) для ваших потребностей разработки.
-
-### Q5: Где найти документацию?
-
-A5: Обратитесь к подробной [Aspose.3D Java documentation](https://reference.aspose.com/3d/java/) для полной информации.
+**Q: Где найти документацию?**  
+**A:** Обратитесь к подробной [Aspose.3D Java documentation](https://reference.aspose.com/3d/java/) для полной информации.
 
 ## Заключение
 
@@ -226,15 +215,8 @@ FileFormat.DRACO.encode(sphere, "Your Document Directory" + "sphere.drc", opt);
 // ExEnd:5
 ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Связанные руководства
 
 - [Как конвертировать меш в облако точек в Java с Aspose.3D](/3d/java/point-clouds/create-point-clouds-java/)
 - [Как экспортировать PLY - облака точек с Aspose.3D для Java](/3d/java/point-clouds/export-point-clouds-ply-java/)
 - [Как создать сферический меш в Java – сжать 3D меши с помощью Google Draco](/3d/java/3d-mesh-data/compress-meshes-google-draco/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

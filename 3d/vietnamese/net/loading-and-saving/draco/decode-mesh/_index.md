@@ -7,10 +7,6 @@ weight: 10
 url: /vi/net/loading-and-saving/draco/decode-mesh/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưới giải mã
 
 ## Giới thiệu
@@ -61,9 +57,3 @@ Tuyệt đối! Aspose.3D hỗ trợ nhiều định dạng lưới, đảm bả
  Chắc chắn! Lấy của bạn[dùng thử miễn phí](https://releases.aspose.com/) để trải nghiệm sức mạnh của Aspose.3D trước khi đưa ra bất kỳ cam kết nào.
 ### Cần giấy phép tạm thời cho một dự án ngắn hạn?
  Đi tới[Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/) và có được giấy phép tạm thời phù hợp với nhu cầu của dự án của bạn.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

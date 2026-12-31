@@ -7,10 +7,6 @@ weight: 36
 url: /ar/net/license/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # رخصة
 
 ## مقدمة
@@ -28,9 +24,3 @@ url: /ar/net/license/
 ## دروس الترخيص
 ### [تطبيق الترخيص على Aspose.3D لـ .NET](./apply-license/)
 أطلق العنان لقوة Aspose.3D لـ .NET من خلال تطبيق الترخيص بسلاسة. اتبع دليلنا خطوة بخطوة للحصول على تجربة تكامل سلسة.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

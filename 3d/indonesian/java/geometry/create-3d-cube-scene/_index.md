@@ -54,10 +54,6 @@ url: /id/java/geometry/create-3d-cube-scene/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutorial Grafik 3D Java: Membuat Adegan Kubus 3D dengan Aspose.3D
 
 ## Pendahuluan
@@ -195,11 +191,3 @@ A: Anda dapat memperoleh lisensi sementara [here](https://purchase.aspose.com/te
 - [Buat Adegan 3D Java - Terapkan Material PBR dengan Aspose.3D](/3d/java/geometry/apply-pbr-materials-to-objects/)
 - [java 3d graphics tutorial – Gabungkan Matriks Aspose.3D](/3d/java/geometry/transform-3d-nodes-with-matrices/)
 - [Buat Adegan 3D Animasi di Java – Tutorial Aspose.3D](/3d/java/animations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

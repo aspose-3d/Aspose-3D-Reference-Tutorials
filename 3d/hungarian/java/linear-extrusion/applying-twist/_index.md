@@ -67,10 +67,6 @@ url: /hu/java/linear-extrusion/applying-twist/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose 3D Java: 3D jelenet létrehozása csavart extrúzióval
 
 Ebben a **java 3d scene** oktatóanyagainkban megtanulod, hogyan **hozz létre egy 3D jelenetet**, alkalmazz egy *linear extrusion twist*-t, és végül **exportáld OBJ Java** fájlokat az **Aspose 3D Java** segítségével. Akár játékeszközt, CAD prototípust vagy vizuális effektust építesz, a csavart hozzáadva az extrúzióhoz dinamikus, spirál‑szerű megjelenést kölcsönöz a modelljeidnek, ami egyszerű extrúzióval lehetetlen.
@@ -161,36 +157,41 @@ A4: Ideiglenes licencet a [temporary license page](https://purchase.aspose.com/t
 
 A5: Az Aspose 3D for Java-t a [buying page](https://purchase.aspose.com/buy) oldalon vásárolhatod meg.
 
-## További GYIK (AI‑optimalizált)
+### Q6: Megváltoztathatom a csavarfényt?
 
-**Q: Megváltoztathatom a csavarfényt?**  
-A: Igen – adj meg negatív szöget a `setTwist()`-nek a fordított irányú forgatáshoz.
+A6: Igen – adj meg negatív szöget a `setTwist()`-nek a fordított irányú forgatáshoz.
 
-**Q: Lehetséges különböző csavarszögeket alkalmazni az extrúzió során?**  
-A: Az Aspose 3D Java egységes csavart alkalmaz; változó csavarhoz több szegmenst kell manuálisan generálni.
+### Q7: Lehetséges különböző csavarszögeket alkalmazni az extrúzió során?
 
-**Q: Hogyan tekinthetem meg az exportált OBJ fájlt?**  
-A: Bármely szabványos 3‑D megjelenítő (pl. Blender, MeshLab) megnyithatja az OBJ fájlokat.
+A7: Az Aspose 3D Java egységes csavart alkalmaz; változó csavarhoz több szegmenst kell manuálisan generálni.
 
-**Q: Támogatja a könyvtár a textúra leképezést a csavart extrúziókon?**  
-A: Igen – az extrúzió után anyagokat vagy UV koordinátákat rendelhetsz a csomópont hálójához.
+### Q8: Hogyan tekinthetem meg az exportált OBJ fájlt?
 
-## Gyors referencia GYIK (új)
+A8: Bármely szabványos 3‑D megjelenítő (pl. Blender, MeshLab) megnyithatja az OBJ fájlokat.
 
-**Q: Hogyan exportálhatok OBJ-t az Aspose 3D Java-val?**  
-A: Hívd meg a `scene.save("output.obj", FileFormat.WAVEFRONTOBJ);` parancsot a jelenet felépítése után.
+### Q9: Támogatja a könyvtár a textúra leképezést a csavart extrúziókon?
 
-**Q: Mi a javasolt szeletszám a sima csavarokhoz?**  
-A: 100 szelet jó egyensúlyt biztosít a simaság és a teljesítmény között a legtöbb modellnél.
+A9: Igen – az extrúzió után anyagokat vagy UV koordinátákat rendelhetsz a csomópont hálójához.
 
-**Q: Használhatom ezt a kódot Maven projektben?**  
-A: Igen – add hozzá az Aspose 3D Java függőséget a `pom.xml`-hez, és a kód változtatás nélkül működik.
+### Q10: Hogyan exportálhatok OBJ-t az Aspose 3D Java-val?
 
-**Q: Szükségem van licencre a fejlesztői buildhez?**  
-A: Ideiglenes licenc elegendő a kiértékeléshez; teljes licenc szükséges a kereskedelmi kiadáshoz.
+A10: Hívd meg a `scene.save("output.obj", FileFormat.WAVEFRONTOBJ);` parancsot a jelenet felépítése után.
 
-**Q: Támogatott a Java 11?**  
-A: Teljes mértékben – az Aspose 3D Java kompatibilis a Java 8-tól a Java 17-ig terjedő verziókkal.
+### Q11: Mi a javasolt szeletszám a sima csavarokhoz?
+
+A11: 100 szelet jó egyensúlyt biztosít a simaság és a teljesítmény között a legtöbb modellnél.
+
+### Q12: Használhatom ezt a kódot Maven projektben?
+
+A12: Igen – add hozzá az Aspose 3D Java függőséget a `pom.xml`-hez, és a kód változtatás nélkül működik.
+
+### Q13: Szükségem van licencre a fejlesztői buildhez?
+
+A13: Ideiglenes licenc elegendő a kiértékeléshez; teljes licenc szükséges a kereskedelmi kiadáshoz.
+
+### Q14: Támogatott a Java 11?
+
+A14: Teljes mértékben – az Aspose 3D Java kompatibilis a Java 8-tól a Java 17-ig terjedő verziókkal.
 
 ## Összegzés
 
@@ -254,11 +255,3 @@ scene.save(MyDir + "TwistInLinearExtrusion.obj", FileFormat.WAVEFRONTOBJ);
 - [Hogyan hozzunk létre 3D jelenetet csavart eltolással lineáris extrúzióban az Aspose.3D for Java használatával](/3d/java/linear-extrusion/using-twist-offset/)
 - [Hogyan állítsuk be az irányt lineáris extrúzióban az Aspose.3D for Java-val](/3d/java/linear-extrusion/setting-direction/)
 - [3D extrúzió létrehozása Java-val az Aspose.3D segítségével](/3d/java/linear-extrusion/performing-linear-extrusion/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 14
 url: /hi/net/loading-and-saving/pdf/extract-raw-3d-contents/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पीडीएफ से कच्ची 3डी सामग्री निकालना
 
 ## परिचय
@@ -96,9 +92,3 @@ A1: हाँ, Aspose.3D 3D फ़ाइल स्वरूपों की ए�
 ### Q5: क्या Aspose.3D के लिए कोई दस्तावेज़ उपलब्ध है?
 
  A5: हाँ, दस्तावेज़ पाया जा सकता है[यहाँ](https://reference.aspose.com/3d/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

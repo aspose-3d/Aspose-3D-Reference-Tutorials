@@ -7,10 +7,6 @@ weight: 27
 url: /ru/net/loading-and-saving/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Загрузка и сохранение
 
 ## Введение
@@ -53,7 +49,6 @@ url: /ru/net/loading-and-saving/
 ### Сохранение 3D в PDF
  Изучите Aspose.3D для .NET. Ваша любимая библиотека для бесшовного 3D-моделирования и рендеринга. Легко сохраняйте 3D-модели в формате PDF.[Читать далее](./pdf/save-3d-in-pdf/)
 
-
 ## [Формат Стэнфордского треугольника — PLY](ply)
 ### Кодируйте сетку напрямую в формат PLY.
  Прямое кодирование данных сетки в файлы PLY, упрощающее процесс сохранения 3D-моделей.[Читать далее](ply/encode-mesh)
@@ -63,12 +58,10 @@ url: /ru/net/loading-and-saving/
 ### Закодируйте сцену в Draco как облако точек.
 Кодируйте сетки в виде облаков точек в формате PLY, обеспечивая эффективное представление 3D-данных.[Читать далее](ply/export-to-ply-point-cloud)
 
-
 ## [Поддержка Aveva PDMS RVM](rvm)
 
 ### Чтение атрибутов RVM для 3D-сцены
  Чтение атрибутов из внешнего файла и плавная интеграция их в сцену RVM.[Читать далее](./rvm/read-existing-attributes/)
-
 
 ## [Поддержка Google Драко](draco)
 ### Кодируйте сетку напрямую в формат Draco.
@@ -91,7 +84,6 @@ url: /ru/net/loading-and-saving/
 ### Преобразование материалов без PBR в PBR
  Преобразование материалов, отличных от PBR (физический рендеринг), в материалы PBR во время экспорта glTF.[Читать далее](./gltf/non-pbr-to-pbr-material-conversion)
 
-
 ## [Поддержка Autodesk FBX](fbx)
 ### Вставка текстур в файл FBX
 Встраивайте текстуры непосредственно в файлы FBX. Эта функция упрощает процесс упаковки 3D-ресурсов, включая данные текстуры в сам файл FBX.
@@ -111,9 +103,3 @@ url: /ru/net/loading-and-saving/
 ### Загрузка встроенных текстур из USDZ в память
 
 Доступ к встроенным данным текстур в файлах USDZ.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

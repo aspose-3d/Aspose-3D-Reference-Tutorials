@@ -7,10 +7,6 @@ weight: 11
 url: /ja/net/materials/dump-embedded-textures/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 埋め込みテクスチャのダンプ
 
 ## 導入
@@ -77,9 +73,3 @@ A: Aspose.3D は主に .NET 言語をサポートしていますが、他の言�
  A: はい、一時ライセンスが利用可能です[ここ](https://purchase.aspose.com/temporary-license/).
 ### Q: Aspose.3D の包括的なドキュメントはどこで見つけられますか?
  A: ドキュメントにはアクセスできます[ここ](https://reference.aspose.com/3d/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

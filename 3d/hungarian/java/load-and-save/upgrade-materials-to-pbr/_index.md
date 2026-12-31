@@ -53,10 +53,6 @@ url: /hu/java/load-and-save/upgrade-materials-to-pbr/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 3D Anyagok PBR frissítése Java-ban az Aspose.3D segítségével
 
 ## Bevezetés
@@ -175,18 +171,11 @@ A fenti lépések követésével most már tudod, **hogyan frissítsd a 3d anyag
 
 ---
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó oktatóanyagok
 
 - [3D kocka létrehozása Java-ban és PBR anyagok alkalmazása az Aspose.3D segítségével](/3d/java/geometry/)
 - [3D dokumentum létrehozása Java – 3D fájlok kezelése (létrehozás, betöltés, mentés & konvertálás)](/3d/java/load-and-save/)
 - [Renderelt 3D jelenetek mentése képfájlokba az Aspose.3D for Java segítségével](/3d/java/rendering-3d-scenes/render-to-file/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```java
 // ExStart:SaveInGLTF

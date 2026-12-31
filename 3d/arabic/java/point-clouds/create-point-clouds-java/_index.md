@@ -34,10 +34,6 @@ url: /ar/java/point-clouds/create-point-clouds-java/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل الشبكة إلى سحابة نقاط في Java باستخدام Aspose 3D API
 
 في العديد من مشاريع الرسوميات والمحاكاة وتصور البيانات تحتاج إلى تحويل شبكة ثلاثية الأبعاد إلى **سحابة نقاط**. يوضح هذا الدرس **كيفية تحويل الشبكة إلى سحابة نقاط** باستخدام **Aspose 3D API** للـ Java، ثم حفظ النتيجة كملف DRACO مضغوط. في النهاية ستحصل على ملف سحابة نقاط جاهز للاستخدام يمكنك إدخاله في محركات العرض، أو خطوط أنابيب الذكاء الاصطناعي، أو تطبيقات AR/VR ببضع أسطر من الشيفرة فقط.
@@ -134,15 +130,8 @@ FileFormat.DRACO.encode(new Sphere(), "Your Document Directory" + "sphere.drc");
 **تم الاختبار مع:** Aspose.3D Java 24.12  
 **المؤلف:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 
 - [aspose 3d point cloud - تصدير المشاهد ثلاثية الأبعاد كسحابات نقاط باستخدام Aspose.3D للـ Java](/3d/java/point-clouds/export-3d-scenes-point-clouds-java/)
 - [إنشاء سحابة نقاط Aspose 3D من الكرات في Java](/3d/java/point-clouds/generate-point-clouds-spheres-java/)
 - [استيراد ملف PLY Java – تحميل سحابات نقاط PLY بسلاسة](/3d/java/point-clouds/load-ply-point-clouds-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

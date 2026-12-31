@@ -7,10 +7,6 @@ weight: 21
 url: /ko/net/geometry-and-hierarchy/transformation-node-matrix/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 변환 매트릭스로 노드 변환
 
 ## 소개
@@ -118,9 +114,3 @@ A2: 예, 각 행렬을 곱하고 그 결과를 노드에 적용하여 여러 변
 ### Q5: 어디서 도움을 구하거나 Aspose.3D 커뮤니티에 연결할 수 있나요?
 
  A5: 다음을 방문하세요.[Aspose.3D 포럼](https://forum.aspose.com/c/3d/18) Aspose.3D를 사용하여 질문하고, 경험을 공유하고, 다른 개발자와 연결하세요.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

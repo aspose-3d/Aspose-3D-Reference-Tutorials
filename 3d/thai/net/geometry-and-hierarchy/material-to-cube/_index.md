@@ -7,10 +7,6 @@ weight: 14
 url: /th/net/geometry-and-hierarchy/material-to-cube/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การใช้วัสดุกับ Cube
 
 ## การแนะนำ
@@ -142,9 +138,3 @@ A3: ใช่ Aspose.3D ให้การสนับสนุนที่ค�
 ### คำถามที่ 5: ฉันจะได้รับการสนับสนุนสำหรับปัญหาหรือข้อสงสัยได้อย่างไร
 
  A5: เยี่ยมชม[ฟอรั่ม Aspose.3D](https://forum.aspose.com/c/3d/18) เพื่อเชื่อมต่อกับชุมชนและขอความช่วยเหลือ
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

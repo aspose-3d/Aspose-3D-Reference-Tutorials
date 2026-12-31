@@ -39,10 +39,6 @@ url: /th/java/geometry/share-mesh-geometry-data/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลง Mesh เป็น FBX และตั้งค่าสีวัสดุใน Java 3D
 
 ## บทนำ
@@ -170,22 +166,20 @@ A4: มี, คุณสามารถรับรุ่นทดลองฟ�
 **Q5: จะขอรับไลเซนส์ชั่วคราวสำหรับ Aspose.3D อย่างไร?**  
 A5: คุณสามารถขอไลเซนส์ชั่วคราวได้ [here](https://purchase.aspose.com/temporary-license/)  
 
-## คำถามที่พบบ่อย
+**Q6: สามารถใช้ mesh เดียวกันสำหรับตัวละครที่เคลื่อนไหวได้หรือไม่?**  
+A6: ได้, mesh ที่แชร์สามารถทำแอนิเมชันผ่านโครงกระดูกหรือ morph targets ได้ในขณะที่แต่ละโหนดยังคงมีวัสดุของตนเอง  
 
-**Q: สามารถใช้ mesh เดียวกันสำหรับตัวละครที่เคลื่อนไหวได้หรือไม่?**  
-A: ได้, mesh ที่แชร์สามารถทำแอนิเมชันผ่านโครงกระดูกหรือ morph targets ได้ในขณะที่แต่ละโหนดยังคงมีวัสดุของตนเอง  
+**Q7: การส่งออก FBX จะรักษา UV coordinates ไว้หรือไม่?**  
+A7: แน่นอน, Aspose.3D จะเขียนข้อมูล UV อย่างครบถ้วน ทำให้เทกซ์เจอร์แมปอย่างถูกต้องในเครื่องมือ downstream  
 
-**Q: การส่งออก FBX จะรักษา UV coordinates ไว้หรือไม่?**  
-A: แน่นอน, Aspose.3D จะเขียนข้อมูล UV อย่างครบถ้วน ทำให้เทกซ์เจอร์แมปอย่างถูกต้องในเครื่องมือ downstream  
+**Q8: ขนาดไฟล์สูงสุดที่ Aspose.3D สามารถจัดการได้คือเท่าไหร่?**  
+A8: ไลบรารีสามารถสตรีม mesh ที่มีขนาดเกิน 2 GB ได้โดยไม่ต้องโหลดไฟล์ทั้งหมดเข้าสู่หน่วยความจำ ทำให้เหมาะกับฉากขนาดใหญ่  
 
-**Q: ขนาดไฟล์สูงสุดที่ Aspose.3D สามารถจัดการได้คือเท่าไหร่?**  
-A: ไลบรารีสามารถสตรีม mesh ที่มีขนาดเกิน 2 GB ได้โดยไม่ต้องโหลดไฟล์ทั้งหมดเข้าสู่หน่วยความจำ ทำให้เหมาะกับฉากขนาดใหญ่  
+**Q9: จะเปลี่ยนเวอร์ชัน FBX ได้อย่างไร?**  
+A9: ส่งค่า enum `FileFormat` ที่ต่างออกไป เช่น `FileFormat.FBX201400ASCII` ให้กับ `scene.save`  
 
-**Q: จะเปลี่ยนเวอร์ชัน FBX ได้อย่างไร?**  
-A: ส่งค่า enum `FileFormat` ที่ต่างออกไป เช่น `FileFormat.FBX201400ASCII` ให้กับ `scene.save`  
-
-**Q: สามารถส่งออกเฉพาะส่วนย่อยของโหนดได้หรือไม่?**  
-A: ได้, คุณสามารถสร้าง `Scene` ใหม่, เพิ่มโหนดที่ต้องการ, แล้วบันทึกฉากนั้นเป็น FBX  
+**Q10: สามารถส่งออกเฉพาะส่วนย่อยของโหนดได้หรือไม่?**  
+A10: ได้, คุณสามารถสร้าง `Scene` ใหม่, เพิ่มโหนดที่ต้องการ, แล้วบันทึกฉากนั้นเป็น FBX  
 
 ## สรุป
 
@@ -193,20 +187,12 @@ A: ได้, คุณสามารถสร้าง `Scene` ใหม่, �
 
 ---
 
-**Last Updated:** 2026-05-19  
-**Tested With:** Aspose.3D 24.11 for Java  
-**Author:** Aspose  
-
-{{< blocks/products/products-backtop-button >}}
+**อัปเดตล่าสุด:** 2026-05-19  
+**ทดสอบด้วย:** Aspose.3D 24.11 for Java  
+**ผู้เขียน:** Aspose  
 
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [วิธีแยก Mesh ตามวัสดุใน Java ด้วย Aspose.3D](/3d/java/3d-mesh-data/split-meshes-by-material/)
 - [ฝังเทกซ์เจอร์ FBX ใน Java – ใช้วัสดุกับวัตถุ 3D ด้วย Aspose.3D](/3d/java/geometry/apply-materials-to-3d-objects/)
 - [วิธีส่งออกฉากเป็น FBX และดึงข้อมูลฉาก 3D ใน Java](/3d/java/3d-scenes-and-models/get-scene-information/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

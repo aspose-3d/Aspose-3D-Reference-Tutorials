@@ -7,10 +7,6 @@ weight: 20
 url: /es/net/loading-and-saving/fbx/save-3d-scene/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Guardar escena 3D en un archivo FBX
 
 ## Introducción
@@ -55,7 +51,6 @@ scene.Save(dstStream, FileFormat.FBX7500ASCII);
 ```
 
  Guarde la escena 3D cargada en una secuencia de memoria usando el`Save` método, especificando el formato de archivo deseado (en este caso, FBX7500ASCII).
-
 
 ### Paso 3: guardar la escena en una ruta local
 
@@ -110,9 +105,3 @@ R2: ¡Absolutamente! Aspose.3D se integra perfectamente con otras bibliotecas .N
 ### P5: ¿Hay una prueba gratuita disponible para Aspose.3D?
 
  R5: Sí, explora las características de Aspose.3D tomando tu[prueba gratis](https://releases.aspose.com/) ¡hoy!
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

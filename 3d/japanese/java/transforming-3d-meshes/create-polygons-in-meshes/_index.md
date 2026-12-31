@@ -68,10 +68,6 @@ url: /ja/java/transforming-3d-meshes/create-polygons-in-meshes/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaでポリゴンを作成 – Aspose.3Dを使用した3Dメッシュのチュートリアル
 
 ## はじめに
@@ -183,15 +179,8 @@ A: **[Aspose.3D フォーラム](https://forum.aspose.com/c/3d/18)** でコミ�
 **テスト環境:** Aspose.3D for Java (latest release)  
 **作者:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 関連チュートリアル
 
 - [Aspose.3D を使用した Java でのメッシュの三角形化と最適化レンダリングの方法を学ぶ](/3d/java/geometry/triangulate-meshes-for-optimized-rendering/)
 - [Java でメッシュ法線を計算し、3D メッシュに法線を追加する方法 (Aspose.3D 使用)](/3d/java/3d-mesh-data/generate-mesh-data/)
 - [Java でメッシュを三角形化し、接線とバイノーマルデータを生成する方法](/3d/java/transforming-3d-meshes/generate-tangent-binormal-data/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -68,10 +68,6 @@ url: /fr/java/point-clouds/decode-meshes-java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nuage de points vers maillage – Décoder les maillages avec Aspose.3D Java
 
 ## Introduction
@@ -201,10 +197,3 @@ R : Le rendu est géré par votre propre moteur ; Aspose.3D se concentre sur
 - [Comment convertir un maillage en nuage de points en Java avec Aspose.3D](/3d/java/point-clouds/create-point-clouds-java/)
 - [Comment créer des polygones dans des maillages 3D – Tutoriel Java avec Aspose.3D](/3d/java/transforming-3d-meshes/create-polygons-in-meshes/)
 - [Comment calculer les normales de maillage et ajouter des normales aux maillages 3D en Java (avec Aspose.3D)](/3d/java/3d-mesh-data/generate-mesh-data/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

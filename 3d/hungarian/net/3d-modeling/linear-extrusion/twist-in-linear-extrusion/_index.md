@@ -10,10 +10,6 @@ url: /hu/net/3d-modeling/linear-extrusion/twist-in-linear-extrusion/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozzunk létre extrudálást csavarral lineáris extrudálásban
 
 ## Bevezetés
@@ -147,10 +143,3 @@ A: Csatlakozz az Aspose.3D közösséghez a **[Aspose Forum](https://forum.aspos
 **Utolsó frissítés:** 2026.03.23
 **Tesztelve:** Aspose.3D 24.11 .NET-hez
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

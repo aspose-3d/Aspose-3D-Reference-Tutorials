@@ -63,10 +63,6 @@ url: /fr/java/cylinders/creating-cylinders-with-sheared-bottom/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment créer un cylindre cisaillé en Java avec Aspose.3D
 
 ## Introduction
@@ -217,9 +213,3 @@ R : Les options d'achat sont disponibles sur la [page d'achat Aspose.3D](https
 - [Créer une scène 3D Java avec Aspose 3D Java](/3d/java/3d-scenes-and-models/)
 - [tutoriel graphique java 3d – concaténer des matrices Aspose.3D](/3d/java/geometry/transform-3d-nodes-with-matrices/)
 - [Tutoriel graphique Java 3D - Créer une scène de cube 3D avec Aspose.3D](/3d/java/geometry/create-3d-cube-scene/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

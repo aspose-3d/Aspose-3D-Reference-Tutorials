@@ -7,10 +7,6 @@ weight: 10
 url: /hi/net/license/apply-license/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET के लिए Aspose.3D पर लाइसेंस लागू करना
 
 ## परिचय
@@ -124,9 +120,3 @@ metered.SetMeteredKey("your-public-key", "your-private-key");
 ### Q5: मैं लाइसेंस कैसे खरीद सकता हूं?
 
  A5: अपना लाइसेंस खरीदें[यहाँ](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

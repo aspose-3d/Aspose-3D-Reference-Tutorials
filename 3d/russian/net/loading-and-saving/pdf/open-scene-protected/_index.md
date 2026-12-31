@@ -7,10 +7,6 @@ weight: 17
 url: /ru/net/loading-and-saving/pdf/open-scene-protected/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Открытие сцены из защищенного PDF
 
 ## Введение
@@ -103,9 +99,3 @@ scene.Open(RunExamples.GetDataFilePath("House_Design.pdf"), opt);
 ### В5: Нужна ли мне временная лицензия для тестирования?
 
  О5: Да, если вам требуется временная лицензия для целей тестирования, вы можете получить ее.[здесь](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

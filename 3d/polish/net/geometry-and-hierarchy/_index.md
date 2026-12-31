@@ -9,10 +9,6 @@ url: /pl/net/geometry-and-hierarchy/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Geometria i hierarchia
 
 ## Wprowadzenie
@@ -156,10 +152,3 @@ A: Grupuj transformacje tam, gdzie to możliwe i ponownie używaj obiektów maci
 **Autor:** Aspose
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

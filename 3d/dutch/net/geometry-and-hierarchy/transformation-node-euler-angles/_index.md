@@ -7,10 +7,6 @@ weight: 19
 url: /nl/net/geometry-and-hierarchy/transformation-node-euler-angles/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Knooppunt transformeren door Euler-hoeken
 
 ## Invoering
@@ -49,7 +45,6 @@ Scene scene = new Scene();
 ```
 
  Begin met het maken van een nieuwe 3D-scène met behulp van de`Scene` klas.
-
 
 ## Stap 2: Maak mesh met behulp van primitieve box
 
@@ -119,9 +114,3 @@ A2: Ja, u kunt meerdere transformaties combineren en toepassen om complexe effec
 ### Vraag 5: Heeft u hulp nodig of heeft u specifieke vragen?
 
  A5: Bezoek de[Aspose.3D-forum](https://forum.aspose.com/c/3d/18) voor gemeenschapssteun.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 19
 url: /fr/net/geometry-and-hierarchy/transformation-node-euler-angles/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Transformation du nœud par Euler Angles
 
 ## Introduction
@@ -49,7 +45,6 @@ Scene scene = new Scene();
 ```
 
  Commencez par créer une nouvelle scène 3D à l'aide du`Scene` classe.
-
 
 ## Étape 2 : Créer un maillage à l'aide d'une boîte primitive
 
@@ -119,9 +114,3 @@ A2 : Oui, vous pouvez combiner et appliquer plusieurs transformations pour obten
 ### Q5 : Besoin d'aide ou avez des questions spécifiques ?
 
  A5 : Visitez le[Forum Aspose.3D](https://forum.aspose.com/c/3d/18) pour le soutien de la communauté.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

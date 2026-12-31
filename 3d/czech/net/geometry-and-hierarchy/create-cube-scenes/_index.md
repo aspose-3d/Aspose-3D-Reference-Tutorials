@@ -15,10 +15,6 @@ url: /cs/net/geometry-and-hierarchy/create-cube-scenes/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit scény s krychlí pomocí Aspose.3D pro .NET
 
 ## Úvod
@@ -164,13 +160,6 @@ V tomto průvodci jsme ukázali **jak vytvořit scény s krychlí** krok za krok
 
 ---
 
-**Last Updated:** 2026-04-12  
-**Tested With:** Aspose.3D for .NET 24.11 (latest at time of writing)  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Poslední aktualizace:** 2026-04-12  
+**Testováno s:** Aspose.3D for .NET 24.11 (latest at time of writing)  
+**Autor:** Aspose  

@@ -70,10 +70,6 @@ url: /hi/java/3d-scenes-and-models/save-custom-mesh-formats/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # FBX को मेष में बदलना और जावा में बाइनरी फ़ाइलें लिखना
 
 ## परिचय
@@ -121,7 +117,9 @@ import com.aspose.threed.*;
 
 import java.io.*;
 import java.util.List;
-```## चरण 1: 3D मॉडल लोड करें (fbx को मेष में बदलें)
+```
+
+## चरण 1: 3D मॉडल लोड करें (fbx को मेष में बदलें)
 
 ```java
 Scene scene = new Scene();
@@ -153,7 +151,9 @@ import java.io.*;
 import java.util.List;
 import com.aspose.threed.*;
 
-````java
+```
+
+```java
 try (DataOutputStream writer = new DataOutputStream(new BufferedOutputStream(new FileOutputStream("Your Document Directory" + "Save3DMeshesInCustomBinaryFormat_out")))) {    scene.getRootNode().accept(new NodeVisitor() {
         @Override
         public boolean call(Node node) {
@@ -239,11 +239,3 @@ try (DataOutputStream writer = new DataOutputStream(new BufferedOutputStream(new
 - [Save 3D Scenes in Java with Aspose.3D – Convert 3D Files Efficiently](/3d/java/load-and-save/save-3d-scenes/)
 - [Learn How to Triangulate Meshes for Optimized Rendering in Java Using Aspose.3D](/3d/java/geometry/triangulate-meshes-for-optimized-rendering/)
 - [Convert Mesh to FBX and Set Material Color in Java 3D using Aspose.3D](/3d/java/geometry/share-mesh-geometry-data/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

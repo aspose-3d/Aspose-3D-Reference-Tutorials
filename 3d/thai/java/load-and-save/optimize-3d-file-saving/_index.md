@@ -9,11 +9,6 @@ url: /th/java/load-and-save/optimize-3d-file-saving/
 weight: 16
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มประสิทธิภาพการบันทึกไฟล์ 3D ใน Java ด้วย Aspose.3D SaveOptions
 
 ## บทนำ
@@ -148,19 +143,21 @@ A4: ใช้เมธอด `setFileSystem(new DummyFileSystem())` ในคล
 
 A5: มี ใช้เมธอด `setFileSystem(new LocalFileSystem(MyDir))` ในคลาส `ObjSaveOptions` เพื่อบันทึก dependencies ไว้ในโฟลเดอร์ที่กำหนด
 
-## คำถามที่พบบ่อย
+### Q6: Aspose.3D รองรับการแปลงหลายไฟล์เป็น FBX แบบแบตช์หรือไม่?
 
-**Q: Aspose.3D รองรับการแปลงหลายไฟล์เป็น FBX แบบแบตช์หรือไม่?**  
-A: ใช่ คุณสามารถวนลูปผ่านคอลเลกชันของอ็อบเจกต์ `Scene` แล้วเรียก `scene.save(..., new FbxSaveOptions())` สำหรับแต่ละไฟล์ได้  
+A6: ใช่ คุณสามารถวนลูปผ่านคอลเลกชันของอ็อบเจกต์ `Scene` แล้วเรียก `scene.save(..., new FbxSaveOptions())` สำหรับแต่ละไฟล์ได้  
 
-**Q: สามารถแปลงฉากที่มีแอนิเมชันเป็น FBX ได้หรือไม่?**  
-A: แน่นอน Aspose.3D จะคงข้อมูลแอนิเมชันไว้เมื่อใช้ `FbxSaveOptions` เพียงตรวจสอบให้แน่ใจว่าฉากต้นทางมีโหนดที่มีการเคลื่อนไหว  
+### Q7: สามารถแปลงฉากที่มีแอนิเมชันเป็น FBX ได้หรือไม่?
 
-**Q: มีวิธีลดขนาดไฟล์ FBX โดยไม่สูญเสียคุณภาพเรขาคณิตหรือไม่?**  
-A: เปิดการบีบอัดเมชด้วย `FbxSaveOptions.setCompressionLevel(int)` และพิจารณาควอนติไซซ์ตำแหน่งเวอร์เท็กซ์ด้วย `DracoSaveOptions`  
+A7: แน่นอน Aspose.3D จะคงข้อมูลแอนิเมชันไว้เมื่อใช้ `FbxSaveOptions` เพียงตรวจสอบให้แน่ใจว่าฉากต้นทางมีโหนดที่มีการเคลื่อนไหว  
 
-**Q: โมเดลไลเซนส์แบบใดที่ต้องใช้สำหรับการปรับใช้เชิงพาณิชย์?**  
-A: จำเป็นต้องมีไลเซนส์ Aspose.3D แบบชำระเงินสำหรับการใช้งานในผลิตภัณฑ์ ไลเซนส์ทดลองฟรีสามารถใช้สำหรับการพัฒนาและทดสอบได้  
+### Q8: มีวิธีลดขนาดไฟล์ FBX โดยไม่สูญเสียคุณภาพเรขาคณิตหรือไม่?
+
+A8: เปิดการบีบอัดเมชด้วย `FbxSaveOptions.setCompressionLevel(int)` และพิจารณาควอนติไซซ์ตำแหน่งเวอร์เท็กซ์ด้วย `DracoSaveOptions`  
+
+### Q9: โมเดลไลเซนส์แบบใดที่ต้องใช้สำหรับการปรับใช้เชิงพาณิชย์?
+
+A9: จำเป็นต้องมีไลเซนส์ Aspose.3D แบบชำระเงินสำหรับการใช้งานในผลิตภัณฑ์ ไลเซนส์ทดลองฟรีสามารถใช้สำหรับการพัฒนาและทดสอบได้  
 
 ## สรุป
 
@@ -171,10 +168,3 @@ A: จำเป็นต้องมีไลเซนส์ Aspose.3D แบบ
 **อัปเดตล่าสุด:** 2026-02-25  
 **ทดสอบกับ:** Aspose.3D for Java 24.11 (ล่าสุด)  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

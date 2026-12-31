@@ -44,10 +44,6 @@ url: /it/java/linear-extrusion/setting-direction/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cambia Direzione di Estrusione nei Modelli 3D – Aspose.3D Java
 
 ## Introduzione
@@ -174,15 +170,8 @@ Ora sai **come cambiare la direzione di estrusione** in un'estrusione lineare, c
 **Testato con:** Aspose.3D per Java (ultima release)  
 **Autore:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial Correlati
 
 - [Come Estrudere una Forma - Creare Modelli 3D con Estrusione Lineare in Java](/3d/java/linear-extrusion/)
 - [Creare Estrusione 3D Java con Aspose.3D](/3d/java/linear-extrusion/performing-linear-extrusion/)
 - [Tutorial Grafica 3D Java – Centro nell'Estrusione Lineare](/3d/java/linear-extrusion/controlling-center/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

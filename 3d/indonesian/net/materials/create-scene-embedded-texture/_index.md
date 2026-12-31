@@ -7,10 +7,6 @@ weight: 10
 url: /id/net/materials/create-scene-embedded-texture/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat Adegan dengan Tekstur Tertanam
 
 ## Perkenalan
@@ -115,9 +111,3 @@ J: Aspose.3D menyediakan kemampuan animasi; lihat dokumentasi untuk instruksi ri
  J: Kunjungi[Forum Aspose.3D](https://forum.aspose.com/c/3d/18) untuk dukungan dan diskusi komunitas.
 ### T: Dapatkah saya menggunakan Aspose.3D untuk proyek komersial?
  A: Ya, Anda dapat membeli lisensinya[Di Sini](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

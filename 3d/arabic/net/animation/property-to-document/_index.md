@@ -10,10 +10,6 @@ url: /ar/net/animation/property-to-document/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تحريك المكعب في مشاهد ثلاثية الأبعاد باستخدام Aspose.3D لـ .NET
 
 ## مقدمة
@@ -196,13 +192,6 @@ Console.WriteLine("\nAnimation property added successfully to document.\nFile sa
 
 ---
 
-**Last Updated:** 2026-03-28  
-**Tested With:** Aspose.3D 24.11 for .NET  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**آخر تحديث:** 2026-03-28  
+**تم الاختبار مع:** Aspose.3D 24.11 for .NET  
+**المؤلف:** Aspose  

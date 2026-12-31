@@ -73,10 +73,6 @@ url: /ar/java/3d-mesh-data/generate-mesh-data/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية حساب اتجاهات السطح وإضافتها إلى المجسمات ثلاثية الأبعاد في Java باستخدام Aspose.3D
 
 ## مقدمة  
@@ -221,11 +217,3 @@ System.out.println("\nNormal data generated successfully for all meshes.");
 - [كيفية تعيين الاتجاهات على كائنات 3D في Java باستخدام Aspose.3D Java API](/3d/java/geometry/set-up-normals-on-3d-objects/)
 - [كيفية تمثيل المجسمات بالمثلثات وتوليد بيانات المتجه المماسي والبينورمال للمجسمات ثلاثية الأبعاد في Java](/3d/java/transforming-3d-meshes/generate-tangent-binormal-data/)
 - [تعلم كيفية إنشاء إحداثيات UV في Java – توليد UV لنماذج 3D باستخدام Aspose.3D](/3d/java/polygon/generate-uv-coordinates/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

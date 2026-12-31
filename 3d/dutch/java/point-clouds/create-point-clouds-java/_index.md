@@ -34,10 +34,6 @@ url: /nl/java/point-clouds/create-point-clouds-java/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mesh omzetten naar een puntwolk in Java met Aspose 3D API
 
 ## Snelle antwoorden
@@ -132,15 +128,8 @@ A: Gedetailleerde API‑referentie is beschikbaar op [documentatie](https://re
 **Getest met:** Aspose.3D Java 24.12  
 **Auteur:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Gerelateerde tutorials
 
 - [aspose 3d puntwolk - 3D‑scènes exporteren als puntwolken met Aspose.3D voor Java](/3d/java/point-clouds/export-3d-scenes-point-clouds-java/)
 - [Aspose 3D puntwolk genereren vanuit bollen in Java](/3d/java/point-clouds/generate-point-clouds-spheres-java/)
 - [PLY‑bestand importeren Java – PLY‑puntwolken naadloos laden](/3d/java/point-clouds/load-ply-point-clouds-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

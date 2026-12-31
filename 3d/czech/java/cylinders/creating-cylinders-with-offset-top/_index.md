@@ -67,10 +67,6 @@ url: /cs/java/cylinders/creating-cylinders-with-offset-top/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření offsetových válců v Javě s dočasnou licencí Aspose
 
 ## Úvod
@@ -229,10 +225,3 @@ A: Ano, **aspose temporary license** lze získat pro vyhodnocení na **[temporar
 - [Jak vytvořit modely válců s Aspose.3D pro Java](/3d/java/cylinders/)
 - [Jak vytvořit tvar větrného válce pomocí Aspose.3D pro Java](/3d/java/cylinders/creating-fan-cylinders/)
 - [Vytvoření podřízených uzlů a export FBX v Javě s Aspose.3D](/3d/java/geometry/build-node-hierarchies/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -16,10 +16,6 @@ url: /pl/net/animation/setup-target-camera/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodaj kamerę do sceny i ustaw cele dla animacji 3D
 
 ## Wprowadzenie
@@ -149,10 +145,3 @@ Teraz wiesz, jak **dodać kamerę do sceny**, ustawić jej cel i wyeksportować 
 **Ostatnia aktualizacja:** 2026-04-08  
 **Testowano z:** Aspose.3D 24.11 for .NET (latest at time of writing)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

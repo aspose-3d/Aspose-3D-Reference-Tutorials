@@ -7,10 +7,6 @@ weight: 10
 url: /es/net/loading-and-saving/draco/decode-mesh/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Malla de decodificación
 
 ## Introducción
@@ -61,9 +57,3 @@ En este viaje a través de la decodificación de malla con Aspose.3D para .NET, 
  ¡Ciertamente! Toma tu[prueba gratis](https://releases.aspose.com/) para experimentar la destreza de Aspose.3D antes de asumir cualquier compromiso.
 ### ¿Necesita una licencia temporal para un proyecto a corto plazo?
  Dirigirse a[Licencia Temporal](https://purchase.aspose.com/temporary-license/) y adquirir una licencia temporal adaptada a las necesidades de su proyecto.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

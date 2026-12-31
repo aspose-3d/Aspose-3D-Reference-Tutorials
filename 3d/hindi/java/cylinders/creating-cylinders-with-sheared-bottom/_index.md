@@ -63,10 +63,6 @@ url: /hi/java/cylinders/creating-cylinders-with-sheared-bottom/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java में Aspose.3D के साथ शीयर्ड सिलेंडर कैसे बनाएं
 
 ## परिचय
@@ -225,9 +221,3 @@ A: खरीद विकल्प [Aspose.3D purchase page](https://purchase.as
 - [Aspose 3D Java के साथ 3D सीन बनाएं Java](/3d/java/3d-scenes-and-models/)
 - [java 3d ग्राफिक्स ट्यूटोरियल – मैट्रिसेज़ को कॉन्कैटनेट करें Aspose.3D](/3d/java/geometry/transform-3d-nodes-with-matrices/)
 - [Java 3D ग्राफिक्स ट्यूटोरियल - Aspose.3D के साथ 3D क्यूब सीन बनाएं](/3d/java/geometry/create-3d-cube-scene/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

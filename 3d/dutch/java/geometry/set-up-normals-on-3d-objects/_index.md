@@ -57,10 +57,6 @@ url: /nl/java/geometry/set-up-normals-on-3d-objects/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Instellen van 3D-graphicsnormals op objecten in Java met Aspose.3D
 
 ## Inleiding
@@ -175,22 +171,16 @@ Je hebt nu geleerd **hoe normals in te stellen** op een Java‑mesh met Aspose.3
 
 ---
 
-**Last Updated:** 2026-05-19  
-**Tested With:** Aspose.3D 24.11 for Java  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-05-19  
+**Getest met:** Aspose.3D 24.11 for Java  
+**Auteur:** Aspose  
 
 ```java
 System.out.println("\nNormals have been set up successfully on the cube.");
 ```
-{{< blocks/products/products-backtop-button >}}
 
 ## Gerelateerde tutorials
 
 - [Textuur FBX insluiten in Java – Materialen toepassen op 3D‑objecten met Aspose.3D](/3d/java/geometry/apply-materials-to-3d-objects/)
 - [Hoe UV's te maken – UV‑coördinaten toepassen op 3D‑objecten in Java met Aspose.3D](/3d/java/geometry/apply-uv-coordinates-to-3d-objects/)
 - [Hoe een mesh te trianguleren voor geoptimaliseerde weergave in Java met Aspose.3D](/3d/java/geometry/triangulate-meshes-for-optimized-rendering/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

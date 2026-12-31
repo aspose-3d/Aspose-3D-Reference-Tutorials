@@ -7,10 +7,6 @@ weight: 10
 url: /pt/net/loading-and-saving/draco/decode-mesh/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Malha de decodificação
 
 ## Introdução
@@ -61,9 +57,3 @@ Absolutamente! Aspose.3D suporta uma ampla gama de formatos de malha, garantindo
  Certamente! Pegue o seu[teste grátis](https://releases.aspose.com/) experimentar as proezas do Aspose.3D antes de assumir qualquer compromisso.
 ### Precisa de uma licença temporária para um projeto de curto prazo?
  Dirigir a[Licença Temporária](https://purchase.aspose.com/temporary-license/) e adquira uma licença temporária adaptada às necessidades do seu projeto.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

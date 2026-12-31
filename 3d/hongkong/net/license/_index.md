@@ -8,10 +8,6 @@ url: /zh-hant/net/license/
 weight: 36
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 授權
 
 ## 介紹
@@ -75,13 +71,6 @@ A: 需要，每個應用程式域在執行時都必須載入授權。
 A: 當然可以——將 `.lic` 檔案嵌入為內嵌資源，並透過串流載入。
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ## 授權教學
 ### [將授權套用至 Aspose.3D for .NET](./apply-license/)

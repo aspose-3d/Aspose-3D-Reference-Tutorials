@@ -7,10 +7,6 @@ weight: 10
 url: /nl/net/rendering/apply-visual-effects/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Visuele effecten toepassen in 3D-viewports
 
 ## Invoering
@@ -185,9 +181,3 @@ A4: Aspose.3D biedt een verscheidenheid aan ingebouwde nabewerkingseffecten en u
 ### Vraag 5: Kan ik Aspose.3D gebruiken voor commerciële projecten?
 
  A5: Ja, u kunt Aspose.3D voor commerciële doeleinden gebruiken. Verwijs naar de[aankooppagina](https://purchase.aspose.com/buy) voor licentiegegevens.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

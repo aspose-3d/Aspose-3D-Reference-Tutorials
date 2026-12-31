@@ -7,10 +7,6 @@ weight: 11
 url: /hu/net/loading-and-saving/ply/decode-mesh/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mesh dekódolása PLY formátumból
 
 ## Bevezetés
@@ -63,9 +59,3 @@ A: Valóban! Az Aspose.3D lehetővé teszi a háló finomítását és javítás
 V: Természetesen! Fogd meg[ingyenes próbaverzió](https://releases.aspose.com/) és első kézből tapasztalja meg az Aspose.3D varázsát.
 ### K: Hogyan szerezhetek ideiglenes licencet a kiterjesztett teszteléshez?
  Egy látogatás[ez a link](https://purchase.aspose.com/temporary-license/) hogy ideiglenes licencet szerezzen a magával ragadó próbaélményhez.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

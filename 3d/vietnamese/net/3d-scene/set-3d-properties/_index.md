@@ -10,10 +10,6 @@ url: /vi/net/3d-scene/set-3d-properties/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Liệt kê các thuộc tính vật liệu trong cảnh 3D với Aspose.3D
 
 ## Giới thiệu
@@ -171,32 +167,23 @@ A4: Tham khảo [tài liệu](https://reference.aspose.com/3d/net/) để có h�
 ### Q5: Tôi có thể dùng thử Aspose.3D cho .NET miễn phí trước khi mua không?
 A5: Chắc chắn! Tải xuống [phiên bản dùng thử miễn phí](https://releases.aspose.com/) để khám phá các tính năng.
 
-## Các câu hỏi thường gặp
+### Q6: `Vector3(1, 0, 1)` đại diện cho gì?
+A6: Nó đặt màu diffuse thành màu hồng tím (đỏ = 1, xanh lá = 0, xanh dương = 1) trong không gian màu tuyến tính.
 
-**Q: `Vector3(1, 0, 1)` đại diện cho gì?**  
-A: Nó đặt màu diffuse thành màu hồng tím (đỏ = 1, xanh lá = 0, xanh dương = 1) trong không gian màu tuyến tính.
+### Q7: Tôi có cần gọi `scene.Save` sau khi thay đổi thuộc tính không?
+A7: Có, việc lưu lại cảnh sẽ ghi các sửa đổi của bạn ra đĩa; nếu không, các thay đổi sẽ chỉ tồn tại trong bộ nhớ.
 
-**Q: Tôi có cần gọi `scene.Save` sau khi thay đổi thuộc tính không?**  
-A: Có, việc lưu lại cảnh sẽ ghi các sửa đổi của bạn ra đĩa; nếu không, các thay đổi sẽ chỉ tồn tại trong bộ nhớ.
+### Q8: Tôi có thể liệt kê các thuộc tính tùy chỉnh của FBX không?
+A8: Chắc chắn. `PropertyCollection` sẽ bao gồm bất kỳ thuộc tính tùy chỉnh nào, bạn có thể truy cập chúng qua `GetProperty("customName")`.
 
-**Q: Tôi có thể liệt kê các thuộc tính tùy chỉnh của FBX không?**  
-A: Chắc chắn. `PropertyCollection` sẽ bao gồm bất kỳ thuộc tính tùy chỉnh nào, bạn có thể truy cập chúng qua `GetProperty("customName")`.
+### Q9: Có cách nào để cập nhật hàng loạt nhiều vật liệu không?
+A9: Lặp qua `scene.RootNode.ChildNodes` và lặp lại các bước sửa đổi thuộc tính cho mỗi vật liệu.
 
-**Q: Có cách nào để cập nhật hàng loạt nhiều vật liệu không?**  
-A: Lặp qua `scene.RootNode.ChildNodes` và lặp lại các bước sửa đổi thuộc tính cho mỗi vật liệu.
-
-**Q: Aspose.3D có hỗ trợ .NET 6 không?**  
-A: Có, thư viện hoàn toàn tương thích với .NET 6 và các phiên bản sau.
+### Q10: Aspose.3D có hỗ trợ .NET 6 không?
+A10: Có, thư viện hoàn toàn tương thích với .NET 6 và các phiên bản sau.
 
 ---
 
 **Cập nhật lần cuối:** 2026-03-28  
 **Kiểm tra với:** Aspose.3D 24.11 for .NET  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

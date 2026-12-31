@@ -9,10 +9,6 @@ url: /ja/net/animation/property-to-document/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.3D for .NET を使用した 3D シーンでキューブをアニメーションする方法
 
 ## はじめに
@@ -178,19 +174,21 @@ A4: サポートは[Aspose.3D フォーラム](https://forum.aspose.com/c/3d/18)
 
 A5: はい、[こちら](https://purchase.aspose.com/temporary-license/)で一時ライセンスを取得できます。
 
-## 追加 FAQ (AI 最適化)
+### Q6: 回転やスケールなど、他のプロパティもアニメーションできますか？
 
-**Q: 回転やスケールなど、他のプロパティもアニメーションできますか？**  
-A: もちろんです。`cube1.Transform.FindProperty("Rotation")` や "Scale" を使用し、同様にキーフレーム シーケンスをバインドしてください。
+A6: もちろんです。`cube1.Transform.FindProperty("Rotation")` や "Scale" を使用し、同様にキーフレーム シーケンスをバインドしてください。
 
-**Q: Aspose.3D はベジエやリニア以外のキーフレーム補間タイプをサポートしていますか？**  
-A: はい、`Interpolation.Step` と `Interpolation.Cubic` もサポートしており、より細かい制御が可能です。
+### Q7: Aspose.3D はベジエやリニア以外のキーフレーム補間タイプをサポートしていますか？
 
-**Q: エクスポート前にアニメーションをプレビューするには？**  
-A: Aspose.3D の API にシンプルなビューアが用意されています。または、エクスポートした FBX を Autodesk FBX Review などの 3D ビューアで開いてください。
+A7: はい、`Interpolation.Step` と `Interpolation.Cubic` もサポートしており、より細かい制御が可能です。
 
-**Q: 複数のキューブを同時にアニメーションさせることは可能ですか？**  
-A: 各キューブごとに別々のノードを作成し、対応するプロパティを取得して、独立したキーフレーム シーケンスをバインドしてください。
+### Q8: エクスポート前にアニメーションをプレビューするには？
+
+A8: Aspose.3D の API にシンプルなビューアが用意されています。または、エクスポートした FBX を Autodesk FBX Review などの 3D ビューアで開いてください。
+
+### Q9: 複数のキューブを同時にアニメーションさせることは可能ですか？
+
+A9: 各キューブごとに別々のノードを作成し、対応するプロパティを取得して、独立したキーフレーム シーケンスをバインドしてください。
 
 ## 結論
 
@@ -201,10 +199,3 @@ A: 各キューブごとに別々のノードを作成し、対応するプロ�
 **最終更新日:** 2026-03-28  
 **テスト環境:** Aspose.3D 24.11 for .NET  
 **作者:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -78,10 +78,6 @@ url: /id/java/3d-scenes-and-models/get-scene-information/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara mendefinisikan satuan dan mengekspor adegan ke FBX dalam Java
 
 ## Pendahuluan
@@ -217,10 +213,3 @@ A: Tentu saja. Muat file dengan `new Scene("input.fbx")`, ubah `scene.getAssetIn
 
 - [Kurangi Ukuran File 3D – Kompres Adegan dengan Aspose.3D for Java](/3d/java/3d-scenes-and-models/compress-3d-scenes/)
 - [Cara mengatur warna vector3 java: Ubah Warna Diffuse dan Kelola Properti 3D dalam Adegan Java menggunakan Aspose.3D](/3d/java/3d-scenes-and-models/managing-3d-properties-scenes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

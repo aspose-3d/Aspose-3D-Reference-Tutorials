@@ -73,10 +73,6 @@ url: /pl/java/3d-mesh-data/generate-mesh-data/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak obliczyć normalne siatki i dodać je do siatek 3D w Javie przy użyciu Aspose.3D
 
 ## Wprowadzenie  
@@ -219,11 +215,3 @@ Nawet przy prostym przepływie pracy możesz napotkać problemy. Poniżej znajdu
 - [Jak ustawić normalne na obiektach 3D w Javie przy użyciu Aspose.3D Java API](/3d/java/geometry/set-up-normals-on-3d-objects/)
 - [Jak triangulować siatkę i generować dane tangensów i binormali dla siatek 3D w Javie](/3d/java/transforming-3d-meshes/generate-tangent-binormal-data/)
 - [Jak tworzyć współrzędne UV w Javie – generowanie UV dla modeli 3D z Aspose.3D](/3d/java/polygon/generate-uv-coordinates/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

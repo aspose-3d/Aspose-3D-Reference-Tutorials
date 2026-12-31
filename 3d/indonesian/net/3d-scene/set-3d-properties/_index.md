@@ -10,10 +10,6 @@ url: /id/net/3d-scene/set-3d-properties/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Daftar Properti Material dalam Adegan 3D dengan Aspose.3D
 
 ## Pendahuluan
@@ -167,32 +163,23 @@ A4: Lihat [dokumentasi](https://reference.aspose.com/3d/net/) untuk panduan leng
 ### Q5: Bisakah saya mencoba Aspose.3D untuk .NET secara gratis sebelum membeli?
 A5: Tentu! Unduh [versi percobaan gratis](https://releases.aspose.com/) untuk menjelajahi fiturnya.
 
-## Pertanyaan yang Sering Diajukan
+### Q6: Apa yang diwakili oleh `Vector3(1, 0, 1)`?
+A6: Ini mengatur warna diffuse menjadi magenta (merah = 1, hijau = 0, biru = 1) dalam ruang warna linear.
 
-**Q: Apa yang diwakili oleh `Vector3(1, 0, 1)`?**  
-A: Ini mengatur warna diffuse menjadi magenta (merah = 1, hijau = 0, biru = 1) dalam ruang warna linear.
+### Q7: Apakah saya perlu memanggil `scene.Save` setelah mengubah properti?
+A7: Ya, menyimpan adegan menuliskan modifikasi Anda ke disk; jika tidak, perubahan hanya tetap di memori.
 
-**Q: Apakah saya perlu memanggil `scene.Save` setelah mengubah properti?**  
-A: Ya, menyimpan adegan menuliskan modifikasi Anda ke disk; jika tidak, perubahan hanya tetap di memori.
+### Q8: Bisakah saya mengenumerasi atribut FBX khusus?
+A8: Tentu saja. `PropertyCollection` akan menyertakan semua atribut khusus, yang dapat Anda akses melalui `GetProperty("customName")`.
 
-**Q: Bisakah saya mengenumerasi atribut FBX khusus?**  
-A: Tentu saja. `PropertyCollection` akan menyertakan semua atribut khusus, yang dapat Anda akses melalui `GetProperty("customName")`.
+### Q9: Apakah ada cara untuk memperbarui beberapa material secara batch?
+A9: Lakukan perulangan melalui `scene.RootNode.ChildNodes` dan ulangi langkah‑langkah modifikasi properti untuk setiap material.
 
-**Q: Apakah ada cara untuk memperbarui beberapa material secara batch?**  
-A: Lakukan perulangan melalui `scene.RootNode.ChildNodes` dan ulangi langkah‑langkah modifikasi properti untuk setiap material.
-
-**Q: Apakah Aspose.3D mendukung .NET 6?**  
-A: Ya, pustaka ini sepenuhnya kompatibel dengan .NET 6 dan versi selanjutnya.
+### Q10: Apakah Aspose.3D mendukung .NET 6?
+A10: Ya, pustaka ini sepenuhnya kompatibel dengan .NET 6 dan versi selanjutnya.
 
 ---
 
 **Terakhir Diperbarui:** 2026-03-28  
 **Diuji Dengan:** Aspose.3D 24.11 untuk .NET  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

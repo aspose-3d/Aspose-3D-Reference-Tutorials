@@ -43,10 +43,6 @@ url: /de/java/point-clouds/generate-point-clouds-spheres-java/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erzeugen von Aspose 3D Punktwolken aus Kugeln in Java
 
 ## Einführung
@@ -167,27 +163,20 @@ A: Ja. three.js enthält einen Draco‑Loader, der die Datei direkt für Echtzei
 **F: Muss ich `opt.setCompressionLevel()` für bessere Ergebnisse aufrufen?**  
 A: Der Standardwert (5) funktioniert in den meisten Fällen. Wenn die Dateigröße kritisch ist, experimentieren Sie mit Werten zwischen **0** (schnellste) und **10** (maximale Kompression), um Geschwindigkeit und Größe auszubalancieren.
 
-## FAQ
+**F: Kann ich Aspose.3D kostenlos nutzen?**  
+A: Ja, Sie können Aspose.3D mit einer kostenlosen Testversion erkunden. Besuchen Sie [hier](https://releases.aspose.com/), um zu beginnen.
 
-### Q1: Kann ich Aspose.3D kostenlos nutzen?
+**F: Wo finde ich Support für Aspose.3D?**  
+A: Sie finden Support und können sich mit der Community im [Aspose.3D‑Forum](https://forum.aspose.com/c/3d/18) verbinden.
 
-A1: Ja, Sie können Aspose.3D mit einer kostenlosen Testversion erkunden. Besuchen Sie [hier](https://releases.aspose.com/), um zu beginnen.
+**F: Wie kann ich Aspose.3D erwerben?**  
+A: Besuchen Sie die [Kaufseite](https://purchase.aspose.com/buy), um Aspose.3D zu erwerben und sein volles Potenzial freizuschalten.
 
-### Q2: Wo finde ich Support für Aspose.3D?
+**F: Gibt es eine temporäre Lizenz?**  
+A: Ja, Sie können eine temporäre Lizenz [hier](https://purchase.aspose.com/temporary-license/) für Ihre Entwicklungsbedürfnisse erhalten.
 
-A2: Sie finden Support und können sich mit der Community im [Aspose.3D‑Forum](https://forum.aspose.com/c/3d/18) verbinden.
-
-### Q3: Wie kann ich Aspose.3D erwerben?
-
-A3: Besuchen Sie die [Kaufseite](https://purchase.aspose.com/buy), um Aspose.3D zu erwerben und sein volles Potenzial freizuschalten.
-
-### Q4: Gibt es eine temporäre Lizenz?
-
-A4: Ja, Sie können eine temporäre Lizenz [hier](https://purchase.aspose.com/temporary-license/) für Ihre Entwicklungsbedürfnisse erhalten.
-
-### Q5: Wo finde ich die Dokumentation?
-
-A5: Konsultieren Sie die ausführliche [Aspose.3D Java‑Dokumentation](https://reference.aspose.com/3d/java/) für umfassende Informationen.
+**F: Wo finde ich die Dokumentation?**  
+A: Konsultieren Sie die ausführliche [Aspose.3D Java‑Dokumentation](https://reference.aspose.com/3d/java/) für umfassende Informationen.
 
 ## Fazit
 
@@ -227,15 +216,8 @@ FileFormat.DRACO.encode(sphere, "Your Document Directory" + "sphere.drc", opt);
 // ExEnd:5
 ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Verwandte Tutorials
 
 - [Wie man Mesh in Punktwolke in Java mit Aspose.3D konvertiert](/3d/java/point-clouds/create-point-clouds-java/)
 - [Wie man PLY – Punktwolken mit Aspose.3D für Java exportiert](/3d/java/point-clouds/export-point-clouds-ply-java/)
 - [Wie man ein Kugel‑Mesh in Java erstellt – 3D‑Meshes mit Google Draco komprimieren](/3d/java/3d-mesh-data/compress-meshes-google-draco/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -7,10 +7,6 @@ weight: 12
 url: /cs/net/rendering/fisheye-lens-effect-3d-scene/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Použití efektu rybího oka pomocí Aspose.3D pro .NET
 
 ## Úvod
@@ -83,9 +79,3 @@ Můžete upravit vlastnosti světel, jako je poloha, typ a barva, abyste dosáhl
 Velikost 3D scény je primárně omezena systémovými prostředky. Ujistěte se, že váš hardware zvládne velikost vaší scény.
 ### Mohu pro výsledek efektu rybího oka použít jiný výstupní formát místo PNG?
 Ano, kód můžete upravit a uložit výstup v různých formátech obrázků na základě vašich požadavků.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

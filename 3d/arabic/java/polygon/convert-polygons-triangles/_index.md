@@ -39,10 +39,6 @@ url: /ar/java/polygon/convert-polygons-triangles/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تحويل الشبكة إلى مثلثات – تحويل الأشكال المتعددة الأضلاع إلى مثلثات في Java 3D باستخدام Aspose
 
 ## مقدمة
@@ -161,11 +157,3 @@ scene.save(MyDir + "triangulated_out.fbx", FileFormat.FBX7400ASCII);
 - [كيفية حساب متجهات العادي للشبكة وإضافة المتجهات إلى شبكات 3D في Java (باستخدام Aspose.3D)](/3d/java/3d-mesh-data/generate-mesh-data/)
 - [كيفية تقسيم الشبكة حسب المادة في Java باستخدام Aspose.3D](/3d/java/3d-mesh-data/split-meshes-by-material/)
 - [كيفية تحويل الشبكة إلى مثلثات وإنشاء بيانات الظل والبيّنار لشبكات 3D في Java](/3d/java/transforming-3d-meshes/generate-tangent-binormal-data/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

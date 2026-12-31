@@ -9,10 +9,6 @@ url: /ar/net/3d-scene/information-to-scene/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إضافة معلومات البائع وحفظ مشهد FBX باستخدام Aspose.3D
 
 ## مقدمة
@@ -128,10 +124,3 @@ Console.WriteLine("\nAsset information added successfully to Scene.\nFile saved 
 **آخر تحديث:** 2026-03-26  
 **تم الاختبار باستخدام:** Aspose.3D 24.11 لـ .NET  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

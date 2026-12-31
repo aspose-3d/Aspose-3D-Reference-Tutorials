@@ -82,10 +82,6 @@ url: /ru/java/3d-objects-and-scenes/modify-sphere-radius/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создать 3D-сферу и экспортировать в OBJ
 
 ## Введение
@@ -220,9 +216,3 @@ A: Абсолютно — просто измените перечисление
 - [Как установить нормали на 3D-объектах в Java с использованием Aspose.3D Java API](/3d/java/geometry/set-up-normals-on-3d-objects/)
 - [Как внедрить текстуру в FBX с Java — применить материалы к 3D-объектам с использованием Aspose.3D](/3d/java/geometry/apply-materials-to-3d-objects/)
 - [Как изменить ориентацию плоскости и экспортировать OBJ в Java](/3d/java/3d-scenes-and-models/change-plane-orientation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

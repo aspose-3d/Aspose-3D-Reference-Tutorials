@@ -7,10 +7,6 @@ weight: 14
 url: /hu/net/geometry-and-hierarchy/material-to-cube/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Anyag felvitele a Cube-ra
 
 ## Bevezetés
@@ -142,9 +138,3 @@ A2: Abszolút! Amint az ebben az oktatóanyagban látható, egyszerűen beállí
 ### 5. kérdés: Hogyan kaphatok támogatást bármilyen probléma vagy kérdés esetén?
 
  A5: Látogassa meg a[Aspose.3D fórum](https://forum.aspose.com/c/3d/18) kapcsolatba lépni a közösséggel és segítséget kérni.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

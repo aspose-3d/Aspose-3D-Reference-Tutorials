@@ -9,10 +9,6 @@ url: /sv/net/3d-modeling/linear-extrusion/twist-in-linear-extrusion/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så skapar du extrudering med en vridning i linjär extrudering
 
 ## Introduktion
@@ -146,10 +142,3 @@ A: Gå med i Aspose.3D‑gemenskapen på **[Aspose Forum](https://forum.aspose.c
 **Senast uppdaterad:** 2026-03-23  
 **Testat med:** Aspose.3D 24.11 för .NET  
 **Författare:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

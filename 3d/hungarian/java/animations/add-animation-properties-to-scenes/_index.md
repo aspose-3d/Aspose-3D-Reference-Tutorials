@@ -54,10 +54,6 @@ url: /hu/java/animations/add-animation-properties-to-scenes/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan animáljunk 3D jeleneteket Java-ban az Aspose.3D-vel
 
 ## Bevezetés
@@ -235,10 +231,3 @@ Most már tudja, **hogyan animáljon 3D** objektumokat Java‑ban az Aspose.3D�
 - [FBX fájl létrehozása Aspose.3D for Java‑val – 3D grafikai bemutató](/3d/java/load-and-save/create-empty-3d-document/)
 - [3D jelenetek mentése Java‑ban az Aspose.3D‑val – 3D fájlok hatékony konvertálása](/3d/java/load-and-save/save-3d-scenes/)
 - [Modell exportálása FBX‑be kvaterniókkal Java‑ban az Aspose.3D használatával](/3d/java/geometry/transform-3d-nodes-with-quaternions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

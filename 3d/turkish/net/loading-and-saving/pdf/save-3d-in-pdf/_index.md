@@ -7,10 +7,6 @@ weight: 19
 url: /tr/net/loading-and-saving/pdf/save-3d-in-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 3D'yi PDF'ye kaydetme
 
 ## giriiş
@@ -104,9 +100,3 @@ A2: Kesinlikle! Öğreticide gösterildiği gibi, istenen görsel sonuca ulaşma
 ### S5: Aspose.3D for .NET için nasıl geçici lisans alabilirim?
 
  Cevap5: Geçici lisans almak için şu adresi ziyaret edin:[bu bağlantı](https://purchase.aspose.com/temporary-license/) ve verilen talimatları izleyin.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

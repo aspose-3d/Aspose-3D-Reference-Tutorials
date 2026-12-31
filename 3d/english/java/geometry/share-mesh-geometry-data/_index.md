@@ -38,10 +38,6 @@ schemas:
       that scene to FBX.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convert Mesh to FBX and Set Material Color in Java 3D
 
 ## Introduction
@@ -185,22 +181,20 @@ A4: Yes, you can get a free trial [here](https://releases.aspose.com/).
 **Q5: How do I obtain a temporary license for Aspose.3D?**  
 A5: You can get a temporary license [here](https://purchase.aspose.com/temporary-license/).
 
-## Frequently Asked Questions
+**Q6: Can I reuse the same mesh for animated characters?**  
+A6: Yes, the shared mesh can be animated via skeletal rigs or morph targets while each node retains its own material.
 
-**Q: Can I reuse the same mesh for animated characters?**  
-A: Yes, the shared mesh can be animated via skeletal rigs or morph targets while each node retains its own material.
+**Q7: Does the FBX export preserve UV coordinates?**  
+A7: Absolutely, Aspose.3D writes full UV data, so textures map correctly in downstream tools.
 
-**Q: Does the FBX export preserve UV coordinates?**  
-A: Absolutely, Aspose.3D writes full UV data, so textures map correctly in downstream tools.
+**Q8: What is the maximum file size Aspose.3D can handle?**  
+A8: The library can stream meshes exceeding 2 GB without loading the entire file into memory, making it suitable for large scenes.
 
-**Q: What is the maximum file size Aspose.3D can handle?**  
-A: The library can stream meshes exceeding 2 GB without loading the entire file into memory, making it suitable for large scenes.
+**Q9: How do I change the FBX version?**  
+A9: Pass a different `FileFormat` enum value, such as `FileFormat.FBX201400ASCII`, to `scene.save`.
 
-**Q: How do I change the FBX version?**  
-A: Pass a different `FileFormat` enum value, such as `FileFormat.FBX201400ASCII`, to `scene.save`.
-
-**Q: Is it possible to export only a subset of nodes?**  
-A: Yes, you can create a new `Scene`, add the desired nodes, and then save that scene to FBX.
+**Q10: Is it possible to export only a subset of nodes?**  
+A10: Yes, you can create a new `Scene`, add the desired nodes, and then save that scene to FBX.
 
 ## Conclusion
 
@@ -214,16 +208,8 @@ By leveraging Aspose.3D's efficient API, developers can streamline their 3D pipe
 **Tested With:** Aspose.3D 24.11 for Java  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Related Tutorials
 
 - [How to Split Mesh by Material in Java Using Aspose.3D](/3d/java/3d-mesh-data/split-meshes-by-material/)
 - [Embed Texture FBX in Java – Apply Materials to 3D Objects with Aspose.3D](/3d/java/geometry/apply-materials-to-3d-objects/)
 - [How to Export Scene to FBX and Retrieve 3D Scene Info in Java](/3d/java/3d-scenes-and-models/get-scene-information/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

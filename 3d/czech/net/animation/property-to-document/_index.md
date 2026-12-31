@@ -10,10 +10,6 @@ url: /cs/net/animation/property-to-document/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak animovat krychli ve 3D scénách pomocí Aspose.3D pro .NET
 
 ## Úvod
@@ -198,13 +194,6 @@ Gratulujeme! Právě jste zvládli **jak animovat krychli** ve 3D scéně pomoc�
 
 ---
 
-**Last Updated:** 2026-03-28  
-**Tested With:** Aspose.3D 24.11 for .NET  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Poslední aktualizace:** 2026-03-28  
+**Testováno s:** Aspose.3D 24.11 for .NET  
+**Autor:** Aspose  

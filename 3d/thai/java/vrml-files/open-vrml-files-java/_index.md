@@ -63,10 +63,6 @@ url: /th/java/vrml-files/open-vrml-files-java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เปิดไฟล์ VRML ใน Java ด้วย Aspose.3D – สร้างฉาก 3D
 
 ## บทนำ
@@ -192,11 +188,3 @@ A: ซื้อใบอนุญาตเต็มได้ที่นี่: 
 - [สร้างฉาก 3D Java ด้วย Aspose 3D Java](/3d/java/3d-scenes-and-models/)
 - [วิธีส่งออกฉากเป็น FBX และดึงข้อมูลฉาก 3D ใน Java](/3d/java/3d-scenes-and-models/get-scene-information/)
 - [ลดขนาดไฟล์ 3D – บีบอัดฉากด้วย Aspose.3D for Java](/3d/java/3d-scenes-and-models/compress-3d-scenes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

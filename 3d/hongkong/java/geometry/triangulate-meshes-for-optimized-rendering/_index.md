@@ -38,10 +38,6 @@ url: /zh-hant/java/geometry/triangulate-meshes-for-optimized-rendering/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中使用 Aspose.3D 進行網格三角化以優化渲染
 
 Mesh triangulation 是將複雜多邊形幾何轉換為簡單三角形的基礎技術，瀏覽器和渲染引擎對此處理最為高效。在本教學中，您將學習 **如何在 Java 中使用 Aspose.3D 進行網格三角化**，此步驟可直接 **提升渲染效能**，並讓您 **將場景另存為 FBX** 以供後續流程使用。
@@ -153,10 +149,3 @@ A: 前往 Aspose.3D 社群論壇 [here](https://forum.aspose.com/c/3d/18) 取得
 **最後更新：** 2026-05-24  
 **測試環境：** Aspose.3D for Java 24.11  
 **作者：** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

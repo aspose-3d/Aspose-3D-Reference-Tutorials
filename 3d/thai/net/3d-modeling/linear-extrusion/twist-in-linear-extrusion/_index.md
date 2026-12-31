@@ -9,10 +9,6 @@ url: /th/net/3d-modeling/linear-extrusion/twist-in-linear-extrusion/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้าง Extrusion พร้อมการบิดใน Linear Extrusion
 
 ## บทนำ
@@ -146,10 +142,3 @@ A: เข้าร่วมชุมชน Aspose.3D ที่ **[Aspose Forum](
 **อัปเดตล่าสุด:** 2026-03-23  
 **ทดสอบด้วย:** Aspose.3D 24.11 for .NET  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

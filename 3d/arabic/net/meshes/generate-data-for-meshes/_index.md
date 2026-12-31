@@ -7,10 +7,6 @@ weight: 20
 url: /ar/net/meshes/generate-data-for-meshes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # توليد البيانات العادية للشبكات
 
 ## مقدمة
@@ -72,9 +68,3 @@ Console.WriteLine("\nNormal data generated successfully for all meshes.");
  الوثائق الشاملة متاحة[هنا](https://reference.aspose.com/3d/net/).
 ### ماذا لو كنت بحاجة لشراء ترخيص Aspose.3D؟
  يمكنك شراء ترخيص من[صفحة الشراء](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

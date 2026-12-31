@@ -7,10 +7,6 @@ weight: 27
 url: /ar/net/loading-and-saving/gltf
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # دعم خرونوس glTF
 
 ## مقدمة
@@ -29,7 +25,6 @@ url: /ar/net/loading-and-saving/gltf
 
 يسهل Aspose.3D تحويل المواد غير PBR (العرض المادي) إلى مواد PBR أثناء تصدير glTF. تعمل هذه الميزة على تحسين الدقة المرئية والواقعية للنماذج ثلاثية الأبعاد من خلال نقل المواد بسلاسة إلى سير عمل PBR، مما يضمن التوافق مع محركات وتطبيقات العرض الحديثة.
 
-
 [اقرأ البرنامج التعليمي: تحويل المواد من غير PBR إلى PBR](non-pbr-to-pbr-material-conversion)
 
 ## هل أنت مستعد للبدء؟
@@ -37,9 +32,3 @@ url: /ar/net/loading-and-saving/gltf
 انطلق في رحلة ذات إمكانيات لا حدود لها مع Aspose.3D لـ .NET. سواء كنت مطورًا مبتدئًا أو متمرسًا، فإن برامجنا التعليمية تلبي جميع مستويات المهارة. قم بتحويل تجربة النمذجة ثلاثية الأبعاد الخاصة بك - استكشف وابتكر وابتكر باستخدام Aspose.3D لـ .NET.
 
 هل أنت مستعد لرفع مستوى مهاراتك في النمذجة ثلاثية الأبعاد؟ البدء في استكشاف البرامج التعليمية. أطلق العنان للإمكانات الكاملة لـ Aspose.3D لـ .NET وقم بنحت روائعك ثلاثية الأبعاد دون عناء.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

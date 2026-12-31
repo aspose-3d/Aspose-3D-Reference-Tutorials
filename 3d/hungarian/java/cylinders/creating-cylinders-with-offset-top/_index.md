@@ -68,10 +68,6 @@ url: /hu/java/cylinders/creating-cylinders-with-offset-top/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Offset hengerek létrehozása Java-ban egy Aspose ideiglenes licenccel
 
 ## Bevezetés
@@ -233,17 +229,8 @@ A: Igen, egy **aspose temporary license** kérhető kiértékeléshez a **[tempo
 
 ---
 
-
-
 ## Kapcsolódó útmutatók
 
 - [Hogyan hozzunk létre henger modelleket az Aspose.3D for Java-val](/3d/java/cylinders/)
 - [Hogyan hozzunk létre henger ventilátor alakzatot az Aspose.3D for Java-val](/3d/java/cylinders/creating-fan-cylinders/)
 - [Gyermek csomópontok létrehozása és FBX exportálása Java-ban az Aspose.3D-val](/3d/java/geometry/build-node-hierarchies/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

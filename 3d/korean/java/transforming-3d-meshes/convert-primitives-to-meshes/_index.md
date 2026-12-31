@@ -69,10 +69,6 @@ url: /ko/java/transforming-3d-meshes/convert-primitives-to-meshes/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 3D 그래픽 튜토리얼: 기본 도형을 메쉬로 변환
 
 ## 소개
@@ -200,9 +196,3 @@ A: **[Aspose.3D 포럼](https://forum.aspose.com/c/3d/18)**에서 토론에 참�
 - [Java 3D 그래픽 튜토리얼 - Aspose.3D로 3D 큐브 씬 만들기](/3d/java/geometry/create-3d-cube-scene/)
 - [3D 메쉬에서 폴리곤 만들기 – Aspose.3D와 함께하는 Java 튜토리얼](/3d/java/transforming-3d-meshes/create-polygons-in-meshes/)
 - [Java에서 메쉬 노멀 계산 및 3D 메쉬에 노멀 추가 (Aspose.3D 사용)](/3d/java/3d-mesh-data/generate-mesh-data/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -7,10 +7,6 @@ weight: 12
 url: /cs/java/rendering-3d-scenes/render-to-buffered-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vykreslování 3D scén do obrázků uložených ve vyrovnávací paměti pro další zpracování v Javě
 
 ## Úvod
@@ -112,9 +108,3 @@ Gratulujeme! Úspěšně jste se naučili, jak používat Aspose.3D pro Javu k v
 ### Q5: Jsou k dispozici další možnosti vykreslování?
 
  Odpověď 5: Ano, prozkoumejte dokumentaci Aspose.3D[tady](https://reference.aspose.com/3d/java/) pro komplexní informace o možnostech vykreslování.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

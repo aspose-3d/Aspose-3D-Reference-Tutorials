@@ -7,10 +7,6 @@ weight: 16
 url: /hi/net/geometry-and-hierarchy/node-hierarchy/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # नोड पदानुक्रम को समझना
 
 ## परिचय
@@ -135,9 +131,3 @@ A2: हां, Aspose.3D विभिन्न प्रारूपों क�
 ### Q5: अस्थायी लाइसेंस और पूर्ण लाइसेंस के बीच क्या अंतर है?
 
 A5: एक अस्थायी लाइसेंस मूल्यांकन उद्देश्यों के लिए अल्पकालिक पहुंच प्रदान करता है, जबकि एक पूर्ण लाइसेंस अप्रतिबंधित उपयोग प्रदान करता है।
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

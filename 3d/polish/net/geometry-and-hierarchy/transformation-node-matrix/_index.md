@@ -7,10 +7,6 @@ weight: 21
 url: /pl/net/geometry-and-hierarchy/transformation-node-matrix/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Węzeł przekształcający według macierzy transformacji
 
 ## Wstęp
@@ -118,9 +114,3 @@ Odpowiedź 2: Tak, możesz łączyć wiele transformacji, mnożąc ich odpowiedn
 ### P5: Gdzie mogę szukać pomocy lub połączyć się ze społecznością Aspose.3D?
 
  A5: Odwiedź[Forum Aspose.3D](https://forum.aspose.com/c/3d/18) aby zadawać pytania, dzielić się doświadczeniami i łączyć się z innymi programistami korzystającymi z Aspose.3D.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

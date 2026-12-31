@@ -16,10 +16,6 @@ url: /ru/net/animation/setup-target-camera/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавить камеру в сцену и настроить цели для 3D‑анимации
 
 ## Введение
@@ -146,13 +142,6 @@ scene.Save(output);
 
 ---
 
-**Last Updated:** 2026-04-08  
+**Последнее обновление:** 2026-04-08  
 **Тестировано с:** Aspose.3D 24.11 for .NET (latest at time of writing)  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

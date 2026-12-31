@@ -7,10 +7,6 @@ weight: 15
 url: /zh-hant/net/geometry-and-hierarchy/mesh-geometry-data/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用網格幾何數據
 
 ## 介紹
@@ -132,9 +128,3 @@ A2：是的，您可以免費試用[這裡](https://releases.aspose.com/).
 ### Q5：3D場景支援哪些文件格式？
 
  A5：Aspose.3D支援多種檔案格式，包括FBX、STL等。請參閱[文件](https://reference.aspose.com/3d/net/)以獲得完整清單。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

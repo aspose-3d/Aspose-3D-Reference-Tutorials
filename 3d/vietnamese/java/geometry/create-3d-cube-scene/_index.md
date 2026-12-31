@@ -54,10 +54,6 @@ url: /vi/java/geometry/create-3d-cube-scene/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hướng dẫn Đồ họa 3D Java: Tạo một Cảnh Khối Lập phương 3D với Aspose.3D
 
 ## Giới thiệu
@@ -193,11 +189,3 @@ A: Bạn có thể nhận giấy phép tạm thời [here](https://purchase.aspo
 - [Tạo Cảnh 3D Java - Áp dụng vật liệu PBR với Aspose.3D](/3d/java/geometry/apply-pbr-materials-to-objects/)
 - [java 3d graphics tutorial – Nối Ma trận Aspose.3D](/3d/java/geometry/transform-3d-nodes-with-matrices/)
 - [Tạo Cảnh 3D Động trong Java – Hướng dẫn Aspose.3D](/3d/java/animations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

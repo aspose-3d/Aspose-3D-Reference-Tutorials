@@ -7,10 +7,6 @@ weight: 20
 url: /cs/net/loading-and-saving/fbx/save-3d-scene/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ukládání 3D scény do souboru FBX
 
 ## Úvod
@@ -55,7 +51,6 @@ scene.Save(dstStream, FileFormat.FBX7500ASCII);
 ```
 
  Uložte načtenou 3D scénu do paměťového toku pomocí`Save` způsob, specifikující požadovaný formát souboru (v tomto případě FBX7500ASCII).
-
 
 ### Krok 3: Uložte scénu do místní cesty
 
@@ -110,9 +105,3 @@ A2: Rozhodně! Aspose.3D se hladce integruje s ostatními knihovnami .NET a roz�
 ### Q5: Je k dispozici bezplatná zkušební verze pro Aspose.3D?
 
  A5: Ano, prozkoumejte funkce Aspose.3D tím, že uchopíte svůj[zkušební verze zdarma](https://releases.aspose.com/) dnes!
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

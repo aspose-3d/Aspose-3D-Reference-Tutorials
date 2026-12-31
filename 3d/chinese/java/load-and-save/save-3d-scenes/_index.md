@@ -56,10 +56,6 @@ url: /zh/java/load-and-save/save-3d-scenes/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 转换 3d 文件 java – 使用 Aspose.3D for Java 保存 3D 场景
 
 ## 介绍
@@ -205,19 +201,12 @@ A: 可以，您可以在 **[here](https://purchase.aspose.com/temporary-license/
 
 ---
 
-**Last Updated:** 2026-05-29  
-**Tested With:** Aspose.3D for Java 24.12 (latest at time of writing)  
-**Author:** Aspose  
-
-{{< blocks/products/products-backtop-button >}}
+**最后更新：** 2026-05-29  
+**测试环境：** Aspose.3D for Java 24.12 (latest at time of writing)  
+**作者：** Aspose  
 
 ## 相关教程
 
 - [创建 3D 文档 Java – 使用 3D 文件（创建、加载、保存和转换）](/3d/java/load-and-save/)
 - [读取 3D 场景 Java - 使用 Aspose.3D 轻松加载现有 3D 场景](/3d/java/load-and-save/read-existing-3d-scenes/)
 - [压缩 3D 文件大小 – 使用 Aspose.3D for Java 压缩场景](/3d/java/3d-scenes-and-models/compress-3d-scenes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -52,10 +52,6 @@ url: /th/java/geometry/apply-materials-to-3d-objects/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีการส่งออก FBX พร้อมเท็กซ์เจอร์ใน Java ด้วย Aspose.3D
 
 ## บทนำ
@@ -275,10 +271,3 @@ scene.save(MyDir, FileFormat.FBX7400ASCII);
 - [สร้างไฟล์ FBX ด้วย Aspose.3D for Java – บทแนะนำกราฟิก 3D](/3d/java/load-and-save/create-empty-3d-document/)
 - [สร้างโหนดลูกและส่งออก FBX ใน Java ด้วย Aspose.3D](/3d/java/geometry/build-node-hierarchies/)
 - [บันทึกฉาก 3D ใน Java ด้วย Aspose.3D – แปลงไฟล์ 3D อย่างมีประสิทธิภาพ](/3d/java/load-and-save/save-3d-scenes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

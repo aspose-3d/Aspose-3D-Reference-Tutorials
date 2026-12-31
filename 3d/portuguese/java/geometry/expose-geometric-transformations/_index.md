@@ -54,10 +54,6 @@ url: /pt/java/geometry/expose-geometric-transformations/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Criar Nó em Java 3D com Aspose.3D – Transformações
 
 ## Introdução
@@ -167,9 +163,3 @@ A: Obtenha uma [licença temporária](https://purchase.aspose.com/temporary-lice
 - [Criar Malha Aspose Java – Transformar Nós 3D com Ângulos de Euler](/3d/java/geometry/transform-3d-nodes-with-euler-angles/)
 - [Criar Cena 3D Java com Aspose 3D Java](/3d/java/3d-scenes-and-models/)
 - [Incorporar Textura FBX em Java – Aplicar Materiais a Objetos 3D com Aspose.3D](/3d/java/geometry/apply-pbr-materials-to-objects/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

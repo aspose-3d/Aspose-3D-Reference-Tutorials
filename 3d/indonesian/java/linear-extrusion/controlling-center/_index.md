@@ -71,10 +71,6 @@ url: /id/java/linear-extrusion/controlling-center/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Mesh 3D Java – Pusat dalam Extrusi Linear
 
 ## Pendahuluan
@@ -239,11 +235,3 @@ Dengan menyelesaikan **java 3d graphics tutorial** ini, Anda kini tahu cara **cr
 - [Buat Extrusi 3D Java dengan Aspose.3D](/3d/java/linear-extrusion/performing-linear-extrusion/)
 - [Cara Mengatur Arah dalam Extrusi Linear dengan Aspose.3D untuk Java](/3d/java/linear-extrusion/setting-direction/)
 - [Buat Adegan 3D dengan Twist dalam Extrusi Linear – Aspose.3D untuk Java](/3d/java/linear-extrusion/applying-twist/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

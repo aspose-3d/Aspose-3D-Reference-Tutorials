@@ -15,10 +15,6 @@ url: /zh-hant/net/geometry-and-hierarchy/apply-pbr-material-to-box/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何將 PBR 材質套用到盒子上
 
 ## 介紹
@@ -151,8 +147,3 @@ A5：您可在[此處](https://purchase.aspose.com/temporary-license/)取得臨�
 **最後更新：** 2026-04-12  
 **測試環境：** Aspose.3D 24.11 for .NET  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

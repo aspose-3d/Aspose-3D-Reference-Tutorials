@@ -63,10 +63,6 @@ url: /vi/java/cylinders/creating-cylinders-with-sheared-bottom/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo hình trụ bị cắt nghiêng trong Java với Aspose.3D
 
 ## Giới thiệu
@@ -224,9 +220,3 @@ A: Các tùy chọn mua có sẵn trên [Aspose.3D purchase page](https://purcha
 - [Tạo Cảnh 3D Java với Aspose 3D Java](/3d/java/3d-scenes-and-models/)
 - [Hướng dẫn đồ họa 3D Java – Nối Ma trận Aspose.3D](/3d/java/geometry/transform-3d-nodes-with-matrices/)
 - [Hướng dẫn Đồ họa 3D Java - Tạo Cảnh Hình Lập Phương 3D với Aspose.3D](/3d/java/geometry/create-3d-cube-scene/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

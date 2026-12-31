@@ -75,10 +75,6 @@ url: /el/java/3d-mesh-data/generate-mesh-data/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να υπολογίσετε τα κανονικά διανύσματα πλέγματος και να τα προσθέσετε σε 3Δ πλέγματα σε Java χρησιμοποιώντας το Aspose.3D
 
 ## Εισαγωγή  
@@ -223,11 +219,3 @@ A: Ναι, το Aspose.3D παρέχει `PolygonModifier.generateTangentBinorma
 - [Πώς να ορίσετε κανονικά σε 3Δ αντικείμενα σε Java χρησιμοποιώντας το Aspose.3D Java API](/3d/java/geometry/set-up-normals-on-3d-objects/)
 - [Πώς να τριγωνίσετε πλέγμα και να δημιουργήσετε δεδομένα εφαπτόμενου και διπλού κανονικού για 3Δ πλέγματα σε Java](/3d/java/transforming-3d-meshes/generate-tangent-binormal-data/)
 - [Μάθετε πώς να δημιουργήσετε συντεταγμένες UV σε Java – Δημιουργία UV για 3Δ μοντέλα με Aspose.3D](/3d/java/polygon/generate-uv-coordinates/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

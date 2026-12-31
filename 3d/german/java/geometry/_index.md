@@ -53,10 +53,6 @@ url: /de/java/geometry/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man einen 3D‑Würfel in Java mit Aspose.3D erstellt und PBR‑Materialien anwendet
 
 ## Einführung in die Erstellung eines 3D‑Würfels in Java und die Anwendung von PBR‑Materialien
@@ -179,10 +175,3 @@ A: Das Aspose.3D‑GitHub‑Repository und die offizielle Dokumentationsseite bi
 - [Wie man 3D‑Materialien in Java mit Aspose.3D auf PBR aktualisiert](/3d/java/load-and-save/upgrade-materials-to-pbr/)
 - [Wie man Texturen in FBX mit Java einbettet – Materialien auf 3D‑Objekte mit Aspose.3D anwenden](/3d/java/geometry/apply-materials-to-3d-objects/)
 - [Java‑3D‑Grafik‑Tutorial – Eine 3D‑Würfel‑Szene mit Aspose.3D erstellen](/3d/java/geometry/create-3d-cube-scene/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

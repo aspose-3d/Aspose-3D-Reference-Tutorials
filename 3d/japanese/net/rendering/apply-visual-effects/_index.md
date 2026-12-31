@@ -7,10 +7,6 @@ weight: 10
 url: /ja/net/rendering/apply-visual-effects/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 3D ビューポートでの視覚効果の適用
 
 ## 導入
@@ -185,9 +181,3 @@ A4: Aspose.3D にはさまざまな組み込みの後処理エフェクトが用
 ### Q5: Aspose.3D を商用プロジェクトに使用できますか?
 
  A5: はい、Aspose.3D は商用目的で使用できます。を参照してください。[購入ページ](https://purchase.aspose.com/buy)ライセンスの詳細については、
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

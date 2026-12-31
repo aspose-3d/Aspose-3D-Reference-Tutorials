@@ -39,10 +39,6 @@ url: /ko/java/point-clouds/
 weight: 34
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 메쉬에서 포인트 클라우드를 생성하고 Java에서 PLY 로드하는 방법
 
 ## 소개
@@ -143,17 +139,12 @@ A: `LoadOptions.setStreaming(true)`를 활성화하고 `PointCloudBuilder`를 �
 
 ---
 
-**Last Updated:** 2026-07-04  
-**Tested With:** Aspose.3D for Java 24.11  
-**Author:** Aspose
+**마지막 업데이트:** 2026-07-04  
+**테스트 환경:** Aspose.3D for Java 24.11  
+**작성자:** Aspose
 
 ## 관련 튜토리얼
 
 - [Aspose.3D for Java로 PLY 내보내기 - 포인트 클라우드](/3d/java/point-clouds/export-point-clouds-ply-java/)
 - [aspose 3d 포인트 클라우드 - Aspose.3D for Java로 3D 씬을 포인트 클라우드로 내보내기](/3d/java/point-clouds/export-3d-scenes-point-clouds-java/)
 - [Aspose.3D로 메시를 효율적으로 디코딩하기 – Java 3D 그래픽 라이브러리](/3d/java/point-clouds/decode-meshes-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

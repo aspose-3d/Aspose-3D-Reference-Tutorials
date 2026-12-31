@@ -32,10 +32,6 @@ url: /cs/java/load-and-save/create-empty-3d-document/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit FBX: Java 3D grafický tutoriál s Aspose.3D
 
 ## Úvod
@@ -162,10 +158,3 @@ Nyní jste se naučili **jak vytvořit fbx** soubory programově pomocí **java 
 - [Vytvořit 3D dokument Java – Práce s 3D soubory (Vytvořit, Načíst, Uložit a převést)](/3d/java/load-and-save/)
 - [Java 3D Graphics Tutorial - Vytvořit 3D scénu krychle s Aspose.3D](/3d/java/geometry/create-3d-cube-scene/)
 - [Jak převést FBX na Mesh a zapisovat binární soubory v Javě](/3d/java/3d-scenes-and-models/save-custom-mesh-formats/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

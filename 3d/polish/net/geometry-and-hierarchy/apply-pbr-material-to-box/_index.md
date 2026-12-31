@@ -16,10 +16,6 @@ url: /pl/net/geometry-and-hierarchy/apply-pbr-material-to-box/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zastosować materiał PBR do sześcianu
 
 ## Wprowadzenie
@@ -138,11 +134,6 @@ Zanurzenie się w grafikę 3D z Aspose.3D for .NET otwiera drzwi do nieograniczo
 
 ---
 
-**Last Updated:** 2026-04-12  
-**Tested With:** Aspose.3D 24.11 for .NET  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}
+**Ostatnia aktualizacja:** 2026-04-12  
+**Testowano z:** Aspose.3D 24.11 for .NET  
+**Autor:** Aspose  

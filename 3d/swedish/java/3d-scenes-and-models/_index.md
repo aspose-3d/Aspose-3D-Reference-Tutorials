@@ -68,10 +68,6 @@ url: /sv/java/3d-scenes-and-models/
 weight: 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man exporterar obj och skapar 3D-scen i Java med Aspose 3D
 
 ## Introduktion
@@ -167,7 +163,7 @@ Att bädda in domän‑specifik metadata (t.ex. artikelnummer, simuleringsparame
 
 **Direkt svar:** Fäst ett `Property`‑objekt på någon nod via `node.getProperties().add("PartId", "12345");`. Egenskapen följer med scenen och kan läsas tillbaka med `node.getProperties().get("PartId")`. Detta är användbart för BIM‑pipelines eller tillgångshanteringssystem.  
 
-Detaljerade steg finns i [Managing 3D Properties](./manage-3d-properties-scenes/).
+Detaljerade steg finns i [Managing 3D Properties](./managing-3d-properties-scenes/).
 
 ## Arbeta med 3D‑scener och modeller i Java‑handledningar
 ### [Modify Plane Orientation for Precise 3D Scene Positioning in Java](./change-plane-orientation/)
@@ -178,7 +174,7 @@ Lär dig hur du komprimerar 3D‑scener effektivt med Aspose 3D Java. Följ 
 Utforska världen av 3D‑scenmanipulation i Java med Aspose 3D Java. Denna handledning guidar dig genom att hämta information steg för steg.
 ### [Save 3D Meshes in Custom Binary Formats for Flexibility in Java](./save-custom-mesh-formats/)
 Lär dig hur du sparar 3D‑mesh i anpassade binära format med Aspose 3D Java. Öka flexibiliteten i Java‑applikationer med denna steg‑för‑steg‑handledning.
-### [Work with 3D Properties and Custom Data in Java Scenes Using Aspose 3D](./manage-3d-properties-scenes/)
+### [Work with 3D Properties and Custom Data in Java Scenes Using Aspose 3D](./managing-3d-properties-scenes/)
 Förbättra dina Java‑applikationer med Aspose 3D Java för sömlös 3D‑egenskapsmanipulation. Följ vår handledning för steg‑för‑steg‑vägledning.
 
 ---
@@ -209,10 +205,3 @@ Förbättra dina Java‑applikationer med Aspose 3D Java för sömlös 3D‑
 - [Hur man ändrar planens orientering och exporterar OBJ i Java](/3d/java/3d-scenes-and-models/change-plane-orientation/)
 - [Minska 3D‑filstorlek – komprimera scener med Aspose.3D för Java](/3d/java/3d-scenes-and-models/compress-3d-scenes/)
 - [Läs 3D‑scen Java - Ladda befintliga 3D‑scener enkelt med Aspose.3D](/3d/java/load-and-save/read-existing-3d-scenes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

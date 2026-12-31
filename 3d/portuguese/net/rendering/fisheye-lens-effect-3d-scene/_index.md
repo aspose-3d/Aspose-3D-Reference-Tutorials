@@ -7,10 +7,6 @@ weight: 12
 url: /pt/net/rendering/fisheye-lens-effect-3d-scene/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aplicando efeito de lente olho de peixe com Aspose.3D para .NET
 
 ## Introdução
@@ -83,9 +79,3 @@ Você pode ajustar as propriedades das luzes, como posição, tipo e cor, para o
 O tamanho da cena 3D é limitado principalmente pelos recursos do sistema. Certifique-se de que seu hardware possa lidar com o tamanho da sua cena.
 ### Posso usar um formato de saída diferente em vez de PNG para o resultado do efeito olho de peixe?
 Sim, você pode modificar o código para salvar a saída em diferentes formatos de imagem com base em seus requisitos.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

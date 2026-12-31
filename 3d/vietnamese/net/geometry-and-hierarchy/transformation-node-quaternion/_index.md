@@ -9,10 +9,6 @@ url: /vi/net/geometry-and-hierarchy/transformation-node-quaternion/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Áp dụng quay Quaternion cho Node Transform trong Aspose.3D cho .NET
 
 ## Giới thiệu
@@ -176,10 +172,3 @@ Chúc mừng! Bạn đã học được **cách áp dụng quay quaternion**, **
 **Cập nhật lần cuối:** 2026-01-22  
 **Đã kiểm tra với:** Aspose.3D 24.11 cho .NET  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

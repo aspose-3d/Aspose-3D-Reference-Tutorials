@@ -7,10 +7,6 @@ weight: 10
 url: /ru/net/loading-and-saving/cancellation-token/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Использование токена отмены
 
 ## Введение
@@ -126,9 +122,3 @@ catch (ImportException e)
 ### Вопрос 5: Какая последняя версия Aspose.3D для .NET?
 
  A5: Будьте в курсе последних событий, проверяя[страница загрузки](https://releases.aspose.com/3d/net/) для последнего выпуска.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

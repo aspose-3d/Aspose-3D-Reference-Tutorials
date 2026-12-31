@@ -33,10 +33,6 @@ schemas:
       and more.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Working with 3D Files in Java - Create, Load, Save & Convert
 
 ## Introduction
@@ -144,15 +140,8 @@ SaveOptions configures output settings such as format, compression, and feature 
 **Tested With:** Aspose.3D for Java (latest stable release)  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Related Tutorials
 
 - [Java 3D Graphics Tutorial - Create Empty 3D Document](/3d/java/load-and-save/create-empty-3d-document/)
 - [Java 3D Graphics Tutorial - Create a 3D Cube Scene with Aspose.3D](/3d/java/geometry/create-3d-cube-scene/)
 - [convert 3d file java – Save 3D Scenes with Aspose.3D](/3d/java/load-and-save/save-3d-scenes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

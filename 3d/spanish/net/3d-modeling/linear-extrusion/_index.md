@@ -9,10 +9,6 @@ url: /es/net/3d-modeling/linear-extrusion/
 weight: 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrusión lineal
 
 ## Introducción
@@ -90,10 +86,3 @@ A: Reutiliza objetos de geometría, limita el número de vértices por segmento 
 **Última actualización:** 2026-03-21  
 **Probado con:** Aspose.3D for .NET (última versión)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

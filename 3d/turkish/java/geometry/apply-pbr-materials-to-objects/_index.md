@@ -53,10 +53,6 @@ url: /tr/java/geometry/apply-pbr-materials-to-objects/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java'da STL Nasıl Dışa Aktarılır – Aspose.3D ile 3D Sahne Oluşturma
 
 ## Giriş
@@ -197,10 +193,3 @@ Tutarlı malzeme parametreleri, oluşturulan her modelin farklı görüntüleyic
 - [Aspose 3D Java ile 3D Sahne Oluşturma](/3d/java/3d-scenes-and-models/)
 - [Sahneyi FBX'e Dışa Aktarma ve Java'da 3D Sahne Bilgilerini Alma](/3d/java/3d-scenes-and-models/get-scene-information/)
 - [OBJ'yi Dışa Aktarma - Java'da Hassas 3D Sahne Konumlandırma için Düzlem Yönelimini Değiştirme](/3d/java/3d-scenes-and-models/change-plane-orientation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

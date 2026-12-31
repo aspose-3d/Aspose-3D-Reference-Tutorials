@@ -10,10 +10,6 @@ url: /fr/net/3d-modeling/linear-extrusion/
 weight: 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrusion Linéaire
 
 ## Introduction
@@ -91,10 +87,3 @@ R : Réutilisez les objets géométriques, limitez le nombre de sommets par tran
 **Dernière mise à jour :** 2026-03-21  
 **Testé avec :** Aspose.3D for .NET (latest release)  
 **Auteur :** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

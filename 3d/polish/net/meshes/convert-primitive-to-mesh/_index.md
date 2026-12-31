@@ -7,10 +7,6 @@ weight: 12
 url: /pl/net/meshes/convert-primitive-to-mesh/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konwersja prymitywu parametrycznego na siatkę
 
 ## Wstęp
@@ -26,7 +22,6 @@ Prymitywne kształty Aspose.3D służą jako elementy konstrukcyjne do modelowan
 Niezależnie od tego, czy tworzysz wizualizacje 3D, symulacje czy zasoby gier, prymitywy Aspose.3D zapewniają solidną podstawę do modelowania proceduralnego. Dzięki możliwości programowego definiowania prymitywów i manipulowania nimi można usprawnić proces tworzenia treści 3D i efektywnie budować imponujące modele 3D.
 
 W tym samouczku dowiesz się, jak konwertować prymitywne kształty, takie jak pudełka, kule, cylindry i piramidy, na siatki 3D przy użyciu Aspose.3D, umożliwiając programowe tworzenie złożonych modeli 3D.
-
 
 ## Warunki wstępne
 Zanim przejdziesz do samouczka, upewnij się, że spełniasz następujące wymagania wstępne:
@@ -79,9 +74,3 @@ Tak, Aspose.3D obsługuje szeroką gamę frameworków .NET, zapewniając kompaty
  Tak, poznaj Aspose.3D za pomocą[bezpłatna wersja próbna](https://releases.aspose.com/) aby doświadczyć jego możliwości przed podjęciem zobowiązania.
 ### Czy mogę uzyskać tymczasową licencję do celów testowych?
  Tak, zabezpiecz[licencja tymczasowa](https://purchase.aspose.com/temporary-license/) do kompleksowej oceny Aspose.3D.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

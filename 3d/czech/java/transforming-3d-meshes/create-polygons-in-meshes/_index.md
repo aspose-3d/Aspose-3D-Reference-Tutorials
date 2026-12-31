@@ -70,10 +70,6 @@ url: /cs/java/transforming-3d-meshes/create-polygons-in-meshes/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření polygonů java – tutoriál pro 3D sítě s Aspose.3D
 
 ## Úvod
@@ -185,15 +181,8 @@ A: Navštivte **[Aspose.3D forum](https://forum.aspose.com/c/3d/18)** pro komuni
 **Testováno s:** Aspose.3D pro Java (nejnovější verze)  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Související tutoriály
 
 - [Naučte se triangulovat sítě pro optimalizované renderování v Javě pomocí Aspose.3D](/3d/java/geometry/triangulate-meshes-for-optimized-rendering/)
 - [Jak vypočítat normály sítě a přidat normály do 3D sítí v Javě (pomocí Aspose.3D)](/3d/java/3d-mesh-data/generate-mesh-data/)
 - [Jak triangulovat síť a generovat data tangent a binormal pro 3D sítě v Javě](/3d/java/transforming-3d-meshes/generate-tangent-binormal-data/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

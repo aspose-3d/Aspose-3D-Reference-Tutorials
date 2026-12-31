@@ -7,10 +7,6 @@ weight: 27
 url: /ja/net/loading-and-saving/fbx
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # オートデスク FBX サポート
 
 ## 導入
@@ -32,9 +28,3 @@ Aspose.3D を使用すると、ユーザーは 3D シーンを FBX ファイル�
 Aspose.3D for .NET を使用して、無限の可能性の旅に乗り出しましょう。初心者でも経験豊富な開発者でも、私たちのチュートリアルはあらゆるスキル レベルに対応しています。 3D モデリング エクスペリエンスを変革 - Aspose.3D for .NET を使用して探索、作成、革新します。
 
 3D モデリングのスキルを向上させる準備はできていますか?チュートリアルの探索を開始します。 Aspose.3D for .NET の可能性を最大限に引き出し、3D 傑作を簡単に彫刻します。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

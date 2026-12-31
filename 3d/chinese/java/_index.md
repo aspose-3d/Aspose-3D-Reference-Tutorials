@@ -50,10 +50,6 @@ url: /zh/java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 创建关键帧动画，使用 Aspose.3D 压缩网格数据
 
 如果您正在寻找 **如何在 Java 中创建关键帧动画** 并保持场景轻量化，您来对地方了。此中心汇集了最完整的 Aspose.3D for Java 教程，涵盖从授权基础到高级网格压缩和关键帧动画。无论您是在构建实时 3D 动画、产品展示还是科学仿真，这些一步步的指南都将帮助您实现流畅的运动和快速的加载时间。
@@ -148,10 +144,3 @@ A: 应用网格简化，移除未使用的顶点，并启用 Draco 压缩。“O
 **最后更新：** 2026-12-13  
 **测试环境：** Aspose.3D for Java 24.12 (latest release)  
 **作者：** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 19
 url: /tr/net/geometry-and-hierarchy/transformation-node-euler-angles/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Düğümün Euler Açılarına Göre Dönüştürülmesi
 
 ## giriiş
@@ -49,7 +45,6 @@ Scene scene = new Scene();
 ```
 
  kullanarak yeni bir 3B sahne oluşturarak başlayın.`Scene` sınıf.
-
 
 ## Adım 2: İlkel Kutuyu Kullanarak Mesh Oluşturun
 
@@ -119,9 +114,3 @@ C2: Evet, karmaşık efektler elde etmek için birden fazla dönüşümü birle�
 ### S5: Yardıma mı ihtiyacınız var veya özel sorularınız mı var?
 
  A5: ziyaret edin[Aspose.3D forumu](https://forum.aspose.com/c/3d/18) topluluk desteği için.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

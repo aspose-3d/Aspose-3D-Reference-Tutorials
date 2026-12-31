@@ -7,10 +7,6 @@ weight: 15
 url: /ko/net/meshes/convert-sphere-mesh-triangle-memory-layout/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 사용자 정의 메모리 레이아웃을 사용하여 구형 메시를 삼각형 메시로 변환
 
 ## 소개
@@ -80,9 +76,3 @@ A: 예, .NET용 Aspose.3D는 다양한 .NET 프레임워크와 호환됩니다.
  A: .NET 문서용 Aspose.3D를 살펴보고[GitHub 저장소](https://github.com/aspose-3d/Aspose.3D-for-.NET) 샘플 프로젝트의 경우.
 ### Q: .NET용 Aspose.3D 지원을 위한 활발한 커뮤니티가 있습니까?
  A: 네, 가입하세요.[.NET 포럼용 Aspose.3D](https://forum.aspose.com/c/3d/18) 지역사회의 도움을 받으려면.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

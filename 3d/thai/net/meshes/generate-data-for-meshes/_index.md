@@ -7,10 +7,6 @@ weight: 20
 url: /th/net/meshes/generate-data-for-meshes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การสร้างข้อมูลปกติสำหรับ Meshes
 
 ## การแนะนำ
@@ -72,9 +68,3 @@ Console.WriteLine("\nNormal data generated successfully for all meshes.");
  มีเอกสารประกอบครบถ้วน[ที่นี่](https://reference.aspose.com/3d/net/).
 ### จะต้องทำอย่างไรหากฉันต้องการซื้อใบอนุญาตสำหรับ Aspose.3D
  คุณสามารถซื้อใบอนุญาตได้จาก[หน้าซื้อ](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

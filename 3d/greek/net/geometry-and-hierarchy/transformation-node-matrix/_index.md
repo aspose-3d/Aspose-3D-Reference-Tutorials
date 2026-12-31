@@ -7,10 +7,6 @@ weight: 21
 url: /el/net/geometry-and-hierarchy/transformation-node-matrix/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετασχηματισμός κόμβου με πίνακα μετασχηματισμού
 
 ## Εισαγωγή
@@ -118,9 +114,3 @@ A2: Ναι, μπορείτε να συνδυάσετε πολλούς μετασ
 ### Ε5: Πού μπορώ να αναζητήσω βοήθεια ή να συνδεθώ με την κοινότητα Aspose.3D;
 
  A5: Επισκεφθείτε το[Aspose.3D φόρουμ](https://forum.aspose.com/c/3d/18) για να κάνετε ερωτήσεις, να μοιραστείτε εμπειρίες και να συνδεθείτε με άλλους προγραμματιστές χρησιμοποιώντας το Aspose.3D.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 13
 url: /nl/java/rendering-3d-scenes/render-to-file/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bewaar gerenderde 3D-scènes in afbeeldingsbestanden met Aspose.3D voor Java
 
 ## Invoering
@@ -97,9 +93,3 @@ Gefeliciteerd! U hebt met succes een gerenderde 3D-scène opgeslagen in een afbe
 ### V5: Kan ik Aspose.3D voor Java uitproberen voordat ik het aanschaf?
 
  A5: Zeker! Download de gratis proefversie[hier](https://releases.aspose.com/) om de mogelijkheden uit de eerste hand te ervaren.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

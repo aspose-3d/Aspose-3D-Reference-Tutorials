@@ -55,10 +55,6 @@ url: /ru/java/animations/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как анимировать 3d объекты с помощью пути камеры в Java
 
 ## Введение
@@ -165,10 +161,3 @@ Aspose.3D поддерживает **более 60 форматов ввода �
 - [Как позиционировать камеру и инициализировать 3D‑сцену в Java | Aspose.3D Tutorial](/3d/java/animations/set-up-target-camera/)
 - [Линейная интерполяция 3D - Как анимировать 3D‑сцены в Java – Добавление свойств анимации с Aspose.3D](/3d/java/animations/add-animation-properties-to-scenes/)
 - [Как экспортировать сцену в FBX и получить информацию о 3D‑сцене в Java](/3d/java/3d-scenes-and-models/get-scene-information/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

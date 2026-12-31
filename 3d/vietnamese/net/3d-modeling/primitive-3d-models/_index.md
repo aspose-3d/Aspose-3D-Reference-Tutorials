@@ -9,10 +9,6 @@ url: /vi/net/3d-modeling/primitive-3d-models/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Mô Hình Hộp 3D và Trụ 3D với Aspose.3D
 
 ## Giới thiệu
@@ -137,15 +133,8 @@ A5: Có, khám phá thêm các tutorial và ví dụ trong [documentation](https
 
 ---
 
-**Last Updated:** 2026-03-26  
-**Tested With:** Aspose.3D 24.11 for .NET  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-03-26  
+**Kiểm tra với:** Aspose.3D 24.11 for .NET  
+**Tác giả:** Aspose  
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -46,10 +46,6 @@ url: /pt/java/transforming-3d-meshes/customize-mesh-memory-layout/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como converter mesh para triângulo e personalizar layout em Java
 
 ## Introdução
@@ -177,8 +173,3 @@ A: Sim, uma licença temporária pode ser obtida [temporary license purchase](ht
 - [Aprenda a Triangular Meshes para Renderização Otimizada em Java Usando Aspose.3D](/3d/java/geometry/triangulate-meshes-for-optimized-rendering/)
 - [Como Calcular Normais de Mesh e Adicionar Normais a Meshes 3D em Java (Usando Aspose.3D)](/3d/java/3d-mesh-data/generate-mesh-data/)
 - [Como Dividir Mesh por Material em Java Usando Aspose.3D](/3d/java/3d-mesh-data/split-meshes-by-material/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

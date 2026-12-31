@@ -10,10 +10,6 @@ url: /de/net/geometry-and-hierarchy/triangulate-mesh/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Mesh in Aspose.3D für .NET trianguliert
 
 ## Einleitung
@@ -120,19 +116,21 @@ A4: Ja, Sie können Community‑Support erhalten und Ihre Fragen im [Aspose.3D�
 
 A5: Natürlich! Sie können eine kostenlose Testversion [hier](https://releases.aspose.com/) herunterladen.
 
-## Häufig gestellte Fragen
+### Q6: Beeinflusst die Triangulation UV‑Koordinaten?
 
-**Q: Beeinflusst die Triangulation UV‑Koordinaten?**  
-A: Die Methode `PolygonModifier.Triangulate` bewahrt vorhandene UV‑Mappings, jedoch können komplexe UV‑Nähte manuelle Anpassungen erfordern.
+A6: Die Methode `PolygonModifier.Triangulate` bewahrt vorhandene UV‑Mappings, jedoch können komplexe UV‑Nähte manuelle Anpassungen erfordern.
 
-**Q: Kann ich mehrere Dateien stapelweise verarbeiten?**  
-A: Ja, wickeln Sie den Code in eine Schleife, die über eine Sammlung von Dateipfaden iteriert und die gleichen Schritte auf jede Szene anwendet.
+### Q7: Kann ich mehrere Dateien stapelweise verarbeiten?
 
-**Q: Gibt es eine Möglichkeit, das ursprüngliche Mesh als Backup zu behalten?**  
-A: Klonen Sie das Mesh vor der Triangulation (`Mesh original = mesh.Clone();`) und speichern Sie es, falls Sie zurücksetzen müssen.
+A7: Ja, wickeln Sie den Code in eine Schleife, die über eine Sammlung von Dateipfaden iteriert und die gleichen Schritte auf jede Szene anwendet.
 
-**Q: Welche .NET‑Versionen werden unterstützt?**  
-A: Aspose.3D funktioniert mit .NET Framework 4.5+, .NET Core 3.1+, und .NET 5/6/7.
+### Q8: Gibt es eine Möglichkeit, das ursprüngliche Mesh als Backup zu behalten?
+
+A8: Klonen Sie das Mesh vor der Triangulation (`Mesh original = mesh.Clone();`) und speichern Sie es, falls Sie zurücksetzen müssen.
+
+### Q9: Welche .NET‑Versionen werden unterstützt?
+
+A9: Aspose.3D funktioniert mit .NET Framework 4.5+, .NET Core 3.1+, und .NET 5/6/7.
 
 ## Fazit
 
@@ -143,10 +141,3 @@ Herzlichen Glückwunsch! Sie haben erfolgreich **wie man Mesh trianguliert** in 
 **Zuletzt aktualisiert:** 2026-01-25  
 **Getestet mit:** Aspose.3D 24.11 für .NET  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

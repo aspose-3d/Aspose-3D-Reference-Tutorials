@@ -10,10 +10,6 @@ url: /id/net/3d-scene/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menyimpan Mesh dalam adegan 3D dengan Aspose.3D
 
 ## Perkenalan
@@ -93,10 +89,3 @@ J: Aspose menawarkan lisensi permanen dan berlangganan; uji coba pengembang grat
 **Terakhir Diperbarui:** 26-03-2026
 **Diuji Dengan:** Aspose.3D untuk .NET 24.11
 **Pengembang:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

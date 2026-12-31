@@ -7,10 +7,6 @@ weight: 20
 url: /tr/net/loading-and-saving/fbx/save-3d-scene/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 3D Sahneyi FBX dosyasına kaydetme
 
 ## giriiş
@@ -55,7 +51,6 @@ scene.Save(dstStream, FileFormat.FBX7500ASCII);
 ```
 
  Yüklenen 3B sahneyi kullanarak bir bellek akışına kaydedin.`Save` İstenilen dosya formatını (bu durumda FBX7500ASCII) belirterek yöntemi kullanın.
-
 
 ### 3. Adım: Sahneyi Yerel Yola Kaydetme
 
@@ -110,9 +105,3 @@ A2: Kesinlikle! Aspose.3D, diğer .NET kitaplıklarıyla sorunsuz bir şekilde b
 ### S5: Aspose.3D'nin ücretsiz deneme sürümü mevcut mu?
 
  C5: Evet, Aspose.3D'nin özelliklerini, cihazınızı alarak keşfedin.[ücretsiz deneme](https://releases.aspose.com/) Bugün!
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

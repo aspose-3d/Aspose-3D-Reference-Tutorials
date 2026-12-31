@@ -7,10 +7,6 @@ weight: 30
 url: /hu/net/rendering/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rendering
 
 ## Bevezetés
@@ -22,12 +18,10 @@ Készen állsz egy izgalmas utazásra a 3D renderelés birodalmába? Ne keressen
 
 [Olvassa el az oktatóanyagot: Az árnyékok vetésének és fogadásának oktatóanyaga](./cast-receive-shadows/)
 
-
 ## Nézőablakok rögzítése 3D-s jelenetekben
 Ebben az oktatóanyagban megvizsgáltuk a nézetablak rögzítésének folyamatát 3D-s jelenetekben az Aspose.3D for .NET használatával. Hatékony funkcióit kihasználva új magasságokba emelheti 3D grafikai projektjeit, lenyűgöző vizuális élményt nyújtva.
 
 [Olvassa el az oktatóanyagot: Nézőablakok rögzítése 3D-s jelenetekben](./capture-viewport/)
-
 
 ## 3D-s modellkép renderelése a kamerából
 ### [3D-s modellképek renderelésének bemutatója](./render-3d-model-image/)
@@ -61,9 +55,3 @@ Fokozza 3D jeleneteit az Aspose.3D for .NET segítségével! Ismerje meg lépés
 Ismerje meg, hogyan hozhat létre lenyűgöző 3D-s panorámanézeteket az Aspose.3D for .NET használatával. Kövesse lépésről lépésre szóló útmutatónkat a magával ragadó jelenetmegjelenítéshez.
 ### [Jelenet megjelenítése kockatérképbe hat arccal](./render-scene-cubemap/)
 Lenyűgöző kockatérképek létrehozása az Aspose.3D for .NET segítségével. Kövesse lépésenkénti útmutatónkat a 3D-s jelenetek lenyűgöző, hatarcú kockatérképekké alakításához.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -66,10 +66,6 @@ url: /th/java/point-clouds/decode-meshes-java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # จุดเมฆเป็นเมช – ถอดรหัสเมชด้วย Aspose.3D Java
 
 ## บทนำ
@@ -199,10 +195,3 @@ A: Rendering is handled by your own engine; Aspose.3D focuses on file manipulati
 - [วิธีแปลง Mesh เป็น Point Cloud ใน Java ด้วย Aspose.3D](/3d/java/point-clouds/create-point-clouds-java/)
 - [วิธีสร้างโพลิกอนใน 3D Mesh – บทแนะนำ Java ด้วย Aspose.3D](/3d/java/transforming-3d-meshes/create-polygons-in-meshes/)
 - [วิธีคำนวณ Mesh Normals และเพิ่ม Normals ให้กับ 3D Mesh ใน Java (ใช้ Aspose.3D)](/3d/java/3d-mesh-data/generate-mesh-data/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

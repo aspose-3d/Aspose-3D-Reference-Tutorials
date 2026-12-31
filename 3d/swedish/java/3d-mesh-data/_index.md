@@ -72,10 +72,6 @@ url: /sv/java/3d-mesh-data/
 weight: 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Minska 3D-filstorlek och dela mesh efter material i Java
 
 ## Introduktion
@@ -171,11 +167,3 @@ A: Ja. En gratis provversion låter dig utforska funktionerna, men en giltig Asp
 - [Minska 3D‑modellens storlek: Skapa sfär‑mesh i Java med Draco](/3d/java/3d-mesh-data/compress-meshes-google-draco/)
 - [Hur man beräknar mesh‑normaler och lägger till normaler till 3D‑mesh i Java (med Aspose.3D)](/3d/java/3d-mesh-data/generate-mesh-data/)
 - [Minska 3D‑filstorlek – Komprimera scener med Aspose.3D för Java](/3d/java/3d-scenes-and-models/compress-3d-scenes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

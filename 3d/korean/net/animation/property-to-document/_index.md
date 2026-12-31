@@ -9,10 +9,6 @@ url: /ko/net/animation/property-to-document/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.3D for .NET을 사용하여 3D 씬에서 큐브 애니메이션하는 방법
 
 ## 소개
@@ -168,19 +164,17 @@ Console.WriteLine("\nAnimation property added successfully to document.\nFile sa
 ### Q5: 임시 라이선스를 받을 수 있나요?
 [여기](https://purchase.aspose.com/temporary-license/)에서 임시 라이선스를 받을 수 있습니다.
 
-## 추가 FAQ (AI 최적화)
+### Q6: 회전이나 스케일 같은 다른 속성도 애니메이션할 수 있나요?
+예, `cube1.Transform.FindProperty("Rotation")` 또는 `"Scale"`을 사용하고 같은 방식으로 키프레임 시퀀스를 바인드하면 됩니다.
 
-**Q: 회전이나 스케일 같은 다른 속성도 애니메이션할 수 있나요?**  
-A: 예, `cube1.Transform.FindProperty("Rotation")` 또는 `"Scale"`을 사용하고 같은 방식으로 키프레임 시퀀스를 바인드하면 됩니다.
+### Q7: Aspose.3D가 Bezier와 Linear 외의 키프레임 보간 유형을 지원하나요?
+예, `Interpolation.Step` 및 `Interpolation.Cubic`도 지원합니다.
 
-**Q: Aspose.3D가 Bezier와 Linear 외의 키프레임 보간 유형을 지원하나요?**  
-A: 예, `Interpolation.Step` 및 `Interpolation.Cubic`도 지원합니다.
+### Q8: 내보내기 전에 애니메이션을 미리 볼 수 있나요?
+Aspose.3D는 API에 간단한 뷰어를 제공하며, 또는 Autodesk FBX Review와 같은 3D 뷰어에 내보낸 FBX를 로드해 볼 수 있습니다.
 
-**Q: 내보내기 전에 애니메이션을 미리 볼 수 있나요?**  
-A: Aspose.3D는 API에 간단한 뷰어를 제공하며, 또는 Autodesk FBX Review와 같은 3D 뷰어에 내보낸 FBX를 로드해 볼 수 있습니다.
-
-**Q: 여러 큐브를 동시에 애니메이션할 수 있나요?**  
-A: 각 큐브마다 별도 노드를 만들고, 해당 속성을 가져와 독립적인 키프레임 시퀀스를 바인드하면 됩니다.
+### Q9: 여러 큐브를 동시에 애니메이션할 수 있나요?
+각 큐브마다 별도 노드를 만들고, 해당 속성을 가져와 독립적인 키프레임 시퀀스를 바인드하면 됩니다.
 
 ## 결론
 
@@ -191,10 +185,3 @@ A: 각 큐브마다 별도 노드를 만들고, 해당 속성을 가져와 독�
 **마지막 업데이트:** 2026-03-28  
 **테스트 환경:** Aspose.3D 24.11 for .NET  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

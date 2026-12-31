@@ -12,10 +12,6 @@ keywords:
 - Aspose 3D quaternion tutorial
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rotate Object Quaternion in Java using Aspose.3D
 
 If you’re building a **java 3d animation** or any interactive 3D scene, you’ll quickly discover that rotating objects with Euler angles can lead to gimbal lock. The clean solution is to **rotate object quaternion** values and concatenate them when you need combined rotations. In this **java 3d tutorial** we’ll walk through the exact steps to create, concatenate, and apply quaternions with Aspose.3D, so you can animate objects smoothly and predictably.
@@ -171,11 +167,3 @@ By following this tutorial you have learned how to generate quaternions from bot
 - [java 3d graphics tutorial – Concatenate Matrices Aspose.3D](/3d/java/geometry/transform-3d-nodes-with-matrices/)
 - [Create Mesh Aspose Java – Transform 3D Nodes with Euler Angles](/3d/java/geometry/transform-3d-nodes-with-euler-angles/)
 - [Convert Model to FBX with Quaternions in Java using Aspose.3D](/3d/java/geometry/transform-3d-nodes-with-quaternions/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

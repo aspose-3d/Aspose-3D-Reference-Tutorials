@@ -7,10 +7,6 @@ weight: 12
 url: /pt/net/meshes/convert-primitive-to-mesh/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertendo Primitivo Paramétrico em Malha
 
 ## Introdução
@@ -26,7 +22,6 @@ As formas primitivas do Aspose.3D servem como blocos de construção para modela
 Esteja você criando visualizações 3D, simulações ou ativos de jogos, as primitivas do Aspose.3D fornecem uma base sólida para modelagem processual. Com a capacidade de definir e manipular primitivos de forma programática, você pode agilizar seu pipeline de criação de conteúdo 3D e construir modelos 3D impressionantes com eficiência.
 
 Neste tutorial, você aprenderá como converter formas primitivas como caixas, esferas, cilindros e pirâmides em malhas 3D usando Aspose.3D, permitindo criar modelos 3D complexos de forma programática.
-
 
 ## Pré-requisitos
 Antes de mergulhar no tutorial, certifique-se de ter os seguintes pré-requisitos em vigor:
@@ -79,9 +74,3 @@ Sim, Aspose.3D suporta uma ampla gama de frameworks .NET, garantindo compatibili
  Sim, explore o Aspose.3D com o[teste grátis](https://releases.aspose.com/) experimentar suas capacidades antes de assumir um compromisso.
 ### Posso obter uma licença temporária para fins de teste?
  Sim, garanta um[licença temporária](https://purchase.aspose.com/temporary-license/) para avaliar Aspose.3D de forma abrangente.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

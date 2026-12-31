@@ -82,10 +82,6 @@ url: /cs/java/3d-objects-and-scenes/modify-sphere-radius/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořte 3D kouli a exportujte do OBJ
 
 ## Úvod
@@ -216,18 +212,12 @@ A: Rozhodně — stačí změnit výčtový typ `FileFormat` při volání `
 
 ---
 
-**Last Updated:** 2026-12-06  
-**Tested With:** Aspose.3D for Java 24.11  
-**Author:** Aspose
+**Poslední aktualizace:** 2026-12-06  
+**Testováno s:** Aspose.3D for Java 24.11  
+**Autor:** Aspose
 
 ## Související tutoriály
 
 - [Jak nastavit normály na 3D objektech v Javě pomocí Aspose.3D Java API](/3d/java/geometry/set-up-normals-on-3d-objects/)
 - [Jak vložit texturu do FBX s Javou – Použít materiály na 3D objekty pomocí Aspose.3D](/3d/java/geometry/apply-materials-to-3d-objects/)
 - [Jak změnit orientaci roviny a exportovat OBJ v Javě](/3d/java/3d-scenes-and-models/change-plane-orientation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

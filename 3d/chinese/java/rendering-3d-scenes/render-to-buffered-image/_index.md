@@ -7,10 +7,6 @@ weight: 12
 url: /zh/java/rendering-3d-scenes/render-to-buffered-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将 3D 场景渲染为缓冲图像以在 Java 中进行进一步处理
 
 ## 介绍
@@ -112,9 +108,3 @@ A3：访问Aspose.3D论坛[这里](https://forum.aspose.com/c/3d/18)如有任何
 ### Q5：是否有其他可用的渲染选项？
 
  A5：是的，探索 Aspose.3D 文档[这里](https://reference.aspose.com/3d/java/)有关渲染选项的全面信息。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

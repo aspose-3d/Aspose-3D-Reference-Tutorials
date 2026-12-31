@@ -7,10 +7,6 @@ weight: 27
 url: /sv/net/loading-and-saving/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Laddar och sparar
 
 ## Introduktion
@@ -53,7 +49,6 @@ Utforska de obegränsade möjligheterna med 3D-utveckling med Aspose.3D för .NE
 ### Spara 3D i PDF
  Utforska Aspose.3D för .NET. Ditt favoritbibliotek för sömlös 3D-modellering och rendering. Spara enkelt 3D-modeller i PDF.[Läs mer](./pdf/save-3d-in-pdf/)
 
-
 ## [Stanford Triangle Format - PLY](ply)
 ### Koda ett nät i PLY-format direkt
  Direkt kodning av mesh-data till PLY-filer, vilket effektiviserar processen för att spara 3D-modeller.[Läs mer](ply/encode-mesh)
@@ -63,12 +58,10 @@ Utforska de obegränsade möjligheterna med 3D-utveckling med Aspose.3D för .NE
 ### Koda scen till Draco som punktmoln
 Koda maskor som punktmoln i PLY-formatet, vilket möjliggör effektiv representation av 3D-data.[Läs mer](ply/export-to-ply-point-cloud)
 
-
 ## [Aveva PDMS RVM Support](rvm)
 
 ### Läsa RVM-attribut till 3D-scen
  Läsa attribut från en extern fil och integrera dem sömlöst i RVM-scenen.[Läs mer](./rvm/read-existing-attributes/)
-
 
 ## [Google Draco Support](draco)
 ### Koda ett nät i Draco-format direkt
@@ -91,7 +84,6 @@ Exportera anpassade användardata till glTF-filer, berika 3D-modeller med ytterl
 ### Omvandling av icke-PBR till PBR-material
  Konvertering av icke-PBR-material (Physically Based Rendering) till PBR-material under glTF-export.[Läs mer](./gltf/non-pbr-to-pbr-material-conversion)
 
-
 ## [Autodesk FBX Support](fbx)
 ### Bädda in texturer till FBX-fil
 Bädda in texturer direkt i FBX-filer. Denna funktion effektiviserar 3D-tillgångspaketeringsprocessen genom att inkludera texturdata i själva FBX-filen.
@@ -111,9 +103,3 @@ Exportera metadata som scenegenskaper, objektattribut och annan relevant data ti
 ### Ladda inbäddade texturer från USDZ till minnet
 
 Tillgång till inbäddade texturdata i USDZ-filer.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

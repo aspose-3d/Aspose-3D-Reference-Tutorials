@@ -78,10 +78,6 @@ url: /tr/java/3d-scenes-and-models/get-scene-information/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java'da birimleri tanımlama ve sahneyi FBX olarak dışa aktarma
 
 ## Giriş
@@ -217,10 +213,3 @@ A: Kesinlikle. Dosyayı `new Scene("input.fbx")` ile yükleyin, `scene.getAssetI
 
 - [3D Dosya Boyutunu Azalt – Aspose.3D for Java ile Sahne Sıkıştırma](/3d/java/3d-scenes-and-models/compress-3d-scenes/)
 - [Java'da vector3 rengini ayarlama: Diffuse Rengini Değiştir ve Aspose.3D kullanarak Java Sahnelerinde 3D Özellikleri Yönet](/3d/java/3d-scenes-and-models/managing-3d-properties-scenes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

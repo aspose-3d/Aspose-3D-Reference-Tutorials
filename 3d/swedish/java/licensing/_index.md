@@ -122,10 +122,6 @@ url: /sv/java/licensing/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kom igång med Aspose.3D för Java
 
 ## Introduktion
@@ -194,21 +190,12 @@ A: Efter att ha anropat `setLicense()`, prova en premium‑operation som högupp
 
 ---
 
-**Last Updated:** 2026-08-22  
+**Senast uppdaterad:** 2026-08-22  
 **Testad med:** Aspose.3D for Java 24.11 (latest at time of writing)  
 **Författare:** Aspose
-
-
 
 ## Relaterade handledningar
 
 - [Java 3D‑grafikhandledning – Skapa en 3D‑kubscen med Aspose.3D](/3d/java/geometry/create-3d-cube-scene/)
 - [konvertera 3d‑fil java – Spara 3D‑scener med Aspose.3D](/3d/java/load-and-save/save-3d-scenes/)
 - [Minska 3D‑filstorlek – Komprimera scener med Aspose.3D för Java](/3d/java/3d-scenes-and-models/compress-3d-scenes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

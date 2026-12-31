@@ -7,10 +7,6 @@ weight: 21
 url: /ru/net/loading-and-saving/custom-save-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Пользовательские параметры сохранения
 
 ## Введение
@@ -137,9 +133,3 @@ using System.Drawing;
 ### В5: Как я могу получить временную лицензию на Aspose.3D?
 
  A5: Получите временную лицензию[здесь](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

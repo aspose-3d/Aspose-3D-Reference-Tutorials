@@ -38,10 +38,6 @@ url: /ja/java/polygon/convert-polygons-triangles/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # メッシュを三角形化する方法 – Aspose を使用した Java 3D でのポリゴンから三角形への変換
 
 ## はじめに
@@ -151,19 +147,12 @@ You now know **how to triangulate mesh** files with Aspose.3D for Java, turning 
 
 ---
 
-**Last Updated:** 2026-06-03  
-**Tested With:** Aspose.3D for Java 24.11 (latest)  
-**Author:** Aspose
+**最終更新日:** 2026-06-03  
+**テスト環境:** Aspose.3D for Java 24.11 (latest)  
+**作者:** Aspose
 
 ## 関連チュートリアル
 
 - [Java（Aspose.3D 使用）でメッシュ法線を計算し、3D メッシュに法線を追加する方法](/3d/java/3d-mesh-data/generate-mesh-data/)
 - [Java（Aspose.3D 使用）でマテリアル別にメッシュを分割する方法](/3d/java/3d-mesh-data/split-meshes-by-material/)
 - [Java でメッシュを三角形化し、3D メッシュの接線とバイノーマル データを生成する方法](/3d/java/transforming-3d-meshes/generate-tangent-binormal-data/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

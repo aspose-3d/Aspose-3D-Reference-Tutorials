@@ -7,10 +7,6 @@ weight: 28
 url: /el/net/materials/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Υλικά
 
 ## Εισαγωγή
@@ -37,9 +33,3 @@ url: /el/net/materials/
 Δημιουργήστε μαγευτικές σκηνές 3D με ενσωματωμένες υφές χρησιμοποιώντας το Aspose.3D για .NET. Ακολουθήστε τον βήμα προς βήμα οδηγό μας για εντυπωσιακά αποτελέσματα.
 ### [Απόρριψη ενσωματωμένων υφών](./dump-embedded-textures/)
 Ξεκλειδώστε τα μυστικά των ενσωματωμένων υφών σε τρισδιάστατα μοντέλα με το Aspose.3D για .NET. Βουτήξτε στον οδηγό μας βήμα προς βήμα για απρόσκοπτη ενσωμάτωση. Κατεβάστε τη δωρεάν δοκιμή σας τώρα!
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

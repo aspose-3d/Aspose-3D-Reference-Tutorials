@@ -7,10 +7,6 @@ weight: 18
 url: /el/net/meshes/create-polygon-in-mesh/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία πολυγώνου σε Mesh
 
 ## Εισαγωγή
@@ -65,9 +61,3 @@ mesh.CreatePolygon(0, 1, 2, 3);
  Α: Εξερευνήστε το εκτενές[τεκμηρίωση](https://reference.aspose.com/3d/net/) διαθέσιμο για εις βάθος πληροφορίες.
 ### Ε: Πώς μπορώ να αγοράσω το Aspose.3D για .NET;
  Α: Επισκεφθείτε το[σελίδα αγοράς](https://purchase.aspose.com/buy) για να αποκτήσετε την άδειά σας και να ξεκλειδώσετε πλήρως τις δυνατότητες του Aspose.3D.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -10,10 +10,6 @@ url: /id/net/3d-scene/information-to-scene/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menambahkan Info Vendor dan menyimpan Scene FBX Menggunakan Aspose.3D
 
 ## Perkenalan
@@ -128,10 +124,3 @@ A: Lihat [dokumentasi](https://reference.aspose.com/3d/net/) untuk informasi men
 **Terakhir Diperbarui:** 2026-03-26  
 **Diuji Dengan:** Aspose.3D 24.11 for .NET  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

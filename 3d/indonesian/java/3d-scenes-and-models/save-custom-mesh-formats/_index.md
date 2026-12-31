@@ -70,10 +70,6 @@ url: /id/java/3d-scenes-and-models/save-custom-mesh-formats/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara mengonversi FBX menjadi mesh dan menulis file biner di Java
 
 ## Pendahuluan
@@ -121,7 +117,9 @@ import com.aspose.threed.*;
 
 import java.io.*;
 import java.util.List;
-```## Langkah 1: memuat model 3D (convert fbx to mesh)
+```
+
+## Langkah 1: memuat model 3D (convert fbx to mesh)
 
 ```java
 Scene scene = new Scene();
@@ -153,7 +151,9 @@ import java.io.*;
 import java.util.List;
 import com.aspose.threed.*;
 
-````java
+```
+
+```java
 try (DataOutputStream writer = new DataOutputStream(new BufferedOutputStream(new FileOutputStream("Your Document Directory" + "Save3DMeshesInCustomBinaryFormat_out")))) {    scene.getRootNode().accept(new NodeVisitor() {
         @Override
         public boolean call(Node node) {
@@ -230,20 +230,12 @@ Anda kini memiliki pola produksi yang solid untuk **how to write binary** file y
 
 ---
 
-**Last Updated:** 2026-09-28  
-**Tested with:** Aspose.3D for Java 24.12 (latest at time of writing)  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-09-28  
+**Diuji Dengan:** Aspose.3D for Java 24.12 (latest at time of writing)  
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 
 - [Simpan Scene 3D di Java dengan Aspose.3D – Convert 3D Files Efficiently](/3d/java/load-and-save/save-3d-scenes/)
 - [Pelajari Cara Triangulasi Mesh untuk Rendering Optimal di Java Menggunakan Aspose.3D](/3d/java/geometry/triangulate-meshes-for-optimized-rendering/)
 - [Konversi Mesh ke FBX dan Atur Warna Material di Java 3D menggunakan Aspose.3D](/3d/java/geometry/share-mesh-geometry-data/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

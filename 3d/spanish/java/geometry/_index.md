@@ -52,10 +52,6 @@ url: /es/java/geometry/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo crear un cubo 3D en Java con Aspose.3D y aplicar materiales PBR
 
 ## Introducción a la creación de un cubo 3D en Java y la aplicación de materiales PBR
@@ -178,10 +174,3 @@ A: El repositorio Aspose.3D en GitHub y el sitio oficial de documentación propo
 - [Cómo actualizar materiales 3D a PBR en Java con Aspose.3D](/3d/java/load-and-save/upgrade-materials-to-pbr/)
 - [Cómo incrustar textura en FBX con Java – Aplicar materiales a objetos 3D usando Aspose.3D](/3d/java/geometry/apply-materials-to-3d-objects/)
 - [Tutorial de gráficos 3D en Java - Crear una escena de cubo 3D con Aspose.3D](/3d/java/geometry/create-3d-cube-scene/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -42,10 +42,6 @@ url: /id/java/point-clouds/generate-point-clouds-spheres-java/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat Point Cloud Aspose 3D dari Bola di Java
 
 ## Pendahuluan
@@ -166,27 +162,20 @@ A: Tentu saja. three.js menyertakan loader Draco yang membaca file secara langsu
 **Q: Apakah saya perlu memanggil `opt.setCompressionLevel()` untuk hasil yang lebih baik?**  
 A: Level default (5) bekerja untuk kebanyakan kasus. Jika ukuran file kritis, coba nilai antara **0** (paling cepat) dan **10** (kompresi maksimum) untuk menyeimbangkan kecepatan vs. ukuran.
 
-## FAQ
+**Q: Bisakah saya menggunakan Aspose.3D secara gratis?**  
+A: Ya, Anda dapat menjelajahi Aspose.3D dengan trial gratis. Kunjungi [di sini](https://releases.aspose.com/) untuk memulai.
 
-### Q1: Bisakah saya menggunakan Aspose.3D secara gratis?
+**Q: Di mana saya dapat menemukan dukungan untuk Aspose.3D?**  
+A: Anda dapat menemukan dukungan dan terhubung dengan komunitas di [forum Aspose.3D](https://forum.aspose.com/c/3d/18).
 
-A1: Ya, Anda dapat menjelajahi Aspose.3D dengan trial gratis. Kunjungi [di sini](https://releases.aspose.com/) untuk memulai.
+**Q: Bagaimana cara membeli Aspose.3D?**  
+A: Kunjungi [halaman pembelian](https://purchase.aspose.com/buy) untuk membeli Aspose.3D dan membuka potensinya secara penuh.
 
-### Q2: Di mana saya dapat menemukan dukungan untuk Aspose.3D?
+**Q: Apakah ada lisensi sementara yang tersedia?**  
+A: Ya, Anda dapat memperoleh lisensi sementara [di sini](https://purchase.aspose.com/temporary-license/) untuk kebutuhan pengembangan Anda.
 
-A2: Anda dapat menemukan dukungan dan terhubung dengan komunitas di [forum Aspose.3D](https://forum.aspose.com/c/3d/18).
-
-### Q3: Bagaimana cara membeli Aspose.3D?
-
-A3: Kunjungi [halaman pembelian](https://purchase.aspose.com/buy) untuk membeli Aspose.3D dan membuka potensinya secara penuh.
-
-### Q4: Apakah ada lisensi sementara yang tersedia?
-
-A4: Ya, Anda dapat memperoleh lisensi sementara [di sini](https://purchase.aspose.com/temporary-license/) untuk kebutuhan pengembangan Anda.
-
-### Q5: Di mana saya dapat menemukan dokumentasi?
-
-A5: Lihat [dokumentasi Aspose.3D Java](https://reference.aspose.com/3d/java/) yang detail untuk informasi lengkap.
+**Q: Di mana saya dapat menemukan dokumentasi?**  
+A: Lihat [dokumentasi Aspose.3D Java](https://reference.aspose.com/3d/java/) yang detail untuk informasi lengkap.
 
 ## Kesimpulan
 
@@ -226,15 +215,8 @@ FileFormat.DRACO.encode(sphere, "Your Document Directory" + "sphere.drc", opt);
 // ExEnd:5
 ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial Terkait
 
 - [Cara Mengonversi Mesh ke Point Cloud di Java dengan Aspose.3D](/3d/java/point-clouds/create-point-clouds-java/)
 - [Cara Mengekspor PLY - Point Cloud dengan Aspose.3D untuk Java](/3d/java/point-clouds/export-point-clouds-ply-java/)
 - [Cara Membuat Mesh Bola di Java – Mengompres Mesh 3D dengan Google Draco](/3d/java/3d-mesh-data/compress-meshes-google-draco/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

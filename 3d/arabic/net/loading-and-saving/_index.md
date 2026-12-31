@@ -7,10 +7,6 @@ weight: 27
 url: /ar/net/loading-and-saving/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التحميل والحفظ
 
 ## مقدمة
@@ -53,7 +49,6 @@ url: /ar/net/loading-and-saving/
 ### حفظ 3D في PDF
  استكشف Aspose.3D لـ .NET. مكتبتك المفضلة للنمذجة والعرض السلس ثلاثي الأبعاد. حفظ النماذج ثلاثية الأبعاد في ملف PDF بسهولة.[اقرأ أكثر](./pdf/save-3d-in-pdf/)
 
-
 ## [تنسيق مثلث ستانفورد - PLY](ply)
 ### قم بتشفير الشبكة إلى تنسيق PLY مباشرةً
  التشفير المباشر لبيانات الشبكة في ملفات PLY، مما يؤدي إلى تبسيط عملية حفظ النماذج ثلاثية الأبعاد.[اقرأ أكثر](ply/encode-mesh)
@@ -63,12 +58,10 @@ url: /ar/net/loading-and-saving/
 ### قم بتشفير المشهد إلى Draco كسحابة نقطية
 قم بتشفير الشبكات كسحب نقطية بتنسيق PLY، مما يتيح التمثيل الفعال للبيانات ثلاثية الأبعاد.[اقرأ أكثر](ply/export-to-ply-point-cloud)
 
-
 ## [دعم أفيفا PDMS RVM](rvm)
 
 ### قراءة سمات RVM للمشهد ثلاثي الأبعاد
  قراءة السمات من ملف خارجي ودمجها بسلاسة في مشهد RVM.[اقرأ أكثر](./rvm/read-existing-attributes/)
-
 
 ## [دعم جوجل دراكو](draco)
 ### قم بتشفير الشبكة إلى تنسيق Draco مباشرةً
@@ -91,7 +84,6 @@ url: /ar/net/loading-and-saving/
 ### تحويل المواد من غير PBR إلى PBR
  تحويل المواد غير PBR (العرض المادي) إلى مواد PBR أثناء تصدير glTF.[اقرأ أكثر](./gltf/non-pbr-to-pbr-material-conversion)
 
-
 ## [دعم أوتوديسك FBX](fbx)
 ### تضمين القوام في ملف FBX
 تضمين القوام مباشرة في ملفات FBX. تعمل هذه الميزة على تبسيط عملية تعبئة الأصول ثلاثية الأبعاد من خلال تضمين بيانات النسيج داخل ملف FBX نفسه.
@@ -111,9 +103,3 @@ url: /ar/net/loading-and-saving/
 ### تحميل القوام المضمن من USDZ إلى الذاكرة
 
 الوصول إلى بيانات النسيج المضمنة داخل ملفات USDZ.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

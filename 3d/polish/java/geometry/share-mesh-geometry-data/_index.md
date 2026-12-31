@@ -39,10 +39,6 @@ url: /pl/java/geometry/share-mesh-geometry-data/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konwertuj siatkę do FBX i ustaw kolor materiału w Java 3D
 
 ## Wprowadzenie
@@ -171,22 +167,20 @@ A4: Tak, darmową wersję próbną możesz pobrać [here](https://releases.aspos
 **Q5: Jak uzyskać tymczasową licencję dla Aspose.3D?**  
 A5: Tymczasową licencję możesz uzyskać [here](https://purchase.aspose.com/temporary-license/).
 
-## Najczęściej zadawane pytania
+**Q6: Czy mogę ponownie używać tej samej siatki dla animowanych postaci?**  
+A6: Tak, współdzielona siatka może być animowana za pomocą szkieletów lub morph targetów, przy czym każdy węzeł zachowuje własny materiał.
 
-**Q: Czy mogę ponownie używać tej samej siatki dla animowanych postaci?**  
-A: Tak, współdzielona siatka może być animowana za pomocą szkieletów lub morph targetów, przy czym każdy węzeł zachowuje własny materiał.
+**Q7: Czy eksport FBX zachowuje współrzędne UV?**  
+A7: Absolutnie, Aspose.3D zapisuje pełne dane UV, więc tekstury mapują się poprawnie w narzędziach downstream.
 
-**Q: Czy eksport FBX zachowuje współrzędne UV?**  
-A: Absolutnie, Aspose.3D zapisuje pełne dane UV, więc tekstury mapują się poprawnie w narzędziach downstream.
+**Q8: Jaki jest maksymalny rozmiar pliku, który Aspose.3D może obsłużyć?**  
+A8: Biblioteka może strumieniować siatki przekraczające 2 GB bez ładowania całego pliku do pamięci, co czyni ją odpowiednią dla dużych scen.
 
-**Q: Jaki jest maksymalny rozmiar pliku, który Aspose.3D może obsłużyć?**  
-A: Biblioteka może strumieniować siatki przekraczające 2 GB bez ładowania całego pliku do pamięci, co czyni ją odpowiednią dla dużych scen.
+**Q9: Jak zmienić wersję FBX?**  
+A9: Przekaż inny enum `FileFormat`, np. `FileFormat.FBX201400ASCII`, do metody `scene.save`.
 
-**Q: Jak zmienić wersję FBX?**  
-A: Przekaż inny enum `FileFormat`, np. `FileFormat.FBX201400ASCII`, do metody `scene.save`.
-
-**Q: Czy można wyeksportować tylko podzbiór węzłów?**  
-A: Tak, możesz utworzyć nową `Scene`, dodać wybrane węzły i zapisać tę scenę do FBX.
+**Q10: Czy można wyeksportować tylko podzbiór węzłów?**  
+A10: Tak, możesz utworzyć nową `Scene`, dodać wybrane węzły i zapisać tę scenę do FBX.
 
 ## Zakończenie
 
@@ -198,16 +192,8 @@ Gratulacje! Pomyślnie **skonwertowałeś siatkę do FBX**, współdzieliłeś d
 **Testowano z:** Aspose.3D 24.11 for Java  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Powiązane samouczki
 
 - [How to Split Mesh by Material in Java Using Aspose.3D](/3d/java/3d-mesh-data/split-meshes-by-material/)
 - [Embed Texture FBX in Java – Apply Materials to 3D Objects with Aspose.3D](/3d/java/geometry/apply-materials-to-3d-objects/)
 - [How to Export Scene to FBX and Retrieve 3D Scene Info in Java](/3d/java/3d-scenes-and-models/get-scene-information/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

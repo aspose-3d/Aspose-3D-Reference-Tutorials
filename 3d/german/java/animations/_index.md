@@ -54,10 +54,6 @@ url: /de/java/animations/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man 3D-Objekte mit Kamerapfad in Java animiert
 
 ## Einleitung
@@ -164,10 +160,3 @@ A: Keep the number of key‑frames reasonable, reuse shared animation tracks whe
 - [Wie man Kamera positioniert und 3D‑Szene in Java initialisiert | Aspose.3D Tutorial](/3d/java/animations/set-up-target-camera/)
 - [Lineare Interpolation 3D - Wie man 3D‑Szenen in Java animiert – Animations‑Eigenschaften hinzufügen mit Aspose.3D](/3d/java/animations/add-animation-properties-to-scenes/)
 - [Wie man Szene zu FBX exportiert und 3D‑Szenen‑Informationen in Java abruft](/3d/java/3d-scenes-and-models/get-scene-information/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

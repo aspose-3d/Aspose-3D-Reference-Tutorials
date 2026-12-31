@@ -51,10 +51,6 @@ url: /nl/java/polygon/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Polygon Manipulatie in 3D-modellen met Java
 
 ## Introductie
@@ -144,11 +140,3 @@ A: OBJ, FBX, glTF en STL (bij gebruik van het uitgebreide STL‑formaat) behoude
 - [Hoe UV‑Coördinaten te Maken voor Java 3D‑Modellen](/3d/java/polygon/generate-uv-coordinates/)
 - [Hoe UV‑Coördinaten te Genereren – UV's Toepassen op 3D‑Objecten in Java met Aspose.3D](/3d/java/geometry/apply-uv-coordinates-to-3d-objects/)
 - [Hoe Aspose te Gebruiken – Polygonen naar Driehoeken Converteren in Java 3D](/3d/java/polygon/convert-polygons-triangles/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

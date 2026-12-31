@@ -53,10 +53,6 @@ url: /ja/java/animations/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaでカメラパスを使用して3Dオブジェクトをアニメーション化する方法
 
 ## はじめに
@@ -160,10 +156,3 @@ A: キーフレーム数を適切に抑え、可能な限り共有のアニメ�
 - [Javaでカメラを配置し3Dシーンを初期化する方法 | Aspose.3D チュートリアル](/3d/java/animations/set-up-target-camera/)
 - [線形補間 3D - Javaで3Dシーンをアニメーション化する方法 – Aspose.3Dでアニメーションプロパティを追加](/3d/java/animations/add-animation-properties-to-scenes/)
 - [JavaでシーンをFBXにエクスポートし3Dシーン情報を取得する方法](/3d/java/3d-scenes-and-models/get-scene-information/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

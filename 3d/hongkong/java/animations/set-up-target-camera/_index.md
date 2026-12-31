@@ -45,10 +45,6 @@ url: /zh-hant/java/animations/set-up-target-camera/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中定位相機並初始化 3D 場景 | Aspose.3D 教程
 
 ## 介紹
@@ -173,10 +169,3 @@ scene.save(MyDir, FileFormat.DISCREET3DS);
 
 - [使用 Aspose 3D Java 建立 3D 場景](/3d/java/3d-scenes-and-models/)
 - [關鍵影格動畫教學 – 在 Java 中製作動畫 3D 場景](/3d/java/animations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

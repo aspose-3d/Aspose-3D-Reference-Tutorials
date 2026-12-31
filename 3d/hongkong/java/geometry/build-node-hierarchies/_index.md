@@ -65,14 +65,6 @@ url: /zh-hant/java/geometry/build-node-hierarchies/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
-  
-  
-  
-
 # 如何在 Java 中使用 Aspose.3D 建立層級並匯出 FBX  
 
 ## 介紹  
@@ -225,11 +217,3 @@ A: 請參考 [documentation](https://reference.aspose.com/3d/java/) 以取得 As
 - [Java 3D 圖形教學 - 使用 Aspose.3D 建立 3D 立方體場景](/3d/java/geometry/create-3d-cube-scene/)
 - [使用 Aspose.3D Java API 為節點套用幾何變換](/3d/java/geometry/expose-geometric-transformations/)
 - [在 Java 中使用 Aspose.3D 儲存 3D 場景 – 高效轉換 3D 檔案](/3d/java/load-and-save/save-3d-scenes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

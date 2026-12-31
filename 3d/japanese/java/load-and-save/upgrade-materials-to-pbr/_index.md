@@ -51,10 +51,6 @@ url: /ja/java/load-and-save/upgrade-materials-to-pbr/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでAspose.3Dを使用した3DマテリアルPBRのアップグレード
 
 ## はじめに
@@ -169,18 +165,11 @@ A: 一時ライセンスの情報は [このリンク](https://purchase.aspose.c
 **テスト環境:** Aspose.3D 24.10 for Java  
 **作者:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 関連チュートリアル
 
 - [Aspose.3D を使用した Java での 3D キューブ作成と PBR マテリアル適用](/3d/java/geometry/)
 - [Java で 3D ドキュメント作成 – 3D ファイルの操作（作成、読み込み、保存、変換）](/3d/java/load-and-save/)
 - [Aspose.3D for Java でレンダリングした 3D シーンを画像ファイルに保存](/3d/java/rendering-3d-scenes/render-to-file/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```java
 // ExStart:SaveInGLTF

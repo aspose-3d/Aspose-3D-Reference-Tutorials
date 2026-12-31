@@ -50,10 +50,6 @@ url: /ja/java/3d-scenes-and-models/managing-3d-properties-scenes/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaシーンでAspose 3D Javaを使用して拡散色を設定する方法
 
 ## はじめに
@@ -185,10 +181,3 @@ System.out.println("Property value: " + pdiffuse.getValue());
 **最終更新日:** 2026-12-13  
 **テスト環境:** Aspose.3D for Java 24.11  
 **作者:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

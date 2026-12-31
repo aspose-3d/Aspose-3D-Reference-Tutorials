@@ -7,10 +7,6 @@ weight: 15
 url: /ru/net/meshes/convert-sphere-mesh-triangle-memory-layout/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Преобразование сферической сетки в треугольную сетку с пользовательским расположением памяти
 
 ## Введение
@@ -80,9 +76,3 @@ using (MemoryStream ms = new MemoryStream())
  О: Изучите документацию Aspose.3D for .NET и[Репозиторий GitHub](https://github.com/aspose-3d/Aspose.3D-for-.NET) для образцовых проектов.
 ### Вопрос: Существует ли активное сообщество поддержки Aspose.3D для .NET?
  О: Да, присоединяйтесь[Форум Aspose.3D для .NET](https://forum.aspose.com/c/3d/18) чтобы получить помощь от сообщества.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

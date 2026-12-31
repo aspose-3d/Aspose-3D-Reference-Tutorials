@@ -7,10 +7,6 @@ weight: 11
 url: /es/net/materials/dump-embedded-textures/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Volcar texturas incrustadas
 
 ## Introducción
@@ -77,9 +73,3 @@ R: Aspose.3D admite principalmente lenguajes .NET, pero puede explorar contenedo
  R: Sí, hay una licencia temporal disponible[aquí](https://purchase.aspose.com/temporary-license/).
 ### P: ¿Dónde puedo encontrar documentación completa sobre Aspose.3D?
  R: La documentación es accesible.[aquí](https://reference.aspose.com/3d/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

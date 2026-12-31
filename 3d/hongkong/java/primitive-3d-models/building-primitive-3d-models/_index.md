@@ -58,10 +58,6 @@ url: /zh-hant/java/primitive-3d-models/building-primitive-3d-models/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 匯出場景為 FBX 並使用 Aspose.3D Java 建立圓柱
 
 ## 介紹
@@ -180,18 +176,12 @@ A: 你可以透過網站取得 [temporary license](https://purchase.aspose.com/t
 
 ---
 
-**Last Updated:** 2026-06-03  
-**Tested With:** Aspose.3D for Java 24.11 (latest at time of writing)  
-**Author:** Aspose
+**最後更新：** 2026-06-03  
+**測試環境：** Aspose.3D for Java 24.11 (latest at time of writing)  
+**作者：** Aspose
 
 ## 相關教學
 
 - [如何將場景匯出為 FBX 並在 Java 中取得 3D 場景資訊](/3d/java/3d-scenes-and-models/get-scene-information/)
 - [如何匯出 FBX 並在 Java 中建立節點層級結構](/3d/java/geometry/build-node-hierarchies/)
 - [如何使用 Aspose.3D for Java 建立圓柱模型](/3d/java/cylinders/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

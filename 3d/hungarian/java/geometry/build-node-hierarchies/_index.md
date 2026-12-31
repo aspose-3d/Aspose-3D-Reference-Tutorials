@@ -70,14 +70,6 @@ url: /hu/java/geometry/build-node-hierarchies/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
-  
-  
-  
-
 # Hogyan építsünk hierarchiát és exportáljunk FBX-et Java-ban az Aspose.3D  
 
 ## Bevezetés  
@@ -230,11 +222,3 @@ A **create child nodes**, **add mesh to node**, és **how to export FBX** elsaj�
 - [Java 3D Grafika oktatóanyag – 3D kocka jelenet létrehozása Aspose.3D-vel](/3d/java/geometry/create-3d-cube-scene/)
 - [Geometriai transzformációk alkalmazása egy csomópontra az Aspose.3D Java API-val](/3d/java/geometry/expose-geometric-transformations/)
 - [3D jelenetek mentése Java-ban az Aspose.3D-vel – 3D fájlok hatékony konvertálása](/3d/java/load-and-save/save-3d-scenes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

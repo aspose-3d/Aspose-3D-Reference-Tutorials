@@ -9,10 +9,6 @@ url: /sv/net/3d-modeling/working-with-cylinder/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man skapar en cylinder med shear bottom – Aspose.3D för .NET
 
 ## Introduktion
@@ -133,26 +129,17 @@ Besök **[Aspose.3D‑forumet](https://forum.aspose.com/c/3d/18) ** för gemensk
 ### Hur kan jag skaffa en tillfällig licens?
 Skaffa din tillfälliga licens **[här](https://purchase.aspose.com/temporary-license/) **.
 
-**Ytterligare Q&A**
+### Hur exporterar jag modellen i ett annat format, som STL?
+Byt ut `FileFormat.WavefrontOBJ` mot `FileFormat.STL` i anropet `scene.Save`.
 
-**Q: Hur exporterar jag modellen i ett annat format, som STL?**  
-A: Byt ut `FileFormat.WavefrontOBJ` mot `FileFormat.STL` i anropet `scene.Save`.
+### Kan jag animera cylindrarna efter skapandet?
+Ja, du kan lägga till nyckel‑ram‑animationer på nod‑transformer med hjälp av `Animation`‑klasserna som tillhandahålls av Aspose.3D.
 
-**Q: Kan jag animera cylindrarna efter skapandet?**  
-A: Ja, du kan lägga till nyckel‑ram‑animationer på nod‑transformer med hjälp av `Animation`‑klasserna som tillhandahålls av Aspose.3D.
-
-**Q: Stöder API:et .NET Core?**  
-A: Biblioteket är fullt kompatibelt med .NET Core, .NET 5+ och .NET 6+.
+### Stöder API:et .NET Core?
+Biblioteket är fullt kompatibelt med .NET Core, .NET 5+ och .NET 6+.
 
 ---
 
 **Senast uppdaterad:** 2026-03-26  
 **Testad med:** Aspose.3D för .NET (senaste release)  
 **Författare:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

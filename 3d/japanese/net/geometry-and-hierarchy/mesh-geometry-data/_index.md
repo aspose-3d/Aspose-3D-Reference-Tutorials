@@ -9,10 +9,6 @@ url: /ja/net/geometry-and-hierarchy/mesh-geometry-data/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # メッシュの作成方法 – メッシュジオメトリデータの操作
 
 ## Introduction
@@ -125,39 +121,6 @@ scene.Save(output, FileFormat.FBX7400ASCII);
 | **File not saved** | 出力パスが存在し、書き込み権限があるか確認してください。 |
 | **Colors appear wrong** | カラーはリニア空間で扱われます。ビューアによってはガンマ補正が必要になる場合があります。 |
 
-## Frequently Asked Questions (New)
-
-**Q: Can I export to other formats besides FBX?**  
-A: はい、Aspose.3D は STL、OBJ、3MF など多数の形式に対応しています。`FileFormat` 列挙体を変更するだけです。
-
-**Q: How do I apply textures instead of solidMaterial.DiffuseMap` に割り当て、テクスチャファイルのパスを設定します。
-
-**Q: Is there a way to animate the mesh?**  
-A: Aspose.3D が提供する `Animation` クラスを使用して、ード変換をアニメーション化できます。
-
-**Q: What .NET versions are compatible?**  
-A: .NET Framework 4.5 以上、.NET Core 3.1 以上、.NET 5、.NET 6 が完全にサポートされています。
-
-**Q: Where can I find more advanced mesh‑building examples?**  
-A: 公式の Aspose.3D ドキュメントとサンプルリポジトリに豊富な例が掲載されています。
-
-## Conclusion
-
-おめでとうございます！Aspose.3D for .NET を使用して **メッシュの作成方法**、カラー設定、メッシュへのマテリアル追加、そして **シーンを FBX として保存** する方法を習得しました。さまざまなジオメトリ、マテリアル、エクスポート形式を試して、3D グラフィックス プログラミングのスキルをさらに高めてください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
-
----
-
-**Last Updated:** 2026-01-20  
-**Tested With:** Aspose.3D 24.12 for .NET  
-**Author:** Aspose  
-
 ## FAQ's
 
 ### Q1: Can I use Aspose.3D for .NET with other programming languages?
@@ -179,3 +142,31 @@ A4: 一時ライセンスは [here](https://purchase.aspose.com/temporary-licens
 ### Q5: What file formats are supported for saving 3D scenes?
 
 A5: Aspose.3D は FBX、STL など多数のファイル形式に対応しています。完全な一覧は [documentation](https://reference.aspose.com/3d/net/) をご参照ください。
+
+### Q6: Can I export to other formats besides FBX?
+
+A6: はい、Aspose.3D は STL、OBJ、3MF など多数の形式に対応しています。`FileFormat` 列挙体を変更するだけです。
+
+**Q: How do I apply textures instead of solidMaterial.DiffuseMap` に割り当て、テクスチャファイルのパスを設定します。
+
+### Q7: Is there a way to animate the mesh?
+
+A7: Aspose.3D が提供する `Animation` クラスを使用して、ード変換をアニメーション化できます。
+
+### Q8: What .NET versions are compatible?
+
+A8: .NET Framework 4.5 以上、.NET Core 3.1 以上、.NET 5、.NET 6 が完全にサポートされています。
+
+### Q9: Where can I find more advanced mesh‑building examples?
+
+A9: 公式の Aspose.3D ドキュメントとサンプルリポジトリに豊富な例が掲載されています。
+
+## Conclusion
+
+おめでとうございます！Aspose.3D for .NET を使用して **メッシュの作成方法**、カラー設定、メッシュへのマテリアル追加、そして **シーンを FBX として保存** する方法を習得しました。さまざまなジオメトリ、マテリアル、エクスポート形式を試して、3D グラフィックス プログラミングのスキルをさらに高めてください。
+
+---
+
+**最終更新日:** 2026-01-20  
+**テスト環境:** Aspose.3D 24.12 for .NET  
+**作者:** Aspose  

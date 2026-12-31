@@ -7,10 +7,6 @@ weight: 10
 url: /tr/net/loading-and-saving/draco/decode-mesh/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ağ Kodunu Çözme
 
 ## giriiş
@@ -61,9 +57,3 @@ Kesinlikle! Aspose.3D, çok çeşitli ağ formatlarını destekleyerek çeşitli
  Kesinlikle! Tutun[ücretsiz deneme](https://releases.aspose.com/) Herhangi bir taahhütte bulunmadan önce Aspose.3D'nin gücünü deneyimlemek için.
 ### Kısa vadeli bir proje için geçici bir lisansa mı ihtiyacınız var?
  Git[Geçici Lisans](https://purchase.aspose.com/temporary-license/) ve projenizin ihtiyaçlarına göre uyarlanmış geçici bir lisans edinin.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

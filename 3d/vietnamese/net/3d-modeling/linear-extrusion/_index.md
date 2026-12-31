@@ -9,10 +9,6 @@ url: /vi/net/3d-modeling/linear-extrusion/
 weight: 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrusion Tuyến Tính
 
 ## Giới thiệu
@@ -90,10 +86,3 @@ Trong mỗi hướng dẫn, Aspose.3D for .NET sẽ trở thành người dẫn 
 **Cập nhật lần cuối:** 2026-03-21  
 **Được kiểm tra với:** Aspose.3D for .NET (latest release)  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

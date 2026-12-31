@@ -9,10 +9,6 @@ url: /hi/net/3d-modeling/working-with-cylinder/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # कैसे बनाएं सिलेंडर विद शियर बॉटम – Aspose.3D for .NET
 
 ## परिचय
@@ -135,24 +131,20 @@ scene.Save("Your Document Directory" + "CustomizedShearBottomCylinder.obj", File
 
 **अतिरिक्त प्रश्न‑उत्तर**
 
-**प्र: मॉडल को किसी अन्य फ़ॉर्मेट, जैसे STL, में कैसे एक्सपोर्ट करूँ?**  
-उ: `scene.Save` कॉल में `FileFormat.WavefrontOBJ` को `FileFormat.STL` से बदल दें।
+### मॉडल को किसी अन्य फ़ॉर्मेट, जैसे STL, में कैसे एक्सपोर्ट करूँ?
 
-**प्र: क्या सिलेंडरों को निर्माण के बाद एनीमेट कर सकता हूँ?**  
-उ: हां, आप Aspose.3D द्वारा प्रदान किए गए `Animation` क्लासेज़ का उपयोग करके नोड ट्रांसफ़ॉर्म्स में की‑फ़्रेम एनीमेशन जोड़ सकते हैं।
+`scene.Save` कॉल में `FileFormat.WavefrontOBJ` को `FileFormat.STL` से बदल दें।
 
-**प्र: क्या API .NET Core को सपोर्ट करता है?**  
-उ: लाइब्रेरी पूरी तरह से .NET Core, .NET 5+ और .NET 6+ के साथ संगत है।
+### क्या सिलेंडरों को निर्माण के बाद एनीमेट कर सकता हूँ?
+
+हां, आप Aspose.3D द्वारा प्रदान किए गए `Animation` क्लासेज़ का उपयोग करके नोड ट्रांसफ़ॉर्म्स में की‑फ़्रेम एनीमेशन जोड़ सकते हैं।
+
+### क्या API .NET Core को सपोर्ट करता है?
+
+लाइब्रेरी पूरी तरह से .NET Core, .NET 5+ और .NET 6+ के साथ संगत है।
 
 ---
 
 **अंतिम अपडेट:** 2026-03-26  
 **परीक्षित संस्करण:** Aspose.3D for .NET (नवीनतम रिलीज)  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

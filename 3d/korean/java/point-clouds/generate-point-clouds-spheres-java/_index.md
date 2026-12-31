@@ -42,10 +42,6 @@ url: /ko/java/point-clouds/generate-point-clouds-spheres-java/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 구를 사용하여 Aspose 3D 포인트 클라우드 생성
 
 ## 소개
@@ -166,27 +162,20 @@ A: 완전히 호환됩니다. three.js에는 파일을 직접 읽어 실시간 �
 **Q: 더 나은 결과를 위해 `opt.setCompressionLevel()`을 호출해야 합니까?**  
 A: 기본 레벨(5)은 대부분의 경우에 적합합니다. 파일 크기가 중요하다면 **0**(가장 빠름)에서 **10**(최대 압축) 사이의 값을 실험하여 속도와 크기의 균형을 맞추십시오.
 
-## FAQ
+**Q: Aspose.3D를 무료로 사용할 수 있나요?**  
+A: 예, 무료 체험판으로 Aspose.3D를 탐색할 수 있습니다. 시작하려면 [여기](https://releases.aspose.com/)를 방문하십시오.
 
-### Q1: Aspose.3D를 무료로 사용할 수 있나요?
+**Q: Aspose.3D에 대한 지원을 어디서 찾을 수 있나요?**  
+A: 지원을 받고 커뮤니티와 연결하려면 [Aspose.3D 포럼](https://forum.aspose.com/c/3d/18)을 방문하십시오.
 
-A1: 예, 무료 체험판으로 Aspose.3D를 탐색할 수 있습니다. 시작하려면 [여기](https://releases.aspose.com/)를 방문하십시오.
+**Q: Aspose.3D를 어떻게 구매할 수 있나요?**  
+A: [구매 페이지](https://purchase.aspose.com/buy)를 방문하여 Aspose.3D를 구매하고 전체 기능을 활용하십시오.
 
-### Q2: Aspose.3D에 대한 지원을 어디서 찾을 수 있나요?
+**Q: 임시 라이선스를 받을 수 있나요?**  
+A: 예, 개발 필요에 따라 [여기](https://purchase.aspose.com/temporary-license/)에서 임시 라이선스를 받을 수 있습니다.
 
-A2: 지원을 받고 커뮤니티와 연결하려면 [Aspose.3D 포럼](https://forum.aspose.com/c/3d/18)을 방문하십시오.
-
-### Q3: Aspose.3D를 어떻게 구매할 수 있나요?
-
-A3: [구매 페이지](https://purchase.aspose.com/buy)를 방문하여 Aspose.3D를 구매하고 전체 기능을 활용하십시오.
-
-### Q4: 임시 라이선스를 받을 수 있나요?
-
-A4: 예, 개발 필요에 따라 [여기](https://purchase.aspose.com/temporary-license/)에서 임시 라이선스를 받을 수 있습니다.
-
-### Q5: 문서는 어디서 찾을 수 있나요?
-
-A5: 자세한 정보를 보려면 [Aspose.3D Java 문서](https://reference.aspose.com/3d/java/)를 참조하십시오.
+**Q: 문서는 어디서 찾을 수 있나요?**  
+A: 자세한 정보를 보려면 [Aspose.3D Java 문서](https://reference.aspose.com/3d/java/)를 참조하십시오.
 
 ## 결론
 
@@ -226,15 +215,8 @@ FileFormat.DRACO.encode(sphere, "Your Document Directory" + "sphere.drc", opt);
 // ExEnd:5
 ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 
 - [Java에서 Aspose.3D를 사용하여 메쉬를 포인트 클라우드로 변환하는 방법](/3d/java/point-clouds/create-point-clouds-java/)
 - [Aspose.3D for Java를 사용하여 PLY - 포인트 클라우드 내보내기](/3d/java/point-clouds/export-point-clouds-ply-java/)
 - [Java에서 구 메쉬 생성 – Google Draco로 3D 메쉬 압축](/3d/java/3d-mesh-data/compress-meshes-google-draco/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

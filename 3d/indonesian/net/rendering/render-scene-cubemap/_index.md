@@ -7,10 +7,6 @@ weight: 14
 url: /id/net/rendering/render-scene-cubemap/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Merender Adegan menjadi Peta Kubus dengan Enam Wajah
 
 ## Perkenalan
@@ -92,9 +88,3 @@ Ya, Aspose.3D mendukung berbagai format file 3D, memberikan fleksibilitas dalam 
 Sangat! Aspose.3D mendukung rendering adegan 3D animasi.
 ### T: Di mana saya dapat menemukan dokumentasi detailnya?
  Mengacu kepada[Dokumentasi Aspose.3D](https://reference.aspose.com/3d/net/) untuk informasi mendalam.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -44,10 +44,6 @@ url: /el/java/point-clouds/generate-point-clouds-spheres-java/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Σύννεφου Σημείων Aspose 3D από Σφαίρες σε Java
 
 ## Εισαγωγή
@@ -168,27 +164,20 @@ scene.save("output_point_cloud.drc", dracoOptions);   // Write compressed point 
 **Ε: Πρέπει να καλέσω `opt.setCompressionLevel()` για καλύτερα αποτελέσματα;**  
 Α: Το προεπιλεγμένο επίπεδο (5) λειτουργεί για τις περισσότερες περιπτώσεις. Αν το μέγεθος του αρχείου είναι κρίσιμο, πειραματιστείτε με τιμές μεταξύ **0** (γρηγορότερο) και **10** (μέγιστη συμπίεση) για να βρείτε την ισορροπία ταχύτητας‑μεγέθους.
 
-## Συχνές Ερωτήσεις
+**Ε: Μπορώ να χρησιμοποιήσω το Aspose.3D δωρεάν;**  
+Α: Ναι, μπορείτε να εξερευνήσετε το Aspose.3D με μια δωρεάν δοκιμαστική έκδοση. Επισκεφθείτε [εδώ](https://releases.aspose.com/) για να ξεκινήσετε.
 
-### Ε1: Μπορώ να χρησιμοποιήσω το Aspose.3D δωρεάν;
+**Ε: Πού μπορώ να βρω υποστήριξη για το Aspose.3D;**  
+Α: Μπορείτε να βρείτε υποστήριξη και να συνδεθείτε με την κοινότητα στο [φόρουμ Aspose.3D](https://forum.aspose.com/c/3d/18).
 
-Α1: Ναι, μπορείτε να εξερευνήσετε το Aspose.3D με μια δωρεάν δοκιμαστική έκδοση. Επισκεφθείτε [εδώ](https://releases.aspose.com/) για να ξεκινήσετε.
+**Ε: Πώς μπορώ να αγοράσω το Aspose.3D;**  
+Α: Επισκεφθείτε τη [σελίδα αγοράς](https://purchase.aspose.com/buy) για να αγοράσετε το Aspose.3D και να ξεκλειδώσετε το πλήρες δυναμικό του.
 
-### Ε2: Πού μπορώ να βρω υποστήριξη για το Aspose.3D;
+**Ε: Υπάρχει προσωρινή άδεια διαθέσιμη;**  
+Α: Ναι, μπορείτε να αποκτήσετε μια προσωρινή άδεια [εδώ](https://purchase.aspose.com/temporary-license/) για τις ανάγκες ανάπτυξής σας.
 
-Α2: Μπορείτε να βρείτε υποστήριξη και να συνδεθείτε με την κοινότητα στο [φόρουμ Aspose.3D](https://forum.aspose.com/c/3d/18).
-
-### Ε3: Πώς μπορώ να αγοράσω το Aspose.3D;
-
-Α3: Επισκεφθείτε τη [σελίδα αγοράς](https://purchase.aspose.com/buy) για να αγοράσετε το Aspose.3D και να ξεκλειδώσετε το πλήρες δυναμικό του.
-
-### Ε4: Υπάρχει προσωρινή άδεια διαθέσιμη;
-
-Α4: Ναι, μπορείτε να αποκτήσετε μια προσωρινή άδεια [εδώ](https://purchase.aspose.com/temporary-license/) για τις ανάγκες ανάπτυξής σας.
-
-### Ε5: Πού μπορώ να βρω την τεκμηρίωση;
-
-Α5: Ανατρέξτε στην αναλυτική [τεκμηρίωση Aspose.3D Java](https://reference.aspose.com/3d/java/) για πλήρεις πληροφορίες.
+**Ε: Πού μπορώ να βρω την τεκμηρίωση;**  
+Α: Ανατρέξτε στην αναλυτική [τεκμηρίωση Aspose.3D Java](https://reference.aspose.com/3d/java/) για πλήρεις πληροφορίες.
 
 ## Συμπέρασμα
 
@@ -196,9 +185,9 @@ scene.save("output_point_cloud.drc", dracoOptions);   // Write compressed point 
 
 ---
 
-**Last Updated:** 2026-05-29  
-**Tested With:** Aspose.3D for Java 24.10  
-**Author:** Aspose  
+**Τελευταία ενημέρωση:** 2026-05-29  
+**Δοκιμή με:** Aspose.3D for Java 24.10  
+**Συγγραφέας:** Aspose  
 
 ```java
 import com.aspose.threed.DracoSaveOptions;
@@ -228,15 +217,8 @@ FileFormat.DRACO.encode(sphere, "Your Document Directory" + "sphere.drc", opt);
 // ExEnd:5
 ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Σχετικά Μαθήματα
 
 - [Πώς να Μετατρέψετε Πλέγμα σε Σύννεφο Σημείων σε Java με Aspose.3D](/3d/java/point-clouds/create-point-clouds-java/)
 - [Πώς να Εξάγετε PLY - Σύννεφα Σημείων με Aspose.3D για Java](/3d/java/point-clouds/export-point-clouds-ply-java/)
 - [Πώς να Δημιουργήσετε Πλέγμα Σφαίρας σε Java – Συμπίεση 3D Πλεγμάτων με Google Draco](/3d/java/3d-mesh-data/compress-meshes-google-draco/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

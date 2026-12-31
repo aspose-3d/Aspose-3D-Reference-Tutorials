@@ -7,10 +7,6 @@ weight: 12
 url: /zh/net/meshes/convert-primitive-to-mesh/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将参数化基元转换为网格
 
 ## 介绍
@@ -26,7 +22,6 @@ Aspose.3D 的原始形状可作为程序建模的构建块，使您能够通过�
 无论您是创建 3D 可视化、模拟还是游戏资产，Aspose.3D 的基元都为程序建模提供了坚实的基础。凭借以编程方式定义和操作基元的能力，您可以简化 3D 内容创建流程并高效构建令人印象深刻的 3D 模型。
 
 在本教程中，您将学习如何使用 Aspose.3D 将长方体、球体、圆柱体和金字塔等原始形状转换为 3D 网格，从而使您能够以编程方式创建复杂的 3D 模型。
-
 
 ## 先决条件
 在深入学习本教程之前，请确保您具备以下先决条件：
@@ -79,9 +74,3 @@ Aspose.3D for .NET 使开发人员能够在其应用程序中无缝操作 3D 对
 是的，探索 Aspose.3D[免费试用](https://releases.aspose.com/)在做出承诺之前体验其能力。
 ### 我可以获得用于测试目的的临时许可证吗？
 是的，请确保[临时执照](https://purchase.aspose.com/temporary-license/)全面评估Aspose.3D。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ schemas:
     answer: Any Java 8+ runtime is supported.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Export STL in Java – Create 3D Scene with Aspose.3D
 
 ## Introduction
@@ -196,10 +192,3 @@ Consistent material parameters ensure that every generated model looks the same 
 - [Create 3D Scene Java with Aspose 3D Java](/3d/java/3d-scenes-and-models/)
 - [How to Export Scene to FBX and Retrieve 3D Scene Info in Java](/3d/java/3d-scenes-and-models/get-scene-information/)
 - [How to Export OBJ - Modifying Plane Orientation for Precise 3D Scene Positioning in Java](/3d/java/3d-scenes-and-models/change-plane-orientation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

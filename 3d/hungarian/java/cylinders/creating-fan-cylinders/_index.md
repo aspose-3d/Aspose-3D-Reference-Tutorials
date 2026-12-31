@@ -51,10 +51,6 @@ url: /hu/java/cylinders/creating-fan-cylinders/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozhatunk létre hengeres ventilátor alakzatot az Aspose.3D for Java használatával
 
 ## Bevezetés
@@ -201,11 +197,3 @@ A: Szerezzen be egyet [itt](https://purchase.aspose.com/temporary-license/), hog
 - [Hogyan hozzunk létre henger modelleket az Aspose.3D for Java használatával](/3d/java/cylinders/)
 - [Aspose ideiglenes licenc – Henger létrehozása eltolódó tetejével (Java)](/3d/java/cylinders/creating-cylinders-with-offset-top/)
 - [Hogyan változtassuk meg a sík orientációját és exportáljuk OBJ-t Java-ban](/3d/java/3d-scenes-and-models/change-plane-orientation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

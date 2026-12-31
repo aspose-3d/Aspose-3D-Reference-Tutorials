@@ -7,10 +7,6 @@ weight: 11
 url: /pt/net/loading-and-saving/ply/decode-mesh/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Decodificando malha do formato PLY
 
 ## Introdução
@@ -63,9 +59,3 @@ R: De fato! Aspose.3D permite ajustar e aprimorar sua malha, dando-lhe controle 
 R: Certamente! Pegue o seu[teste grátis](https://releases.aspose.com/) e experimente a magia do Aspose.3D em primeira mão.
 ### P: Como posso obter uma licença temporária para testes estendidos?
  Uma visita[esse link](https://purchase.aspose.com/temporary-license/) para garantir uma licença temporária para uma experiência de teste envolvente.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

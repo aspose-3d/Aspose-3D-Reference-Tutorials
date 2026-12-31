@@ -82,10 +82,6 @@ url: /tr/java/3d-objects-and-scenes/modify-sphere-radius/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 3D küre oluşturma ve OBJ'ye dışa aktarma
 
 ## Giriş
@@ -225,9 +221,3 @@ C: Kesinlikle – `scene.save` çağırırken `FileFormat` enumunu değiştirin,
 - [Java'da Aspose.3D Java API Kullanarak 3D Nesnelerde Normaller Nasıl Ayarlanır](/3d/java/geometry/set-up-normals-on-3d-objects/)
 - [Java ile FBX'e Doku Gömme – Aspose.3D Kullanarak 3D Nesnelere Malzeme Uygulama](/3d/java/geometry/apply-materials-to-3d-objects/)
 - [Java'da Düzlem Yönelimini Değiştirme ve OBJ'ye Dışa Aktarma](/3d/java/3d-scenes-and-models/change-plane-orientation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

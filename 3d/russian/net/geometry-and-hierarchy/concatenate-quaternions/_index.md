@@ -9,10 +9,6 @@ url: /ru/net/geometry-and-hierarchy/concatenate-quaternions/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как конкатенировать кватернионы с помощью Aspose.3D для .NET
 
 ## Введение
@@ -143,10 +139,3 @@ Console.WriteLine("\nQuaternions concatenated successfully.\nFile saved at " + o
 **Последнее обновление:** 2026-01-17  
 **Тестировано с:** Aspose.3D 24.11 для .NET  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

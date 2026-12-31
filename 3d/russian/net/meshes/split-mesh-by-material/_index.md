@@ -7,10 +7,6 @@ weight: 22
 url: /ru/net/meshes/split-mesh-by-material/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Разделение сетки по материалу
 
 ## Введение
@@ -77,9 +73,3 @@ planes = PolygonModifier.SplitMesh(box, SplitMeshPolicy.CompactData);
 Да, вы можете рендерить и визуализировать полученные подсетки, используя возможности рендеринга Aspose.3D.
 ### Вопрос: Подходит ли Aspose.3D для разработки игр?
 Хотя Aspose.3D в основном используется для моделирования и рендеринга, его можно интегрировать в конвейеры разработки игр для решения конкретных задач.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -75,10 +75,6 @@ url: /hi/java/3d-scenes-and-models/change-plane-orientation/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में ढलान वाला प्लेन कैसे बनाएं और OBJ फ़ाइल निर्यात करें
 
 ## परिचय
@@ -217,10 +213,3 @@ A: बिल्कुल। `Scene.save` मेथड FBX, STL और कई अ
 - [Aspose.3D का उपयोग करके जावा में क्वाटरनियन के साथ मॉडल को FBX में निर्यात करें](/3d/java/geometry/transform-3d-nodes-with-quaternions/)
 - [Aspose.3D के साथ जावा में PLY फ़ाइलें निर्यात करना सीखें – कैसे PLY निर्यात करें](/3d/java/point-clouds/ply-export-point-clouds-java/)
 - [Aspose.3D के साथ जावा में 3D सीन सहेजें – 3D फ़ाइलें कुशलता से बदलें](/3d/java/load-and-save/save-3d-scenes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

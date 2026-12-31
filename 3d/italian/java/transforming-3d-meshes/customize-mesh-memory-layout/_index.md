@@ -46,10 +46,6 @@ url: /it/java/transforming-3d-meshes/customize-mesh-memory-layout/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come convertire una mesh in triangolo e personalizzare il layout in Java
 
 ## Introduzione
@@ -177,8 +173,3 @@ Carica una primitiva (ad esempio `Box`) con `Box box = new Box();`, chiama `box.
 - [Impara a triangolare le mesh per un rendering ottimizzato in Java usando Aspose.3D](/3d/java/geometry/triangulate-meshes-for-optimized-rendering/)
 - [Come calcolare le normali delle mesh e aggiungere normali alle mesh 3D in Java (Usando Aspose.3D)](/3d/java/3d-mesh-data/generate-mesh-data/)
 - [Come dividere una mesh per materiale in Java usando Aspose.3D](/3d/java/3d-mesh-data/split-meshes-by-material/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -7,10 +7,6 @@ weight: 26
 url: /nl/net/meshes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Meshes
 
 ## Invoering
@@ -29,20 +25,17 @@ Stelt gebruikers in staat om alle polygonen binnen een scène te trianguleren, w
 
 [Lees de tutorial: Tangente en binormale gegevens opbouwen](./convert-polygons-to-triangles/)
 
- 
 ## Genereer textuurcoördinaat voor mesh
 
 Aspose.3D vergemakkelijkt het genereren van textuurcoördinaten voor meshes, waardoor hun visuele realisme en compatibiliteit met texture-mapped rendering worden verbeterd. Deze functie automatiseert het proces van het toewijzen van UV-coördinaten aan mesh-hoekpunten, waardoor nauwkeurige texture mapping en verbeterde visuele betrouwbaarheid in 3D-scènes en -modellen worden gegarandeerd.
 
 [Lees de tutorial: Genereer textuurcoördinaat](./generate-uv-coordinates/)
 
-
 ## Primitief naar mesh converteren
 
 Ontdek de kracht van Aspose.3D voor .NET! Leer hoe u primitieven zoals Box/Sphere/Cylinder moeiteloos kunt omzetten in veelzijdige Mesh, waardoor uw grafische 3D-game naar een hoger niveau wordt getild. Onze stapsgewijze handleiding zorgt voor een naadloos integratieproces.
 
 [Lees de tutorial: Primitief naar Mesh converteren](./convert-primitive-to-mesh/)
-
 
 ## Converteer Sphere Mesh naar Triangle Mesh met aangepaste geheugenindeling
 
@@ -75,9 +68,3 @@ Beheers de kunst van het splitsen van 3D-mazen op materiaal met Aspose.3D voor .
 [Lees de tutorial: Mesh splitsen op materiaal](./split-mesh-by-material/)
 
 Kortom, onze Aspose.3D voor .NET-tutorials bieden een uitgebreide handleiding voor het beheersen van verschillende aspecten van 3D-modellering. Duik erin, verbeter je vaardigheden en til je 3D-ontwikkelspel naar een hoger niveau!
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

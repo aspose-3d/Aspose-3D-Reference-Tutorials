@@ -39,10 +39,6 @@ url: /sv/java/geometry/share-mesh-geometry-data/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konvertera mesh till FBX och sätt materialfärg i Java 3D
 
 ## Introduktion
@@ -171,22 +167,20 @@ A4: Ja, du kan få en gratis provversion [here](https://releases.aspose.com/).
 **Q5: Hur får jag en tillfällig licens för Aspose.3D?**  
 A5: Du kan få en tillfällig licens [here](https://purchase.aspose.com/temporary-license/).
 
-## Vanliga frågor
+**Q6: Kan jag återanvända samma mesh för animerade karaktärer?**  
+A6: Ja, det delade meshet kan animeras via skelett‑riggar eller morph‑mål medan varje nod behåller sitt eget material.
 
-**Q: Kan jag återanvända samma mesh för animerade karaktärer?**  
-A: Ja, det delade meshet kan animeras via skelett‑riggar eller morph‑mål medan varje nod behåller sitt eget material.
+**Q7: Bevarar FBX‑exporten UV‑koordinater?**  
+A7: Absolut, Aspose.3D skriver full UV‑data, så texturer mappas korrekt i efterföljande verktyg.
 
-**Q: Bevarar FBX‑exporten UV‑koordinater?**  
-A: Absolut, Aspose.3D skriver full UV‑data, så texturer mappas korrekt i efterföljande verktyg.
+**Q8: Vad är den maximala filstorleken som Aspose.3D kan hantera?**  
+A8: Biblioteket kan strömma mesh‑objekt som överstiger 2 GB utan att ladda hela filen i minnet, vilket gör det lämpligt för stora scener.
 
-**Q: Vad är den maximala filstorleken som Aspose.3D kan hantera?**  
-A: Biblioteket kan strömma mesh‑objekt som överstiger 2 GB utan att ladda hela filen i minnet, vilket gör det lämpligt för stora scener.
+**Q9: Hur ändrar jag FBX‑versionen?**  
+A9: Skicka ett annat `FileFormat`‑enum‑värde, såsom `FileFormat.FBX201400ASCII`, till `scene.save`.
 
-**Q: Hur ändrar jag FBX‑versionen?**  
-A: Skicka ett annat `FileFormat`‑enum‑värde, såsom `FileFormat.FBX201400ASCII`, till `scene.save`.
-
-**Q: Är det möjligt att exportera endast en delmängd av noder?**  
-A: Ja, du kan skapa en ny `Scene`, lägga till önskade noder och sedan spara den scenen till FBX.
+**Q10: Är det möjligt att exportera endast en delmängd av noder?**  
+A10: Ja, du kan skapa en ny `Scene`, lägga till önskade noder och sedan spara den scenen till FBX.
 
 ## Slutsats
 
@@ -198,16 +192,8 @@ Grattis! Du har framgångsrikt **konverterat mesh till FBX**, delat mesh‑geome
 **Testat med:** Aspose.3D 24.11 for Java  
 **Författare:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Relaterade handledningar
 
 - [Hur man delar mesh efter material i Java med Aspose.3D](/3d/java/3d-mesh-data/split-meshes-by-material/)
 - [Bädda in textur FBX i Java – Applicera material på 3D‑objekt med Aspose.3D](/3d/java/geometry/apply-materials-to-3d-objects/)
 - [Hur man exporterar scen till FBX och hämtar 3D‑sceninformations i Java](/3d/java/3d-scenes-and-models/get-scene-information/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

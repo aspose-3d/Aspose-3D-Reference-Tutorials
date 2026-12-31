@@ -7,10 +7,6 @@ weight: 11
 url: /ja/net/3d-modeling/linear-extrusion/direction-in-linear-extrusion/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 線形押出の方向
 
 ## 導入
@@ -116,9 +112,3 @@ A3: はい、無料トライアルで機能を試してください。[Aspose.3D
 ### Q5: Aspose.3D for .NET の詳細なドキュメントはどこで見つけられますか?
 
  A5: 総合を参照してください。[Aspose.3D .NET ドキュメント](https://reference.aspose.com/3d/net/)詳細な情報については。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

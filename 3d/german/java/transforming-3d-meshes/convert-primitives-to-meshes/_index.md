@@ -69,10 +69,6 @@ url: /de/java/transforming-3d-meshes/convert-primitives-to-meshes/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 3D Grafik‑Tutorial: Primitive in Meshes konvertieren
 
 ## Einleitung
@@ -200,9 +196,3 @@ A: Nehmen Sie an Diskussionen im **[Aspose.3D forum](https://forum.aspose.com/c/
 - [Java 3D Graphics Tutorial - Erstellen einer 3D‑Würfel‑Szene mit Aspose.3D](/3d/java/geometry/create-3d-cube-scene/)
 - [Wie man Polygone in 3D‑Meshes erstellt – Java‑Tutorial mit Aspose.3D](/3d/java/transforming-3d-meshes/create-polygons-in-meshes/)
 - [Wie man Mesh‑Normals berechnet und Normals zu 3D‑Meshes in Java hinzufügt (mit Aspose.3D)](/3d/java/3d-mesh-data/generate-mesh-data/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

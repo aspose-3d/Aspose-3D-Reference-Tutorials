@@ -10,10 +10,6 @@ url: /de/net/geometry-and-hierarchy/setup-normals-cube/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Normale eines Würfels festlegen
 
 ## Einführung
@@ -129,10 +125,3 @@ A5: Durchstöbern Sie die umfangreiche [Dokumentation](https://reference.aspose.
 **Zuletzt aktualisiert:** 2026-01-22  
 **Getestet mit:** Aspose.3D für .NET (neueste stabile Version)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -54,10 +54,6 @@ url: /sv/java/animations/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man animerar 3d-objekt med kameraväg i Java
 
 ## Introduktion
@@ -164,10 +160,3 @@ A: Håll antalet nyckelramar rimligt, återanvänd delade animationsspår när d
 - [Hur man positionerar kamera och initierar 3D‑scen i Java | Aspose.3D‑handledning](/3d/java/animations/set-up-target-camera/)
 - [Linjär interpolation 3D – Hur man animerar 3D‑scener i Java – Lägg till animationsegenskaper med Aspose.3D](/3d/java/animations/add-animation-properties-to-scenes/)
 - [Hur man exporterar scen till FBX och hämtar 3D‑sceninformations i Java](/3d/java/3d-scenes-and-models/get-scene-information/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

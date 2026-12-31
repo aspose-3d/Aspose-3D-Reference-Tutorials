@@ -49,10 +49,6 @@ url: /hu/java/transforming-3d-meshes/customize-mesh-memory-layout/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan konvertáljuk a hálót háromszöggé, és testre szabjuk az elrendezést Java-ban
 
 ## Bevezetés
@@ -172,17 +168,12 @@ A: Látogasd meg az [Aspose.3D fórum](https://forum.aspose.com/c/3d/18) közös
 **Q: Vásárolhatok ideiglenes licencet az Aspose.3D-hez?**  
 A: Igen, egy ideiglenes licencet a [ideiglenes licenc vásárlása](https://purchase.aspose.com/temporary-license/) oldalon szerezhetsz be.
 
-**Last Updated:** 2026-08-12  
-**Tested With:** Aspose.3D for Java 24.12 (latest at time of writing)  
-**Author:** Aspose
+**Utolsó frissítés:** 2026-08-12  
+**Tesztelve:** Aspose.3D for Java 24.12 (latest at time of writing)  
+**Szerző:** Aspose
 
 ## Kapcsolódó bemutatók
 
 - [Ismerje meg, hogyan triangulálja a hálókat a Java-ban az Aspose.3D használatával az optimalizált rendereléshez](/3d/java/geometry/triangulate-meshes-for-optimized-rendering/)
 - [Hogyan számítsa ki a háló normálokat és adjon hozzá normálokat a 3D hálókhoz Java-ban (Aspose.3D használatával)](/3d/java/3d-mesh-data/generate-mesh-data/)
 - [Hogyan válassza szét a hálót anyag szerint Java-ban az Aspose.3D használatával](/3d/java/3d-mesh-data/split-meshes-by-material/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

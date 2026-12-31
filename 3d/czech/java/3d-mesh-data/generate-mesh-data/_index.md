@@ -73,10 +73,6 @@ url: /cs/java/3d-mesh-data/generate-mesh-data/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vypočítat normály sítě a přidat je do 3D sítí v Javě pomocí Aspose.3D
 
 ## Úvod  
@@ -221,11 +217,3 @@ A: Ano, Aspose.3D poskytuje `PolygonModifier.generateTangentBinormal(mesh)`, kte
 - [Jak nastavit normály na 3D objektech v Javě pomocí Aspose.3D Java API](/3d/java/geometry/set-up-normals-on-3d-objects/)
 - [Jak triangulovat síť a generovat data tangent a binormal pro 3D sítě v Javě](/3d/java/transforming-3d-meshes/generate-tangent-binormal-data/)
 - [Naučte se vytvářet UV souřadnice v Javě – Generovat UV pro 3D modely s Aspose.3D](/3d/java/polygon/generate-uv-coordinates/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

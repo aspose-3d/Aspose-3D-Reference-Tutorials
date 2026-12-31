@@ -58,10 +58,6 @@ url: /pl/java/linear-extrusion/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wyciągnąć kształt – Tworzenie modeli 3D przy użyciu liniowego wyciągania w Javie
 
 ## Szybkie odpowiedzi
@@ -165,10 +161,3 @@ A: Tak, samouczki „Applying Twist” i „Using Twist Offset” pokazują, jak
 **Ostatnia aktualizacja:** 2026-05-24  
 **Testowano z:** Aspose.3D for Java 24.11  
 **Autor:** Aspose  
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

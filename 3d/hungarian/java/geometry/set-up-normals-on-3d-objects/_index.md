@@ -57,10 +57,6 @@ url: /hu/java/geometry/set-up-normals-on-3d-objects/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Állítsa be a 3D grafikai normálvektorokat objektumokon Java-val az Aspose.3D
 
 ## Bevezetés
@@ -180,15 +176,9 @@ Most már elsajátítottad, **hogyan kell beállítani a normálvektorokat** egy
 ```java
 System.out.println("\nNormals have been set up successfully on the cube.");
 ```
-{{< blocks/products/products-backtop-button >}}
 
 ## Kapcsolódó útmutatók
 
 - [Textúra FBX beágyazása Java-ban – Anyagok alkalmazása 3D objektumokra az Aspose.3D-val](/3d/java/geometry/apply-materials-to-3d-objects/)
 - [Hogyan hozzunk létre UV-ket – UV koordináták alkalmazása 3D objektumokra Java-ban az Aspose.3D-val](/3d/java/geometry/apply-uv-coordinates-to-3d-objects/)
 - [Hogyan háromszögezzünk hálót az optimalizált rendereléshez Java-ban az Aspose.3D-val](/3d/java/geometry/triangulate-meshes-for-optimized-rendering/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

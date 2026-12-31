@@ -55,10 +55,6 @@ url: /hi/java/geometry/expose-geometric-transformations/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 3D में Aspose.3D के साथ नोड कैसे बनाएं – ट्रांसफ़ॉर्मेशन
 
 ## परिचय
@@ -168,9 +164,3 @@ A: परीक्षण उद्देश्यों के लिए एक 
 - [Mesh बनाएं Aspose Java – Euler एंगल्स के साथ 3D नोड्स को ट्रांसफ़ॉर्म करें](/3d/java/geometry/transform-3d-nodes-with-euler-angles/)
 - [Aspose 3D Java के साथ 3D सीन बनाएं Java](/3d/java/3d-scenes-and-models/)
 - [Java में FBX टेक्सचर एम्बेड करें – Aspose.3D के साथ 3D ऑब्जेक्ट्स पर मैटेरियल लागू करें](/3d/java/geometry/apply-pbr-materials-to-objects/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

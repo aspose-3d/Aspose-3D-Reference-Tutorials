@@ -34,10 +34,6 @@ url: /ru/java/point-clouds/create-point-clouds-java/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Преобразование сетки в облако точек в Java с помощью Aspose 3D API
 
 Во многих проектах графики, симуляции и визуализации данных вам необходимо преобразовать 3D‑сетку в **облако точек**. В этом руководстве показано, **как преобразовать сетку в облако точек** с использованием **Aspose 3D API** для Java, а затем сохранить результат в компактный файл DRACO. К концу вы получите готовый файл облака точек, который можно передать в движки рендеринга, конвейеры ИИ или приложения AR/VR, используя всего несколько строк кода.
@@ -134,15 +130,8 @@ A: Подробная справка по API доступна по ссылке
 **Тестировано с:** Aspose.3D Java 24.12  
 **Автор:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Связанные руководства
 
 - [aspose 3d point cloud — Экспорт 3D‑сцен как облаков точек с Aspose.3D для Java](/3d/java/point-clouds/export-3d-scenes-point-clouds-java/)
 - [Создание облака точек Aspose 3D из сфер в Java](/3d/java/point-clouds/generate-point-clouds-spheres-java/)
 - [Импорт файла PLY Java — бесшовная загрузка облаков точек PLY](/3d/java/point-clouds/load-ply-point-clouds-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

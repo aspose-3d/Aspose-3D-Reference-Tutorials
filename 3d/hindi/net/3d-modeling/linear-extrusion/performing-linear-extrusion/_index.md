@@ -10,10 +10,6 @@ url: /hi/net/3d-modeling/linear-extrusion/performing-linear-extrusion/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # रैखिक एक्सट्रूज़न करना
 
 ## परिचय:
@@ -133,10 +129,3 @@ scene.Save(RunExamples.GetOutputFilePath("LinearExtrusion.obj"), FileFormat.Wave
 **अंतिम अपडेट:** 2026-03-23  
 **परीक्षित संस्करण:** Aspose.3D for .NET (नवीनतम रिलीज)  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

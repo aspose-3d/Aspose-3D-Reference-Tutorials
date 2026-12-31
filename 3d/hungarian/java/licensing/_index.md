@@ -122,10 +122,6 @@ url: /hu/java/licensing/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Első lépések az Aspose.3D for Java használatával
 
 ## Bevezetés
@@ -207,10 +203,3 @@ A: A `setLicense()` meghívása után próbáljon ki egy prémium műveletet, p�
 - [Java 3D grafika oktatóanyag – 3D kocka jelenet létrehozása Aspose.3D-val](/3d/java/geometry/create-3d-cube-scene/)
 - [3D fájl konvertálása Java – 3D jelenetek mentése Aspose.3D-val](/3d/java/load-and-save/save-3d-scenes/)
 - [3D fájlméret csökkentése – Jelenetek tömörítése Aspose.3D for Java-val](/3d/java/3d-scenes-and-models/compress-3d-scenes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -50,10 +50,6 @@ url: /id/java/rendering-3d-scenes/manual-render-targets/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # aspose 3d render texture – Buat Render Texture Java dengan Kontrol Target Render Manual
 
 ## Pendahuluan
@@ -209,9 +205,9 @@ Dengan menguasai **aspose 3d render texture**, Anda membuka teknik kuat untuk re
 
 ---
 
-**Last Updated:** 2026-07-27  
-**Tested With:** Aspose.3D for Java 24.11 (latest at time of writing)  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-07-27  
+**Diuji Dengan:** Aspose.3D for Java 24.11 (latest at time of writing)  
+**Penulis:** Aspose
 
 ```java
 import com.aspose.threed.*;
@@ -261,11 +257,3 @@ ImageIO.write(image, "png", new File(output));
 - [Cara Merender Scene 3D di Java – Teknik Rendering Dasar](/3d/java/rendering-3d-scenes/basic-rendering/)
 - [Tutorial Grafis 3D Java - Buat Scene Kubus 3D dengan Aspose.3D](/3d/java/geometry/create-3d-cube-scene/)
 - [Cara Menyematkan Tekstur dalam FBX dengan Java – Terapkan Material ke Objek 3D menggunakan Aspose.3D](/3d/java/geometry/apply-materials-to-3d-objects/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

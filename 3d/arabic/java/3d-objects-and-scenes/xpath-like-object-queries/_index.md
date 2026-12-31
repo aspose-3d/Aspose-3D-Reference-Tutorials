@@ -60,10 +60,6 @@ url: /ar/java/3d-objects-and-scenes/xpath-like-object-queries/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحديد الكائنات حسب الاسم في مشهد Java 3D – استعلامات شبيهة بـ XPath باستخدام Aspose.3D
 
 ## مقدمة  
@@ -242,11 +238,3 @@ import java.util.List;
 - [كيفية استخدام XPath لتعديل نصف قطر الكرة في Java باستخدام Aspose.3D](/3d/java/3d-objects-and-scenes/)
 - [قراءة المشاهد ثلاثية الأبعاد في Java باستخدام Aspose.3D](/3d/java/load-and-save/read-existing-3d-scenes/)
 - [تطبيق التحويلات الهندسية على عقدة باستخدام Aspose.3D Java API](/3d/java/geometry/expose-geometric-transformations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -54,10 +54,6 @@ url: /cs/java/geometry/expose-geometric-transformations/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit uzel v Java 3D pomocí Aspose.3D – Transformace
 
 ## Úvod
@@ -165,9 +161,3 @@ A: Získejte [dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - [Vytvořit Mesh Aspose Java – Transformace 3D uzlů pomocí Eulerových úhlů](/3d/java/geometry/transform-3d-nodes-with-euler-angles/)
 - [Vytvořit 3D scénu v Javě s Aspose 3D Java](/3d/java/3d-scenes-and-models/)
 - [Vložit texturu FBX v Javě – Použít materiály na 3D objekty s Aspose.3D](/3d/java/geometry/apply-pbr-materials-to-objects/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -9,10 +9,6 @@ url: /vi/net/3d-scene/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Lưu Mesh trong Các Cảnh 3D với Aspose.3D
 
 ## Giới thiệu
@@ -90,10 +86,3 @@ A: Aspose offers perpetual and subscription licenses; a free developer trial is 
 **Cập nhật lần cuối:** 2026-03-26  
 **Kiểm tra với:** Aspose.3D cho .NET 24.11  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

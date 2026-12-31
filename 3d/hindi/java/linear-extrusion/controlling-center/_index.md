@@ -71,10 +71,6 @@ url: /hi/java/linear-extrusion/controlling-center/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 3D मेष जावा बनाएं – रैखिक एक्सट्रूज़न में केंद्र
 
 ## परिचय
@@ -238,11 +234,3 @@ A5: Aspose.3D for Java की दस्तावेज़ीकरण [यहा
 - [Aspose.3D के साथ जावा में 3D एक्सट्रूज़न बनाएं](/3d/java/linear-extrusion/performing-linear-extrusion/)
 - [Aspose.3D for Java के साथ रैखिक एक्सट्रूज़न में दिशा कैसे सेट करें](/3d/java/linear-extrusion/setting-direction/)
 - [रैखिक एक्सट्रूज़न में ट्विस्ट के साथ 3D सीन बनाएं – Aspose.3D for Java](/3d/java/linear-extrusion/applying-twist/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

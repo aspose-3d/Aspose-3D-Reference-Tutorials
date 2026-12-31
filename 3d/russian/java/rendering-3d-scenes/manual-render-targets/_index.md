@@ -51,10 +51,6 @@ url: /ru/java/rendering-3d-scenes/manual-render-targets/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # aspose 3d render texture – Создание Render Texture в Java с ручным управлением целевым рендерингом
 
 ## Введение
@@ -210,9 +206,9 @@ A: Да. Просто задайте нужную ширину и высоту �
 
 ---
 
-**Last Updated:** 2026-07-27  
-**Tested With:** Aspose.3D for Java 24.11 (latest at time of writing)  
-**Author:** Aspose
+**Последнее обновление:** 2026-07-27  
+**Тестировано с:** Aspose.3D for Java 24.11 (latest at time of writing)  
+**Автор:** Aspose
 
 ```java
 import com.aspose.threed.*;
@@ -262,10 +258,3 @@ ImageIO.write(image, "png", new File(output));
 - [Как рендерить 3D-сцены в Java – базовые техники рендеринга](/3d/java/rendering-3d-scenes/basic-rendering/)
 - [Учебник по Java 3D Graphics - Создание сцены 3D-куба с Aspose.3D](/3d/java/geometry/create-3d-cube-scene/)
 - [Как встроить текстуру в FBX с помощью Java – применение материалов к 3D-объектам с использованием Aspose.3D](/3d/java/geometry/apply-materials-to-3d-objects/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

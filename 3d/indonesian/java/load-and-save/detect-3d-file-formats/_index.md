@@ -10,10 +10,6 @@ url: /id/java/load-and-save/detect-3d-file-formats/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Membaca File 3D di Java dengan Aspose.3D
 
 ## Perkenalan
@@ -110,12 +106,10 @@ A4: Ya, Anda dapat menjelajahi fitur Aspose.3D dengan mendapatkan percobaan grat
 
 A5: Kunjungi [forum Aspose.3D](https://forum.aspose.com/c/3d/18) untuk meminta bantuan dari komunitas dan para ahli.
 
-**Tanya Jawab Tambahan**
-
-**T: Apakah API deteksi berfungsi dengan file terenkripsi atau dilindungi kata sandi?**
+### Q6: Apakah API deteksi berfungsi dengan file terenkripsi atau dilindungi kata sandi?
 A: API hanya membaca file header, sehingga enkripsi yang menyembunyikan header akan menyebabkan deteksi mengembalikan `UNKNOWN`. File dekripsi terlebih dahulu.
 
-**T: Bisakah saya mendeteksi format file yang disimpan dalam array byte?**
+### Q7: Bisakah saya mendeteksi format file yang disimpan dalam array byte?
 A: Ya, gunakan kelebihan `FileFormat.detect(byte[] data)` untuk langsung melewatkan byte mentah.
 
 ## Kesimpulan
@@ -127,10 +121,3 @@ Dalam tutorial ini kami membahas **cara membaca file 3d** di Java dengan terlebi
 **Terakhir Diperbarui:** 2026-03-02
 **Diuji Dengan:** Aspose.3D 24.11 untuk Java
 **Pengarang:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

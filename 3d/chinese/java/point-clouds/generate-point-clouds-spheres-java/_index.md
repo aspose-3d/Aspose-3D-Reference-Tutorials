@@ -42,10 +42,6 @@ url: /zh/java/point-clouds/generate-point-clouds-spheres-java/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中从球体生成 Aspose 3D 点云
 
 ## 介绍
@@ -166,27 +162,20 @@ A: 完全兼容。three.js 包含 Draco 加载器，可直接读取该文件进�
 **Q: 为了获得更好效果是否需要调用 `opt.setCompressionLevel()`？**  
 A: 默认级别（5）适用于大多数情况。如对文件大小要求更高，可在 **0**（最快）到 **10**（最高压缩）之间尝试，以在速度与体积之间取得平衡。
 
-## FAQ
+**Q: 可以免费使用 Aspose.3D 吗？**  
+A: 可以，您可以使用免费试用版探索 Aspose.3D。访问 [here](https://releases.aspose.com/) 开始使用。
 
-### Q1: 可以免费使用 Aspose.3D 吗？
+**Q: 在哪里可以找到 Aspose.3D 的支持？**  
+A: 您可以在 [Aspose.3D forum](https://forum.aspose.com/c/3d/18) 获取支持并加入社区交流。
 
-A1: 可以，您可以使用免费试用版探索 Aspose.3D。访问 [here](https://releases.aspose.com/) 开始使用。
+**Q: 如何购买 Aspose.3D？**  
+A: 前往 [purchase page](https://purchase.aspose.com/buy) 购买 Aspose.3D 并解锁全部功能。
 
-### Q2: 在哪里可以找到 Aspose.3D 的支持？
+**Q: 是否提供临时许可证？**  
+A: 是的，您可以在此处获取临时许可证 [here](https://purchase.aspose.com/temporary-license/) 用于开发需求。
 
-A2: 您可以在 [Aspose.3D forum](https://forum.aspose.com/c/3d/18) 获取支持并加入社区交流。
-
-### Q3: 如何购买 Aspose.3D？
-
-A3: 前往 [purchase page](https://purchase.aspose.com/buy) 购买 Aspose.3D 并解锁全部功能。
-
-### Q4: 是否提供临时许可证？
-
-A4: 是的，您可以在此处获取临时许可证 [here](https://purchase.aspose.com/temporary-license/) 用于开发需求。
-
-### Q5: 哪里可以找到文档？
-
-A5: 请参考详细的 [Aspose.3D Java documentation](https://reference.aspose.com/3d/java/) 获取全面信息。
+**Q: 哪里可以找到文档？**  
+A: 请参考详细的 [Aspose.3D Java documentation](https://reference.aspose.com/3d/java/) 获取全面信息。
 
 ## 结论
 
@@ -194,9 +183,9 @@ A5: 请参考详细的 [Aspose.3D Java documentation](https://reference.aspose.c
 
 ---
 
-**Last Updated:** 2026-05-29  
-**Tested With:** Aspose.3D for Java 24.10  
-**Author:** Aspose  
+**最后更新：** 2026-05-29  
+**测试环境：** Aspose.3D for Java 24.10  
+**作者：** Aspose  
 
 ```java
 import com.aspose.threed.DracoSaveOptions;
@@ -226,15 +215,8 @@ FileFormat.DRACO.encode(sphere, "Your Document Directory" + "sphere.drc", opt);
 // ExEnd:5
 ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相关教程
 
 - [How to Convert Mesh to Point Cloud in Java with Aspose.3D](/3d/java/point-clouds/create-point-clouds-java/)
 - [How to Export PLY - Point Clouds with Aspose.3D for Java](/3d/java/point-clouds/export-point-clouds-ply-java/)
 - [How to Create Sphere Mesh in Java – Compress 3D Meshes with Google Draco](/3d/java/3d-mesh-data/compress-meshes-google-draco/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

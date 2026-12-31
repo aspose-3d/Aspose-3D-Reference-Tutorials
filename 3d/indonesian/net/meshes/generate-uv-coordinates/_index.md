@@ -7,10 +7,6 @@ weight: 11
 url: /id/net/meshes/generate-uv-coordinates/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menghasilkan Koordinat UV
 
 ## Perkenalan
@@ -80,9 +76,3 @@ Uji coba gratis memiliki beberapa batasan fitur, tetapi Anda dapat merasakan fun
  Ya, Anda bisa mendapatkan a[izin sementara](https://purchase.aspose.com/temporary-license/) untuk pengujian dan evaluasi.
 ### T: Di mana saya dapat menemukan tutorial dan sumber daya tambahan?
  Jelajahi[Dokumentasi Aspose.3D](https://reference.aspose.com/3d/net/) untuk panduan dan contoh yang komprehensif.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

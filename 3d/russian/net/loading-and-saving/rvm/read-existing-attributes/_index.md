@@ -7,10 +7,6 @@ weight: 18
 url: /ru/net/loading-and-saving/rvm/read-existing-attributes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Чтение сцены с атрибутами
 
 ## Введение
@@ -40,8 +36,6 @@ using Aspose.ThreeD;
 
 Эти пространства имен станут основными строительными блоками для наших 3D-манипуляций.
 
-
-
 ## Шаг 1. Загрузите файл RVM
 ```csharp
 Scene scene = Scene.FromFile("att-test.rvm");
@@ -49,11 +43,10 @@ Scene scene = Scene.FromFile("att-test.rvm");
 
 Aspose.3D загрузит файл внешних атрибутов.`att-test.att` `att-test.attrib` или`att-test.txt` автоматически, если он существует в том же каталоге.
 
-
 ## Шаг 2. Загрузите файл атрибутов вручную.
 
-`` csharp
-FileFormat.RvmBinary.LoadAttributes(сцена, «атрибут-файл.att»);
+```csharp
+FileFormat.RvmBinary.LoadAttributes(scene, "attribute-file.att");
 ```
 
 If the attribute file has different name or in different directory, you can use this way to manually load the attribute file and apply attributes to the scene.
@@ -85,9 +78,3 @@ A4: You can acquire a temporary license [here](https://Purchase.aspose.com/tempo
 ### Q5: Where can I purchase Aspose.3D for .NET?
 
 A5: Visit the [purchase page](https://Purchase.aspose.com/buy), чтобы получить полную версию Aspose.3D.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

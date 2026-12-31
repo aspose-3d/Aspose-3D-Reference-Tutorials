@@ -7,10 +7,6 @@ weight: 12
 url: /id/java/rendering-3d-scenes/render-to-buffered-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Render Adegan 3D ke Gambar Buffer untuk Diproses Lebih Lanjut di Java
 
 ## Perkenalan
@@ -112,9 +108,3 @@ Selamat! Anda telah berhasil mempelajari cara menggunakan Aspose.3D untuk Java u
 ### Q5: Apakah ada opsi rendering tambahan yang tersedia?
 
  A5: Ya, jelajahi dokumentasi Aspose.3D[Di Sini](https://reference.aspose.com/3d/java/) untuk informasi komprehensif tentang opsi rendering.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

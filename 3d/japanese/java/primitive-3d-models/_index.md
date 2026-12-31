@@ -67,10 +67,6 @@ url: /ja/java/primitive-3d-models/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 3D を FBX に変換 – Aspose.3D for Java を使用したプリミティブモデリング
 
 ## はじめに  
@@ -168,9 +164,3 @@ A: 詳細なドキュメントは公式 Aspose サイトの 3D API セクショ�
 - [Aspose.3D を使用した Java での子ノード作成と FBX エクスポート](/3d/java/geometry/build-node-hierarchies/)  
 - [Java 3D でメッシュを FBX に変換しマテリアルカラーを設定](/3d/java/geometry/share-mesh-geometry-data/)  
 - [Aspose.3D を使用した Java での 3D を FBX に変換し保存を最適化](/3d/java/load-and-save/optimize-3d-file-saving/)  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

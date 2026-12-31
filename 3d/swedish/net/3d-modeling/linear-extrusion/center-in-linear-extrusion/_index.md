@@ -7,10 +7,6 @@ weight: 10
 url: /sv/net/3d-modeling/linear-extrusion/center-in-linear-extrusion/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Center i linjär extrudering
 
 ## Introduktion
@@ -115,10 +111,3 @@ S1: Aspose.3D stöder främst .NET-språk som C# och VB.NET.
 ### F5: Var kan jag köpa Aspose.3D för .NET-licensen?
 
  A5: Köp din licens[här](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

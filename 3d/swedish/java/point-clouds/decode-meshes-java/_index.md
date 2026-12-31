@@ -66,10 +66,6 @@ url: /sv/java/point-clouds/decode-meshes-java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Punktmoln till Mesh – Avkoda Meshes med Aspose.3D Java
 
 ## Introduktion
@@ -190,7 +186,7 @@ A: Rendering hanteras av din egen motor; Aspose.3D fokuserar på filmanipulation
 
 ---
 
-**Last Updated:** 2026-07-22  
+**Senast uppdaterad:** 2026-07-22  
 **Testat med:** Aspose.3D för Java (senaste version)  
 **Författare:** Aspose
 
@@ -199,11 +195,3 @@ A: Rendering hanteras av din egen motor; Aspose.3D fokuserar på filmanipulation
 - [Hur man konverterar Mesh till punktmoln i Java med Aspose.3D](/3d/java/point-clouds/create-point-clouds-java/)
 - [Hur man skapar polygoner i 3D‑mesh – Java‑handledning med Aspose.3D](/3d/java/transforming-3d-meshes/create-polygons-in-meshes/)
 - [Hur man beräknar mesh‑normaler och lägger till normala i 3D‑mesh i Java (med Aspose.3D)](/3d/java/3d-mesh-data/generate-mesh-data/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

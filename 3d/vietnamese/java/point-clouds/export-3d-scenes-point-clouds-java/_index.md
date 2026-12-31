@@ -44,10 +44,6 @@ url: /vi/java/point-clouds/export-3d-scenes-point-clouds-java/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xuất các cảnh 3D dưới dạng Đám mây điểm với Aspose.3D cho Java
 
 ## Giới thiệu
@@ -160,8 +156,6 @@ A4: Truy cập diễn đàn cộng đồng Aspose.3D [here](https://forum.aspose
 **Câu hỏi 5: Muốn mua Aspose.3D cho Java?**  
 A5: Khám phá các tùy chọn mua hàng [here](https://purchase.aspose.com/buy).
 
-## Câu hỏi thường gặp
-
 **Câu hỏi: Tôi có thể sử dụng OBJ point cloud đã xuất trong Unity không?**  
 A: Có, trình nhập OBJ của Unity đọc dữ liệu đỉnh, vì vậy đám mây điểm sẽ xuất hiện như một tập hợp các điểm.
 
@@ -177,15 +171,8 @@ A: Hiện tại chỉ OBJ được hỗ trợ cho xuất đám mây điểm; b�
 **Được kiểm tra với:** Aspose.3D for Java 24.12  
 **Tác giả:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Các tutorial liên quan
 
 - [Cách chuyển Mesh sang Point Cloud trong Java với Aspose.3D](/3d/java/point-clouds/create-point-clouds-java/)
 - [Cách xuất PLY - Đám mây điểm với Aspose.3D cho Java](/3d/java/point-clouds/export-point-clouds-ply-java/)
 - [Nhập tệp PLY Java – Tải đám mây điểm PLY một cách liền mạch](/3d/java/point-clouds/load-ply-point-clouds-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

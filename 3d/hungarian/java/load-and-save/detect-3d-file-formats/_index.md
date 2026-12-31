@@ -10,10 +10,6 @@ url: /hu/java/load-and-save/detect-3d-file-formats/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan olvassunk 3D fájlokat Java-ban az Aspose.3D segítségével
 
 ## Bevezetés
@@ -110,12 +106,10 @@ A4: Igen, a funkciókat ingyenes próbaverzióval is felfedezheti [innen](https:
 
 A5: Látogassa meg az [Aspose.3D fórumot](https://forum.aspose.com/c/3d/18), ahol a közösség és a szakértők nyújtanak támogatást.
 
-**További Q&A**
-
-**Q: A detection API működik titkosított vagy jelszóval védett fájlokkal?**  
+### Q6: A detection API működik titkosított vagy jelszóval védett fájlokkal?
 A: Az API csak a fájl fejlécét olvassa, ezért a fejlécet elrejtő titkosítás esetén a felismerés `UNKNOWN` értéket ad vissza. Előbb dekódolja a fájlt.
 
-**Q: Fel tudom ismerni egy byte‑tömbben tárolt fájl formátumát?**  
+### Q7: Fel tudom ismerni egy byte‑tömbben tárolt fájl formátumát?
 A: Igen, használja a `FileFormat.detect(byte[] data)` túlterhelést, amely közvetlenül a nyers bájtokat veszi át.
 
 ## Összegzés
@@ -124,13 +118,6 @@ Ebben a bemutatóban megtanultuk, **hogyan olvassunk 3d** fájlokat Java‑ban a
 
 ---
 
-**Last Updated:** 2026-03-02  
-**Tested With:** Aspose.3D 24.11 for Java  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Utolsó frissítés:** 2026-03-02  
+**Tesztelve:** Aspose.3D 24.11 for Java  
+**Szerző:** Aspose  

@@ -61,10 +61,6 @@ url: /ja/java/cylinders/creating-cylinders-with-sheared-bottom/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java と Aspose.3D でせん断シリンダーを作成する方法
 
 ## はじめに
@@ -224,9 +220,3 @@ A: 購入オプションは [Aspose.3D purchase page](https://purchase.aspose.co
 - [Aspose 3D Java で 3D シーンを作成](/3d/java/3d-scenes-and-models/)
 - [java 3d グラフィックスチュートリアル – 行列の連結 (Aspose.3D)](/3d/java/geometry/transform-3d-nodes-with-matrices/)
 - [Java 3D グラフィックスチュートリアル - Aspose.3D で 3D キューブシーンを作成](/3d/java/geometry/create-3d-cube-scene/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

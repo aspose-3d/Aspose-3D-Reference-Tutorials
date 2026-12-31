@@ -68,10 +68,6 @@ url: /el/java/cylinders/creating-cylinders-with-offset-top/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία κυλίνδρων με μετατόπιση στην Java με Aspose temporary license
 
 ## Εισαγωγή
@@ -229,17 +225,8 @@ A: Ναι, μια **aspose temporary license** μπορεί να ληφθεί γ
 
 ---
 
-
-
 ## Σχετικά tutorials
 
 - [Πώς να δημιουργήσετε μοντέλα κυλίνδρων με Aspose.3D for Java](/3d/java/cylinders/)
 - [Πώς να δημιουργήσετε σχήμα κυλίνδρου-ανεμιστήρα χρησιμοποιώντας Aspose.3D for Java](/3d/java/cylinders/creating-fan-cylinders/)
 - [Δημιουργία Child Nodes και εξαγωγή FBX στην Java με Aspose.3D](/3d/java/geometry/build-node-hierarchies/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -9,10 +9,6 @@ url: /pt/net/3d-modeling/linear-extrusion/performing-linear-extrusion/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Realizando Extrusão Linear
 
 ## Introdução:
@@ -130,10 +126,3 @@ A5: Certamente! Baixe a versão de avaliação gratuita [here](https://releases.
 **Última atualização:** 2026-03-23  
 **Testado com:** Aspose.3D for .NET (latest release)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

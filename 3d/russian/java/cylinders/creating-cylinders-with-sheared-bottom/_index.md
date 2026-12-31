@@ -63,10 +63,6 @@ url: /ru/java/cylinders/creating-cylinders-with-sheared-bottom/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать скошенный цилиндр в Java с помощью Aspose.3D
 
 ## Введение
@@ -227,9 +223,3 @@ A: Варианты покупки доступны на [странице по�
 - [Создать 3D сцену Java с Aspose 3D Java](/3d/java/3d-scenes-and-models/)
 - [java 3d графический учебник — Конкатенация матриц Aspose.3D](/3d/java/geometry/transform-3d-nodes-with-matrices/)
 - [Java 3D графический учебник — Создать 3D кубическую сцену с Aspose.3D](/3d/java/geometry/create-3d-cube-scene/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

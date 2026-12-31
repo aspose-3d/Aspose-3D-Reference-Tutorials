@@ -66,10 +66,6 @@ url: /ko/java/point-clouds/decode-meshes-java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Point Cloud to Mesh – Aspose.3D Java로 메쉬 디코딩
 
 ## 소개
@@ -190,20 +186,12 @@ A: 렌더링은 사용자의 엔진이 담당합니다. Aspose.3D는 파일 조�
 
 ---
 
-**Last Updated:** 2026-07-22  
-**Tested With:** Aspose.3D for Java (latest version)  
-**Author:** Aspose
+**마지막 업데이트:** 2026-07-22  
+**테스트 환경:** Aspose.3D for Java (latest version)  
+**작성자:** Aspose
 
 ## 관련 튜토리얼
 
 - [How to Convert Mesh to Point Cloud in Java with Aspose.3D](/3d/java/point-clouds/create-point-clouds-java/)
 - [How to Create Polygons in 3D Meshes – Java Tutorial with Aspose.3D](/3d/java/transforming-3d-meshes/create-polygons-in-meshes/)
 - [How to Calculate Mesh Normals and Add Normals to 3D Meshes in Java (Using Aspose.3D)](/3d/java/3d-mesh-data/generate-mesh-data/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

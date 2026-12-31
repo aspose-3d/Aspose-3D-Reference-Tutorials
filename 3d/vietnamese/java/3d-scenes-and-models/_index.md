@@ -68,10 +68,6 @@ url: /vi/java/3d-scenes-and-models/
 weight: 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách xuất obj và tạo cảnh 3D trong Java với Aspose 3D
 
 ## Giới thiệu
@@ -168,7 +164,7 @@ Nhúng siêu dữ liệu đặc thù miền (ví dụ: số phần, tham số m�
 
 **Câu trả lời trực tiếp:** Gắn một đối tượng `Property` vào bất kỳ node nào bằng `node.getProperties().add("PartId", "12345");`. Thuộc tính này đi cùng cảnh và có thể được đọc lại bằng `node.getProperties().get("PartId")`. Điều này hữu ích cho các quy trình BIM hoặc hệ thống quản lý tài sản.  
 
-Các bước chi tiết có sẵn trong [Managing 3D Properties](./manage‑3d‑properties‑scenes/).
+Các bước chi tiết có sẵn trong [Managing 3D Properties](./managing-3d-properties-scenes/).
 
 ## Làm việc với cảnh và mô hình 3D trong các hướng dẫn Java
 ### [Chỉnh sửa hướng mặt phẳng để định vị cảnh 3D chính xác trong Java](./change-plane-orientation/)
@@ -179,7 +175,7 @@ Tìm hiểu cách nén cảnh 3D một cách hiệu quả với Aspose 3D Ja
 Khám phá cách thao tác cảnh 3D trong Java với Aspose 3D Java. Hướng dẫn này sẽ chỉ bạn cách truy xuất thông tin từng bước.
 ### [Lưu lưới 3D ở định dạng nhị phân tùy chỉnh để linh hoạt trong Java](./save-custom-mesh-formats/)
 Học cách lưu lưới 3D ở định dạng nhị phân tùy chỉnh bằng Aspose 3D Java. Tăng tính linh hoạt trong các ứng dụng Java với hướng dẫn chi tiết.
-### [Làm việc với thuộc tính 3D và dữ liệu tùy chỉnh trong cảnh Java bằng Aspose 3D](./manage-3d-properties-scenes/)
+### [Làm việc với thuộc tính 3D và dữ liệu tùy chỉnh trong cảnh Java bằng Aspose 3D](./managing-3d-properties-scenes/)
 Nâng cao các ứng dụng Java của bạn với Aspose 3D Java để thao tác thuộc tính 3D một cách liền mạch. Thực hiện theo hướng dẫn của chúng tôi để có các bước chi tiết.
 
 ---
@@ -210,10 +206,3 @@ Nâng cao các ứng dụng Java của bạn với Aspose 3D Java để thao
 - [Cách thay đổi hướng mặt phẳng và xuất OBJ trong Java](/3d/java/3d-scenes-and-models/change-plane-orientation/)
 - [Giảm kích thước tệp 3D – Nén cảnh với Aspose.3D cho Java](/3d/java/3d-scenes-and-models/compress-3d-scenes/)
 - [Đọc cảnh 3D Java - Tải nhanh các cảnh 3D hiện có với Aspose.3D](/3d/java/load-and-save/read-existing-3d-scenes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

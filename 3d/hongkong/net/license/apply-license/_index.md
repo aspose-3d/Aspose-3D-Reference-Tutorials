@@ -9,10 +9,6 @@ url: /zh-hant/net/license/apply-license/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.3D for .NET 中套用授權
 
 ## 簡介
@@ -150,10 +146,3 @@ A5：請在此[here](https://purchase.aspose.com/buy) 購買授權。
 **最後更新：** 2026-01-25  
 **測試環境：** Aspose.3D 24.11 for .NET  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

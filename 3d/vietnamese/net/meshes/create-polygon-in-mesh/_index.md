@@ -7,10 +7,6 @@ weight: 18
 url: /vi/net/meshes/create-polygon-in-mesh/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo đa giác trong lưới
 
 ## Giới thiệu
@@ -65,9 +61,3 @@ Trả lời: Aspose.3D cho .NET được thiết kế chủ yếu cho môi trư�
  A: Khám phá những điều sâu rộng[tài liệu](https://reference.aspose.com/3d/net/) có sẵn cho những hiểu biết sâu sắc.
 ### Câu hỏi: Làm cách nào để mua Aspose.3D cho .NET?
  Đáp: Hãy ghé thăm[trang mua hàng](https://purchase.aspose.com/buy) để có được giấy phép của bạn và mở khóa toàn bộ tiềm năng của Aspose.3D.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

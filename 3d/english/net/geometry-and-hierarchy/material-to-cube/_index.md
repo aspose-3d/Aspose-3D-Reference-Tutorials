@@ -8,10 +8,6 @@ url: /net/geometry-and-hierarchy/material-to-cube/
 date: 2026-01-20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Use Aspose: Apply Material to a Cube in .NET
 
 ## Introduction
@@ -181,10 +177,3 @@ By following this step‑by‑step guide on **how to use Aspose**, you now know 
 **Last Updated:** 2026-01-20  
 **Tested With:** Aspose.3D 24.11 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

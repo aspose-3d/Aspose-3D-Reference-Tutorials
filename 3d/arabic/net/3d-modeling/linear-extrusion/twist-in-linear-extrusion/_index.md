@@ -9,10 +9,6 @@ url: /ar/net/3d-modeling/linear-extrusion/twist-in-linear-extrusion/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء بروز مع لف في البروز الخطي
 
 ## المقدمة
@@ -146,10 +142,3 @@ scene.Save("Your Output Directory" + "TwistInLinearExtrusion.obj", FileFormat.Wa
 **آخر تحديث:** 2026-03-23  
 **تم الاختبار مع:** Aspose.3D 24.11 for .NET  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

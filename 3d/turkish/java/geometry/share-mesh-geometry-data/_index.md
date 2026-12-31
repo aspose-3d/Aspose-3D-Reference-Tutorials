@@ -39,10 +39,6 @@ url: /tr/java/geometry/share-mesh-geometry-data/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mesh'i FBX'e Dönüştürme ve Java 3D'de Malzeme Rengini Ayarlama
 
 ## Giriş
@@ -171,22 +167,20 @@ A4: Evet, ücretsiz denemeyi [here](https://releases.aspose.com/) adresinden ala
 **Q5: Aspose.3D için geçici bir lisans nasıl elde ederim?**  
 A5: Geçici lisansı [here](https://purchase.aspose.com/temporary-license/) adresinden alabilirsiniz.
 
-## Sık Sorulan Sorular
+**Q6: Aynı mesh'i animasyonlu karakterler için yeniden kullanabilir miyim?**  
+A6: Evet, paylaşılan mesh iskelet rig'leri veya morf hedefleriyle animasyonlandırılabilir ve her düğüm kendi malzemesini korur.
 
-**Q: Aynı mesh'i animasyonlu karakterler için yeniden kullanabilir miyim?**  
-A: Evet, paylaşılan mesh iskelet rig'leri veya morf hedefleriyle animasyonlandırılabilir ve her düğüm kendi malzemesini korur.
+**Q7: FBX dışa aktarımı UV koordinatlarını korur mu?**  
+A7: Kesinlikle, Aspose.3D tam UV verisini yazar, böylece dokular sonraki araçlarda doğru şekilde haritalanır.
 
-**Q: FBX dışa aktarımı UV koordinatlarını korur mu?**  
-A: Kesinlikle, Aspose.3D tam UV verisini yazar, böylece dokular sonraki araçlarda doğru şekilde haritalanır.
+**Q8: Aspose.3D'nin işleyebileceği maksimum dosya boyutu nedir?**  
+A8: Kütüphane, tüm dosyayı belleğe yüklemeden 2 GB'yi aşan mesh'leri akış olarak işleyebilir, bu da büyük sahneler için uygundur.
 
-**Q: Aspose.3D'nin işleyebileceği maksimum dosya boyutu nedir?**  
-A: Kütüphane, tüm dosyayı belleğe yüklemeden 2 GB'yi aşan mesh'leri akış olarak işleyebilir, bu da büyük sahneler için uygundur.
+**Q9: FBX sürümünü nasıl değiştiririm?**  
+A9: `scene.save`'e `FileFormat.FBX201400ASCII` gibi farklı bir `FileFormat` enum değeri geçirerek.
 
-**Q: FBX sürümünü nasıl değiştiririm?**  
-A: `scene.save`'e `FileFormat.FBX201400ASCII` gibi farklı bir `FileFormat` enum değeri geçirerek.
-
-**Q: Sadece bir düğüm alt kümesini dışa aktarmak mümkün mü?**  
-A: Evet, yeni bir `Scene` oluşturup istediğiniz düğümleri ekleyebilir ve ardından o sahneyi FBX olarak kaydedebilirsiniz.
+**Q10: Sadece bir düğüm alt kümesini dışa aktarmak mümkün mü?**  
+A10: Evet, yeni bir `Scene` oluşturup istediğiniz düğümleri ekleyebilir ve ardından o sahneyi FBX olarak kaydedebilirsiniz.
 
 ## Sonuç
 
@@ -194,20 +188,12 @@ Tebrikler! Aspose.3D for Java kullanarak **mesh'i FBX'e dönüştürdünüz**, m
 
 ---
 
-**Last Updated:** 2026-05-19  
-**Tested With:** Aspose.3D 24.11 for Java  
-**Author:** Aspose  
-
-{{< blocks/products/products-backtop-button >}}
+**Son Güncelleme:** 2026-05-19  
+**Test Edilen Versiyon:** Aspose.3D 24.11 for Java  
+**Yazar:** Aspose  
 
 ## İlgili Öğreticiler
 
 - [Java'da Aspose.3D Kullanarak Malzemeye Göre Mesh'i Bölme](/3d/java/3d-mesh-data/split-meshes-by-material/)
 - [Java'da FBX Doku Gömme – Aspose.3D ile 3D Nesnelere Malzeme Uygulama](/3d/java/geometry/apply-materials-to-3d-objects/)
 - [Java'da Sahneyi FBX'e Dışa Aktarma ve 3D Sahne Bilgilerini Alma](/3d/java/3d-scenes-and-models/get-scene-information/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

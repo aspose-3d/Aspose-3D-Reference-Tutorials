@@ -57,10 +57,6 @@ url: /hu/java/linear-extrusion/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan extrudáljunk alakzatot – 3D modellek létrehozása lineáris extrudálással Java-ban
 
 Ha valaha is elgondolkodtál **hogyan extrudáljunk alakzatot** egy Java alkalmazásban, jó helyen vagy. Ebben az útmutatóban végigvezetünk az Aspose.3D for Java lineáris extrudálási funkcióin, megmutatva, hogyan alakíthatsz egyszerű 2‑D profilokat teljes körű 3‑D modellekké. Legyen szó CAD‑stílusú megjelenítő, játékeszköz‑pipeline vagy egyszerű geometriai kísérletezésről, a lineáris extrudálás elsajátítása magabiztosságot ad komplex alakzatok néhány kódsorral történő létrehozásához.
@@ -164,10 +160,3 @@ A: Igen, a „Csavarással való extrudálás” és a „Csavaráseltolás hasz
 **Utoljára frissítve:** 2026-05-24  
 **Tesztelve a következővel:** Aspose.3D for Java 24.11  
 **Szerző:** Aspose  
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

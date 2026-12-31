@@ -39,10 +39,6 @@ url: /zh-hant/java/point-clouds/
 weight: 34
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中從網格建立點雲並載入 PLY
 
 ## 介紹
@@ -152,9 +148,3 @@ A: 啟用 `LoadOptions.setStreaming(true)` 並使用 `PointCloudBuilder` 進行�
 - [如何匯出 PLY - 點雲與 Aspose.3D for Java](/3d/java/point-clouds/export-point-clouds-ply-java/)
 - [aspose 3d 點雲 - 使用 Aspose.3D for Java 匯出 3D 場景為點雲](/3d/java/point-clouds/export-3d-scenes-point-clouds-java/)
 - [使用 Aspose.3D 高效解碼網格 – Java 3D 圖形函式庫](/3d/java/point-clouds/decode-meshes-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

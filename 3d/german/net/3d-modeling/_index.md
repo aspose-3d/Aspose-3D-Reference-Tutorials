@@ -50,10 +50,6 @@ url: /de/net/3d-modeling/
 weight: 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 3D-Zylinder-Modelle erstellen
 
 ## Einführung
@@ -158,19 +154,12 @@ A: Nein. Aspose.3D ist eine reine .NET‑Bibliothek und läuft auf jedem Rechner
 
 ---
 
-**Last updated:** 2026-08-07  
-**Tested with:** Aspose.3D 24.11 for .NET  
-**Author:** Aspose
-
-{{< blocks/products/products-backtop-button >}}
+**Zuletzt aktualisiert:** 2026-08-07  
+**Getestet mit:** Aspose.3D 24.11 for .NET  
+**Autor:** Aspose
 
 ## Verwandte Tutorials
 
 - [Ebenenorientierung in 3D‑Szenen ändern – Aspose.3D für .NET](/3d/net/3d-modeling/change-plane-orientation/)
 - [Mesh speichern – 3D‑Szenen‑Leitfaden mit Aspose.3D für .NET](/3d/net/3d-scene/)
 - [Mesh erstellen – Arbeiten mit Mesh‑Geometrie‑Daten](/3d/net/geometry-and-hierarchy/mesh-geometry-data/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

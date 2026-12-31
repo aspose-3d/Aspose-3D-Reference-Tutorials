@@ -7,10 +7,6 @@ weight: 11
 url: /ko/net/3d-modeling/linear-extrusion/direction-in-linear-extrusion/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 선형 돌출의 방향
 
 ## 소개
@@ -116,9 +112,3 @@ scene.Save("Your Output Directory" + "DirectionInLinearExtrusion.obj", FileForma
 ### Q5: .NET용 Aspose.3D에 대한 자세한 문서는 어디에서 찾을 수 있습니까?
 
  A5: 포괄적인 내용을 참조하세요.[Aspose.3D .NET 문서](https://reference.aspose.com/3d/net/) 자세한 정보를 확인하세요.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

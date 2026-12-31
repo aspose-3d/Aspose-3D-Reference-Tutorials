@@ -10,10 +10,6 @@ url: /tr/net/animation/
 weight: 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.3D for .NET ile 3D Sahneleri Nasıl Canlandırılır
 
 ## Giriş
@@ -103,10 +99,3 @@ Aspose.3D for .NET ile 3D animasyonunun sihrini keşfedin. Bu kapsamlı öğreti
 **Yazar:** Aspose  
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

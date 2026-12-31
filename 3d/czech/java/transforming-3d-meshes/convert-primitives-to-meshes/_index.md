@@ -69,10 +69,6 @@ url: /cs/java/transforming-3d-meshes/convert-primitives-to-meshes/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 3D Graphics Tutorial: Převod primitiv na sítě
 
 ## Úvod
@@ -200,9 +196,3 @@ A: Připojte se k diskusím na **[Aspose.3D fóru](https://forum.aspose.com/c/3d
 - [Java 3D Graphics Tutorial - Vytvoření 3D scény s kostkou pomocí Aspose.3D](/3d/java/geometry/create-3d-cube-scene/)
 - [Jak vytvořit polygon v 3D sítích – Java tutoriál s Aspose.3D](/3d/java/transforming-3d-meshes/create-polygons-in-meshes/)
 - [Jak vypočítat normály sítě a přidat normály do 3D sítí v Javě (pomocí Aspose.3D)](/3d/java/3d-mesh-data/generate-mesh-data/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

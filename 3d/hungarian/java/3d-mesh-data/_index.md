@@ -73,10 +73,6 @@ url: /hu/java/3d-mesh-data/
 weight: 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Csökkentse a 3D fájlméretet és válassza szét a hálót anyag szerint Java-ban
 
 ## Bevezetés
@@ -172,10 +168,3 @@ A: Igen. Az ingyenes próba lehetővé teszi a funkciók kipróbálását, de eg
 - [3D modell méretének csökkentése: Gömb háló létrehozása Java-ban Draco-val](/3d/java/3d-mesh-data/compress-meshes-google-draco/)
 - [Hogyan számítsuk ki a háló normálokat és adjunk hozzá normálokat 3D hálókhoz Java-ban (Aspose.3D használatával)](/3d/java/3d-mesh-data/generate-mesh-data/)
 - [3D fájlméret csökkentése – Jelenetek tömörítése Aspose.3D for Java-val](/3d/java/3d-scenes-and-models/compress-3d-scenes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

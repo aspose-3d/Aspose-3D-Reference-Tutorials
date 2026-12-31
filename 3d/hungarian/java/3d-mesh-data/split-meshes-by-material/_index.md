@@ -83,10 +83,6 @@ url: /hu/java/3d-mesh-data/split-meshes-by-material/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan osztható fel a háló anyag szerint Java-ban az Aspose.3D használatával
 
 ## Bevezetés
@@ -245,10 +241,3 @@ Most már egy teljes, termelésre kész módszered van a **háló anyag szerinti
 - [Hogyan számítsuk ki a háló normálvektorait és adjunk normálvektorokat 3D hálókhoz Java-ban (Aspose.3D használatával)](/3d/java/3d-mesh-data/generate-mesh-data/)
 - [Tanulja meg, hogyan triangulálja a hálókat optimalizált rendereléshez Java-ban az Aspose.3D használatával](/3d/java/geometry/triangulate-meshes-for-optimized-rendering/)
 - [3D modell méretének csökkentése: Gömb háló létrehozása Java-ban Draco-val](/3d/java/3d-mesh-data/compress-meshes-google-draco/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

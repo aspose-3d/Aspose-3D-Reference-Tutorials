@@ -40,10 +40,6 @@ url: /hu/java/polygon/convert-polygons-triangles/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan háromszögezzük a hálót – Poligonok átalakítása háromszögekké Java 3D-ben az Aspose
 
 ## Bevezetés
@@ -162,10 +158,3 @@ Most már tudod, hogyan **how to triangulate mesh** fájlokat kell kezelni az As
 - [Hogyan számítsuk ki a háló normálvektorait és adjunk hozzá normálvektorokat 3D hálókhoz Java-ban (Az Aspose.3D használatával)](/3d/java/3d-mesh-data/generate-mesh-data/)
 - [Hogyan válasszuk szét a hálót anyag szerint Java-ban az Aspose.3D segítségével](/3d/java/3d-mesh-data/split-meshes-by-material/)
 - [Hogyan háromszögezzük a hálót és generáljunk tangent és binormal adatokat 3D hálókhoz Java-ban](/3d/java/transforming-3d-meshes/generate-tangent-binormal-data/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

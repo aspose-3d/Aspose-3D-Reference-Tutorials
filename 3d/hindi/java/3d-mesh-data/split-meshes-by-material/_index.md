@@ -83,10 +83,6 @@ url: /hi/java/3d-mesh-data/split-meshes-by-material/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में Aspose.3D का उपयोग करके सामग्री द्वारा मेष को विभाजित कैसे करें
 
 ## परिचय
@@ -247,10 +243,3 @@ System.out.println("\nSplitting a mesh by specifying the material successfully."
 - [जावा में मेष नॉर्मल्स की गणना कैसे करें और 3D मेष में नॉर्मल्स जोड़ें (Aspose.3D का उपयोग करके)](/3d/java/3d-mesh-data/generate-mesh-data/)
 - [जावा में Aspose.3D का उपयोग करके अनुकूलित रेंडरिंग के लिए मेष को त्रिकोणीय कैसे बनाएं](/3d/java/geometry/triangulate-meshes-for-optimized-rendering/)
 - [3D मॉडल आकार कम करें: जावा में ड्राको के साथ स्फीयर मेष बनाएं](/3d/java/3d-mesh-data/compress-meshes-google-draco/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

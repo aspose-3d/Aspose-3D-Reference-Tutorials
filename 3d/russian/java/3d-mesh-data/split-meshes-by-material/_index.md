@@ -81,10 +81,6 @@ url: /ru/java/3d-mesh-data/split-meshes-by-material/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как разделить сетку по материалу в Java с использованием Aspose.3D
 
 ## Введение
@@ -245,10 +241,3 @@ A: Сообщество Aspose ([Aspose.3D forum](https://forum.aspose.com/c/3d/
 - [Как вычислить нормали сетки и добавить их к 3D‑сеткам в Java (используя Aspose.3D)](/3d/java/3d-mesh-data/generate-mesh-data/)
 - [Как триангулировать сетки для оптимизированного рендеринга в Java с использованием Aspose.3D](/3d/java/geometry/triangulate-meshes-for-optimized-rendering/)
 - [Сократить размер 3D‑модели: создать сферическую сетку в Java с помощью Draco](/3d/java/3d-mesh-data/compress-meshes-google-draco/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

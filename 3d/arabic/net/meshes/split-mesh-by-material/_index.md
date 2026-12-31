@@ -7,10 +7,6 @@ weight: 22
 url: /ar/net/meshes/split-mesh-by-material/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تقسيم الشبكة حسب المادة
 
 ## مقدمة
@@ -77,9 +73,3 @@ planes = PolygonModifier.SplitMesh(box, SplitMeshPolicy.CompactData);
 نعم، يمكنك عرض الشبكات الفرعية الناتجة وتصورها باستخدام إمكانيات العرض Aspose.3D.
 ### س: هل Aspose.3D مناسب لتطوير الألعاب؟
 على الرغم من استخدامه بشكل أساسي للنمذجة والعرض، يمكن دمج Aspose.3D في مسارات تطوير الألعاب لمهام محددة.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

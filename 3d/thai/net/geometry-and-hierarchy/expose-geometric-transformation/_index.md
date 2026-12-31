@@ -7,10 +7,6 @@ weight: 13
 url: /th/net/geometry-and-hierarchy/expose-geometric-transformation/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เปิดเผยการเปลี่ยนแปลงทางเรขาคณิต
 
 ## การแนะนำ
@@ -104,9 +100,3 @@ Console.WriteLine(n.EvaluateGlobalTransform(false));
 ### คำถามที่ 5: ฉันจะซื้อ Aspose.3D สำหรับ .NET ได้อย่างไร
 
  A5: หากต้องการซื้อ Aspose.3D สำหรับ .NET โปรดไปที่[หน้าซื้อ](https://purchase.aspose.com/buy) บนเว็บไซต์ Aspose
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

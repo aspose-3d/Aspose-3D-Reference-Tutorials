@@ -9,10 +9,6 @@ url: /pl/net/3d-modeling/linear-extrusion/twist-offset-in-linear-extrusion/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak dodać skręt w liniowej ekstruzji przy użyciu Aspose.3D dla .NET
 
 ## Wprowadzenie
@@ -156,10 +152,3 @@ O7: Skręt stopniowo obraca profil wzdłuż długości ekstruzji, podczas gdy zw
 **Ostatnia aktualizacja:** 2026-03-23  
 **Testowano z:** Aspose.3D dla .NET (najnowsze wydanie)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

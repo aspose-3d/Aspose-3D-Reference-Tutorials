@@ -7,10 +7,6 @@ weight: 27
 url: /ja/net/loading-and-saving/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ロードと保存
 
 ## 導入
@@ -53,7 +49,6 @@ Aspose.3D for .NET を使用して 3D モデリングの可能性を探ってく
 ### 3D を PDF で保存する
 Aspose.3D for .NET を探索してください。シームレスな 3D モデリングとレンダリングのための頼りになるライブラリ。 3D モデルを PDF で簡単に保存できます。[続きを読む](./pdf/save-3d-in-pdf/)
 
-
 ## [スタンフォード トライアングル フォーマット - PLY](ply)
 ### メッシュを PLY 形式に直接エンコードする
 メッシュ データを PLY ファイルに直接エンコードし、3D モデルを保存するプロセスを合理化します。[続きを読む](ply/encode-mesh)
@@ -63,12 +58,10 @@ PLY ファイルからメッシュ データをデコードし、さまざまな
 ### シーンを点群として Draco にエンコードする
 メッシュを PLY 形式の点群としてエンコードし、3D データの効率的な表現を可能にします。[続きを読む](ply/export-to-ply-point-cloud)
 
-
 ## [Aveva PDMS RVM サポート](rvm)
 
 ### RVM 属性を 3D シーンに読み取る
 外部ファイルから属性を読み取り、それらを RVM シーンにシームレスに統合します。[続きを読む](./rvm/read-existing-attributes/)
-
 
 ## [Google ドラコのサポート](draco)
 ### メッシュを直接 Draco 形式にエンコードする
@@ -91,7 +84,6 @@ glTF エクスポート時の圧縮サポートにより、視覚的な品質を
 ### 非 PBR 材料から PBR 材料への変換
 glTF のエクスポート中に、非 PBR (物理ベース レンダリング) マテリアルを PBR マテリアルに変換します。[続きを読む](./gltf/non-pbr-to-pbr-material-conversion)
 
-
 ## [オートデスク FBX サポート](fbx)
 ### FBX ファイルにテクスチャを埋め込む
 FBX ファイルにテクスチャを直接埋め込みます。この機能は、FBX ファイル自体にテクスチャ データを含めることにより、3D アセットのパッケージ化プロセスを合理化します。
@@ -111,9 +103,3 @@ FBX ファイルにテクスチャを直接埋め込みます。この機能は�
 ### 埋め込まれたテクスチャをUSDZからメモリにロードします
 
 USDZ ファイル内の埋め込みテクスチャ データへのアクセス。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

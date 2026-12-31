@@ -71,10 +71,6 @@ url: /sv/java/3d-scenes-and-models/compress-3d-scenes/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man minskar 3D-modeller aspose med Aspose.3D för Java
 
 Om du levererar 3D‑tillgångar över webben, via e‑post eller lagrar dem i en molnbucket, kan stora filstorlekar snabbt bli en flaskhals. I den här handledningen kommer du att lära dig **hur man minskar 3D-modeller aspose** genom att komprimera 3D‑scener med Aspose.3D för Java. Vi går igenom att skapa en scen, lägga till objekt, justera transformationer och slutligen spara scenen med komprimeringsalternativ som behåller den visuella kvaliteten intakt samtidigt som filen krymps dramatiskt. Denna steg‑för‑steg **Aspose 3D‑handledning** visar exakt **hur man komprimerar 3d**‑tillgångar för snabbare leverans och lägre lagringskostnader.
@@ -208,10 +204,3 @@ A: Efter sparning, jämför `new File(originalPath).length()` med `new File(comp
 - [Läs 3D‑scener i Java med Aspose.3D](/3d/java/load-and-save/read-existing-3d-scenes/)
 - [Spara 3D‑scener i Java med Aspose.3D – Konvertera 3D‑filer effektivt](/3d/java/load-and-save/save-3d-scenes/)
 - [Skapa en FBX‑fil med Aspose.3D för Java – 3D‑grafikhandledning](/3d/java/load-and-save/create-empty-3d-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

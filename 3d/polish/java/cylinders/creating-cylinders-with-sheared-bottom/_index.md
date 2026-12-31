@@ -63,10 +63,6 @@ url: /pl/java/cylinders/creating-cylinders-with-sheared-bottom/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak stworzyć pochyły cylinder w Javie z Aspose.3D
 
 ## Wprowadzenie
@@ -223,9 +219,3 @@ A: Opcje zakupu dostępne są na [stronie zakupu Aspose.3D](https://purchase.asp
 - [Utwórz scenę 3D w Javie z Aspose 3D Java](/3d/java/3d-scenes-and-models/)
 - [samouczek grafiki java 3d – konkatenacja macierzy Aspose.3D](/3d/java/geometry/transform-3d-nodes-with-matrices/)
 - [Samouczek grafiki 3D w Javie – Utwórz scenę 3D sześcianu z Aspose.3D](/3d/java/geometry/create-3d-cube-scene/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

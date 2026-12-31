@@ -43,10 +43,6 @@ url: /cs/java/linear-extrusion/setting-direction/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Změna směru extruze ve 3D modelech – Aspose.3D Java
 
 ## Úvod
@@ -171,15 +167,8 @@ Nyní víte **jak změnit směr extruze** u lineární extruze, jak upravit nast
 **Testováno s:** Aspose.3D for Java (nejnovější verze)  
 **Autor:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Související tutoriály
 
 - [Jak extrudovat tvar – Vytváření 3D modelů lineární extruzí v Javě](/3d/java/linear-extrusion/)
 - [Vytvoření 3D extruze v Javě s Aspose.3D](/3d/java/linear-extrusion/performing-linear-extrusion/)
 - [Java 3D grafika – Střed v lineární extruzi](/3d/java/linear-extrusion/controlling-center/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -7,10 +7,6 @@ weight: 28
 url: /ja/net/materials/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 材料
 
 ## 導入
@@ -37,9 +33,3 @@ url: /ja/net/materials/
 Aspose.3D for .NET を使用して、テクスチャが埋め込まれた魅力的な 3D シーンを作成します。素晴らしい結果を得るには、ステップバイステップのガイドに従ってください。
 ### [埋め込みテクスチャのダンプ](./dump-embedded-textures/)
 Aspose.3D for .NET を使用して、3D モデルに埋め込まれたテクスチャの秘密を解き明かしましょう。シームレスな統合のためのステップバイステップのガイドをご覧ください。今すぐ無料トライアルをダウンロードしてください!
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

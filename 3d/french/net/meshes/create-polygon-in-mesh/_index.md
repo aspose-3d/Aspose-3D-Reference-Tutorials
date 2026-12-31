@@ -7,10 +7,6 @@ weight: 18
 url: /fr/net/meshes/create-polygon-in-mesh/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Création d'un polygone dans un maillage
 
 ## Introduction
@@ -65,9 +61,3 @@ R : Aspose.3D pour .NET est principalement conçu pour les environnements Window
  R : Explorez les vastes[Documentation](https://reference.aspose.com/3d/net/) disponible pour des informations approfondies.
 ### Q : Comment puis-je acheter Aspose.3D pour .NET ?
  R : Visitez le[page d'achat](https://purchase.aspose.com/buy) pour acquérir votre licence et libérer tout le potentiel d'Aspose.3D.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

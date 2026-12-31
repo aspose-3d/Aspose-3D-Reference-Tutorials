@@ -10,10 +10,6 @@ url: /el/net/3d-scene/flip-coordinate-system/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Αντιστρέψετε Συντεταγμένες σε 3D Σκηνές με το Aspose.3D για .NET
 
 ## Εισαγωγή
@@ -128,10 +124,3 @@ A: Το φόρουμ της κοινότητας Aspose [here](https://forum.asp
 **Τελευταία Ενημέρωση:** 2026-03-26  
 **Δοκιμή Με:** Aspose.3D for .NET (τελευταία έκδοση)  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

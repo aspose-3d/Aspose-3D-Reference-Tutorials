@@ -7,10 +7,6 @@ weight: 12
 url: /net/loading-and-saving/detect-format/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Detecting Format
 
 ## Introduction
@@ -99,10 +95,3 @@ A4: Explore the [Aspose.3D forums](https://forum.aspose.com/c/3d/18) for communi
 ### Q5: Can I try Aspose.3D for free before purchasing?
 
 A5: Certainly! Download the free trial version from [Aspose.3D releases](https://releases.aspose.com/) to experience its capabilities firsthand.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

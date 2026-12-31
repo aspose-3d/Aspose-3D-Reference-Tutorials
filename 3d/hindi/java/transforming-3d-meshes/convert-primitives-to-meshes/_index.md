@@ -69,10 +69,6 @@ url: /hi/java/transforming-3d-meshes/convert-primitives-to-meshes/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 3D ग्राफ़िक्स ट्यूटोरियल: प्रिमिटिव्स को मेष में बदलें
 
 ## परिचय
@@ -200,9 +196,3 @@ System.out.println("\n Converted the primitive Box to a mesh successfully.\nFile
 - [Java 3D ग्राफ़िक्स ट्यूटोरियल - Aspose.3D के साथ 3D क्यूब सीन बनाएं](/3d/java/geometry/create-3d-cube-scene/)
 - [3D मेष में पॉलीगॉन कैसे बनाएं – Aspose.3D के साथ Java ट्यूटोरियल](/3d/java/transforming-3d-meshes/create-polygons-in-meshes/)
 - [Java में मेष नॉर्मल्स की गणना और 3D मेष में नॉर्मल्स जोड़ना (Aspose.3D का उपयोग करके)](/3d/java/3d-mesh-data/generate-mesh-data/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

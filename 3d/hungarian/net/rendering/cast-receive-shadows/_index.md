@@ -7,10 +7,6 @@ weight: 10
 url: /hu/net/rendering/cast-receive-shadows/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Árnyékok elsajátítása 3D-s renderelésben az Aspose.3D for .NET segítségével
 
 ## Bevezetés
@@ -75,9 +71,3 @@ V: Igen, az Aspose.3D a 3D-s fájlformátumok széles skáláját támogatja, í
  V: Igen, támogatást találhat, és kapcsolatba léphet a közösséggel a webhelyen[Aspose.3D fórum](https://forum.aspose.com/c/3d/18).
 ### K: Kipróbálhatom az Aspose.3D-t vásárlás előtt?
  V: Abszolút! Fedezze fel a könyvtárat egy ingyenes próbaverzióval[itt](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

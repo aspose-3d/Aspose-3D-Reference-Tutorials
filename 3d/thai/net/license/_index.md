@@ -7,10 +7,6 @@ weight: 36
 url: /th/net/license/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ใบอนุญาต
 
 ## การแนะนำ
@@ -28,9 +24,3 @@ url: /th/net/license/
 ## บทแนะนำใบอนุญาต
 ### [การใช้ใบอนุญาตกับ Aspose.3D สำหรับ .NET](./apply-license/)
 ปลดล็อกพลังของ Aspose.3D สำหรับ .NET โดยใช้ใบอนุญาตได้อย่างราบรื่น ปฏิบัติตามคำแนะนำทีละขั้นตอนของเราเพื่อประสบการณ์การผสานรวมที่ราบรื่น
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

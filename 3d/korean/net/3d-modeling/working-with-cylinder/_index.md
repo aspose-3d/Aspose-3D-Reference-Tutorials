@@ -9,10 +9,6 @@ url: /ko/net/3d-modeling/working-with-cylinder/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Shear Bottom이 있는 실린더 만들기 – Aspose.3D for .NET
 
 ## 소개
@@ -133,26 +129,17 @@ scene.Save("Your Document Directory" + "CustomizedShearBottomCylinder.obj", File
 ### 임시 라이센스는 어떻게 얻을 수 있나요?
 임시 기적을 **[여기](https://purchase.aspose.com/temporary-license/) ** 에서 뵙습니다.
 
-**추가 Q&A**
+### 모델을 STL과 같은 다른 형식으로 내보내려면 어떻게 해야 합니까?
+`scene.Save` 호출에서 `FileFormat.WavefrontOBJ`를 `FileFormat.STL`로 교체하면 됩니다.
 
-**Q: 모델을 STL과 같은 다른 형식으로 내보내려면 어떻게 해야 합니까?**
-A: `scene.Save` 호출에서 `FileFormat.WavefrontOBJ`를 `FileFormat.STL`로 교체하면 됩니다.
+### 원통을 만든 후 애니메이션을 적용할 수 있나요?
+예, Aspose.3D에서 제공하는 `Animation` 클래스를 사용하여 별도의 변형에 키 프레임 애니메이션을 추가할 수 있습니다.
 
-**질문: 원통을 만든 후 애니메이션을 적용할 수 있나요?**
-A: 예, Aspose.3D에서 제공하는 `Animation` 클래스를 사용하여 별도의 변형에 키 프레임 애니메이션을 추가할 수 있습니다.
-
-**Q: API는 .NET Core를 지원합니까?**
-A: 이 라이브러리는 .NET Core, .NET 5+, .NET 6+와 완전히 호환됩니다.
+### API는 .NET Core를 지원합니까?
+이 라이브러리는 .NET Core, .NET 5+, .NET 6+와 완전히 호환됩니다.
 
 ---
 
 **마지막 업데이트:** 2026-03-26
 **테스트 환경:** .NET용 Aspose.3D(최신 릴리스)
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -63,10 +63,6 @@ schemas:
       full license and support.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Basic 3D Rendering in Java – How to Render 3D Scenes
 
 ## Introduction
@@ -204,19 +200,12 @@ A: Purchase the product **[here](https://purchase.aspose.com/buy)** for a full l
 
 ---
 
-**Last Updated:** 2026-06-08  
-**Tested With:** Aspose.3D for Java (latest release)  
-**Author:** Aspose  
-
-{{< blocks/products/products-backtop-button >}}
+**Poslední aktualizace:** 2026-06-08  
+**Testováno s:** Aspose.3D for Java (latest release)  
+**Autor:** Aspose  
 
 ## Related Tutorials
 
 - [Java 3D Graphics Tutorial - Create a 3D Cube Scene with Aspose.3D](/3d/java/geometry/create-3d-cube-scene/)
 - [How to Animate 3D Scenes in Java – Add Animation Properties with Aspose.3D Tutorial](/3d/java/animations/add-animation-properties-to-scenes/)
 - [Read 3D Scene Java - Load Existing 3D Scenes Effortlessly with Aspose.3D](/3d/java/load-and-save/read-existing-3d-scenes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

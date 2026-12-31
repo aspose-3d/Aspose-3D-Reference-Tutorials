@@ -47,10 +47,6 @@ url: /ko/java/rendering-3d-scenes/manual-render-targets/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # aspose 3d render texture – 수동 렌더 타깃 제어를 사용한 Java 렌더 텍스처 만들기
 
 ## 소개
@@ -254,10 +250,3 @@ ImageIO.write(image, "png", new File(output));
 - [Java에서 3D 장면 렌더링하기 – 기본 렌더링 기법](/3d/java/rendering-3d-scenes/basic-rendering/)
 - [Java 3D 그래픽 튜토리얼 - Aspose.3D로 3D 큐브 장면 만들기](/3d/java/geometry/create-3d-cube-scene/)
 - [Java로 FBX에 텍스처 삽입하기 – Aspose.3D를 사용해 3D 객체에 재질 적용](/3d/java/geometry/apply-materials-to-3d-objects/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

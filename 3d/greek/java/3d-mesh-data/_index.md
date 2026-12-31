@@ -74,10 +74,6 @@ url: /el/java/3d-mesh-data/
 weight: 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μείωση μεγέθους αρχείου 3D και διαχωρισμός πλέγματος ανά υλικό σε Java
 
 ## Εισαγωγή
@@ -173,11 +169,3 @@ A: Ναι. Η δωρεάν δοκιμή σας επιτρέπει να εξερ�
 - [Μείωση Μεγέθους 3D Μοντέλου: Δημιουργία Σφαίρας Πλέγματος σε Java με Draco](/3d/java/3d-mesh-data/compress-meshes-google-draco/)
 - [Πώς να Υπολογίσετε Normals Πλέγματος και να Προσθέσετε Normals σε 3D Πλέγματα σε Java (Χρησιμοποιώντας Aspose.3D)](/3d/java/3d-mesh-data/generate-mesh-data/)
 - [Μείωση Μεγέθους Αρχείου 3D – Συμπίεση Σκηνών με Aspose.3D for Java](/3d/java/3d-scenes-and-models/compress-3d-scenes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

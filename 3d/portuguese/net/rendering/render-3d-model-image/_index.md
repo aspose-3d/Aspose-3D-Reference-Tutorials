@@ -7,10 +7,6 @@ weight: 11
 url: /pt/net/rendering/render-3d-model-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Renderizando imagem do modelo 3D da câmera
 
 ## Introdução
@@ -95,9 +91,3 @@ R: Sim, você pode explorar os recursos do Aspose.3D obtendo um[teste grátis](h
  R: Consulte o[documentação](https://reference.aspose.com/3d/net/) para obter orientações detalhadas sobre Aspose.3D para .NET.
 ### P: Como faço para adquirir o Aspose.3D para .NET?
  R: Visite o[página de compra](https://purchase.aspose.com/buy) para adquirir a licença que melhor se adapta às suas necessidades.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

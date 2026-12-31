@@ -10,10 +10,6 @@ url: /tr/net/3d-scene/set-3d-properties/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 3D Sahnellerde Aspose.3D ile Malzeme Özelliklerini Listeleme
 
 ## Giriş
@@ -167,32 +163,23 @@ C4: Kapsamlı rehberlik için [belgelere](https://reference.aspose.com/3d/net/) 
 ### S5: Aspose.3D for .NET'i satın almadan önce ücretsiz deneyebilir miyim?
 C5: Elbette! Özelliklerini keşfetmek için [ücretsiz deneme sürümünü](https://releases.aspose.com/) indirin.
 
-## Sıkça Sorulan Sorular
+### S6: `Vector3(1, 0, 1)` neyi temsil eder?
+C6: Doğrusal renk uzayında difüz rengi magenta olarak ayarlar (kırmızı = 1, yeşil = 0, mavi = 1).
 
-**S: `Vector3(1, 0, 1)` neyi temsil eder?**  
-C: Doğrusal renk uzayında difüz rengi magenta olarak ayarlar (kırmızı = 1, yeşil = 0, mavi = 1).
+### S7: Özellikleri değiştirdikten sonra `scene.Save` çağırmam gerekiyor mu?
+C7: Evet, sahneyi kaydetmek değişikliklerinizi diske yazar; aksi takdirde değişiklikler yalnızca bellekte kalır.
 
-**S: Özellikleri değiştirdikten sonra `scene.Save` çağırmam gerekiyor mu?**  
-C: Evet, sahneyi kaydetmek değişikliklerinizi diske yazar; aksi takdirde değişiklikler yalnızca bellekte kalır.
+### S8: Özel FBX niteliklerini listeleyebilir miyim?
+C8: Kesinlikle. `PropertyCollection` herhangi bir özel niteliği içerir ve `GetProperty("customName")` ile erişebilirsiniz.
 
-**S: Özel FBX niteliklerini listeleyebilir miyim?**  
-C: Kesinlikle. `PropertyCollection` herhangi bir özel niteliği içerir ve `GetProperty("customName")` ile erişebilirsiniz.
+### S9: Birden fazla malzemeyi toplu olarak güncellemenin bir yolu var mı?
+C9: `scene.RootNode.ChildNodes` üzerinden döngü yaparak her malzeme için özellik‑değiştirme adımlarını tekrarlayın.
 
-**S: Birden fazla malzemeyi toplu olarak güncellemenin bir yolu var mı?**  
-C: `scene.RootNode.ChildNodes` üzerinden döngü yaparak her malzeme için özellik‑değiştirme adımlarını tekrarlayın.
-
-**S: Aspose.3D .NET 6'yı destekliyor mu?**  
-C: Evet, kütüphane .NET 6 ve sonrasıyla tam uyumludur.
+### S10: Aspose.3D .NET 6'yı destekliyor mu?
+C10: Evet, kütüphane .NET 6 ve sonrasıyla tam uyumludur.
 
 ---
 
-**Last Updated:** 2026-03-28  
-**Tested With:** Aspose.3D 24.11 for .NET  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Son Güncelleme:** 2026-03-28  
+**Test Edilen Versiyon:** Aspose.3D 24.11 for .NET  
+**Yazar:** Aspose  

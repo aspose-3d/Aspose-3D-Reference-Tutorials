@@ -52,10 +52,6 @@ url: /hu/java/polygon/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Poligonok manipulálása 3D modellekben Java-val
 
 ## Bevezetés
@@ -136,10 +132,3 @@ A: Az OBJ, FBX, glTF és STL (a kiterjesztett STL formátus használatakor) mind
 - [Hogyan hozzunk létre UV koordinátákat Java 3D modellekhez](/3d/java/polygon/generate-uv-coordinates/)
 - [Hogyan generáljunk UV koordinátákat – UV-k alkalmazása 3D objektumokra Java-ban az Aspose.3D-val](/3d/java/geometry/apply-uv-coordinates-to-3d-objects/)
 - [Hogyan használjuk az Aspose – Poligonok konvertálása háromszögekké Java 3D-ben](/3d/java/polygon/convert-polygons-triangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

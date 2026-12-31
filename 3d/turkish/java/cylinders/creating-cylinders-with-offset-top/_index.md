@@ -67,10 +67,6 @@ url: /tr/java/cylinders/creating-cylinders-with-offset-top/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java'da Aspose geçici lisansı ile ofset silindirler oluşturma
 
 ## Giriş
@@ -237,10 +233,3 @@ C: Evet, değerlendirme için **aspose temporary license** **[geçici lisans tal
 - [Aspose.3D for Java ile Silindir Modelleri Nasıl Oluşturulur](/3d/java/cylinders/)
 - [Aspose.3D for Java kullanarak silindir fan şekli nasıl oluşturulur](/3d/java/cylinders/creating-fan-cylinders/)
 - [Aspose.3D ile Java’da Child Node Oluşturma ve FBX Dışa Aktarma](/3d/java/geometry/build-node-hierarchies/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

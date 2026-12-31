@@ -7,10 +7,6 @@ weight: 12
 url: /ar/net/loading-and-saving/detect-format/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كشف التنسيق
 
 ## مقدمة
@@ -99,9 +95,3 @@ scene.Save("output.fbx", FileFormat.FBX7500ASCII);
 ### س5: هل يمكنني تجربة Aspose.3D مجانًا قبل الشراء؟
 
  ج5: بالتأكيد! قم بتنزيل النسخة التجريبية المجانية من[إصدارات Aspose.3D](https://releases.aspose.com/) لتجربة قدراته بشكل مباشر.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

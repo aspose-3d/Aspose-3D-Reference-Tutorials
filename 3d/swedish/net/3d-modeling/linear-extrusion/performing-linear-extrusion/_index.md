@@ -9,10 +9,6 @@ url: /sv/net/3d-modeling/linear-extrusion/performing-linear-extrusion/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utföra linjär extrudering
 
 ## Introduktion:
@@ -132,10 +128,3 @@ A5: Självklart! Ladda ner gratis provversion [here](https://releases.aspose.com
 **Senast uppdaterad:** 2026-03-23  
 **Testad med:** Aspose.3D för .NET (senaste versionen)  
 **Författare:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

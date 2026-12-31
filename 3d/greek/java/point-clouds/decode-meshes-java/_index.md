@@ -68,10 +68,6 @@ url: /el/java/point-clouds/decode-meshes-java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Σύννεφο Σημείων σε Πλέγμα – Αποκωδικοποίηση Πλεγματών με Aspose.3D Java
 
 ## Εισαγωγή
@@ -201,10 +197,3 @@ A: Η απόδοση διαχειρίζεται από τη δική σας μη
 - [Πώς να μετατρέψετε Πλέγμα σε Σύννεφο Σημείων σε Java με Aspose.3D](/3d/java/point-clouds/create-point-clouds-java/)
 - [Πώς να δημιουργήσετε Πολύγωνα σε 3D Πλέγματα – Μαθήματα Java με Aspose.3D](/3d/java/transforming-3d-meshes/create-polygons-in-meshes/)
 - [Πώς να υπολογίσετε Κανονικές Πλέγματος και να προσθέσετε Κανονικές σε 3D Πλέγματα σε Java (Χρησιμοποιώντας Aspose.3D)](/3d/java/3d-mesh-data/generate-mesh-data/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

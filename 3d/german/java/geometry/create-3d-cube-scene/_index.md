@@ -54,10 +54,6 @@ url: /de/java/geometry/create-3d-cube-scene/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 3D Grafik‑Tutorial: Erstellen einer 3D‑Würfelszene mit Aspose.3D
 
 ## Einführung
@@ -193,11 +189,3 @@ A: Sie können eine temporäre Lizenz [hier](https://purchase.aspose.com/tempora
 - [3D‑Szene in Java erstellen – PBR‑Materialien mit Aspose.3D anwenden](/3d/java/geometry/apply-pbr-materials-to-objects/)
 - [java 3d graphics tutorial – Matrizen verketten Aspose.3D](/3d/java/geometry/transform-3d-nodes-with-matrices/)
 - [Animierte 3D‑Szene in Java erstellen – Aspose.3D‑Tutorial](/3d/java/animations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

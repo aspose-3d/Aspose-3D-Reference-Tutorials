@@ -7,10 +7,6 @@ weight: 19
 url: /el/net/loading-and-saving/pdf/save-3d-in-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποθήκευση 3D σε PDF
 
 ## Εισαγωγή
@@ -104,9 +100,3 @@ A1: Ναι, το Aspose.3D for .NET υποστηρίζει ένα ευρύ φά�
 ### Ε5: Πώς μπορώ να αποκτήσω μια προσωρινή άδεια χρήσης για το Aspose.3D για .NET;
 
  A5: Για να λάβετε μια προσωρινή άδεια, επισκεφθείτε[αυτός ο σύνδεσμος](https://purchase.aspose.com/temporary-license/) και ακολουθήστε τις παρεχόμενες οδηγίες.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

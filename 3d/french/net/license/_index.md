@@ -10,10 +10,6 @@ url: /fr/net/license/
 weight: 36
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # License
 
 ## Introduction
@@ -77,19 +73,12 @@ R : Absolument – intégrez le fichier `.lic` en tant que ressource incorporée
 
 ---
 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriels de licence
 ### [Appliquer la licence à Aspose.3D pour .NET](./apply-license/)
 Débloquez la puissance d'Aspose.3D pour .NET en appliquant une licence de manière fluide. Suivez notre guide étape par étape pour une expérience d'intégration sans accroc.
 
 ---
 
-**Last Updated:** 2026-01-25  
-**Tested With:** Aspose.3D 24.11 for .NET  
-**Author:** Aspose
+**Dernière mise à jour :** 2026-01-25  
+**Testé avec :** Aspose.3D 24.11 for .NET  
+**Auteur :** Aspose

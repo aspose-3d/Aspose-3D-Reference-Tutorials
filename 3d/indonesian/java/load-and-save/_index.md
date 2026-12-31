@@ -35,10 +35,6 @@ url: /id/java/load-and-save/
 weight: 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bekerja dengan File 3D di Java - Membuat, Memuat, Menyimpan & Mengonversi
 
 ## Pendahuluan
@@ -134,32 +130,17 @@ SaveOptions mengonfigurasi pengaturan output seperti format, kompresi, dan inklu
 
 ## Pertanyaan yang Sering Diajukan
 
-**Q:** *Can I use Aspose.3D in a commercial Java application?*  
-**A:** Yes. A valid Aspose license is required for production use; a free trial is available for evaluation.
-
 **Q:** *Bisakah saya menggunakan Aspose.3D dalam aplikasi Java komersial?*  
 **A:** Ya. Lisensi Aspose yang valid diperlukan untuk penggunaan produksi; versi percobaan gratis tersedia untuk evaluasi.
-
-**Q:** *Which 3D file formats are supported for loading and saving?*  
-**A:** Aspose.3D supports OBJ, STL, FBX, 3DS, glTF, PLY, U3D, X, and several others—over 30 formats in total.
 
 **Q:** *Format file 3D apa yang didukung untuk memuat dan menyimpan?*  
 **A:** Aspose.3D mendukung OBJ, STL, FBX, 3DS, glTF, PLY, U3D, X, dan beberapa lainnya—lebih dari 30 format secara total.
 
-**Q:** *How do I upgrade materials to PBR without rewriting the whole scene?*  
-**A:** Use the `MaterialConverter.convertToPbr()` method provided in the API – it updates all materials in one call.
-
 **Q:** *Bagaimana cara meng-upgrade material ke PBR tanpa menulis ulang seluruh adegan?*  
 **A:** Gunakan metode `MaterialConverter.convertToPbr()` yang disediakan dalam API – ia memperbarui semua material dalam satu panggilan.
 
-**Q:** *Is there a way to reduce file size when saving large scenes?*  
-**A:** Yes. Configure `SaveOptions` (e.g., enable compression, reduce mesh precision) to optimize output size.
-
 **Q:** *Apakah ada cara mengurangi ukuran file saat menyimpan adegan besar?*  
 **A:** Ya. Konfigurasikan `SaveOptions` (misalnya, aktifkan kompresi, kurangi presisi mesh) untuk mengoptimalkan ukuran output.
-
-**Q:** *Do I need any additional dependencies to work with Aspose.3D?*  
-**A:** Only the Aspose.3D for Java JAR is required; all other dependencies are bundled.
 
 **Q:** *Apakah saya memerlukan dependensi tambahan untuk bekerja dengan Aspose.3D?*  
 **A:** Hanya JAR Aspose.3D untuk Java yang diperlukan; semua dependensi lain sudah disertakan.
@@ -170,15 +151,8 @@ SaveOptions mengonfigurasi pengaturan output seperti format, kompresi, dan inklu
 **Diuji Dengan:** Aspose.3D for Java (latest stable release)  
 **Penulis:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial Terkait
 
 - [Tutorial Grafik 3D Java - Buat Dokumen 3D Kosong](/3d/java/load-and-save/create-empty-3d-document/)
 - [Tutorial Grafik 3D Java - Buat Adegan Kubus 3D dengan Aspose.3D](/3d/java/geometry/create-3d-cube-scene/)
 - [convert 3d file java – Simpan Adegan 3D dengan Aspose.3D](/3d/java/load-and-save/save-3d-scenes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

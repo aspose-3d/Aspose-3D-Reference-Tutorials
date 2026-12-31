@@ -8,10 +8,6 @@ url: /zh/java/transforming-3d-meshes/generate-tangent-binormal-data/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中对 3D 网格进行三角化并生成切线和双法线数据
 
 创建逼真的 3‑D 图形通常取决于 **how to triangulate mesh**，以及随后计算网格切线以实现正确的着色。在本教程中，您将一步步学习如何对网格进行三角化、生成切线和双法线数据，并保存更新后的场景——全部使用 **Aspose.3D Java**。完成后，您将拥有一个可靠的、可直接用于任何基于 Java 的 3‑D 流程的生产级工作流。
@@ -109,10 +105,3 @@ scene.save("BuildTangentAndBinormalData_out.fbx", FileFormat.FBX7400ASCII);
 **最后更新：** 2026-03-18  
 **测试环境：** Aspose.3D for Java 24.11  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

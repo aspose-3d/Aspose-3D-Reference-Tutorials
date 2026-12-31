@@ -52,10 +52,6 @@ url: /zh-hant/java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立關鍵影格動畫，使用 Aspose.3D 壓縮網格資料
 
 如果您正在尋找 **如何在 Java 中建立關鍵影格動畫**，同時保持場景輕量化，您已來對地方。本中心匯集了最完整的 Aspose.3D for Java 教學，涵蓋授權基礎到進階的網格壓縮與關鍵影格動畫。無論您是打造即時 3D 動畫、產品展示或科學模擬，這些一步一步的指南都能協助您實現平滑的運動與快速的載入時間。
@@ -150,10 +146,3 @@ A: 進行網格簡化、移除未使用的頂點，並啟用 Draco 壓縮。「O
 **最後更新：** 2026-12-13  
 **測試環境：** Aspose.3D for Java 24.12（最新發行版）  
 **作者：** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

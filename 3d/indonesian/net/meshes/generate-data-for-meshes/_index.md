@@ -7,10 +7,6 @@ weight: 20
 url: /id/net/meshes/generate-data-for-meshes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menghasilkan Data Normal untuk Jerat
 
 ## Perkenalan
@@ -72,9 +68,3 @@ Ya, Aspose.3D mendukung berbagai format 3D, termasuk FBX, STL, dan lainnya. Meng
  Dokumentasi komprehensif tersedia[Di Sini](https://reference.aspose.com/3d/net/).
 ### Bagaimana jika saya perlu membeli lisensi untuk Aspose.3D?
  Anda dapat membeli lisensi dari[halaman pembelian](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

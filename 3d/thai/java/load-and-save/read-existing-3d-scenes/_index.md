@@ -36,10 +36,6 @@ url: /th/java/load-and-save/read-existing-3d-scenes/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # อ่านไฟล์ 3D Scene Java: โหลดฉาก 3D ที่มีอยู่ได้อย่างง่ายดายด้วย Aspose.3D
 
 ## บทนำ
@@ -169,8 +165,3 @@ FileFormat.RVM_BINARY.loadAttributes(scene, dataDir + "att-test.att");
 - [แปลงไฟล์ 3d java – บันทึกฉาก 3D ด้วย Aspose.3D](/3d/java/load-and-save/save-3d-scenes/)
 - [วิธีอ่านไฟล์ 3D ใน Java ด้วย Aspose.3D](/3d/java/load-and-save/detect-3d-file-formats/)
 - [บันทึกฉาก 3D ที่เรนเดอร์เป็นไฟล์รูปภาพด้วย Aspose.3D for Java](/3d/java/rendering-3d-scenes/render-to-file/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

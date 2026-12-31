@@ -120,10 +120,6 @@ url: /th/java/licensing/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เริ่มต้นใช้งาน Aspose.3D สำหรับ Java
 
 ## บทนำ
@@ -202,10 +198,3 @@ weight: 22
 - [บทแนะนำกราฟิก 3D Java - สร้างฉากลูกบาศก์ 3D ด้วย Aspose.3D](/3d/java/geometry/create-3d-cube-scene/)
 - [แปลงไฟล์ 3d java – บันทึกฉาก 3D ด้วย Aspose.3D](/3d/java/load-and-save/save-3d-scenes/)
 - [ลดขนาดไฟล์ 3D – บีบอัดฉากด้วย Aspose.3D for Java](/3d/java/3d-scenes-and-models/compress-3d-scenes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -68,10 +68,6 @@ url: /ja/java/3d-scenes-and-models/
 weight: 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaでobjをエクスポートし、Aspose 3Dで3Dシーンを作成する方法
 
 ## はじめに
@@ -168,7 +164,7 @@ Aspose 3D Java を使用した OBJ ファイルのエクスポートはシ�
 
 **直接的な回答:** `node.getProperties().add("PartId", "12345");` で `Property` オブジェクトをノードに添付します。プロパティはシーンと共に保存され、`node.getProperties().get("PartId")` で取得できます。BIM パイプラインや資産管理システムに有用です。  
 
-詳細な手順は [3D プロパティの管理](./manage-3d-properties-scenes/) にあります。
+詳細な手順は [3D プロパティの管理](./managing-3d-properties-scenes/) にあります。
 
 ## Java の 3D シーンとモデルに関するチュートリアル
 ### [Java で正確な 3D シーン位置決めのための平面向き変更](./change-plane-orientation/)
@@ -179,7 +175,7 @@ Aspose 3D Java を使用した 3D シーンの効率的な圧縮方法を学
 Aspose 3D Java を使用した Java の 3D シーン操作の世界を探求します。このチュートリアルは情報取得を段階的に案内します。
 ### [Java でカスタムバイナリ形式に 3D メッシュを保存](./save-custom-mesh-formats/)
 Aspose 3D Java を使用してカスタムバイナリ形式で 3D メッシュを保存する方法を学びます。Java アプリケーションの柔軟性を高めるステップバイステップチュートリアルです。
-### [Aspose 3D を使用した Java シーンでの 3D プロパティとカスタムデータの操作](./manage-3d-properties-scenes/)
+### [Aspose 3D を使用した Java シーンでの 3D プロパティとカスタムデータの操作](./managing-3d-properties-scenes/)
 Aspose 3D Java でシームレスな 3D プロパティ操作を実現し、Java アプリケーションを強化します。ステップバイステップのガイダンスをご覧ください。
 
 ---
@@ -210,11 +206,3 @@ Aspose 3D Java でシームレスな 3D プロパティ操作を実現し、
 - [Java で平面向き変更と OBJ エクスポート](/3d/java/3d-scenes-and-models/change-plane-orientation/)
 - [3D ファイルサイズ削減 – Aspose.3D for Java でシーンを圧縮](/3d/java/3d-scenes-and-models/compress-3d-scenes/)
 - [Java で 3D シーンを読み込む - Aspose.3D で既存シーンを簡単にロード](/3d/java/load-and-save/read-existing-3d-scenes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

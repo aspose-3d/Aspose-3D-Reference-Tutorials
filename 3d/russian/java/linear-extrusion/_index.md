@@ -58,10 +58,6 @@ url: /ru/java/linear-extrusion/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как выдавить форму – создание 3D‑моделей с помощью линейной экструзии в Java
 
 Если вы когда‑нибудь задавались вопросом **как выдавить форму** в приложении Java, вы попали по адресу. В этом руководстве мы пройдемся по функциям линейной экструзии Aspose.3D for Java, показывая, как превратить простые 2‑D профили в полноценные 3‑D модели. Независимо от того, создаёте ли вы CAD‑подобный просмотрщик, конвейер игровых ассетов или просто экспериментируете с геометрией, освоение линейной экструзии даст вам уверенность в создании сложных форм всего несколькими строками кода.
@@ -163,9 +159,3 @@ A: Да, руководства «Applying Twist» и «Using Twist Offset» п�
 **Последнее обновление:** 2026-05-24  
 **Тестировано с:** Aspose.3D for Java 24.11  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

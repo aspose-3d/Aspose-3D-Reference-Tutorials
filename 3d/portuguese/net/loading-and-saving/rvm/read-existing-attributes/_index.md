@@ -7,10 +7,6 @@ weight: 18
 url: /pt/net/loading-and-saving/rvm/read-existing-attributes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cena de leitura com atributos
 
 ## Introdução
@@ -40,8 +36,6 @@ using Aspose.ThreeD;
 
 Esses namespaces fornecerão os blocos de construção essenciais para nossa manipulação 3D.
 
-
-
 ## Etapa 1: carregar o arquivo RVM
 ```csharp
 Scene scene = Scene.FromFile("att-test.rvm");
@@ -49,10 +43,9 @@ Scene scene = Scene.FromFile("att-test.rvm");
 
 Aspose.3D carregará o arquivo de atributos externos`att-test.att` `att-test.attrib` ou`att-test.txt` automaticamente se existir no mesmo diretório.
 
-
 ## Etapa 2: carregar manualmente o arquivo de atributos
 
-``csharp
+```csharp
 FileFormat.RvmBinary.LoadAttributes(cena, "arquivo de atributo.att");
 ```
 
@@ -85,9 +78,3 @@ A4: You can acquire a temporary license [here](https://buy.aspose.com/temporary-
 ### Q5: Where can I purchase Aspose.3D for .NET?
 
 A5: Visit the [purchase page](https://buy.aspose.com/buy) para adquirir a versão completa do Aspose.3D.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

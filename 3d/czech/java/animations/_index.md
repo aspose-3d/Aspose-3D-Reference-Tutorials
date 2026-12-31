@@ -54,10 +54,6 @@ url: /cs/java/animations/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak animovat 3d objekty pomocí cesty kamery v Javě
 
 ## Úvod
@@ -164,10 +160,3 @@ A: Udržujte počet klíčových snímků na rozumné úrovni, opakovaně použ�
 - [Jak umístit kameru a inicializovat 3D scénu v Javě | Aspose.3D tutoriál](/3d/java/animations/set-up-target-camera/)
 - [Lineární interpolace 3D – Jak animovat 3D scény v Javě – Přidání animačních vlastností s Aspose.3D](/3d/java/animations/add-animation-properties-to-scenes/)
 - [Jak exportovat scénu do FBX a získat informace o 3D scéně v Javě](/3d/java/3d-scenes-and-models/get-scene-information/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

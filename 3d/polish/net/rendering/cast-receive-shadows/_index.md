@@ -7,10 +7,6 @@ weight: 10
 url: /pl/net/rendering/cast-receive-shadows/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Opanowanie cieni w renderowaniu 3D za pomocą Aspose.3D dla .NET
 
 ## Wstęp
@@ -75,9 +71,3 @@ Odp.: Tak, Aspose.3D obsługuje szeroką gamę formatów plików 3D, dzięki cze
  O: Tak, możesz znaleźć wsparcie i nawiązać kontakt ze społecznością na stronie[Forum Aspose.3D](https://forum.aspose.com/c/3d/18).
 ### P: Czy mogę wypróbować Aspose.3D przed zakupem?
  Odp.: Absolutnie! Przeglądaj bibliotekę dzięki bezpłatnej wersji próbnej[Tutaj](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

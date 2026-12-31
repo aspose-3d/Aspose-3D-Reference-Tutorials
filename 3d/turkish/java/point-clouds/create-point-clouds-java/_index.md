@@ -34,10 +34,6 @@ url: /tr/java/point-clouds/create-point-clouds-java/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java ile Aspose 3D API kullanarak Mesh'i Nokta Bulutuna Dönüştürme
 
 Birçok grafik, simülasyon ve veri‑görselleştirme projesinde 3D mesh'i bir **nokta bulutuna** dönüştürmeniz gerekir. Bu eğitim, **Aspose 3D API** for Java kullanarak **mesh'i nokta bulutuna nasıl dönüştüreceğinizi** gösterir ve sonucu sıkıştırılmış bir DRACO dosyası olarak kaydeder. Sonunda, sadece birkaç satır kodla render motorlarına, AI boru hatlarına veya AR/VR uygulamalarına besleyebileceğiniz kullanıma hazır bir nokta‑bulut dosyanız olacak.
@@ -134,15 +130,8 @@ C: Ayrıntılı API referansı [documentation](https://reference.aspose.com/3d/j
 **Test Edilen:** Aspose.3D Java 24.12  
 **Yazar:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## İlgili Eğitimler
 
 - [aspose 3d nokta bulutu - 3D Sahneleri Aspose.3D for Java ile Nokta Bulutları Olarak Dışa Aktar](/3d/java/point-clouds/export-3d-scenes-point-clouds-java/)
 - [Java'da Kürelerden Aspose 3D Nokta Bulutu Oluştur](/3d/java/point-clouds/generate-point-clouds-spheres-java/)
 - [PLY Dosyasını Java ile İçe Aktar – PLY Nokta Bulutlarını Sorunsuz Yükle](/3d/java/point-clouds/load-ply-point-clouds-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

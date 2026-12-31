@@ -42,10 +42,6 @@ url: /th/java/point-clouds/export-3d-scenes-point-clouds-java/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ส่งออกฉาก 3D เป็นเมฆจุดด้วย Aspose.3D สำหรับ Java
 
 ## บทนำ
@@ -154,16 +150,14 @@ A4: เยี่ยมชมฟอรั่มชุมชน Aspose.3D ที�
 **Q5: ต้องการซื้อ Aspose.3D for Java?**  
 A5: สำรวจตัวเลือกการซื้อได้จาก [here](https://purchase.aspose.com/buy).
 
-## คำถามที่พบบ่อย
+**Q6: ฉันสามารถใช้เมฆจุด OBJ ที่ส่งออกใน Unity ได้หรือไม่?**  
+A6: ได้, ตัวนำเข้า OBJ ของ Unity อ่านข้อมูลเวอร์เท็กซ์, ดังนั้นเมฆจุดจะปรากฏเป็นชุดของจุด.
 
-**Q: ฉันสามารถใช้เมฆจุด OBJ ที่ส่งออกใน Unity ได้หรือไม่?**  
-A: ได้, ตัวนำเข้า OBJ ของ Unity อ่านข้อมูลเวอร์เท็กซ์, ดังนั้นเมฆจุดจะปรากฏเป็นชุดของจุด.
+**Q7: มีวิธีควบคุมขนาดจุดเมื่อแสดงไฟล์ OBJ หรือไม่?**  
+A7: ขนาดจุดเป็นการตั้งค่าการเรนเดอร์; คุณสามารถปรับได้ในตัวดูหรือเอนจินกราฟิกของคุณหลังการนำเข้า.
 
-**Q: มีวิธีควบคุมขนาดจุดเมื่อแสดงไฟล์ OBJ หรือไม่?**  
-A: ขนาดจุดเป็นการตั้งค่าการเรนเดอร์; คุณสามารถปรับได้ในตัวดูหรือเอนจินกราฟิกของคุณหลังการนำเข้า.
-
-**Q: Aspose.3D รองรับรูปแบบเมฆจุดอื่นเช่น PLY หรือไม่?**  
-A: ปัจจุบันรองรับเฉพาะ OBJ สำหรับการส่งออกเมฆจุด; คุณสามารถแปลง OBJ ไปเป็น PLY ด้วยเครื่องมือของบุคคลที่สามหากต้องการ.
+**Q8: Aspose.3D รองรับรูปแบบเมฆจุดอื่นเช่น PLY หรือไม่?**  
+A8: ปัจจุบันรองรับเฉพาะ OBJ สำหรับการส่งออกเมฆจุด; คุณสามารถแปลง OBJ ไปเป็น PLY ด้วยเครื่องมือของบุคคลที่สามหากต้องการ.
 
 ---
 
@@ -171,15 +165,8 @@ A: ปัจจุบันรองรับเฉพาะ OBJ สำหรั
 **ทดสอบด้วย:** Aspose.3D for Java 24.12  
 **ผู้เขียน:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [วิธีแปลง Mesh เป็นเมฆจุดใน Java ด้วย Aspose.3D](/3d/java/point-clouds/create-point-clouds-java/)
 - [วิธีส่งออก PLY - เมฆจุดด้วย Aspose.3D for Java](/3d/java/point-clouds/export-point-clouds-ply-java/)
 - [นำเข้าไฟล์ PLY Java – โหลดเมฆจุด PLY อย่างราบรื่น](/3d/java/point-clouds/load-ply-point-clouds-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

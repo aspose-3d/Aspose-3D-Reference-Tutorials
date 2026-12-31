@@ -10,10 +10,6 @@ url: /hu/java/linear-extrusion/performing-linear-extrusion/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 3D Extrudálás Java-val Aspose.3D használatával
 
 ## Bevezetés
@@ -135,13 +131,6 @@ Most már tudja, hogyan **hozzon létre 3d extrudálást Java‑val** az Aspose.
 
 ---
 
-**Last Updated:** 2026-02-25  
-**Tested With:** Aspose.3D 24.12 for Java  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Utolsó frissítés:** 2026-02-25  
+**Tesztelve:** Aspose.3D 24.12 for Java  
+**Szerző:** Aspose  

@@ -7,10 +7,6 @@ weight: 10
 url: /ko/net/3d-modeling/linear-extrusion/center-in-linear-extrusion/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 선형 돌출의 중심
 
 ## 소개
@@ -115,10 +111,3 @@ A1: Aspose.3D는 주로 C# 및 VB.NET과 같은 .NET 언어를 지원합니다.
 ### Q5: .NET용 Aspose.3D 라이선스는 어디서 구입할 수 있나요?
 
  A5: 라이센스 구매[여기](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

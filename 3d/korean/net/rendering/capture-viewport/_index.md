@@ -7,10 +7,6 @@ weight: 11
 url: /ko/net/rendering/capture-viewport/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 3D 장면에서 뷰포트 캡처
 
 ## 소개
@@ -130,9 +126,3 @@ A2: Aspose.3D는 주로 그래픽과 시각화를 위해 설계되었지만 그 
 ### 질문 5: 어떻게 도움을 구하거나 커뮤니티에 참여할 수 있나요?
 
  A5: Aspose.3D 커뮤니티에 가입하세요.[지원 포럼](https://forum.aspose.com/c/3d/18) 지원과 협력을 위해.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

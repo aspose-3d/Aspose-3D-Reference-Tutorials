@@ -7,10 +7,6 @@ weight: 18
 url: /cs/net/meshes/create-polygon-in-mesh/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření mnohoúhelníku v síti
 
 ## Úvod
@@ -65,9 +61,3 @@ A: Aspose.3D for .NET je primárně navržen pro prostředí Windows. Můžete v
  A: Prozkoumejte rozsáhlé[dokumentace](https://reference.aspose.com/3d/net/) k dispozici pro hloubkový náhled.
 ### Otázka: Jak koupím Aspose.3D pro .NET?
  A: Navštivte[nákupní stránku](https://purchase.aspose.com/buy) získat vaši licenci a odemknout plný potenciál Aspose.3D.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

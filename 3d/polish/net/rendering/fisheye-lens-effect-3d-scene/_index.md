@@ -7,10 +7,6 @@ weight: 12
 url: /pl/net/rendering/fisheye-lens-effect-3d-scene/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Stosowanie efektu obiektywu typu rybie oko w Aspose.3D dla .NET
 
 ## Wstęp
@@ -83,9 +79,3 @@ Możesz dostosować właściwości świateł, takie jak położenie, typ i kolor
 Rozmiar sceny 3D jest ograniczony przede wszystkim zasobami systemowymi. Upewnij się, że Twój sprzęt jest w stanie obsłużyć rozmiar Twojej sceny.
 ### Czy mogę użyć innego formatu wyjściowego zamiast PNG, aby uzyskać efekt rybiego oka?
 Tak, możesz zmodyfikować kod, aby zapisać dane wyjściowe w różnych formatach obrazu w zależności od wymagań.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

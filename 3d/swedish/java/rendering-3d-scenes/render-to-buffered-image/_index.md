@@ -7,10 +7,6 @@ weight: 12
 url: /sv/java/rendering-3d-scenes/render-to-buffered-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Återge 3D-scener till buffrade bilder för vidare bearbetning i Java
 
 ## Introduktion
@@ -112,9 +108,3 @@ Grattis! Du har framgångsrikt lärt dig hur du använder Aspose.3D för Java f�
 ### F5: Finns det ytterligare renderingsalternativ?
 
  S5: Ja, utforska Aspose.3D-dokumentationen[här](https://reference.aspose.com/3d/java/) för omfattande information om renderingsalternativ.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

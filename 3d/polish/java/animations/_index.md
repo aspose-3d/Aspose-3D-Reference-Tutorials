@@ -55,10 +55,6 @@ url: /pl/java/animations/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak animować obiekty 3d za pomocą ścieżki kamery w Javie
 
 ## Wprowadzenie
@@ -165,10 +161,3 @@ Następnie w naszej przygodzie zagłębiamy się w szczegóły konfigurowania ka
 - [Jak ustawić kamerę i zainicjować scenę 3D w Javie | Samouczek Aspose.3D](/3d/java/animations/set-up-target-camera/)
 - [Interpolacja liniowa 3D – Jak animować sceny 3D w Javie – Dodaj właściwości animacji z Aspose.3D](/3d/java/animations/add-animation-properties-to-scenes/)
 - [Jak wyeksportować scenę do FBX i pobrać informacje o scenie 3D w Javie](/3d/java/3d-scenes-and-models/get-scene-information/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -15,10 +15,6 @@ url: /sv/net/geometry-and-hierarchy/create-cube-scenes/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man skapar kubscener med Aspose.3D för .NET
 
 ## Introduktion
@@ -167,10 +163,3 @@ I den här guiden demonstrerade vi **hur man skapar kub**-scener steg för steg,
 **Senast uppdaterad:** 2026-04-12  
 **Testat med:** Aspose.3D för .NET 24.11 (latest at time of writing)  
 **Författare:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -70,10 +70,6 @@ url: /sv/java/transforming-3d-meshes/convert-primitives-to-meshes/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 3D-grafikhandledning: Konvertera primitiva former till meshar
 
 ## Introduktion
@@ -201,8 +197,3 @@ A: Gå med i diskussionerna på **[Aspose.3D forum](https://forum.aspose.com/c/3
 - [Java 3D-grafikhandledning - Skapa en 3D-kubscen med Aspose.3D](/3d/java/geometry/create-3d-cube-scene/)
 - [Hur man skapar polygoner i 3D‑meshar – Java‑handledning med Aspose.3D](/3d/java/transforming-3d-meshes/create-polygons-in-meshes/)
 - [Hur man beräknar mesh‑normaler och lägger till normala i 3D‑meshar i Java (med Aspose.3D)](/3d/java/3d-mesh-data/generate-mesh-data/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

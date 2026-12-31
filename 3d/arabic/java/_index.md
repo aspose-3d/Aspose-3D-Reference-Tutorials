@@ -53,10 +53,6 @@ url: /ar/java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء رسوم متحركة بإطارات رئيسية، ضغط بيانات الشبكة باستخدام Aspose.3D
 
 إذا كنت تبحث عن **كيفية إنشاء رسوم متحركة بإطارات رئيسية** في Java مع الحفاظ على خفة المشاهد، فقد وصلت إلى المكان الصحيح. يجمع هذا المركز أكثر دروس Aspose.3D for Java شمولاً، من أساسيات الترخيص إلى ضغط الشبكات المتقدم والرسوم المتحركة بإطارات رئيسية. سواء كنت تبني رسومًا متحركة ثلاثية الأبعاد في الوقت الحقيقي، أو عرضًا لمنتج، أو محاكاة علمية، فإن هذه الأدلة خطوة بخطوة ستساعدك على تقديم حركة سلسة وأوقات تحميل سريعة.
@@ -150,10 +146,3 @@ weight: 10
 **آخر تحديث:** 2026-12-13  
 **تم الاختبار باستخدام:** Aspose.3D for Java 24.12 (latest release)  
 **المؤلف:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

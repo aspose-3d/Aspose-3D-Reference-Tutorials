@@ -9,10 +9,6 @@ url: /ja/java/linear-extrusion/performing-linear-extrusion/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.3D を使用した Java の 3D 押し出し作成
 
 ## はじめに
@@ -137,10 +133,3 @@ A5: はい、[こちら](https://releases.aspose.com/) から無料トライア�
 **最終更新日:** 2026-02-25  
 **テスト環境:** Aspose.3D 24.12 for Java  
 **作者:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

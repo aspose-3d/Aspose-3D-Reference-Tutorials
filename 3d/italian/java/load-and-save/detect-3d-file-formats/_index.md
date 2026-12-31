@@ -10,10 +10,6 @@ url: /it/java/load-and-save/detect-3d-file-formats/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vieni a leggere file 3D in Java con Aspose.3D
 
 ## Introduzione
@@ -110,12 +106,10 @@ A4: Sì, puoi esplorare le funzionalità di Aspose.3D ottenendo una prova gratui
 
 A5: Visita il [forum Aspose.3D](https://forum.aspose.com/c/3d/18) per chiedere assistenza alla community e agli esperti.
 
-**Ulteriori domande e risposte**
-
-**D: L'API di rilevamento funziona con file crittografati o protetti da password?**
+### Q6: L'API di rilevamento funziona con file crittografati o protetti da password?
 A: L'API legge solo l'intestazione del file, quindi la crittografia che nasconde l'intestazione farà sì che il rilevamento restituisca `UNKNOWN`. Decrittografa prima il file.
 
-**D: Posso rilevare il formato di un file memorizzato in un array di byte?**
+### Q7: Posso rilevare il formato di un file memorizzato in un array di byte?
 A: Sì, usa il sovraccarico `FileFormat.detect(byte[] data)` per passare direttamente i byte grezzi.
 
 ## Conclusione
@@ -127,10 +121,3 @@ In questo tutorial abbiamo trattato **come leggere 3d** file in Java rilevando p
 **Ultimo aggiornamento:** 2026-03-02
 **Testato con:** Aspose.3D 24.11 per Java
 **Autore:** Chiedi  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

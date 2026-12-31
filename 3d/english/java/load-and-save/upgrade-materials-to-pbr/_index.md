@@ -51,10 +51,6 @@ schemas:
       temporary license information.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Upgrade 3D Materials PBR in Java with Aspose.3D
 
 ## Introduction
@@ -173,18 +169,11 @@ By following the steps above, you now know **how to upgrade 3d materials pbr** u
 
 ---
 
-
-
 ## Related Tutorials
 
-- [Create 3D Cube Java and Apply PBR Materials with Aspose.3D]({{< relref "/java/geometry/" >}})
-- [Create 3D Document Java – Working with 3D Files (Create, Load, Save & Convert)]({{< relref "/java/load-and-save/" >}})
-- [Save Rendered 3D Scenes to Image Files with Aspose.3D for Java]({{< relref "/java/rendering-3d-scenes/render-to-file/" >}})
-
-
-
-
-
+- [Create 3D Cube Java and Apply PBR Materials with Aspose.3D](../../geometry/)
+- [Create 3D Document Java – Working with 3D Files (Create, Load, Save & Convert)](../)
+- [Save Rendered 3D Scenes to Image Files with Aspose.3D for Java](../../rendering-3d-scenes/render-to-file/)
 
 ```java
 // ExStart:SaveInGLTF
@@ -201,10 +190,3 @@ opt.setMaterialConverter(new MaterialConverter() {
 s.save(MyDir + "Non_PBRtoPBRMaterial_Out.gltf", opt);
 // ExEnd:SaveInGLTF
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

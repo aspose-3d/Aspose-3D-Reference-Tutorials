@@ -68,10 +68,6 @@ url: /zh/java/3d-scenes-and-models/compress-3d-scenes/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.3D for Java 缩小 3D 模型
 
 如果您通过网络、电子邮件或在云存储桶中交付 3D 资产，巨大的文件大小很快会成为瓶颈。在本教程中，您将学习 **如何缩小 3D 模型 aspose**，通过使用 Aspose.3D for Java 压缩 3D 场景。我们将演示创建场景、添加对象、微调变换，最后使用压缩选项保存场景，这些选项在显著缩小文件的同时保持视觉质量完整。此一步步 **Aspose 3D 教程** 精确展示了 **如何压缩 3d** 资产，以实现更快的交付和更低的存储成本。
@@ -205,10 +201,3 @@ A: 保存后，比较 `new File(originalPath).length()` 与 `new File(compressed
 - [在 Java 中使用 Aspose.3D 读取 3D 场景](/3d/java/load-and-save/read-existing-3d-scenes/)
 - [在 Java 中使用 Aspose.3D 保存 3D 场景 – 高效转换 3D 文件](/3d/java/load-and-save/save-3d-scenes/)
 - [使用 Aspose.3D for Java 创建 FBX 文件 – 3D 图形教程](/3d/java/load-and-save/create-empty-3d-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

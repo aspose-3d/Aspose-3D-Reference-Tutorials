@@ -10,14 +10,6 @@ url: /pt/java/geometry/concatenate-quaternions-for-3d-rotations/
 weight: 11
 ---
 
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Definir Quaternion de Rotação em Java usando Aspose.3D
 
 ## Introdução
@@ -164,10 +156,3 @@ A6: Absolutamente. Atualizando o quaternion a cada quadro e reaplicando‑o com 
 **Última atualização:** 2026-02-12  
 **Testado com:** Aspose.3D for Java 24.11 (latest at time of writing)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

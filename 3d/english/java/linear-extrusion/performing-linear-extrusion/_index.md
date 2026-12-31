@@ -12,10 +12,6 @@ keywords:
 - save obj file java
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 3D CAD: Perform Linear Extrusion with Aspose.3D
 
 ## Introduction
@@ -143,10 +139,3 @@ A: Yes, download a trial build from the releases page [here](https://releases.as
 **Last Updated:** 2026-05-24  
 **Tested With:** Aspose.3D 24.12 for Java  
 **Author:** Aspose  
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

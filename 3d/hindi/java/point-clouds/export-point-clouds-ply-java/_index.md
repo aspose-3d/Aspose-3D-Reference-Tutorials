@@ -66,10 +66,6 @@ url: /hi/java/point-clouds/export-point-clouds-ply-java/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.3D for Java के साथ पॉइंट क्लाउड को PLY में कैसे कनवर्ट करें
 
 ## परिचय
@@ -203,9 +199,3 @@ A5: Aspose.3D for Java को खरीदें [यहाँ](https://purchase
 - [Aspose.3D के साथ Java में मेष को पॉइंट क्लाउड में कैसे कनवर्ट करें](/3d/java/point-clouds/create-point-clouds-java/)
 - [Java में स्पीयर से Aspose 3D पॉइंट क्लाउड जेनरेट करें](/3d/java/point-clouds/generate-point-clouds-spheres-java/)
 - [Java में PLY फ़ाइल इम्पोर्ट – PLY पॉइंट क्लाउड को सहजता से लोड करें](/3d/java/point-clouds/load-ply-point-clouds-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

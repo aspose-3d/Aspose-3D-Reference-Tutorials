@@ -53,10 +53,6 @@ url: /es/java/geometry/apply-pbr-materials-to-objects/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo exportar STL en Java – Crear escena 3D con Aspose.3D
 
 ## Introducción
@@ -197,10 +193,3 @@ Los parámetros de material consistentes garantizan que cada modelo generado se 
 - [Crear escena 3D Java con Aspose 3D Java](/3d/java/3d-scenes-and-models/)
 - [Cómo exportar escena a FBX y recuperar información de escena 3D en Java](/3d/java/3d-scenes-and-models/get-scene-information/)
 - [Cómo exportar OBJ - Modificar la orientación del plano para posicionamiento preciso de escena 3D en Java](/3d/java/3d-scenes-and-models/change-plane-orientation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

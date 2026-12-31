@@ -7,10 +7,6 @@ weight: 13
 url: /sv/java/rendering-3d-scenes/render-to-file/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spara renderade 3D-scener till bildfiler med Aspose.3D för Java
 
 ## Introduktion
@@ -97,9 +93,3 @@ Grattis! Du har lyckats spara en renderad 3D-scen till en bildfil med Aspose.3D 
 ### F5: Kan jag prova Aspose.3D för Java innan jag köper?
 
  A5: Visst! Ladda ner den kostnadsfria testversionen[här](https://releases.aspose.com/) att uppleva kapaciteten på egen hand.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

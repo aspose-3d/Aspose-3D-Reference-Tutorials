@@ -8,10 +8,6 @@ url: /zh/java/load-and-save/detect-3d-file-formats/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中使用 Aspose.3D 读取 3D 文件
 
 ## 引言
@@ -109,10 +105,10 @@ A4：可以，您可以通过[此处](https://releases.aspose.com/)获取免费�
 
 A5：请访问[Aspose.3D 论坛](https://forum.aspose.com/c/3d/18)，向社区和专家寻求帮助。
 
-**Q：检测 API 能处理加密或受密码保护的文件吗？**  
+### Q6: 检测 API 能处理加密或受密码保护的文件吗？
 A：API 只读取文件头部，因此隐藏头部的加密会导致检测返回 `UNKNOWN`。请先解密文件。
 
-**Q：我可以检测存储在字节数组中的文件格式吗？**  
+### Q7: 我可以检测存储在字节数组中的文件格式吗？
 A：可以，使用重载 `FileFormat.detect(byte[] data)` 直接传入原始字节。
 
 ## 结论
@@ -124,10 +120,3 @@ A：可以，使用重载 `FileFormat.detect(byte[] data)` 直接传入原始字
 **最后更新：** 2026-03-02  
 **测试环境：** Aspose.3D 24.11 for Java  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -48,10 +48,6 @@ url: /hi/java/transforming-3d-meshes/customize-mesh-memory-layout/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में मेष को त्रिभुज में बदलना और लेआउट को अनुकूलित करना
 
 ## परिचय
@@ -170,17 +166,12 @@ A: सामुदायिक समर्थन के लिए [Aspose.3D fo
 **Q: क्या मैं Aspose.3D के लिए अस्थायी लाइसेंस खरीद सकता हूँ?**  
 A: हाँ, एक अस्थायी लाइसेंस [temporary license purchase](https://purchase.aspose.com/temporary-license/) से प्राप्त किया जा सकता है।
 
-**Last Updated:** 2026-08-12  
-**Tested With:** Aspose.3D for Java 24.12 (latest at time of writing)  
-**Author:** Aspose
+**अंतिम अपडेट:** 2026-08-12  
+**परीक्षण किया गया:** Aspose.3D for Java 24.12 (latest at time of writing)  
+**लेखक:** Aspose
 
 ## संबंधित ट्यूटोरियल
 
 - [Learn How to Triangulate Meshes for Optimized Rendering in Java Using Aspose.3D](/3d/java/geometry/triangulate-meshes-for-optimized-rendering/)
 - [How to Calculate Mesh Normals and Add Normals to 3D Meshes in Java (Using Aspose.3D)](/3d/java/3d-mesh-data/generate-mesh-data/)
 - [How to Split Mesh by Material in Java Using Aspose.3D](/3d/java/3d-mesh-data/split-meshes-by-material/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

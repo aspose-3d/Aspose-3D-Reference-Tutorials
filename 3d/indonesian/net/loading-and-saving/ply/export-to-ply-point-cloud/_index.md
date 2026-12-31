@@ -7,10 +7,6 @@ weight: 16
 url: /id/net/loading-and-saving/ply/export-to-ply-point-cloud/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengekspor ke Format PLY sebagai Point Cloud
 
 ## Perkenalan
@@ -65,9 +61,3 @@ Aspose.3D mendukung berbagai kerangka .NET, memastikan kompatibilitas di berbaga
  Ya, jelajahi fitur-fiturnya dengan a[uji coba gratis](https://releases.aspose.com/) sebelum membuat komitmen.
 ### 5. Bagaimana cara mendapatkan izin sementara?
  Untuk opsi lisensi sementara, kunjungi[Link ini](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

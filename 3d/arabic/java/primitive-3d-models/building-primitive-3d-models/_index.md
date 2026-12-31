@@ -59,10 +59,6 @@ url: /ar/java/primitive-3d-models/building-primitive-3d-models/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تصدير المشهد كـ FBX وإنشاء أسطوانة باستخدام Aspose.3D Java
 
 ## المقدمة
@@ -188,9 +184,3 @@ scene.save(myDir, FileFormat.FBX7500ASCII);
 - [كيفية تصدير المشهد إلى FBX واسترجاع معلومات المشهد ثلاثي الأبعاد في Java](/3d/java/3d-scenes-and-models/get-scene-information/)
 - [كيفية تصدير FBX وبناء هياكل العقد في Java](/3d/java/geometry/build-node-hierarchies/)
 - [كيفية إنشاء نماذج أسطوانية باستخدام Aspose.3D لـ Java](/3d/java/cylinders/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

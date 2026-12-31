@@ -7,10 +7,6 @@ weight: 18
 url: /vi/net/loading-and-saving/rvm/read-existing-attributes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cảnh đọc có thuộc tính
 
 ## Giới thiệu
@@ -40,8 +36,6 @@ using Aspose.ThreeD;
 
 Các không gian tên này sẽ cung cấp các khối xây dựng thiết yếu cho thao tác 3D của chúng ta.
 
-
-
 ## Bước 1: Tải tệp RVM
 ```csharp
 Scene scene = Scene.FromFile("att-test.rvm");
@@ -49,10 +43,9 @@ Scene scene = Scene.FromFile("att-test.rvm");
 
 Aspose.3D sẽ tải tệp thuộc tính bên ngoài`att-test.att` `att-test.attrib` hoặc`att-test.txt` tự động nếu nó tồn tại trong cùng thư mục.
 
-
 ## Bước 2: Tải tệp thuộc tính theo cách thủ công
 
-``csharp
+```csharp
 FileFormat.RvmBinary.LoadAttribut (cảnh, "thuộc tính-file.att");
 ```
 
@@ -85,9 +78,3 @@ A4: You can acquire a temporary license [here](https://mua.aspose.com/temporary-
 ### Q5: Where can I purchase Aspose.3D for .NET?
 
 A5: Visit the [purchase page](https://buy.aspose.com/buy) để có được phiên bản đầy đủ của Aspose.3D.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

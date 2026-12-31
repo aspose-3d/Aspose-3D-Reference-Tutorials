@@ -10,10 +10,6 @@ url: /tr/java/load-and-save/optimize-3d-file-saving/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java'da Aspose.3D SaveOptions ile 3D Dosya Kaydetmeyi Optimize Etme
 
 ## Giriiş
@@ -150,19 +146,21 @@ A4: `ObjSaveOptions` sınıfındaki `setFileSystem(new DummyFileSystem())` metod
 
 A5: Evet, `ObjSaveOptions` sınıfındaki `setFileSystem(new LocalFileSystem(MyDir))` metodunu kullanarak bağımlılıkları yerel olarak kaydedebilirsiniz.
 
-## Frequently Asked Questions
+### Q6: Aspose.3D birden fazla dosyanın FBX'e toplu dönüştürülmesini destekliyor mu?
 
-**S: Aspose.3D birden fazla dosyanın FBX'e toplu dönüştürülmesini destekliyor mu?**  
-C: Evet, `Scene` nesnelerinin bir koleksiyonunu döngüye alıp her dosya için `scene.save(..., new FbxSaveOptions())` çağırabilirsiniz.
+A6: Evet, `Scene` nesnelerinin bir koleksiyonunu döngüye alıp her dosya için `scene.save(..., new FbxSaveOptions())` çağırabilirsiniz.
 
-**S: Animasyon içeren bir sahneyi FBX'e dönüştürebilir miyim?**  
-C: Kesinlikle. `FbxSaveOptions` kullandığınızda Aspose.3D animasyon verilerini korur. Kaynak sahnenin animasyonlu düğümler içerdiğinden emin olun.
+### Q7: Animasyon içeren bir sahneyi FBX'e dönüştürebilir miyim?
 
-**S: Geometri kalitesini kaybetmeden FBX dosya boyutunu küçültmenin bir yolu var mı?**  
-C: `FbxSaveOptions.setCompressionLevel(int)` ile mesh sıkıştırmasını etkinleştirin ve vertex konumlarını `DracoSaveOptions` ile kantitlemeyi düşünün.
+A7: Kesinlikle. `FbxSaveOptions` kullandığınızda Aspose.3D animasyon verilerini korur. Kaynak sahnenin animasyonlu düğümler içerdiğinden emin olun.
 
-**S: Ticari dağıtım için hangi lisans modeli gereklidir?**  
-C: Üretim kullanımı için ücretli bir Aspose.3D lisansı gereklidir. Geliştirme ve test için ücretsiz bir değerlendirme lisansı mevcuttur.
+### Q8: Geometri kalitesini kaybetmeden FBX dosya boyutunu küçültmenin bir yolu var mı?
+
+A8: `FbxSaveOptions.setCompressionLevel(int)` ile mesh sıkıştırmasını etkinleştirin ve vertex konumlarını `DracoSaveOptions` ile kantitlemeyi düşünün.
+
+### Q9: Ticari dağıtım için hangi lisans modeli gereklidir?
+
+A9: Üretim kullanımı için ücretli bir Aspose.3D lisansı gereklidir. Geliştirme ve test için ücretsiz bir değerlendirme lisansı mevcuttur.
 
 ## Conclusion
 
@@ -173,10 +171,3 @@ Bu kapsamlı öğreticiyi izleyerek **3D'yi FBX'e dönüştürmeyi** ve Java'da 
 **Son Güncelleme:** 2026-02-25  
 **Test Edilen Versiyon:** Aspose.3D for Java 24.11 (latest)  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

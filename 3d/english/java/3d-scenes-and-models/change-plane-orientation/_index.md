@@ -74,10 +74,6 @@ url: /java/3d-scenes-and-models/change-plane-orientation/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to create sloped plane in Java and export OBJ file
 
 ## Introduction
@@ -215,10 +211,3 @@ By setting a custom up‑vector, you can **create sloped plane java** and then e
 - [Export Model to FBX with Quaternions in Java using Aspose.3D](/3d/java/geometry/transform-3d-nodes-with-quaternions/)
 - [Learn to Export PLY Files in Java with Aspose.3D – how to export ply](/3d/java/point-clouds/ply-export-point-clouds-java/)
 - [Save 3D Scenes in Java with Aspose.3D – Convert 3D Files Efficiently](/3d/java/load-and-save/save-3d-scenes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

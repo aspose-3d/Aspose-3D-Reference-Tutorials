@@ -7,10 +7,6 @@ weight: 14
 url: /zh-hant/net/loading-and-saving/draco/encode-scene-as-point-cloud/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將場景編碼為點雲
 
 ## 介紹
@@ -66,9 +62,3 @@ FileFormat.Draco.Encode(sphere, outputPath + outputFileName, saveOptions);
 請造訪 Aspose.3D 論壇[這裡](https://forum.aspose.com/c/3d/18)以獲得社區支持和討論。
 ### 我需要臨時許可證才能進行測試嗎？
 是的，如果您正在測試該庫，您可以獲得臨時許可證[這裡](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

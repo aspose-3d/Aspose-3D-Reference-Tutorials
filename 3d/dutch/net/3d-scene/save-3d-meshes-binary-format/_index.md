@@ -10,10 +10,6 @@ url: /nl/net/3d-scene/save-3d-meshes-binary-format/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Opslaan van 3D-mesh in aangepast binair formaat met Aspose.3D voor .NET
 
 ## Introductie
@@ -185,26 +181,20 @@ A4: Bezoek [this link](https://purchase.aspose.com/temporary-license/) om een ti
 
 A5: Ja, je kunt Aspose.3D kopen via de [purchase page](https://purchase.aspose.com/buy).
 
-## Veelgestelde vragen
+### Q6: Werkt deze aanpak met geanimeerde meshes?
 
-**Q: Werkt deze aanpak met geanimeerde meshes?**  
-A: Ja, je kunt de getransformeerde vertices van elk frame exporteren door over animatiesleutelframes te itereren voordat je de binaire gegevens schrijft.
+A6: Ja, je kunt de getransformeerde vertices van elk frame exporteren door over animatiesleutelframes te itereren voordat je de binaire gegevens schrijft.
 
-**Q: Kan ik aangepaste vertex‑attributen toevoegen, zoals botgewicht?**  
-A: Absoluut. Breid de `VertexDeclaration` uit met extra velden (bijv. `VertexFieldSemantic.BoneWeight`) en schrijf de extra gegevens na het standaard vertex‑blok.
+### Q7: Kan ik aangepaste vertex‑attributen toevoegen, zoals botgewicht?
 
-**Q: Wat is de beste manier om het aangepaste binaire bestand terug in een scene te lezen?**  
-A: Implementeer een bijpassende binaire lezer die de transformatiesmatrix, vertex‑aantal, index‑aantal leest, en vervolgens een `TriMesh` reconstrueert met `TriMesh.FromBinary`.
+A7: Absoluut. Breid de `VertexDeclaration` uit met extra velden (bijv. `VertexFieldSemantic.BoneWeight`) en schrijf de extra gegevens na het standaard vertex‑blok.
+
+### Q8: Wat is de beste manier om het aangepaste binaire bestand terug in een scene te lezen?
+
+A8: Implementeer een bijpassende binaire lezer die de transformatiesmatrix, vertex‑aantal, index‑aantal leest, en vervolgens een `TriMesh` reconstrueert met `TriMesh.FromBinary`.
 
 ---
 
-**Last Updated:** 2026-03-28  
-**Tested With:** Aspose.3D 24.11 for .NET (latest at time of writing)  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Laatst bijgewerkt:** 2026-03-28  
+**Getest met:** Aspose.3D 24.11 for .NET (latest at time of writing)  
+**Auteur:** Aspose  

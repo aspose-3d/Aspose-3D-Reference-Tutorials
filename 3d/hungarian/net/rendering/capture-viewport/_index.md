@@ -7,10 +7,6 @@ weight: 11
 url: /hu/net/rendering/capture-viewport/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nézőablakok rögzítése 3D-s jelenetekben
 
 ## Bevezetés
@@ -130,9 +126,3 @@ Ebben az oktatóanyagban megvizsgáltuk a nézetablak rögzítésének folyamat�
 ### 5. kérdés: Hogyan kérhetek segítséget vagy vehetek részt a közösségben?
 
  5. válasz: Csatlakozzon az Aspose.3D közösséghez a[támogatói fórum](https://forum.aspose.com/c/3d/18) segítségért és együttműködésért.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

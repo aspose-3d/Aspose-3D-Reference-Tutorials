@@ -11,10 +11,6 @@ url: /fr/net/3d-modeling/linear-extrusion/slices-in-linear-extrusion/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment réaliser une extrusion linéaire avec des tranches à l'aide d'Aspose.3D pour .NET
 
 ## Introduction
@@ -164,10 +160,3 @@ Vous avez maintenant vu **comment réaliser une extrusion linéaire** avec des t
 **Dernière mise à jour :** 2026-03-23  
 **Testé avec :** Aspose.3D 24.11 pour .NET (dernière version au moment de la rédaction)  
 **Auteur :** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

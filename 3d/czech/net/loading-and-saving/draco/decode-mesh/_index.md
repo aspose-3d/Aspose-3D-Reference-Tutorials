@@ -7,10 +7,6 @@ weight: 10
 url: /cs/net/loading-and-saving/draco/decode-mesh/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dekódovací síť
 
 ## Úvod
@@ -61,9 +57,3 @@ Absolutně! Aspose.3D podporuje širokou škálu formátů sítě, což zajišť
  Rozhodně! Chyťte se[zkušební verze zdarma](https://releases.aspose.com/) zažít udatnost Aspose.3D, než přijmete jakékoli závazky.
 ### Potřebujete dočasnou licenci pro krátkodobý projekt?
  Vydejte se[Dočasná licence](https://purchase.aspose.com/temporary-license/) a získat dočasnou licenci přizpůsobenou potřebám vašeho projektu.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

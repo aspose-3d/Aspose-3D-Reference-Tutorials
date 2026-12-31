@@ -7,10 +7,6 @@ weight: 10
 url: /el/net/rendering/cast-receive-shadows/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mastering Shadows σε 3D Rendering με Aspose.3D για .NET
 
 ## Εισαγωγή
@@ -75,9 +71,3 @@ scene.Render(camera, "Your Output Directory" + "CastAndReceiveShadow_out.png", n
  Α: Ναι, μπορείτε να βρείτε υποστήριξη και να αλληλεπιδράσετε με την κοινότητα στο[Aspose.3D φόρουμ](https://forum.aspose.com/c/3d/18).
 ### Ε: Μπορώ να δοκιμάσω το Aspose.3D πριν το αγοράσω;
  Α: Απολύτως! Εξερευνήστε τη βιβλιοθήκη με μια δωρεάν δοκιμή διαθέσιμη[εδώ](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

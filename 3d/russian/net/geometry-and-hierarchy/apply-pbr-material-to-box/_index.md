@@ -16,10 +16,6 @@ url: /ru/net/geometry-and-hierarchy/apply-pbr-material-to-box/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как применить материал PBR к коробке
 
 ## Введение
@@ -143,8 +139,3 @@ A5: Вы можете получить временную лицензию [зд
 **Последнее обновление:** 2026-04-12  
 **Тестировано с:** Aspose.3D 24.11 for .NET  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -73,10 +73,6 @@ url: /ja/java/3d-scenes-and-models/change-plane-orientation/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaで傾斜面を作成しOBJファイルをエクスポートする方法
 
 ## はじめに
@@ -214,10 +210,3 @@ A: もちろんです。`Scene.save` メソッドは FBX、STL など複数の�
 - [Java で Aspose.3D を使用したクォータニオンによる FBX エクスポート](/3d/java/geometry/transform-3d-nodes-with-quaternions/)
 - [Java で Aspose.3D を使用した PLY ファイルのエクスポート方法](/3d/java/point-clouds/ply-export-point-clouds-java/)
 - [Java で Aspose.3D を使用した 3D シーンの保存 – 効率的な 3D ファイル変換](/3d/java/load-and-save/save-3d-scenes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

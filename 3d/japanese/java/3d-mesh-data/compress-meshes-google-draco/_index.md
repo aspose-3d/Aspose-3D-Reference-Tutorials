@@ -74,10 +74,6 @@ url: /ja/java/3d-mesh-data/compress-meshes-google-draco/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java スフィア メッシュと Draco を使用した 3D モデルサイズの削減方法
 
 ## はじめに
@@ -216,19 +212,12 @@ A: はい、**[Aspose.3D Forum](https://forum.aspose.com/c/3d/18)** でディス
 
 ---
 
-**Last Updated:** 2026-11-17  
-**Tested With:** Aspose.3D for Java 24.12 (latest)  
-**Author:** Aspose
+**最終更新日:** 2026-11-17  
+**テスト環境:** Aspose.3D for Java 24.12 (latest)  
+**作者:** Aspose
 
 ## 関連チュートリアル
 
 - [Reduce 3D File Size – Compress Scenes with Aspose.3D for Java](/3d/java/3d-scenes-and-models/compress-3d-scenes/)
 - [Generate a Draco point cloud from spheres using Aspose.3D for Java](/3d/java/point-clouds/generate-point-clouds-spheres-java/)
 - [Learn How to Triangulate Meshes for Optimized Rendering in Java Using Aspose.3D](/3d/java/geometry/triangulate-meshes-for-optimized-rendering/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

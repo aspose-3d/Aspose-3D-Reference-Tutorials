@@ -71,10 +71,6 @@ url: /ko/java/point-clouds/load-ply-point-clouds-java/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PLY 포인트 클라우드 시각화 – Java에서 PLY 파일 로드
 
 ## 소개
@@ -191,15 +187,8 @@ A: 예 – 자동화 테스트나 CI 파이프라인을 위해 **[here](https://
 **테스트 환경:** Aspose.3D for Java 24.11  
 **작성자:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 
 - [Aspose.3D를 사용한 Java에서 메쉬를 포인트 클라우드로 변환하는 방법](/3d/java/point-clouds/create-point-clouds-java/)
 - [Aspose.3D for Java를 사용한 PLY - 포인트 클라우드 내보내기 방법](/3d/java/point-clouds/export-point-clouds-ply-java/)
 - [Java에서 구체로부터 Aspose 3D 포인트 클라우드 생성하기](/3d/java/point-clouds/generate-point-clouds-spheres-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

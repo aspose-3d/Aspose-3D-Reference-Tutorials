@@ -9,9 +9,6 @@ title: Establecer cuaternión de rotación en Java usando Aspose.3D
 url: /es/java/geometry/concatenate-quaternions-for-3d-rotations/
 weight: 11
 ---
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Establecer cuaternión de rotación en Java usando Aspose.3D
 
@@ -159,10 +156,3 @@ R6: Absolutamente. Actualizando el cuaternión en cada fotograma y reaplicándol
 **Última actualización:** 2026-02-12  
 **Probado con:** Aspose.3D para Java 24.11 (última versión al momento de escribir)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

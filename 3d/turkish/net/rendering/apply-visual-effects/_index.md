@@ -7,10 +7,6 @@ weight: 10
 url: /tr/net/rendering/apply-visual-effects/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 3B Görünüm Pencerelerinde Görsel Efekt Uygulama
 
 ## giriiş
@@ -185,9 +181,3 @@ Cevap4: Aspose.3D çeşitli yerleşik işlem sonrası efektler sağlar ve kitapl
 ### S5: Aspose.3D'yi ticari projeler için kullanabilir miyim?
 
  Cevap5: Evet, Aspose.3D'yi ticari amaçlarla kullanabilirsiniz. Bakın[satın alma sayfası](https://purchase.aspose.com/buy) lisans ayrıntıları için.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

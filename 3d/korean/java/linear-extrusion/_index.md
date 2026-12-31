@@ -56,10 +56,6 @@ url: /ko/java/linear-extrusion/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 모양을 압출하는 방법 – Java에서 선형 압출을 사용한 3D 모델 만들기
 
 Java 애플리케이션에서 **도형을 돌출시키는 방법**이 궁금하셨다면 제대로 찾아오셨습니다. 이 튜토리얼에서는 Aspose.3D for Java의 선형 돌출 기능을 단계별로 살펴보고 간단한 2D 프로파일을 완벽한 3D 모델로 변환하는 방법을 보여드리겠습니다. CAD 스타일 뷰어를 구축하든, 게임 에셋 파이프라인을 만들든, 아니면 단순히 형상 실험을 하든, 선형 돌출 기능을 익히면 단 몇 줄의 코드로 복잡한 형상을 자신 있게 만들 수 있을 것입니다.
@@ -165,10 +161,3 @@ A: 예, “Applying Twist”와 “Using Twist Offset” 튜토리얼에서 동�
 **마지막 업데이트:** 2026-05-24  
 **테스트 환경:** Aspose.3D for Java 24.11  
 **작성자:** Aspose  
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

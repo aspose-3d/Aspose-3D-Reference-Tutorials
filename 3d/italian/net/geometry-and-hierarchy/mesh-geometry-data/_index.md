@@ -7,10 +7,6 @@ weight: 15
 url: /it/net/geometry-and-hierarchy/mesh-geometry-data/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lavorare con i dati della geometria della mesh
 
 ## introduzione
@@ -132,9 +128,3 @@ A1: Aspose.3D è progettato principalmente per .NET, ma puoi esplorare altri pro
 ### Q5: Quali formati di file sono supportati per il salvataggio delle scene 3D?
 
  A5: Aspose.3D supporta vari formati di file, inclusi FBX, STL e altri. Fare riferimento al[documentazione](https://reference.aspose.com/3d/net/) per un elenco completo.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

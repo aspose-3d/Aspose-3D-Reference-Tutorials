@@ -7,10 +7,6 @@ weight: 18
 url: /pl/net/meshes/create-polygon-in-mesh/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tworzenie wielokąta w siatce
 
 ## Wstęp
@@ -65,9 +61,3 @@ Odp.: Aspose.3D dla .NET jest przeznaczony przede wszystkim dla środowisk Windo
  Odp.: Poznaj obszerne[dokumentacja](https://reference.aspose.com/3d/net/) dostępne w celu uzyskania szczegółowych informacji.
 ### P: Jak kupić Aspose.3D dla .NET?
  O: Odwiedź[strona zakupu](https://purchase.aspose.com/buy) aby zdobyć licencję i odblokować pełny potencjał Aspose.3D.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

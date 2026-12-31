@@ -7,10 +7,6 @@ weight: 28
 url: /fr/net/materials/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Matériaux
 
 ## Introduction
@@ -37,9 +33,3 @@ Libérez dès aujourd’hui le potentiel d’Aspose.3D pour .NET. Téléchargez 
 Créez des scènes 3D fascinantes avec des textures intégrées à l'aide d'Aspose.3D pour .NET. Suivez notre guide étape par étape pour des résultats époustouflants.
 ### [Dumping des textures intégrées](./dump-embedded-textures/)
 Découvrez les secrets des textures intégrées dans les modèles 3D avec Aspose.3D pour .NET. Plongez dans notre guide étape par étape pour une intégration transparente. Téléchargez votre essai gratuit maintenant !
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

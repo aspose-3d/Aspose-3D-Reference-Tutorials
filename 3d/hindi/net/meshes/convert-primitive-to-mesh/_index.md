@@ -7,10 +7,6 @@ weight: 12
 url: /hi/net/meshes/convert-primitive-to-mesh/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पैरामीट्रिक आदिम को मेष में परिवर्तित करना
 
 ## परिचय
@@ -26,7 +22,6 @@ Aspose.3D की आदिम आकृतियाँ प्रक्रिय�
 चाहे आप 3डी विज़ुअलाइज़ेशन, सिमुलेशन, या गेम एसेट बना रहे हों, Aspose.3D के प्रिमिटिव प्रक्रियात्मक मॉडलिंग के लिए एक ठोस आधार प्रदान करते हैं। प्रोग्रामेटिक रूप से प्रिमिटिव को परिभाषित और हेरफेर करने की क्षमता के साथ, आप अपनी 3D सामग्री निर्माण पाइपलाइन को सुव्यवस्थित कर सकते हैं और प्रभावशाली 3D मॉडल कुशलतापूर्वक बना सकते हैं।
 
 इस ट्यूटोरियल में, आप सीखेंगे कि Aspose.3D का उपयोग करके बक्से, गोले, सिलेंडर और पिरामिड जैसी आदिम आकृतियों को 3D जाल में कैसे परिवर्तित किया जाए, जिससे आप प्रोग्रामेटिक रूप से जटिल 3D मॉडल बना सकेंगे।
-
 
 ## आवश्यक शर्तें
 ट्यूटोरियल में जाने से पहले, सुनिश्चित करें कि आपके पास निम्नलिखित आवश्यक शर्तें हैं:
@@ -79,9 +74,3 @@ Console.WriteLine("\nConverted the primitive Box to a mesh successfully.\nFile s
  हाँ, Aspose.3D के साथ अन्वेषण करें[मुफ्त परीक्षण](https://releases.aspose.com/) प्रतिबद्धता बनाने से पहले इसकी क्षमताओं का अनुभव करना।
 ### क्या मैं परीक्षण प्रयोजनों के लिए अस्थायी लाइसेंस प्राप्त कर सकता हूँ?
  हाँ, सुरक्षित ए[अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/) Aspose.3D का व्यापक मूल्यांकन करना।
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

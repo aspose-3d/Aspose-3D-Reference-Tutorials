@@ -54,10 +54,6 @@ url: /es/java/geometry/create-3d-cube-scene/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutorial de Gráficos 3D en Java: Crear una Escena de Cubo 3D con Aspose.3D
 
 ## Introducción
@@ -191,11 +187,3 @@ A: Puedes obtener una licencia temporal [here](https://purchase.aspose.com/tempo
 - [Crear escena 3D Java - Aplicar materiales PBR con Aspose.3D](/3d/java/geometry/apply-pbr-materials-to-objects/)
 - [java 3d graphics tutorial – Concatenar matrices Aspose.3D](/3d/java/geometry/transform-3d-nodes-with-matrices/)
 - [Crear una escena 3D animada en Java – Tutorial Aspose.3D](/3d/java/animations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

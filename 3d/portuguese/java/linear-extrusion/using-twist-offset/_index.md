@@ -44,7 +44,7 @@ schemas:
   - name: Save the 3D Scene (Export 3d scene)
     text: '`save(String, FileFormat)` writes the scene to a file in the specified
       format. Finally, export the assembled scene to an OBJ file so you can view it
-      in any standard 3D viewer or import it into other pipelines. CODE_BLOCK_PLACEHOLDER_6_END
+      in any standard 3D viewer or import it into other pipelines.
       When the code runs successfully, you’ll find `TwistOffsetInLi'
   type: HowTo
 - questions:
@@ -68,10 +68,6 @@ title: Usando Licença Aspose 3D para Extrusão com Offset de Torção em Java
 url: /pt/java/linear-extrusion/using-twist-offset/
 weight: 15
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Usando a Licença Aspose 3D para Extrusão com Offset de Torção em Java
 
@@ -168,8 +164,6 @@ scene.save(MyDir + "TwistOffsetInLinearExtrusion.obj", FileFormat.WAVEFRONTOBJ);
 ### Etapa 6: Salvar a Cena 3D (Exportar cena 3d)
 `save(String, FileFormat)` grava a cena em um arquivo no formato especificado. Finalmente, exporte a cena montada para um arquivo OBJ para que você possa visualiz‑la em qualquer visualizador 3D padrão ou importá‑la em outros pipelines.
 
-CODE_BLOCK_PLACEHOLDER_6_END
-
 Quando o código for executado com sucesso, você encontrará `TwistOffsetInLinearExtrusion.obj` no diretório especificado, pronto para ser aberto em ferramentas como Blender, MeshLab ou qualquer software CAD.
 
 ## Problemas Comuns e Soluções
@@ -202,15 +196,8 @@ A: Sim, consulte a [documentation](https://reference.aspose.com/3d/java/) para m
 **Testado com:** Aspose.3D for Java 24.11 (latest)  
 **Autor:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriais Relacionados
 
 - [Criar Extrusão 3D Java com Aspose.3D](/3d/java/linear-extrusion/performing-linear-extrusion/)
 - [Criar Cena 3D com Torção em Extrusão Linear – Aspose.3D para Java](/3d/java/linear-extrusion/applying-twist/)
 - [Como Definir Direção em Extrusão Linear com Aspose.3D para Java](/3d/java/linear-extrusion/setting-direction/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

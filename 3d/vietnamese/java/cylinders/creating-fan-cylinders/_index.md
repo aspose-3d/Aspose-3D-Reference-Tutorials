@@ -49,10 +49,6 @@ url: /vi/java/cylinders/creating-fan-cylinders/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo hình dạng quạt trụ bằng Aspose.3D cho Java
 
 ## Giới thiệu
@@ -200,11 +196,3 @@ A: Nhận một giấy phép tạm thời [đây](https://purchase.aspose.com/te
 - [Cách tạo mô hình trụ với Aspose.3D cho Java](/3d/java/cylinders/)
 - [Giấy phép tạm thời Aspose – Tạo trụ với đỉnh lệch (Java)](/3d/java/cylinders/creating-cylinders-with-offset-top/)
 - [Cách thay đổi hướng mặt phẳng và xuất OBJ trong Java](/3d/java/3d-scenes-and-models/change-plane-orientation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -39,10 +39,6 @@ url: /nl/java/geometry/transform-3d-nodes-with-quaternions/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Model converteren naar FBX met quaternions in Java met Aspose.3D
 
 ## Introductie
@@ -189,11 +185,3 @@ A: Ja. Maak een `Animation`‑object, voeg keyframes toe aan de transformatie va
 - [Hoe scene exporteren naar FBX en 3D‑scene‑informatie ophalen in Java](/3d/java/3d-scenes-and-models/get-scene-information/)
 - [3D converteren naar FBX en opslaan optimaliseren in Java met Aspose.3D](/3d/java/load-and-save/optimize-3d-file-saving/)
 - [Mesh maken Aspose Java – 3D‑nodes transformeren met Euler‑hoeken](/3d/java/geometry/transform-3d-nodes-with-euler-angles/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

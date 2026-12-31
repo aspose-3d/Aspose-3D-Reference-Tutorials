@@ -52,10 +52,6 @@ url: /ko/java/geometry/apply-materials-to-3d-objects/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 Aspose.3D를 사용하여 텍스처가 포함된 FBX 내보내기
 
 ## 소개
@@ -275,10 +271,3 @@ A: 예, 여러 `Material` 인스턴스를 생성하고 `MeshPart` API를 통해 
 - [Aspose.3D for Java로 FBX 파일 만들기 – 3D 그래픽 튜토리얼](/3d/java/load-and-save/create-empty-3d-document/)
 - [Aspose.3D로 Java에서 자식 노드 생성 및 FBX 내보내기](/3d/java/geometry/build-node-hierarchies/)
 - [Aspose.3D로 Java에서 3D 씬 저장 – 3D 파일 효율적으로 변환](/3d/java/load-and-save/save-3d-scenes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

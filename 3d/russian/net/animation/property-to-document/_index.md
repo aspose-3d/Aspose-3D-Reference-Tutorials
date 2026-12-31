@@ -10,10 +10,6 @@ url: /ru/net/animation/property-to-document/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как анимировать куб в 3D‑сценах с помощью Aspose.3D для .NET
 
 ## Введение
@@ -201,10 +197,3 @@ A5: Да, временную лицензию можно получить [зд�
 **Последнее обновление:** 2026-03-28  
 **Тестировано с:** Aspose.3D 24.11 for .NET  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 13
 url: /cs/net/loading-and-saving/ply/encode-mesh/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kódování Mesh do formátu PLY
 
 ## Úvod
@@ -62,9 +58,3 @@ Absolutně! Aspose.3D podporuje kódování různých 3D tvarů, což vám umož
  Navštivte fórum Aspose.3D[tady](https://forum.aspose.com/c/3d/18) spojit se s komunitou a vyhledat pomoc.
 ### 5. Je k dispozici bezplatná zkušební verze pro Aspose.3D?
  Rozhodně! Prozkoumejte možnosti Aspose.3D pomocí bezplatné zkušební verze[tady](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

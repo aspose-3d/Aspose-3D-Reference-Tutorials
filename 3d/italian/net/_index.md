@@ -9,10 +9,6 @@ url: /it/net/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come applicare PBR – Convertire testo in mesh con Aspose.3D per .NET
 
 ## Introduzione
@@ -111,13 +107,6 @@ Configura **l'animazione della camera**, anima le proprietà della mesh e orches
 
 ---
 
-**Last Updated:** 2026-03-28  
-**Tested With:** Aspose.3D 24.12 for .NET  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Ultimo aggiornamento:** 2026-03-28  
+**Testato con:** Aspose.3D 24.12 for .NET  
+**Autore:** Aspose  

@@ -7,10 +7,6 @@ weight: 22
 url: /de/net/meshes/split-mesh-by-material/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aufteilen des Netzes nach Material
 
 ## Einführung
@@ -77,9 +73,3 @@ Im Allgemeinen weist die CloneData-Richtlinie aufgrund gemeinsamer Kontrollpunkt
 Ja, Sie können die resultierenden Teilnetze mit den Rendering-Funktionen von Aspose.3D rendern und visualisieren.
 ### F: Ist Aspose.3D für die Spieleentwicklung geeignet?
 Während Aspose.3D hauptsächlich zum Modellieren und Rendern verwendet wird, kann es für bestimmte Aufgaben in Spieleentwicklungspipelines integriert werden.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

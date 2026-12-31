@@ -70,10 +70,6 @@ url: /pl/java/3d-scenes-and-models/save-custom-mesh-formats/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak przekonwertować FBX na siatkę i zapisać pliki binarne w Javie
 
 ## Wprowadzenie
@@ -119,7 +115,9 @@ import com.aspose.threed.*;
 
 import java.io.*;
 import java.util.List;
-```## Krok 1: załaduj model 3D (convert fbx to mesh)
+```
+
+## Krok 1: załaduj model 3D (convert fbx to mesh)
 
 ```java
 Scene scene = new Scene();
@@ -151,7 +149,9 @@ import java.io.*;
 import java.util.List;
 import com.aspose.threed.*;
 
-````java
+```
+
+```java
 try (DataOutputStream writer = new DataOutputStream(new BufferedOutputStream(new FileOutputStream("Your Document Directory" + "Save3DMeshesInCustomBinaryFormat_out")))) {    scene.getRootNode().accept(new NodeVisitor() {
         @Override
         public boolean call(Node node) {
@@ -237,11 +237,3 @@ Masz teraz solidny, gotowy do produkcji wzorzec dla **how to write binary** plik
 - [Zapisz sceny 3D w Javie z Aspose.3D – konwertuj pliki 3D efektywnie](/3d/java/load-and-save/save-3d-scenes/)
 - [Dowiedz się, jak triangulować siatki dla zoptymalizowanego renderowania w Javie przy użyciu Aspose.3D](/3d/java/geometry/triangulate-meshes-for-optimized-rendering/)
 - [Konwertuj siatkę do FBX i ustaw kolor materiału w Java 3D używając Aspose.3D](/3d/java/geometry/share-mesh-geometry-data/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

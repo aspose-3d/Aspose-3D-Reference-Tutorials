@@ -73,10 +73,6 @@ url: /hu/java/3d-scenes-and-models/
 weight: 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan exportáljunk OBJ-t és hozzunk létre 3D jelenetet Java-ban az Aspose 3D‑vel
 
 ## Bevezetés
@@ -172,7 +168,7 @@ A domén‑specifikus metaadatok (pl. alkatrész számok, szimulációs paramét
 
 **Közvetlen válasz:** Csatoljon egy `Property` objektumot bármely node‑hoz a `node.getProperties().add("PartId", "12345");` segítségével. A tulajdonság a jelenettel együtt utazik, és visszaolvasható a `node.getProperties().get("PartId")` metódussal. Ez hasznos BIM csővezetékek vagy eszközkezelő rendszerek számára.  
 
-A részletes lépések a [Managing 3D Properties](./manage‑3d‑properties‑scenes/) oldalon érhetők el.
+A részletes lépések a [Managing 3D Properties](./managing-3d-properties-scenes/) oldalon érhetők el.
 
 ## 3D jelenetek és modellek kezelése Java oktatóanyagokban
 
@@ -219,10 +215,3 @@ Fejlessze Java alkalmazásait az Aspose 3D Java‑val a zökkenőmentes 3D t
 - [Hogyan változtassuk meg a sík orientációját és exportáljuk OBJ formátumban Java‑ban](/3d/java/3d-scenes-and-models/change-plane-orientation/)
 - [3D fájlméret csökkentése – Jelenetek tömörítése az Aspose.3D for Java‑val](/3d/java/3d-scenes-and-models/compress-3d-scenes/)
 - [3D jelenet olvasása Java‑ban – Létező 3D jelenetek betöltése könnyedén az Aspose.3D‑val](/3d/java/load-and-save/read-existing-3d-scenes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

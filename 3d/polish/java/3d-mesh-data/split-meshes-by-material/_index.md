@@ -82,10 +82,6 @@ url: /pl/java/3d-mesh-data/split-meshes-by-material/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak podzielić siatkę według materiału w Javie przy użyciu Aspose.3D
 
 ## Wprowadzenie
@@ -241,10 +237,3 @@ Masz teraz kompletną, gotową do produkcji metodę **podziału siatki według m
 - [Jak obliczyć normalne siatki i dodać normalne do siatek 3D w Javie (z użyciem Aspose.3D)](/3d/java/3d-mesh-data/generate-mesh-data/)
 - [Naucz się triangulować siatki dla zoptymalizowanego renderowania w Javie przy użyciu Aspose.3D](/3d/java/geometry/triangulate-meshes-for-optimized-rendering/)
 - [Zmniejsz rozmiar modelu 3D: Utwórz siatkę sfery w Javie z Draco](/3d/java/3d-mesh-data/compress-meshes-google-draco/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

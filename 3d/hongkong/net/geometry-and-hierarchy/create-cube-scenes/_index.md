@@ -14,10 +14,6 @@ url: /zh-hant/net/geometry-and-hierarchy/create-cube-scenes/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.3D for .NET 建立立方體場景
 
 ## 介紹
@@ -166,10 +162,3 @@ A: 請於 [此處](https://purchase.aspose.com/temporary-license/) 取得臨時�
 **最後更新：** 2026-04-12  
 **測試環境：** Aspose.3D for .NET 24.11 (latest at time of writing)  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

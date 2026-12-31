@@ -52,10 +52,6 @@ url: /zh/java/animations/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中使用相机路径动画 3D 对象
 
 ## 介绍
@@ -162,10 +158,3 @@ A: 保持关键帧数量适中，尽可能复用共享的动画轨道，并在�
 - [如何在 Java 中定位相机并初始化 3D 场景 | Aspose.3D 教程](/3d/java/animations/set-up-target-camera/)
 - [线性插值 3D - 如何在 Java 中动画 3D 场景 – 使用 Aspose.3D 添加动画属性](/3d/java/animations/add-animation-properties-to-scenes/)
 - [如何在 Java 中导出场景为 FBX 并获取 3D 场景信息](/3d/java/3d-scenes-and-models/get-scene-information/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

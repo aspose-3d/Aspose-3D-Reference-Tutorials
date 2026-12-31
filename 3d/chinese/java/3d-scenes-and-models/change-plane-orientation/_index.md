@@ -71,10 +71,6 @@ url: /zh/java/3d-scenes-and-models/change-plane-orientation/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中创建倾斜平面并导出 OBJ 文件
 
 ## 介绍
@@ -211,10 +207,3 @@ try {
 - [使用 Aspose.3D 在 Java 中通过四元数导出模型为 FBX](/3d/java/geometry/transform-3d-nodes-with-quaternions/)
 - [学习使用 Aspose.3D 在 Java 中导出 PLY 文件 – 如何导出 ply](/3d/java/point-clouds/ply-export-point-clouds-java/)
 - [使用 Aspose.3D 在 Java 中保存 3D 场景 – 高效转换 3D 文件](/3d/java/load-and-save/save-3d-scenes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

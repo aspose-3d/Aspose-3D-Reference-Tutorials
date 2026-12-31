@@ -59,10 +59,6 @@ url: /pl/java/linear-extrusion/specifying-slices/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz ekstruzję 3D z przekrojami – Aspose.3D dla Javy
 
 ## Wprowadzenie
@@ -180,10 +176,3 @@ Tak, tymczasową licencję można uzyskać [tutaj](https://purchase.aspose.com/t
 **Ostatnia aktualizacja:** 2026-05-24  
 **Testowano z:** Aspose.3D for Java 24.11 (najnowsza w momencie pisania)  
 **Autor:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

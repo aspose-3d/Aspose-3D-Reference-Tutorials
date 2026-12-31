@@ -7,10 +7,6 @@ weight: 19
 url: /hi/net/loading-and-saving/pdf/save-3d-in-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 3डी को पीडीएफ में सहेजा जा रहा है
 
 ## परिचय
@@ -104,9 +100,3 @@ A1: हाँ, .NET के लिए Aspose.3D विभिन्न उद्�
 ### Q5: मैं .NET के लिए Aspose.3D के लिए अस्थायी लाइसेंस कैसे प्राप्त कर सकता हूं?
 
  A5: अस्थायी लाइसेंस प्राप्त करने के लिए, यहां जाएं[इस लिंक](https://purchase.aspose.com/temporary-license/) और दिए गए निर्देशों का पालन करें।
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

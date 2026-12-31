@@ -7,10 +7,6 @@ weight: 10
 url: /hu/net/loading-and-saving/draco/decode-mesh/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dekódolás Mesh
 
 ## Bevezetés
@@ -61,9 +57,3 @@ Teljesen! Az Aspose.3D a mesh formátumok széles skáláját támogatja, biztos
  Biztosan! Fogd meg[ingyenes próbaverzió](https://releases.aspose.com/) hogy bármiféle kötelezettségvállalás előtt megtapasztalhassa az Aspose.3D képességeit.
 ### Ideiglenes licencre van szüksége egy rövid távú projekthez?
  Irány[Ideiglenes jogosítvány](https://purchase.aspose.com/temporary-license/) és szerezzen egy ideiglenes licencet a projekt igényeihez igazítva.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

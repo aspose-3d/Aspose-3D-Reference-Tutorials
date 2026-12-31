@@ -52,10 +52,6 @@ url: /nl/java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak keyframe-animatie, comprimeer mesh-gegevens met Aspose.3D
 
 Als je op zoek bent naar **how to create keyframe animation** in Java terwijl je je scènes licht houdt, ben je op de juiste plek. Deze hub verzamelt de meest complete Aspose.3D for Java-tutorials, van licentie‑basis tot geavanceerde mesh‑compressie en key‑frame‑animatie. Of je nu een real‑time 3D‑animatie, een productpresentatie of een wetenschappelijke simulatie bouwt, deze stap‑voor‑stap‑gidsen helpen je soepele beweging en snelle laadtijden te leveren.
@@ -150,10 +146,3 @@ A: Pas mesh‑simplificatie toe, verwijder ongebruikte vertices, en schakel Drac
 **Laatst bijgewerkt:** 2026-12-13  
 **Getest met:** Aspose.3D for Java 24.12 (latest release)  
 **Auteur:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

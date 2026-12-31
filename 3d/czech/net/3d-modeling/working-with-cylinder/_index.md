@@ -10,10 +10,6 @@ url: /cs/net/3d-modeling/working-with-cylinder/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit válec s roztaženým dnem – Aspose.3D pro .NET
 
 ## Úvod
@@ -148,10 +144,3 @@ A: Knihovna je plně kompatibilní s .NET Core, .NET 5+ a .NET 6+.
 **Poslední aktualizace:** 2026-03-26  
 **Testováno s:** Aspose.3D pro .NET (nejnovější verze)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

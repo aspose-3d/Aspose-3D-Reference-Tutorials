@@ -7,10 +7,6 @@ weight: 19
 url: /sv/net/loading-and-saving/pdf/save-3d-in-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spara 3D i PDF
 
 ## Introduktion
@@ -104,9 +100,3 @@ A2: Absolut! Som visas i handledningen kan du justera renderingslägen, ljussche
 ### F5: Hur kan jag få en tillfällig licens för Aspose.3D för .NET?
 
  A5: För att få en tillfällig licens, besök[den här länken](https://purchase.aspose.com/temporary-license/) och följ instruktionerna.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -11,10 +11,6 @@ url: /hi/java/transforming-3d-meshes/generate-tangent-binormal-data/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java में 3D मेष के लिए मेष को त्रिकोणीय बनाना और टैन्जेंट व बिनॉर्मल डेटा उत्पन्न करना कैसे करें
 
 वास्तविक 3‑D ग्राफिक्स बनाना अक्सर **how to triangulate mesh** पर निर्भर करता है और फिर उचित शेडिंग के लिए मेष टैन्जेंट की गणना करता है। इस ट्यूटोरियल में आप चरण‑दर‑चरण सीखेंगे कि मेष को कैसे त्रिकोणीय बनाएं, टैन्जेंट और बिनॉर्मल डेटा उत्पन्न करें, और अपडेटेड सीन को सहेजें—सभी **Aspose.3D Java** का उपयोग करके। अंत तक, आपके पास एक ठोस, प्रोडक्शन‑रेडी वर्कफ़्लो होगा जिसे आप किसी भी Java‑आधारित 3‑D पाइपलाइन में जोड़ सकते हैं।
@@ -62,7 +58,6 @@ MyDir = MyDir + "document.fbx";
 Scene scene = new Scene();
 scene.open(MyDir);
 ````
-
 
 > **Pro tip:** `"Your Document Directory"` को अपने मशीन पर पूर्ण पथ से बदलें, और सुनिश्चित करें कि फ़ाइल नाम वास्तविक FBX फ़ाइल से मेल खाता हो जिसे आप संपादित करना चाहते हैं।
 
@@ -115,10 +110,3 @@ A: एक्सपोर्टेड फ़ाइल को ऐसे 3‑D व�
 **अंतिम अपडेट:** 2026-03-18  
 **परीक्षण किया गया:** Aspose.3D for Java 24.11  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

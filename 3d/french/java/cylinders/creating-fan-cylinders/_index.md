@@ -51,10 +51,6 @@ url: /fr/java/cylinders/creating-fan-cylinders/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment créer une forme d'éventail cylindrique avec Aspose.3D pour Java
 
 ## Introduction
@@ -197,11 +193,3 @@ Pour exporter votre scène, appelez `scene.save("output.obj", FileFormat.WAVEFRO
 - [Comment créer des modèles de cylindre avec Aspose.3D pour Java](/3d/java/cylinders/)
 - [Licence temporaire Aspose – Créer un cylindre avec un sommet décalé (Java)](/3d/java/cylinders/creating-cylinders-with-offset-top/)
 - [Comment changer l'orientation du plan et exporter OBJ en Java](/3d/java/3d-scenes-and-models/change-plane-orientation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

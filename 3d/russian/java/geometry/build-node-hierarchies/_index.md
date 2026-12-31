@@ -68,14 +68,6 @@ url: /ru/java/geometry/build-node-hierarchies/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
-  
-  
-  
-
 # Как построить иерархию и экспортировать FBX в Java с Aspose.3D  
 
 ## Введение  
@@ -228,11 +220,3 @@ A: Обратитесь к [документации](https://reference.aspose.c
 - [Учебник по Java 3D графике — создание 3D сцены куба с Aspose.3D](/3d/java/geometry/create-3d-cube-scene/)
 - [Применение геометрических трансформаций к узлу с использованием Aspose.3D Java API](/3d/java/geometry/expose-geometric-transformations/)
 - [Сохранение 3D сцен в Java с Aspose.3D — эффективное преобразование 3D файлов](/3d/java/load-and-save/save-3d-scenes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

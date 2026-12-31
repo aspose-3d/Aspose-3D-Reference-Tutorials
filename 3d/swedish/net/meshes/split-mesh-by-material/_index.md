@@ -7,10 +7,6 @@ weight: 22
 url: /sv/net/meshes/split-mesh-by-material/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dela mesh efter material
 
 ## Introduktion
@@ -77,9 +73,3 @@ I allmänhet kan CloneData-policyn ha något bättre prestanda på grund av dela
 Ja, du kan rendera och visualisera de resulterande sub-maskorna med Aspose.3D-renderingsfunktioner.
 ### F: Är Aspose.3D lämplig för spelutveckling?
 Även om Aspose.3D främst används för modellering och rendering, kan den integreras i spelutvecklingspipelines för specifika uppgifter.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

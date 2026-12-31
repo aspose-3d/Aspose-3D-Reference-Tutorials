@@ -68,10 +68,6 @@ url: /nl/java/cylinders/creating-cylinders-with-offset-top/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak offsetcilinders in Java met een Aspose tijdelijke licentie
 
 ## Inleiding
@@ -234,10 +230,3 @@ A: Ja, een **aspose tijdelijke licentie** kan worden verkregen voor evaluatie vi
 - [Hoe cylinder‑modellen te maken met Aspose.3D voor Java](/3d/java/cylinders/)
 - [Hoe een cylinder‑ventilatorvorm te maken met Aspose.3D voor Java](/3d/java/cylinders/creating-fan-cylinders/)
 - [Child nodes maken en FBX exporteren in Java met Aspose.3D](/3d/java/geometry/build-node-hierarchies/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

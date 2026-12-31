@@ -7,10 +7,6 @@ weight: 30
 url: /cs/net/rendering/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vykreslování
 
 ## Úvod
@@ -22,12 +18,10 @@ Jste připraveni vydat se na vzrušující cestu do říše 3D vykreslování? U
 
 [Přečtěte si výukový program: Výukový program Casting and Receiving Shadows](./cast-receive-shadows/)
 
-
 ## Zachycení výřezů ve 3D scénách
 tomto tutoriálu jsme prozkoumali proces zachycování výřezů ve 3D scénách pomocí Aspose.3D for .NET. Využitím jeho výkonných funkcí můžete pozvednout své 3D grafické projekty do nových výšin a poskytnout strhující vizuální zážitky.
 
 [Přečtěte si tutoriál: Zachycení výřezů ve 3D scénách](./capture-viewport/)
-
 
 ## Vykreslování obrazu 3D modelu z fotoaparátu
 ### [Výukový program vykreslování obrázku 3D modelu](./render-3d-model-image/)
@@ -61,9 +55,3 @@ Vylepšete své 3D scény pomocí Aspose.3D pro .NET! Naučte se krok za krokem 
 Naučte se vytvářet úžasné 3D panoramatické pohledy pomocí Aspose.3D for .NET. Postupujte podle našeho podrobného průvodce pro pohlcující vykreslování scény.
 ### [Vykreslování scény do mapy krychle se šesti tvářemi](./render-scene-cubemap/)
 Vytvářejte úžasné cubemaps s Aspose.3D pro .NET. Postupujte podle našeho podrobného průvodce pro vykreslování 3D scén do podmanivých šestistěnných krychlových map.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

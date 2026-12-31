@@ -41,10 +41,6 @@ url: /fr/java/geometry/share-mesh-geometry-data/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir le maillage en FBX et définir la couleur du matériau en Java 3D
 
 ## Introduction
@@ -158,37 +154,35 @@ scene.save(MyDir, FileFormat.FBX7400ASCII);
 
 ## Questions fréquentes supplémentaires
 
-**Q1 : Puis‑je utiliser Aspose.3D avec d’autres frameworks Java ?**  
-A1 : Oui, Aspose.3D est conçu pour fonctionner de manière transparente avec divers frameworks Java.
+**Q1: Puis‑je utiliser Aspose.3D avec d’autres frameworks Java ?**  
+A1: Oui, Aspose.3D est conçu pour fonctionner de manière transparente avec divers frameworks Java.
 
-**Q2 : Existe‑t‑il des options de licence disponibles pour Aspose.3D ?**  
-A2 : Oui, vous pouvez explorer les options de licence [ici](https://purchase.aspose.com/buy).
+**Q2: Existe‑t‑il des options de licence disponibles pour Aspose.3D ?**  
+A2: Oui, vous pouvez explorer les options de licence [ici](https://purchase.aspose.com/buy).
 
-**Q3 : Comment obtenir du support pour Aspose.3D ?**  
-A3 : Visitez le [forum](https://forum.aspose.com/c/3d/18) Aspose.3D pour le support et les discussions.
+**Q3: Comment obtenir du support pour Aspose.3D ?**  
+A3: Visitez le [forum](https://forum.aspose.com/c/3d/18) Aspose.3D pour le support et les discussions.
 
-**Q4 : Une version d’essai gratuite est‑elle disponible ?**  
-A4 : Oui, vous pouvez obtenir une version d’essai gratuite [ici](https://releases.aspose.com/).
+**Q4: Une version d’essai gratuite est‑elle disponible ?**  
+A4: Oui, vous pouvez obtenir une version d’essai gratuite [ici](https://releases.aspose.com/).
 
-**Q5 : Comment obtenir une licence temporaire pour Aspose.3D ?**  
-A5 : Vous pouvez obtenir une licence temporaire [ici](https://purchase.aspose.com/temporary-license/).
+**Q5: Comment obtenir une licence temporaire pour Aspose.3D ?**  
+A5: Vous pouvez obtenir une licence temporaire [ici](https://purchase.aspose.com/temporary-license/).
 
-## Questions fréquemment posées
+**Q6: Puis‑je réutiliser le même maillage pour des personnages animés ?**  
+A6: Oui, le maillage partagé peut être animé via des rigs squelettiques ou des cibles de morphing tandis que chaque nœud conserve son propre matériau.
 
-**Q : Puis‑je réutiliser le même maillage pour des personnages animés ?**  
-A : Oui, le maillage partagé peut être animé via des rigs squelettiques ou des cibles de morphing tandis que chaque nœud conserve son propre matériau.
+**Q7: L’export FBX préserve‑t‑il les coordonnées UV ?**  
+A7: Absolument, Aspose.3D écrit les données UV complètes, de sorte que les textures se mappent correctement dans les outils en aval.
 
-**Q : L’export FBX préserve‑t‑il les coordonnées UV ?**  
-A : Absolument, Aspose.3D écrit les données UV complètes, de sorte que les textures se mappent correctement dans les outils en aval.
+**Q8: Quelle est la taille maximale de fichier qu’Aspose.3D peut gérer ?**  
+A8: La bibliothèque peut diffuser des maillages dépassant 2 GB sans charger le fichier complet en mémoire, ce qui la rend adaptée aux grandes scènes.
 
-**Q : Quelle est la taille maximale de fichier qu’Aspose.3D peut gérer ?**  
-A : La bibliothèque peut diffuser des maillages dépassant 2 GB sans charger le fichier complet en mémoire, ce qui la rend adaptée aux grandes scènes.
+**Q9: Comment changer la version FBX ?**  
+A9: Passez une valeur différente de l’énumération `FileFormat`, telle que `FileFormat.FBX201400ASCII`, à `scene.save`.
 
-**Q : Comment changer la version FBX ?**  
-A : Passez une valeur différente de l’énumération `FileFormat`, telle que `FileFormat.FBX201400ASCII`, à `scene.save`.
-
-**Q : Est‑il possible d’exporter uniquement un sous‑ensemble de nœuds ?**  
-A : Oui, vous pouvez créer une nouvelle `Scene`, ajouter les nœuds souhaités, puis enregistrer cette scène en FBX.
+**Q10: Est‑il possible d’exporter uniquement un sous‑ensemble de nœuds ?**  
+A10: Oui, vous pouvez créer une nouvelle `Scene`, ajouter les nœuds souhaités, puis enregistrer cette scène en FBX.
 
 ## Conclusion
 
@@ -200,15 +194,8 @@ Félicitations ! Vous avez réussi à **convertir le maillage en FBX**, partag
 **Testé avec :** Aspose.3D 24.11 for Java  
 **Auteur :** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriels associés
 
 - [Comment diviser un maillage par matériau en Java avec Aspose.3D](/3d/java/3d-mesh-data/split-meshes-by-material/)
 - [Intégrer une texture FBX en Java – Appliquer des matériaux aux objets 3D avec Aspose.3D](/3d/java/geometry/apply-materials-to-3d-objects/)
 - [Comment exporter une scène en FBX et récupérer les informations de scène 3D en Java](/3d/java/3d-scenes-and-models/get-scene-information/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

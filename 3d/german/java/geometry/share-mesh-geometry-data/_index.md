@@ -39,10 +39,6 @@ url: /de/java/geometry/share-mesh-geometry-data/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mesh in FBX konvertieren und Materialfarbe in Java 3D festlegen
 
 ## Einführung
@@ -171,22 +167,20 @@ A4: Ja, Sie können eine kostenlose Testversion [hier](https://releases.aspose.c
 **Q5: Wie erhalte ich eine temporäre Lizenz für Aspose.3D?**  
 A5: Sie können eine temporäre Lizenz [hier](https://purchase.aspose.com/temporary-license/) erhalten.
 
-## Häufig gestellte Fragen
+**Q6: Kann ich dasselbe Mesh für animierte Charaktere wiederverwenden?**  
+A6: Ja, das geteilte Mesh kann über Skelett‑Riggs oder Morph‑Targets animiert werden, während jeder Knoten sein eigenes Material behält.
 
-**Q: Kann ich dasselbe Mesh für animierte Charaktere wiederverwenden?**  
-A: Ja, das geteilte Mesh kann über Skelett‑Riggs oder Morph‑Targets animiert werden, während jeder Knoten sein eigenes Material behält.
+**Q7: Bewahrt der FBX‑Export UV‑Koordinaten?**  
+A7: Absolut, Aspose.3D schreibt vollständige UV‑Daten, sodass Texturen in nachgelagerten Werkzeugen korrekt gemappt werden.
 
-**Q: Bewahrt der FBX‑Export UV‑Koordinaten?**  
-A: Absolut, Aspose.3D schreibt vollständige UV‑Daten, sodass Texturen in nachgelagerten Werkzeugen korrekt gemappt werden.
+**Q8: Wie groß ist die maximale Dateigröße, die Aspose.3D verarbeiten kann?**  
+A8: Die Bibliothek kann Meshes über 2 GB streamen, ohne die gesamte Datei in den Speicher zu laden, was sie für große Szenen geeignet macht.
 
-**Q: Wie groß ist die maximale Dateigröße, die Aspose.3D verarbeiten kann?**  
-A: Die Bibliothek kann Meshes über 2 GB streamen, ohne die gesamte Datei in den Speicher zu laden, was sie für große Szenen geeignet macht.
+**Q9: Wie ändere ich die FBX‑Version?**  
+A9: Übergeben Sie einen anderen `FileFormat`‑Enum‑Wert, z. B. `FileFormat.FBX201400ASCII`, an `scene.save`.
 
-**Q: Wie ändere ich die FBX‑Version?**  
-A: Übergeben Sie einen anderen `FileFormat`‑Enum‑Wert, z. B. `FileFormat.FBX201400ASCII`, an `scene.save`.
-
-**Q: Ist es möglich, nur einen Teil der Knoten zu exportieren?**  
-A: Ja, Sie können eine neue `Scene` erstellen, die gewünschten Knoten hinzufügen und dann diese Szene als FBX speichern.
+**Q10: Ist es möglich, nur einen Teil der Knoten zu exportieren?**  
+A10: Ja, Sie können eine neue `Scene` erstellen, die gewünschten Knoten hinzufügen und dann diese Szene als FBX speichern.
 
 ## Fazit
 
@@ -198,16 +192,8 @@ Herzlichen Glückwunsch! Sie haben erfolgreich **Mesh in FBX konvertiert**, Mesh
 **Getestet mit:** Aspose.3D 24.11 for Java  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Verwandte Tutorials
 
 - [Wie man Mesh nach Material in Java mit Aspose.3D aufteilt](/3d/java/3d-mesh-data/split-meshes-by-material/)
 - [Textur‑FBX in Java einbetten – Materialien auf 3D‑Objekte mit Aspose.3D anwenden](/3d/java/geometry/apply-materials-to-3d-objects/)
 - [Wie man Szene nach FBX exportiert und 3D‑Szeneninformationen in Java abruft](/3d/java/3d-scenes-and-models/get-scene-information/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

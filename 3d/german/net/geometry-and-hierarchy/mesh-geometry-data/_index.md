@@ -10,10 +10,6 @@ url: /de/net/geometry-and-hierarchy/mesh-geometry-data/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man ein Mesh erstellt – Arbeiten mit Mesh‑Geometriedaten
 
 ## Einführung
@@ -129,39 +125,6 @@ Geben Sie das Ausgabeverzeichnis an und **speichern Sie die Szene als FBX** im F
 | **Mesh nicht sichtbar** | Stellen Sie sicher, dass die `DiffuseColor` des Materials gesetzt ist und die Transformation des Knotens die Geometrie nicht zusammenzieht. |
 | **Datei nicht gespeichert** | Überprüfen Sie, ob der Ausgabepfad existiert und Sie **Farben erscheinen falsch** | Denken Sie daran, dass Farben im linearen Raum liegen; Sie müssen ggf. das Gamma für bestimmte Viewer anpassen. |
 
-## Häufig gestellte Fragen (Neu)
-
-**F: Kann ich in andere Formate als FBX exportieren?**  
-A: Ja, Aspose.3D unterstützt STL, OBJ, 3MF und viele weitere. Ändern Sie einfach das `FileFormat`‑Enum.
-
-**F: Wie wende ich Texturen anstelle von Vollfarben an?**  
-A: Erstellen Sie ein `Texture`‑Objekt, weisenurdatei.
-
- Möglichkeit, das Mesh zu animieren?**  
-A: Sie können Knotentransformationen über die Zeit hinweg mit den von Aspose.3D bereitgestellten `Animation`‑Klassen animieren.
-
-**F: Welche .NET‑Versionen sind kompatibel?**  
-A: .NET Framework 4.5+, .NET Core 3.1+, .NET 5 und .NET 6 werden vollständig unterstützt.
-
-**F: Wo finde ich weiterführende Beispiele zum Mesh‑Erstellen?**  
-A: Die offizielle Aspose.3D‑Dokumentation und das Beispiel‑Repository enthalten umfangreiche Beispiele.
-
-## Fazit
-
-Herzlichen Glückwunsch! Sie haben erfolgreich **gdie Szene als FBX speichert** mit Aspose.3D für .NET. Experimentieren Sie mit verschiedenen Geometrien, Materialien und Exportformaten, um Ihre 3D‑Grafikprogrammierungben.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
-
----
-
-**Zuletzt aktualisiert:** .12 für .NET  
-**Autor:** Aspose  
-
 ## FAQ
 
 ### Q1: Kann ich Aspose.3D für .NET mit anderen Programmiersprachen verwenden?
@@ -183,3 +146,31 @@ A4: Sie können eine temporäre Lizenz [hier](https://purchase.aspose.com/tempor
 ###ate werden zum Speichern von 3D‑Szenen unterstützt?
 
 A5: Aspose.3D unterstützt verschiedene Dateiformate, darunter FBX, STL und mehr. Weitere Informationen finden Sie in der [Dokumentation](https://reference.aspose.com/3d/net/).
+
+### Q5: Kann ich in andere Formate als FBX exportieren?
+
+A5: Ja, Aspose.3D unterstützt STL, OBJ, 3MF und viele weitere. Ändern Sie einfach das `FileFormat`‑Enum.
+
+### Q6: Wie wende ich Texturen anstelle von Vollfarben an?
+
+A6: Erstellen Sie ein `Texture`‑Objekt, weisenurdatei.
+
+ Möglichkeit, das Mesh zu animieren?**  
+A: Sie können Knotentransformationen über die Zeit hinweg mit den von Aspose.3D bereitgestellten `Animation`‑Klassen animieren.
+
+### Q7: Welche .NET‑Versionen sind kompatibel?
+
+A7: .NET Framework 4.5+, .NET Core 3.1+, .NET 5 und .NET 6 werden vollständig unterstützt.
+
+### Q8: Wo finde ich weiterführende Beispiele zum Mesh‑Erstellen?
+
+A8: Die offizielle Aspose.3D‑Dokumentation und das Beispiel‑Repository enthalten umfangreiche Beispiele.
+
+## Fazit
+
+Herzlichen Glückwunsch! Sie haben erfolgreich **gdie Szene als FBX speichert** mit Aspose.3D für .NET. Experimentieren Sie mit verschiedenen Geometrien, Materialien und Exportformaten, um Ihre 3D‑Grafikprogrammierungben.
+
+---
+
+**Zuletzt aktualisiert:** .12 für .NET  
+**Autor:** Aspose  

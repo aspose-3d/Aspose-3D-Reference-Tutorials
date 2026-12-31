@@ -9,10 +9,6 @@ url: /ru/net/geometry-and-hierarchy/transformation-node-quaternion/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Применение кватернионного вращения к уз3D для .NET
 
 ## Введение
@@ -176,10 +172,3 @@ Console.WriteLine("\nTransformation added successfully to node.\nFile saved at "
 **Последнее обновление:** 2026-01-22  
 **Тестировано с:** Aspose.3D 24.11 для .NET  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

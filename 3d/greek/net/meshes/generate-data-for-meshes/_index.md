@@ -7,10 +7,6 @@ weight: 20
 url: /el/net/meshes/generate-data-for-meshes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία κανονικών δεδομένων για πλέγματα
 
 ## Εισαγωγή
@@ -72,9 +68,3 @@ Console.WriteLine("\nNormal data generated successfully for all meshes.");
  Η πλήρης τεκμηρίωση είναι διαθέσιμη[εδώ](https://reference.aspose.com/3d/net/).
 ### Τι γίνεται αν χρειαστεί να αγοράσω άδεια χρήσης για το Aspose.3D;
  Μπορείτε να αγοράσετε άδεια από το[σελίδα αγοράς](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

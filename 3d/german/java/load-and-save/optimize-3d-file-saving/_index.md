@@ -10,10 +10,6 @@ url: /de/java/load-and-save/optimize-3d-file-saving/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Optimieren der 3D-Dateispeicherung in Java mit Aspose.3D SaveOptions
 
 ## Einleitung
@@ -150,19 +146,21 @@ A4: Verwenden Sie die Methode `setFileSystem(new DummyFileSystem())` in der Klas
 
 A5: Ja, nutzen Sie die Methode `setFileSystem(new LocalFileSystem(MyDir))` in der Klasse `ObjSaveOptions`, um Abhängigkeiten lokal zu speichern.
 
-## Häufig gestellte Fragen
+### Q6: Unterstützt Aspose.3D die Batch‑Konvertierung mehrerer Dateien zu FBX?
 
-**Q: Unterstützt Aspose.3D die Batch‑Konvertierung mehrerer Dateien zu FBX?**  
-A: Ja, Sie können durch eine Sammlung von `Scene`‑Objekten iterieren und für jede Datei `scene.save(..., new FbxSaveOptions())` aufrufen.
+A6: Ja, Sie können durch eine Sammlung von `Scene`‑Objekten iterieren und für jede Datei `scene.save(..., new FbxSaveOptions())` aufrufen.
 
-**Q: Kann ich eine Szene, die Animationen enthält, zu FBX konvertieren?**  
-A: Absolut. Aspose.3D bewahrt Animationsdaten, wenn Sie `FbxSaveOptions` verwenden. Stellen Sie lediglich sicher, dass die Quellszene animierte Knoten enthält.
+### Q7: Kann ich eine Szene, die Animationen enthält, zu FBX konvertieren?
 
-**Q: Gibt es eine Möglichkeit, die FBX‑Dateigröße zu reduzieren, ohne die Geometrie‑Qualität zu verlieren?**  
-A: Aktivieren Sie die Mesh‑Kompression über `FbxSaveOptions.setCompressionLevel(int)` und erwägen Sie die Quantisierung von Vertex‑Positionen mit `DracoSaveOptions`.
+A7: Absolut. Aspose.3D bewahrt Animationsdaten, wenn Sie `FbxSaveOptions` verwenden. Stellen Sie lediglich sicher, dass die Quellszene animierte Knoten enthält.
 
-**Q: Welches Lizenzmodell ist für den kommerziellen Einsatz erforderlich?**  
-A: Für die Produktion ist eine kostenpflichtige Aspose.3D‑Lizenz erforderlich. Eine kostenlose Evaluationslizenz steht für Entwicklung und Tests zur Verfügung.
+### Q8: Gibt es eine Möglichkeit, die FBX‑Dateigröße zu reduzieren, ohne die Geometrie‑Qualität zu verlieren?
+
+A8: Aktivieren Sie die Mesh‑Kompression über `FbxSaveOptions.setCompressionLevel(int)` und erwägen Sie die Quantisierung von Vertex‑Positionen mit `DracoSaveOptions`.
+
+### Q9: Welches Lizenzmodell ist für den kommerziellen Einsatz erforderlich?
+
+A9: Für die Produktion ist eine kostenpflichtige Aspose.3D‑Lizenz erforderlich. Eine kostenlose Evaluationslizenz steht für Entwicklung und Tests zur Verfügung.
 
 ## Fazit
 
@@ -173,10 +171,3 @@ Durch das Befolgen dieses umfassenden Tutorials haben Sie gelernt, **3D zu FBX z
 **Zuletzt aktualisiert:** 2026-02-25  
 **Getestet mit:** Aspose.3D for Java 24.11 (latest)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

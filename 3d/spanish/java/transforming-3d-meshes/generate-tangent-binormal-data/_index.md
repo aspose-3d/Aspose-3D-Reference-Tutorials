@@ -11,10 +11,6 @@ url: /es/java/transforming-3d-meshes/generate-tangent-binormal-data/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo triangular mallas y generar datos de tangente y binormal para mallas 3D en Java
 
 Crear gráficos 3‑D realistas a menudo depende de **cómo triangular una malla** y luego calcular las tangentes de la malla para un sombreado adecuado. En este tutorial aprenderás paso a paso cómo triangular una malla, generar datos de tangente y binormal, y guardar la escena actualizada — todo usando **Aspose.3D Java**. Al final, tendrás un flujo de trabajo sólido y listo para producción que podrás incorporar a cualquier pipeline 3‑D basado en Java.
@@ -62,7 +58,6 @@ MyDir = MyDir + "document.fbx";
 Scene scene = new Scene();
 scene.open(MyDir);
 ````
-
 
 > **Consejo profesional:** Reemplaza `"Your Document Directory"` con la ruta absoluta en tu máquina, y asegura que el nombre del archivo coincida con el archivo FBX real que deseas editar.
 
@@ -115,10 +110,3 @@ A: Abre el archivo exportado en un visor 3‑D que muestre atributos de vértice
 **Última actualización:** 2026-03-18  
 **Probado con:** Aspose.3D for Java 24.11  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

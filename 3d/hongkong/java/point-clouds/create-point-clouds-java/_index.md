@@ -33,10 +33,6 @@ url: /zh-hant/java/point-clouds/create-point-clouds-java/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中使用 Aspose 3D API 將網格轉換為點雲
 
 在許多圖形、模擬和資料視覺化專案中，您需要將 3D 網格轉換為 **點雲**。本教學示範如何使用 Java 的 **Aspose 3D API** **將網格轉換為點雲**，並將結果儲存為緊湊的 DRACO 檔案。完成後，您將擁有可直接供渲染引擎、AI 流程或 AR/VR 應用程式使用的點雲檔案，只需幾行程式碼。
@@ -133,15 +129,8 @@ A: 詳細的 API 參考文件可於[文件](https://reference.aspose.com/3d/java
 **測試環境：** Aspose.3D Java 24.12  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相關教學
 
 - [aspose 3d point cloud - 使用 Aspose.3D for Java 匯出 3D 場景為點雲](/3d/java/point-clouds/export-3d-scenes-point-clouds-java/)
 - [在 Java 中從球體產生 Aspose 3D 點雲](/3d/java/point-clouds/generate-point-clouds-spheres-java/)
 - [匯入 PLY 檔案 Java – 無縫載入 PLY 點雲](/3d/java/point-clouds/load-ply-point-clouds-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

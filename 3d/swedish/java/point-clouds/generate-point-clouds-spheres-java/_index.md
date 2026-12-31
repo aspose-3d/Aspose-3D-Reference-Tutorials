@@ -42,10 +42,6 @@ url: /sv/java/point-clouds/generate-point-clouds-spheres-java/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Generera Aspose 3D-punktmoln från sfärer i Java
 
 ## Introduktion
@@ -166,27 +162,20 @@ A: Absolut. three.js innehåller en Draco‑laddare som läser filen direkt för
 **Q: Måste jag anropa `opt.setCompressionLevel()` för bättre resultat?**  
 A: Standardnivån (5) fungerar för de flesta fall. Om filstorlek är kritisk, experimentera med värden mellan **0** (snabbast) och **10** (maximal kompression) för att balansera hastighet mot storlek.
 
-## FAQ:s
+**Q: Kan jag använda Aspose.3D gratis?**  
+A: Ja, du kan utforska Aspose.3D med en gratis provversion. Besök [here](https://releases.aspose.com/) för att komma igång.
 
-### Q1: Kan jag använda Aspose.3D gratis?
+**Q: Var kan jag hitta support för Aspose.3D?**  
+A: Du kan hitta support och ansluta till communityn på [Aspose.3D forum](https://forum.aspose.com/c/3d/18).
 
-A1: Ja, du kan utforska Aspose.3D med en gratis provversion. Besök [here](https://releases.aspose.com/) för att komma igång.
+**Q: Hur kan jag köpa Aspose.3D?**  
+A: Besök [purchase page](https://purchase.aspose.com/buy) för att köpa Aspose.3D och låsa upp dess fulla potential.
 
-### Q2: Var kan jag hitta support för Aspose.3D?
+**Q: Finns en tillfällig licens tillgänglig?**  
+A: Ja, du kan skaffa en tillfällig licens [here](https://purchase.aspose.com/temporary-license/) för dina utvecklingsbehov.
 
-A2: Du kan hitta support och ansluta till communityn på [Aspose.3D forum](https://forum.aspose.com/c/3d/18).
-
-### Q3: Hur kan jag köpa Aspose.3D?
-
-A3: Besök [purchase page](https://purchase.aspose.com/buy) för att köpa Aspose.3D och låsa upp dess fulla potential.
-
-### Q4: Finns en tillfällig licens tillgänglig?
-
-A4: Ja, du kan skaffa en tillfällig licens [here](https://purchase.aspose.com/temporary-license/) för dina utvecklingsbehov.
-
-### Q5: Var kan jag hitta dokumentationen?
-
-A5: Se den detaljerade [Aspose.3D Java documentation](https://reference.aspose.com/3d/java/) för omfattande information.
+**Q: Var kan jag hitta dokumentationen?**  
+A: Se den detaljerade [Aspose.3D Java documentation](https://reference.aspose.com/3d/java/) för omfattande information.
 
 ## Slutsats
 
@@ -226,15 +215,8 @@ FileFormat.DRACO.encode(sphere, "Your Document Directory" + "sphere.drc", opt);
 // ExEnd:5
 ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Relaterade handledningar
 
 - [Hur man konverterar mesh till punktmoln i Java med Aspose.3D](/3d/java/point-clouds/create-point-clouds-java/)
 - [Hur man exporterar PLY - punktmoln med Aspose.3D för Java](/3d/java/point-clouds/export-point-clouds-ply-java/)
 - [Hur man skapar sfär‑mesh i Java – komprimerar 3D‑mesh med Google Draco](/3d/java/3d-mesh-data/compress-meshes-google-draco/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -38,10 +38,6 @@ url: /ja/java/point-clouds/
 weight: 34
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # メッシュからポイントクラウドを作成し、JavaでPLYをロードする方法
 
 ## はじめに
@@ -165,8 +161,3 @@ A: `LoadOptions.setStreaming(true)` を有効にし、`PointCloudBuilder` を使
 - [Aspose.3D for Java で PLY をエクスポートする方法 - ポイントクラウド](/3d/java/point-clouds/export-point-clouds-ply-java/)
 - [aspose 3d ポイントクラウド - Aspose.3D for Java で 3D シーンをポイントクラウドとしてエクスポート](/3d/java/point-clouds/export-3d-scenes-point-clouds-java/)
 - [Aspose.3D でメッシュを効率的にデコードする – Java 3D グラフィックスライブラリ](/3d/java/point-clouds/decode-meshes-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

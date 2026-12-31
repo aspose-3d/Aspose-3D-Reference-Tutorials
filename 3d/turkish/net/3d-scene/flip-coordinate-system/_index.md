@@ -10,10 +10,6 @@ url: /tr/net/3d-scene/flip-coordinate-system/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.3D for .NET ile 3D Sahnelerde Koordinatları Nasıl Çevirirsiniz
 
 ## Giriş
@@ -128,10 +124,3 @@ Artık Aspose.3D for .NET kullanarak bir 3D sahnede **koordinatları nasıl çev
 **Son Güncelleme:** 2026-03-26  
 **Test Edilen Sürüm:** Aspose.3D for .NET (en son sürüm)  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

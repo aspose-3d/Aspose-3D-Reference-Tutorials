@@ -65,10 +65,6 @@ url: /ja/java/point-clouds/decode-meshes-java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ポイントクラウドからメッシュへ – Aspose.3D Javaでメッシュをデコード
 
 ## はじめに
@@ -187,19 +183,12 @@ A: できます。`Mesh` オブジェクトを取得したら、`mesh.save("outp
 **Q: ライブラリは GPU 加速レンダリングをサポートしていますか？**  
 A: レンダリングはご自身のエンジンで処理されます。Aspose.3D はファイル操作とメッシュ処理に焦点を当てており、レンダリング最適化はユーザー側に委ねられます。
 
-**Last Updated:** 2026-07-22  
-**Tested With:** Aspose.3D for Java (latest version)  
-**Author:** Aspose
+**最終更新日:** 2026-07-22  
+**テスト環境:** Aspose.3D for Java (latest version)  
+**作者:** Aspose
 
 ## 関連チュートリアル
 
 - [Java で Aspose.3D を使用してメッシュをポイントクラウドに変換する方法](/3d/java/point-clouds/create-point-clouds-java/)
 - [Java チュートリアル – Aspose.3D で 3D メッシュにポリゴンを作成する方法](/3d/java/transforming-3d-meshes/create-polygons-in-meshes/)
 - [Java でメッシュ法線を計算し、3D メッシュに法線を追加する方法 (Aspose.3D 使用)](/3d/java/3d-mesh-data/generate-mesh-data/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

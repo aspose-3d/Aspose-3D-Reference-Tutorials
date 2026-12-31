@@ -7,10 +7,6 @@ weight: 30
 url: /net/rendering/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rendering
 
 ## Introduction
@@ -22,12 +18,10 @@ Dive deep into the art of casting and receiving shadows in the realm of 3D rende
 
 [Read the tutorial: Casting and Receiving Shadows Tutorial](./cast-receive-shadows/)
 
-
 ## Capturing Viewports in 3D Scenes
 In this tutorial, we explored the process of capturing viewports in 3D scenes using Aspose.3D for .NET. Leveraging its powerful features, you can elevate your 3D graphics projects to new heights, providing captivating visual experiences.
 
 [Read the tutorial: Capturing Viewports in 3D Scenes](./capture-viewport/)
-
 
 ## Rendering 3D Model Image from Camera
 ### [Rendering 3D Model Image Tutorial](./render-3d-model-image/)
@@ -61,9 +55,3 @@ Enhance your 3D scenes with Aspose.3D for .NET! Learn how to apply a captivating
 Learn how to create stunning 3D panorama views using Aspose.3D for .NET. Follow our step-by-step guide for immersive scene rendering.
 ### [Rendering Scene into Cubemap with Six Faces](./render-scene-cubemap/)
 Create stunning cubemaps with Aspose.3D for .NET. Follow our step-by-step guide for rendering 3D scenes into captivating six-faced cubemaps.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

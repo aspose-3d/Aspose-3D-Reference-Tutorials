@@ -9,10 +9,6 @@ url: /th/java/linear-extrusion/performing-linear-extrusion/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง 3D Extrusion ด้วย Java และ Aspose.3D
 
 ## บทนำ
@@ -134,13 +130,6 @@ A5: มี, คุณสามารถเข้าถึง trial ฟรีไ�
 
 ---
 
-**Last Updated:** 2026-02-25  
-**Tested With:** Aspose.3D 24.12 for Java  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**อัปเดตล่าสุด:** 2026-02-25  
+**ทดสอบด้วย:** Aspose.3D 24.12 for Java  
+**ผู้เขียน:** Aspose  

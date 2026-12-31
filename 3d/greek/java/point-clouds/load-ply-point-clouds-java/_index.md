@@ -73,10 +73,6 @@ url: /el/java/point-clouds/load-ply-point-clouds-java/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # οπτικοποίηση σύννεφου σημείων ply – Φόρτωση αρχείων PLY σε Java
 
 ## Εισαγωγή
@@ -189,15 +185,8 @@ A: Ναι – ζητήστε προσωρινή άδεια **[here](https://purc
 **Δοκιμή με:** Aspose.3D for Java 24.11  
 **Συγγραφέας:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Σχετικά Μαθήματα
 
 - [Πώς να μετατρέψετε Mesh σε Point Cloud σε Java με το Aspose.3D](/3d/java/point-clouds/create-point-clouds-java/)
 - [Πώς να εξάγετε PLY - Point Clouds με το Aspose.3D for Java](/3d/java/point-clouds/export-point-clouds-ply-java/)
 - [Δημιουργία Aspose 3D Point Cloud από Σφαίρες σε Java](/3d/java/point-clouds/generate-point-clouds-spheres-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

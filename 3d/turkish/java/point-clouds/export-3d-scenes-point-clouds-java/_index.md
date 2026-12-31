@@ -44,10 +44,6 @@ url: /tr/java/point-clouds/export-3d-scenes-point-clouds-java/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 3D Sahneleri Aspose.3D for Java ile Nokta Bulutları Olarak Dışa Aktarma
 
 ## Giriş
@@ -159,16 +155,14 @@ A4: Aspose.3D topluluk forumunu [burada](https://forum.aspose.com/c/3d/18) ziyar
 **S5: Aspose.3D for Java satın almayı mı düşünüyorsunuz?**  
 A5: Satın alma seçeneklerini [burada](https://purchase.aspose.com/buy) inceleyin.
 
-## Sıkça Sorulan Sorular
+**S6: Dışa aktarılan OBJ nokta bulutunu Unity'de kullanabilir miyim?**  
+A6: Evet, Unity'nin OBJ içe aktarıcısı köşe verilerini okur, bu yüzden nokta bulutu bir dizi nokta olarak görünecektir.
 
-**S: Dışa aktarılan OBJ nokta bulutunu Unity'de kullanabilir miyim?**  
-Evet, Unity'nin OBJ içe aktarıcısı köşe verilerini okur, bu yüzden nokta bulutu bir dizi nokta olarak görünecektir.
+**S7: OBJ dosyasını görselleştirirken nokta boyutunu kontrol etmenin bir yolu var mı?**  
+A7: Nokta boyutu bir render ayarıdır; içe aktardıktan sonra görüntüleyicinizde veya grafik motorunuzda ayarlayabilirsiniz.
 
-**S: OBJ dosyasını görselleştirirken nokta boyutunu kontrol etmenin bir yolu var mı?**  
-Nokta boyutu bir render ayarıdır; içe aktardıktan sonra görüntüleyicinizde veya grafik motorunuzda ayarlayabilirsiniz.
-
-**S: Aspose.3D, PLY gibi diğer nokta‑bulut formatlarını destekliyor mu?**  
-Şu anda nokta‑bulutu dışa aktarımı için yalnızca OBJ desteklenmektedir; gerekirse OBJ'yi üçüncü‑taraf araçlarla PLY'ye dönüştürebilirsiniz.
+**S8: Aspose.3D, PLY gibi diğer nokta‑bulut formatlarını destekliyor mu?**  
+A8: Şu anda nokta‑bulutu dışa aktarımı için yalnızca OBJ desteklenmektedir; gerekirse OBJ'yi üçüncü‑taraf araçlarla PLY'ye dönüştürebilirsiniz.
 
 ---
 
@@ -176,15 +170,8 @@ Nokta boyutu bir render ayarıdır; içe aktardıktan sonra görüntüleyicinizd
 **Test Edilen Versiyon:** Aspose.3D for Java 24.12  
 **Yazar:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## İlgili Öğreticiler
 
 - [Java'da Aspose.3D ile Mesh'i Nokta Bulutuna Dönüştürme](/3d/java/point-clouds/create-point-clouds-java/)
 - [Aspose.3D for Java ile PLY - Nokta Bulutlarını Dışa Aktarma](/3d/java/point-clouds/export-point-clouds-ply-java/)
 - [Java – PLY Dosyasını İçe Aktar – PLY Nokta Bulutlarını Sorunsuz Yükle](/3d/java/point-clouds/load-ply-point-clouds-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -9,10 +9,6 @@ url: /zh-hant/java/load-and-save/customize-3d-file-loading/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 翻轉座標系統 – 使用 Aspose.3D 在 Java 中自訂 3D 檔案載入
 
 在不斷演變的 3D 設計與開發領域中，匯入模型時 **翻轉座標系統** 是常見需求。無論您是將資產從右手座標系轉換為左手座標系，或是需要將模型與引擎的軸向慣例對齊，Aspose.3D for Java 都能提供細緻的控制。本教學將帶您了解如何使用 Aspose.3D 的 `LoadOptions` **自訂 3D 匯入**，涵蓋最常見的格式，如 3DS、OBJ、STL、U3D、glTF、PLY、X，以及可選的 FBX。
@@ -185,10 +181,3 @@ A5：是的，請於 [此處](https://purchase.aspose.com/temporary-license/) �
 **最後更新：** 2026-02-25  
 **測試環境：** Aspose.3D for Java 24.11 (latest)  
 **作者：** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

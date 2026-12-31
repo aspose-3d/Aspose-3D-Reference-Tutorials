@@ -40,10 +40,6 @@ url: /tr/java/point-clouds/
 weight: 34
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mesh'ten Nokta Bulutu Oluşturma ve Java'da PLY Yükleme
 
 ## Giriş
@@ -153,9 +149,3 @@ C: `LoadOptions.setStreaming(true)`'ı etkinleştirin ve noktaları toplu işlem
 - [Aspose.3D for Java ile PLY - Nokta Bulutlarını Dışa Aktarma](/3d/java/point-clouds/export-point-clouds-ply-java/)
 - [Aspose.3D for Java ile 3D Sahneleri Nokta Bulutu Olarak Dışa Aktarma](/3d/java/point-clouds/export-3d-scenes-point-clouds-java/)
 - [Aspose.3D ile Mesh'leri Verimli Şekilde Çözümleme – java 3d grafik kütüphanesi](/3d/java/point-clouds/decode-meshes-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

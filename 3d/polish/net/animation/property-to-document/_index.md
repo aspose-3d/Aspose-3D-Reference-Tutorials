@@ -10,10 +10,6 @@ url: /pl/net/animation/property-to-document/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak animować sześcian w scenach 3D przy użyciu Aspose.3D dla .NET
 
 ## Wprowadzenie
@@ -181,19 +177,21 @@ A4: Odwiedź [forum Aspose.3D](https://forum.aspose.com/c/3d/18) w celu uzyskani
 
 A5: Tak, możesz uzyskać tymczasową licencję [tutaj](https://purchase.aspose.com/temporary-license/).
 
-## Dodatkowe FAQ (optymalizowane AI)
+### Q6: Czy mogę animować inne właściwości, takie jak rotacja lub skalowanie?
 
-**Q: Czy mogę animować inne właściwości, takie jak rotacja lub skalowanie?**  
-A: Oczywiście. Użyj `cube1.Transform.FindProperty("Rotation")` lub `"Scale"` i wiąż sekwencje klatek kluczowych w ten sam sposób.
+A6: Oczywiście. Użyj `cube1.Transform.FindProperty("Rotation")` lub `"Scale"` i wiąż sekwencje klatek kluczowych w ten sam sposób.
 
-**Q: Czy Aspose.3D obsługuje typy interpolacji klatek kluczowych inne niż Bezier i Linear?**  
-A: Tak, obsługuje także `Interpolation.Step` i `Interpolation.Cubic` dla większej kontroli.
+### Q7: Czy Aspose.3D obsługuje typy interpolacji klatek kluczowych inne niż Bezier i Linear?
 
-**Q: Jak mogę podglądnąć animację przed eksportem?**  
-A: Aspose.3D udostępnia prosty podgląd w swoim API; alternatywnie, załaduj wyeksportowany FBX do przeglądarki 3D, takiej jak Autodesk FBX Review.
+A7: Tak, obsługuje także `Interpolation.Step` i `Interpolation.Cubic` dla większej kontroli.
 
-**Q: Czy można animować wiele sześcianów jednocześnie?**  
-A: Utwórz osobne węzły dla każdego sześcianu, pobierz ich odpowiednie właściwości i wiąż niezależne sekwencje klatek kluczowych.
+### Q8: Jak mogę podglądnąć animację przed eksportem?
+
+A8: Aspose.3D udostępnia prosty podgląd w swoim API; alternatywnie, załaduj wyeksportowany FBX do przeglądarki 3D, takiej jak Autodesk FBX Review.
+
+### Q9: Czy można animować wiele sześcianów jednocześnie?
+
+A9: Utwórz osobne węzły dla każdego sześcianu, pobierz ich odpowiednie właściwości i wiąż niezależne sekwencje klatek kluczowych.
 
 ## Podsumowanie
 
@@ -201,13 +199,6 @@ Gratulacje! Właśnie opanowałeś **jak animować sześcian** w scenie 3D przy 
 
 ---
 
-**Last Updated:** 2026-03-28  
-**Tested With:** Aspose.3D 24.11 for .NET  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Ostatnia aktualizacja:** 2026-03-28  
+**Testowano z:** Aspose.3D 24.11 for .NET  
+**Autor:** Aspose  

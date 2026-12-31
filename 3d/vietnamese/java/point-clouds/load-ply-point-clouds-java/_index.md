@@ -72,10 +72,6 @@ url: /vi/java/point-clouds/load-ply-point-clouds-java/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hiển thị đám mây điểm ply – Tải tệp PLY trong Java
 
 ## Giới thiệu
@@ -195,15 +191,8 @@ A: Có – yêu cầu giấy phép tạm thời **[đây](https://purchase.aspos
 **Kiểm thử với:** Aspose.3D for Java 24.11  
 **Tác giả:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Hướng dẫn liên quan
 
 - [Cách chuyển Mesh sang Point Cloud trong Java với Aspose.3D](/3d/java/point-clouds/create-point-clouds-java/)
 - [Cách xuất PLY - Point Clouds với Aspose.3D cho Java](/3d/java/point-clouds/export-point-clouds-ply-java/)
 - [Tạo Aspose 3D Point Cloud từ các Sphere trong Java](/3d/java/point-clouds/generate-point-clouds-spheres-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

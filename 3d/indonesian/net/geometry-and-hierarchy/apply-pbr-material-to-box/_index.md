@@ -16,10 +16,6 @@ url: /id/net/geometry-and-hierarchy/apply-pbr-material-to-box/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menerapkan Material PBR ke Kotak
 
 ## Pendahuluan
@@ -140,8 +136,3 @@ Menjelajahi grafis 3D dengan Aspose.3D for .NET membuka pintu ke kemungkinan kre
 **Terakhir Diperbarui:** 2026-04-12  
 **Diuji Dengan:** Aspose.3D 24.11 for .NET  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

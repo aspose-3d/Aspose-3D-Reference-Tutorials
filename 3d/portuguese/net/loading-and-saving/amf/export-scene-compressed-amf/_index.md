@@ -7,10 +7,6 @@ weight: 11
 url: /pt/net/loading-and-saving/amf/export-scene-compressed-amf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exportando cena 3D para formato AMF compactado
 
 ## Introdução
@@ -104,9 +100,3 @@ A4: Aspose.3D foi projetado para lidar com cenas de complexidade variada e não 
 ### P5: Onde posso encontrar suporte adicional e discussões na comunidade?
 
  A5: Visite o[Fórum Aspose.3D](https://forum.aspose.com/c/3d/18) para apoio e discussões.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

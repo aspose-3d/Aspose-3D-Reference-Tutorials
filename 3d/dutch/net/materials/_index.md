@@ -7,10 +7,6 @@ weight: 28
 url: /nl/net/materials/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Materialen
 
 ## Invoering
@@ -37,9 +33,3 @@ Ontgrendel vandaag nog het potentieel van Aspose.3D voor .NET. Download de bibli
 Creëer betoverende 3D-scènes met ingebedde texturen met behulp van Aspose.3D voor .NET. Volg onze stapsgewijze handleiding voor verbluffende resultaten.
 ### [Ingebedde texturen dumpen](./dump-embedded-textures/)
 Ontgrendel de geheimen van ingebedde texturen in 3D-modellen met Aspose.3D voor .NET. Duik in onze stap-voor-stap handleiding voor een naadloze integratie. Download nu uw gratis proefversie!
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

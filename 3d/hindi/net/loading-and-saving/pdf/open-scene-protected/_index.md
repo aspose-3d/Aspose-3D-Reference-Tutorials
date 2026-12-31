@@ -7,10 +7,6 @@ weight: 17
 url: /hi/net/loading-and-saving/pdf/open-scene-protected/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # संरक्षित पीडीएफ से प्रारंभिक दृश्य
 
 ## परिचय
@@ -103,9 +99,3 @@ A1: हाँ, Aspose.3D आपकी परियोजनाओं में �
 ### Q5: क्या मुझे परीक्षण के लिए अस्थायी लाइसेंस की आवश्यकता है?
 
  A5: हाँ, यदि आपको परीक्षण उद्देश्यों के लिए अस्थायी लाइसेंस की आवश्यकता है, तो आप एक प्राप्त कर सकते हैं[यहाँ](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

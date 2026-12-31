@@ -7,10 +7,6 @@ weight: 21
 url: /hi/net/geometry-and-hierarchy/transformation-node-matrix/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ट्रांसफ़ॉर्मेशन मैट्रिक्स द्वारा ट्रांसफ़ॉर्मिंग नोड
 
 ## परिचय
@@ -118,9 +114,3 @@ Console.WriteLine("\nTransformation added successfully to node.\nFile saved at "
 ### Q5: मैं कहां से सहायता मांग सकता हूं या Aspose.3D समुदाय से जुड़ सकता हूं?
 
  A5: पर जाएँ[Aspose.3D फोरम](https://forum.aspose.com/c/3d/18) Aspose.3D का उपयोग करके प्रश्न पूछने, अनुभव साझा करने और अन्य डेवलपर्स से जुड़ने के लिए।
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

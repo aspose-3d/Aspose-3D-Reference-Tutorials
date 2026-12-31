@@ -72,10 +72,6 @@ url: /th/java/3d-mesh-data/generate-mesh-data/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีคำนวณเวกเตอร์ปกติของเมชและเพิ่มลงในเมช 3 มิติด้วย Java โดยใช้ Aspose.3D
 
 ## บทนำ  
@@ -220,11 +216,3 @@ A: ได้, Aspose.3D มี `PolygonModifier.generateTangentBinormal(mesh)` �
 - [วิธีตั้งค่า Normal บนวัตถุ 3D ใน Java ด้วย Aspose.3D Java API](/3d/java/geometry/set-up-normals-on-3d-objects/)
 - [วิธีทำให้เมชเป็นรูปสามเหลี่ยมและสร้างข้อมูล Tangent และ Binormal สำหรับเมช 3D ใน Java](/3d/java/transforming-3d-meshes/generate-tangent-binormal-data/)
 - [เรียนรู้วิธีสร้างพิกัด UV ใน Java – สร้าง UV สำหรับโมเดล 3D ด้วย Aspose.3D](/3d/java/polygon/generate-uv-coordinates/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

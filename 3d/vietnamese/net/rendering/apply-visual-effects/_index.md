@@ -7,10 +7,6 @@ weight: 10
 url: /vi/net/rendering/apply-visual-effects/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Áp dụng hiệu ứng hình ảnh trong chế độ xem 3D
 
 ## Giới thiệu
@@ -185,9 +181,3 @@ Câu trả lời 4: Aspose.3D cung cấp nhiều hiệu ứng xử lý hậu k�
 ### Câu hỏi 5: Tôi có thể sử dụng Aspose.3D cho các dự án thương mại không?
 
  Câu trả lời 5: Có, bạn có thể sử dụng Aspose.3D cho mục đích thương mại. Tham khảo đến[trang mua hàng](https://purchase.aspose.com/buy) để biết chi tiết cấp phép.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

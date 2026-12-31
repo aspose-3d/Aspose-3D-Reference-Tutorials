@@ -14,10 +14,6 @@ keywords:
 - save scene as fbx
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to create cube scenes with Aspose.3D for .NET
 
 ## Introduction
@@ -166,10 +162,3 @@ In this guide we demonstrated **how to create cube** scenes step by step, from i
 **Last Updated:** 2026-04-12  
 **Tested With:** Aspose.3D for .NET 24.11 (latest at time of writing)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

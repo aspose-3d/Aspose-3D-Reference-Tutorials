@@ -8,10 +8,6 @@ url: /ar/net/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تطبيق PBR – تحويل النص إلى شبكة باستخدام Aspose.3D لـ .NET
 
 ## مقدمة
@@ -115,10 +111,3 @@ weight: 10
 **آخر تحديث:** 2026-03-28  
 **تم الاختبار مع:** Aspose.3D 24.12 for .NET  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

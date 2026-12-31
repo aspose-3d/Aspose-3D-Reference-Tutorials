@@ -46,10 +46,6 @@ url: /zh-hant/java/cylinders/creating-fan-cylinders/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.3D for Java 建立圓柱風扇形狀
 
 ## 簡介
@@ -194,11 +190,3 @@ A: 前往 [here](https://purchase.aspose.com/temporary-license/) 取得臨時授
 - [如何使用 Aspose.3D for Java 建立圓柱模型](/3d/java/cylinders/)
 - [Aspose 臨時授權 – 建立帶偏移頂部的圓柱（Java）](/3d/java/cylinders/creating-cylinders-with-offset-top/)
 - [如何變更平面方向並在 Java 中匯出 OBJ](/3d/java/3d-scenes-and-models/change-plane-orientation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

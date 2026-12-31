@@ -67,10 +67,6 @@ url: /java/cylinders/creating-cylinders-with-offset-top/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create offset cylinders in Java with an Aspose temporary license
 
 ## Introduction
@@ -234,17 +230,8 @@ A: Yes, an **aspose temporary license** can be obtained for evaluation **[tempor
 
 ---
 
-
-
 ## Related tutorials
 
 - [How to Create Cylinder Models with Aspose.3D for Java](/3d/java/cylinders/)
 - [How to create cylinder fan shape using Aspose.3D for Java](/3d/java/cylinders/creating-fan-cylinders/)
 - [Create Child Nodes and Export FBX in Java with Aspose.3D](/3d/java/geometry/build-node-hierarchies/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

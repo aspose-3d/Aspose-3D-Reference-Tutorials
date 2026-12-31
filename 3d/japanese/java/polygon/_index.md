@@ -48,10 +48,6 @@ url: /ja/java/polygon/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaによる3Dモデルのポリゴン操作
 
 ## はじめに
@@ -139,11 +135,3 @@ A: OBJ、FBX、glTF、拡張 STL 形式を使用した STL は、すべて Aspos
 - [Java 3D モデル向け UV 座標の作成方法](/3d/java/polygon/generate-uv-coordinates/)
 - [UV を適用して 3D オブジェクトにテクスチャを貼る方法 – Java と Aspose.3D](/3d/java/geometry/apply-uv-coordinates-to-3d-objects/)
 - [Aspose の使い方 – Java 3D でポリゴンを三角形に変換](/3d/java/polygon/convert-polygons-triangles/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

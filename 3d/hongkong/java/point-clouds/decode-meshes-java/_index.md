@@ -64,10 +64,6 @@ url: /zh-hant/java/point-clouds/decode-meshes-java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Point Cloud to Mesh – 使用 Aspose.3D Java 解碼 Mesh
 
 ## 介紹
@@ -195,10 +191,3 @@ A: 渲染由您自己的引擎負責；Aspose.3D 專注於檔案操作與 mesh �
 - [如何在 Java 使用 Aspose.3D 將 Mesh 轉換為 Point Cloud](/3d/java/point-clouds/create-point-clouds-java/)
 - [如何在 3D Mesh 中建立多邊形 – Java 教學使用 Aspose.3D](/3d/java/transforming-3d-meshes/create-polygons-in-meshes/)
 - [如何計算 Mesh 法線並將法線加入 3D Mesh – Java（使用 Aspose.3D）](/3d/java/3d-mesh-data/generate-mesh-data/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

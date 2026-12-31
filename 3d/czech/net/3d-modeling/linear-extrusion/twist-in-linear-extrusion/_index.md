@@ -9,10 +9,6 @@ url: /cs/net/3d-modeling/linear-extrusion/twist-in-linear-extrusion/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit extruzi s otáčením v lineární extruzi
 
 ## Úvod
@@ -146,10 +142,3 @@ A: Připojte se ke komunitě Aspose.3D na **[Aspose fóru](https://forum.aspose.
 **Poslední aktualizace:** 2026-03-23  
 **Testováno s:** Aspose.3D 24.11 pro .NET  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
