@@ -135,6 +135,6 @@ A: Die Dokumentation liefert plattformspezifische Beispiele für JavaFX, Swing u
 
 ## Verwandte Tutorials
 
-- [Mesh mit Aspose Java erstellen – 3D‑Knoten mit Euler‑Winkeln transformieren](/3d/java/geometry/transform-3d-nodes-with-euler-angles/)
+- Mesh mit Aspose Java erstellen – 3D‑Knoten mit Euler‑Winkeln transformieren
 - [Java 3D‑Grafik‑Tutorial – Matrizen verketten Aspose.3D](/3d/java/geometry/transform-3d-nodes-with-matrices/)
 - [Wie man Polygone in 3D‑Meshes erstellt – Java‑Tutorial mit Aspose.3D](/3d/java/transforming-3d-meshes/create-polygons-in-meshes/)

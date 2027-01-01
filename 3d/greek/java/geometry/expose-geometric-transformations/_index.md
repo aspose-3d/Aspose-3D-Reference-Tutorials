@@ -161,6 +161,6 @@ System.out.println(n.evaluateGlobalTransform(false));
 
 ## Σχετικά Μαθήματα
 
-- [Δημιουργία Mesh Aspose Java – Μετασχηματισμός 3D Κόμβων με Γωνίες Euler](/3d/java/geometry/transform-3d-nodes-with-euler-angles/)
+- Δημιουργία Mesh Aspose Java – Μετασχηματισμός 3D Κόμβων με Γωνίες Euler
 - [Δημιουργία 3D Σκηνής Java με Aspose 3D Java](/3d/java/3d-scenes-and-models/)
 - [Ενσωμάτωση Υφής FBX σε Java – Εφαρμογή Υλικών σε 3D Αντικείμενα με Aspose.3D](/3d/java/geometry/apply-pbr-materials-to-objects/)

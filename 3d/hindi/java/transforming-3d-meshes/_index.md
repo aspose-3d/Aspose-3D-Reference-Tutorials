@@ -135,6 +135,6 @@ A: दस्तावेज़ीकरण JavaFX, Swing, और Android के 
 
 ## संबंधित ट्यूटोरियल्स
 
-- [Mesh बनाएं Aspose Java – Euler एंगल्स के साथ 3D नोड्स को ट्रांसफ़ॉर्म करें](/3d/java/geometry/transform-3d-nodes-with-euler-angles/)
+- Mesh बनाएं Aspose Java – Euler एंगल्स के साथ 3D नोड्स को ट्रांसफ़ॉर्म करें
 - [java 3d graphics tutorial – मैट्रिसेज़ को जोड़ें Aspose.3D](/3d/java/geometry/transform-3d-nodes-with-matrices/)
 - [3D मेष में बहुभुज कैसे बनाएं – Aspose.3D के साथ जावा ट्यूटोरियल](/3d/java/transforming-3d-meshes/create-polygons-in-meshes/)

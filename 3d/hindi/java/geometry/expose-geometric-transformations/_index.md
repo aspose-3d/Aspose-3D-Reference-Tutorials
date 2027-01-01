@@ -161,6 +161,6 @@ A: परीक्षण उद्देश्यों के लिए एक 
 
 ## संबंधित ट्यूटोरियल
 
-- [Mesh बनाएं Aspose Java – Euler एंगल्स के साथ 3D नोड्स को ट्रांसफ़ॉर्म करें](/3d/java/geometry/transform-3d-nodes-with-euler-angles/)
+- Mesh बनाएं Aspose Java – Euler एंगल्स के साथ 3D नोड्स को ट्रांसफ़ॉर्म करें
 - [Aspose 3D Java के साथ 3D सीन बनाएं Java](/3d/java/3d-scenes-and-models/)
 - [Java में FBX टेक्सचर एम्बेड करें – Aspose.3D के साथ 3D ऑब्जेक्ट्स पर मैटेरियल लागू करें](/3d/java/geometry/apply-pbr-materials-to-objects/)

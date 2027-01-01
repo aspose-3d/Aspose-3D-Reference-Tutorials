@@ -159,6 +159,6 @@ A: Lấy [temporary license](https://purchase.aspose.com/temporary-license/) cho
 
 ## Hướng dẫn liên quan
 
-- [Tạo Mesh Aspose Java – Biến đổi Node 3D với Góc Euler](/3d/java/geometry/transform-3d-nodes-with-euler-angles/)
+- Tạo Mesh Aspose Java – Biến đổi Node 3D với Góc Euler
 - [Tạo Cảnh 3D Java với Aspose 3D Java](/3d/java/3d-scenes-and-models/)
 - [Nhúng Texture FBX trong Java – Áp dụng Vật liệu cho Đối tượng 3D với Aspose.3D](/3d/java/geometry/apply-pbr-materials-to-objects/)

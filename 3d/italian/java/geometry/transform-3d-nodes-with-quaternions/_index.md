@@ -182,4 +182,4 @@ A: Sì. Crea un oggetto `Animation`, aggiungi i fotogrammi chiave alla trasforma
 
 - [Come esportare la scena in FBX e recuperare le informazioni della scena 3D in Java](/3d/java/3d-scenes-and-models/get-scene-information/)
 - [Converti 3D in FBX e ottimizza il salvataggio in Java con Aspose.3D](/3d/java/load-and-save/optimize-3d-file-saving/)
-- [Crea Mesh Aspose Java – Trasforma nodi 3D con angoli di Eulero](/3d/java/geometry/transform-3d-nodes-with-euler-angles/)
+- Crea Mesh Aspose Java – Trasforma nodi 3D con angoli di Eulero

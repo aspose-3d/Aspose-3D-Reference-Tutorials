@@ -183,4 +183,4 @@ A: Да. Создайте объект `Animation`, добавьте ключе�
 
 - [Как экспортировать сцену в FBX и получить информацию о 3D сцене на Java](/3d/java/3d-scenes-and-models/get-scene-information/)
 - [Конвертировать 3D в FBX и оптимизировать сохранение в Java с Aspose.3D](/3d/java/load-and-save/optimize-3d-file-saving/)
-- [Создать Mesh Aspose Java – Преобразовать 3D узлы с помощью углов Эйлера](/3d/java/geometry/transform-3d-nodes-with-euler-angles/)
+- Создать Mesh Aspose Java – Преобразовать 3D узлы с помощью углов Эйлера

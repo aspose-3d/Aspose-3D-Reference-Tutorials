@@ -160,6 +160,6 @@ A: Obtenha uma [licença temporária](https://purchase.aspose.com/temporary-lice
 
 ## Tutoriais Relacionados
 
-- [Criar Malha Aspose Java – Transformar Nós 3D com Ângulos de Euler](/3d/java/geometry/transform-3d-nodes-with-euler-angles/)
+- Criar Malha Aspose Java – Transformar Nós 3D com Ângulos de Euler
 - [Criar Cena 3D Java com Aspose 3D Java](/3d/java/3d-scenes-and-models/)
 - [Incorporar Textura FBX em Java – Aplicar Materiais a Objetos 3D com Aspose.3D](/3d/java/geometry/apply-pbr-materials-to-objects/)

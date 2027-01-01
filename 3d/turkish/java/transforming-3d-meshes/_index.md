@@ -136,6 +136,6 @@ A: Dokümantasyon, JavaFX, Swing ve Android için platforma özgü örnekler sun
 
 ## İlgili Öğreticiler
 
-- [Aspose Java Mesh Oluştur – Euler Açılarla 3D Düğümleri Dönüştürme](/3d/java/geometry/transform-3d-nodes-with-euler-angles/)
+- Aspose Java Mesh Oluştur – Euler Açılarla 3D Düğümleri Dönüştürme
 - [java 3d graphics tutorial – Matrisleri Birleştirme Aspose.3D](/3d/java/geometry/transform-3d-nodes-with-matrices/)
 - [3D Mesh'lerde Poligon Oluşturma – Aspose.3D ile Java Öğreticisi](/3d/java/transforming-3d-meshes/create-polygons-in-meshes/)

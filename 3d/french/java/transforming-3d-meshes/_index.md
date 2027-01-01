@@ -137,6 +137,6 @@ A : The documentation provides platform‑specific examples for JavaFX, Swing,
 
 ## Tutoriels associés
 
-- [Créer un maillage Aspose Java – Transformer les nœuds 3D avec des angles d’Euler](/3d/java/geometry/transform-3d-nodes-with-euler-angles/)
+- Créer un maillage Aspose Java – Transformer les nœuds 3D avec des angles d’Euler
 - [tutoriel java 3d graphics – Concaténer les matrices Aspose.3D](/3d/java/geometry/transform-3d-nodes-with-matrices/)
 - [Comment créer des polygones dans des maillages 3D – Tutoriel Java avec Aspose.3D](/3d/java/transforming-3d-meshes/create-polygons-in-meshes/)

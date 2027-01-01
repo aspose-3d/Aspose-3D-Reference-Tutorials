@@ -135,6 +135,6 @@ A: A documentação fornece exemplos específicos por plataforma para JavaFX, Sw
 
 ## Tutoriais Relacionados
 
-- [Criar Malha Aspose Java – Transformar Nós 3D com Ângulos de Euler](/3d/java/geometry/transform-3d-nodes-with-euler-angles/)
+- Criar Malha Aspose Java – Transformar Nós 3D com Ângulos de Euler
 - [Tutorial de Gráficos 3D Java – Concatenar Matrizes Aspose.3D](/3d/java/geometry/transform-3d-nodes-with-matrices/)
 - [Como Criar Polígonos em Malhas 3D – Tutorial Java com Aspose.3D](/3d/java/transforming-3d-meshes/create-polygons-in-meshes/)

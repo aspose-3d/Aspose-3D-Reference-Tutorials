@@ -135,6 +135,6 @@ A: The documentation provides platform‑specific examples for JavaFX, Swing, an
 
 ## Tutoriales relacionados
 
-- [Crear malla Aspose Java – Transformar nodos 3D con ángulos de Euler](/3d/java/geometry/transform-3d-nodes-with-euler-angles/)
+- Crear malla Aspose Java – Transformar nodos 3D con ángulos de Euler
 - [tutorial de gráficos 3d java – Concatenar matrices Aspose.3D](/3d/java/geometry/transform-3d-nodes-with-matrices/)
 - [Cómo crear polígonos en mallas 3D – Tutorial Java con Aspose.3D](/3d/java/transforming-3d-meshes/create-polygons-in-meshes/)

@@ -160,6 +160,6 @@ A: Verkrijg een [tijdelijke licentie](https://purchase.aspose.com/temporary-lice
 
 ## Gerelateerde Tutorials
 
-- [Mesh maken Aspose Java – 3D Nodes Transformeren met Euler Hoeken](/3d/java/geometry/transform-3d-nodes-with-euler-angles/)
+- Mesh maken Aspose Java – 3D Nodes Transformeren met Euler Hoeken
 - [3D Scène maken Java met Aspose 3D Java](/3d/java/3d-scenes-and-models/)
 - [Texture FBX Inbedden in Java – Materialen Toepassen op 3D Objecten met Aspose.3D](/3d/java/geometry/apply-pbr-materials-to-objects/)

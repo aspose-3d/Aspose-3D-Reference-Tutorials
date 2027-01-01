@@ -184,4 +184,4 @@ A: Sí. Crea un objeto `Animation`, agrega fotogramas clave a la transformación
 
 - [Cómo exportar escena a FBX y recuperar información de escena 3D en Java](/3d/java/3d-scenes-and-models/get-scene-information/)
 - [Convertir 3D a FBX y optimizar el guardado en Java con Aspose.3D](/3d/java/load-and-save/optimize-3d-file-saving/)
-- [Crear malla Aspose Java – Transformar nodos 3D con ángulos de Euler](/3d/java/geometry/transform-3d-nodes-with-euler-angles/)
+- Crear malla Aspose Java – Transformar nodos 3D con ángulos de Euler

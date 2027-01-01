@@ -158,6 +158,6 @@ A: Získejte [dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 
 ## Související tutoriály
 
-- [Vytvořit Mesh Aspose Java – Transformace 3D uzlů pomocí Eulerových úhlů](/3d/java/geometry/transform-3d-nodes-with-euler-angles/)
+- Vytvořit Mesh Aspose Java – Transformace 3D uzlů pomocí Eulerových úhlů
 - [Vytvořit 3D scénu v Javě s Aspose 3D Java](/3d/java/3d-scenes-and-models/)
 - [Vložit texturu FBX v Javě – Použít materiály na 3D objekty s Aspose.3D](/3d/java/geometry/apply-pbr-materials-to-objects/)

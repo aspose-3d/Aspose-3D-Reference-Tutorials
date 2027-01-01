@@ -187,4 +187,4 @@ A: हाँ। एक `Animation` ऑब्जेक्ट बनाएं, न
 
 - [जावा में सीन को FBX में एक्सपोर्ट करने और 3D सीन जानकारी प्राप्त करने का तरीका](/3d/java/3d-scenes-and-models/get-scene-information/)
 - [Aspose.3D के साथ जावा में 3D को FBX में परिवर्तित करें और सेविंग को ऑप्टिमाइज़ करें](/3d/java/load-and-save/optimize-3d-file-saving/)
-- [Aspose Java – ईयूलर एंगल्स के साथ 3D नोड्स को ट्रांसफ़ॉर्म करें](/3d/java/geometry/transform-3d-nodes-with-euler-angles/)
+- Aspose Java – ईयूलर एंगल्स के साथ 3D नोड्स को ट्रांसफ़ॉर्म करें

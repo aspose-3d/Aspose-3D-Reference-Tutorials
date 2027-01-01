@@ -183,4 +183,4 @@ System.out.println("\nTransformation added successfully to node.\nFile saved at 
 
 - [كيفية تصدير المشهد إلى FBX واسترجاع معلومات المشهد ثلاثي الأبعاد في جافا](/3d/java/3d-scenes-and-models/get-scene-information/)
 - [تحويل 3D إلى FBX وتحسين الحفظ في جافا باستخدام Aspose.3D](/3d/java/load-and-save/optimize-3d-file-saving/)
-- [إنشاء شبكة Aspose Java – تحويل عقد 3D باستخدام زوايا أويلر](/3d/java/geometry/transform-3d-nodes-with-euler-angles/)
+- إنشاء شبكة Aspose Java – تحويل عقد 3D باستخدام زوايا أويلر

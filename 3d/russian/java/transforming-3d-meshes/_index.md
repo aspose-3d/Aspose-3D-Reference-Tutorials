@@ -135,6 +135,6 @@ A: The documentation provides platform‑specific examples for JavaFX, Swing, an
 
 ## Похожие учебники
 
-- [Создание сетки Aspose Java — трансформация 3D‑узлов с помощью углов Эйлера](/3d/java/geometry/transform-3d-nodes-with-euler-angles/)
+- Создание сетки Aspose Java — трансформация 3D‑узлов с помощью углов Эйлера
 - [java 3d graphics tutorial – объединение матриц Aspose.3D](/3d/java/geometry/transform-3d-nodes-with-matrices/)
 - [Как создать полигоны в 3D‑сетках — учебник Java с Aspose.3D](/3d/java/transforming-3d-meshes/create-polygons-in-meshes/)

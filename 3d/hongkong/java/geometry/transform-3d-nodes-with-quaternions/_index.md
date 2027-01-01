@@ -183,4 +183,4 @@ A: 可以。建立 `Animation` 物件，將關鍵影格加入節點的變換，�
 
 - [如何在 Java 中匯出場景為 FBX 並取得 3D 場景資訊](/3d/java/3d-scenes-and-models/get-scene-information/)
 - [在 Java 使用 Aspose.3D 將 3D 轉換為 FBX 並最佳化儲存](/3d/java/load-and-save/optimize-3d-file-saving/)
-- [建立 Mesh Aspose Java – 使用歐拉角轉換 3D 節點](/3d/java/geometry/transform-3d-nodes-with-euler-angles/)
+- 建立 Mesh Aspose Java – 使用歐拉角轉換 3D 節點

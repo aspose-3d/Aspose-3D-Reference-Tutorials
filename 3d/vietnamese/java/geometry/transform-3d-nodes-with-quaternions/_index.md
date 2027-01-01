@@ -183,4 +183,4 @@ A: Có. Tạo một đối tượng `Animation`, thêm các keyframe vào biến
 
 - [Cách Xuất Cảnh Sang FBX và Lấy Thông Tin Cảnh 3D trong Java](/3d/java/3d-scenes-and-models/get-scene-information/)
 - [Chuyển Đổi 3D Sang FBX và Tối Ưu Lưu trong Java với Aspose.3D](/3d/java/load-and-save/optimize-3d-file-saving/)
-- [Tạo Mesh Aspose Java – Biến Đổi Các Node 3D Với Góc Euler](/3d/java/geometry/transform-3d-nodes-with-euler-angles/)
+- Tạo Mesh Aspose Java – Biến Đổi Các Node 3D Với Góc Euler

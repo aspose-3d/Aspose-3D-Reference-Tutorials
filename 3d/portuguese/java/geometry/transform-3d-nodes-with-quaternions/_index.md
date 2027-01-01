@@ -183,4 +183,4 @@ A: Sim. Crie um objeto `Animation`, adicione quadros‑chave à transformação 
 
 - [Como Exportar Cena para FBX e Recuperar Informações da Cena 3D em Java](/3d/java/3d-scenes-and-models/get-scene-information/)
 - [Converter 3D para FBX e Otimizar Salvamento em Java com Aspose.3D](/3d/java/load-and-save/optimize-3d-file-saving/)
-- [Criar Mesh Aspose Java – Transformar Nós 3D com Ângulos de Euler](/3d/java/geometry/transform-3d-nodes-with-euler-angles/)
+- Criar Mesh Aspose Java – Transformar Nós 3D com Ângulos de Euler

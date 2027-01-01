@@ -135,6 +135,6 @@ A: Dokumentationen innehåller plattforms‑specifika exempel för JavaFX, Swing
 
 ## Relaterade handledningar
 
-- [Skapa Mesh Aspose Java – Transformera 3D‑noder med Euler‑vinklar](/3d/java/geometry/transform-3d-nodes-with-euler-angles/)
+- Skapa Mesh Aspose Java – Transformera 3D‑noder med Euler‑vinklar
 - [java 3d graphics tutorial – Sammanfoga matriser Aspose.3D](/3d/java/geometry/transform-3d-nodes-with-matrices/)
 - [Hur man skapar polygoner i 3D-meshar – Java‑handledning med Aspose.3D](/3d/java/transforming-3d-meshes/create-polygons-in-meshes/)

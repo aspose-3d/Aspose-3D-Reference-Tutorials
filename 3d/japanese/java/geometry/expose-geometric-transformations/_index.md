@@ -158,6 +158,6 @@ A: テスト用には [temporary license](https://purchase.aspose.com/temporary-
 
 ## 関連チュートリアル
 
-- [Aspose Java でメッシュ作成 – Euler角で3Dノードを変換](/3d/java/geometry/transform-3d-nodes-with-euler-angles/)
+- Aspose Java でメッシュ作成 – Euler角で3Dノードを変換
 - [Aspose 3D Java で3Dシーンを作成](/3d/java/3d-scenes-and-models/)
 - [Java で FBX テクスチャを埋め込む – Aspose.3D で3Dオブジェクトにマテリアルを適用](/3d/java/geometry/apply-pbr-materials-to-objects/)

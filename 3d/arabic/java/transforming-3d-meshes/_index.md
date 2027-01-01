@@ -134,6 +134,6 @@ weight: 31
 
 ## دروس ذات صلة
 
-- [إنشاء شبكة Aspose Java – تحويل عقد 3D بزاويا أويلر](/3d/java/geometry/transform-3d-nodes-with-euler-angles/)
+- إنشاء شبكة Aspose Java – تحويل عقد 3D بزاويا أويلر
 - [دليل java 3d graphics – دمج المصفوفات Aspose.3D](/3d/java/geometry/transform-3d-nodes-with-matrices/)
 - [كيفية إنشاء مضلعات في شبكات 3D – دليل Java مع Aspose.3D](/3d/java/transforming-3d-meshes/create-polygons-in-meshes/)

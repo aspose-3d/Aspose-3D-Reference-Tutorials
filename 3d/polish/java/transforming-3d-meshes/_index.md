@@ -137,6 +137,6 @@ A: Dokumentacja zawiera przykłady specyficzne dla platformy dla JavaFX, Swing i
 
 ## Powiązane samouczki
 
-- [Utwórz siatkę Aspose Java – Transformacja węzłów 3D za pomocą kątów Eulera](/3d/java/geometry/transform-3d-nodes-with-euler-angles/)
+- Utwórz siatkę Aspose Java – Transformacja węzłów 3D za pomocą kątów Eulera
 - [samouczek java 3d graphics – Konkatenacja macierzy Aspose.3D](/3d/java/geometry/transform-3d-nodes-with-matrices/)
 - [Jak tworzyć wielokąty w siatkach 3D – Samouczek Java z Aspose.3D](/3d/java/transforming-3d-meshes/create-polygons-in-meshes/)

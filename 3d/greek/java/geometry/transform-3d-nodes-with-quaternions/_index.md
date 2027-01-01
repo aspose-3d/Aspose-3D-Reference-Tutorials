@@ -182,4 +182,4 @@ A: Ναι. Δημιουργήστε ένα αντικείμενο `Animation`, �
 
 - [Πώς να Εξάγετε Σκηνή σε FBX και να Ανακτήσετε Πληροφορίες 3D Σκηνής σε Java](/3d/java/3d-scenes-and-models/get-scene-information/)
 - [Μετατροπή 3D σε FBX και Βελτιστοποίηση Αποθήκευσης σε Java με Aspose.3D](/3d/java/load-and-save/optimize-3d-file-saving/)
-- [Δημιουργία Mesh Aspose Java – Μετασχηματισμός 3D Κόμβων με Γωνίες Euler](/3d/java/geometry/transform-3d-nodes-with-euler-angles/)
+- Δημιουργία Mesh Aspose Java – Μετασχηματισμός 3D Κόμβων με Γωνίες Euler

@@ -184,4 +184,4 @@ A: Ja. Maak een `Animation`‑object, voeg keyframes toe aan de transformatie va
 
 - [Hoe scene exporteren naar FBX en 3D‑scene‑informatie ophalen in Java](/3d/java/3d-scenes-and-models/get-scene-information/)
 - [3D converteren naar FBX en opslaan optimaliseren in Java met Aspose.3D](/3d/java/load-and-save/optimize-3d-file-saving/)
-- [Mesh maken Aspose Java – 3D‑nodes transformeren met Euler‑hoeken](/3d/java/geometry/transform-3d-nodes-with-euler-angles/)
+- Mesh maken Aspose Java – 3D‑nodes transformeren met Euler‑hoeken

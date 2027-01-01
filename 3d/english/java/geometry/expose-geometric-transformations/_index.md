@@ -150,7 +150,7 @@ A: Obtain a [temporary license](https://purchase.aspose.com/temporary-license/) 
 
 ## Related Tutorials
 
-- [Create Mesh Aspose Java – Transform 3D Nodes with Euler Angles](/3d/java/geometry/transform-3d-nodes-with-euler-angles/)
+- Create Mesh Aspose Java – Transform 3D Nodes with Euler Angles
 - [Create 3D Scene Java with Aspose 3D Java](/3d/java/3d-scenes-and-models/)
 - [Embed Texture FBX in Java – Apply Materials to 3D Objects with Aspose.3D](/3d/java/geometry/apply-pbr-materials-to-objects/)
 

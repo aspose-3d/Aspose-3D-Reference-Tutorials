@@ -161,6 +161,6 @@ A: Szerezzen [temporary license](https://purchase.aspose.com/temporary-license/)
 
 ## Kapcsolódó útmutatók
 
-- [Mesh létrehozása Aspose Java – 3D csomópontok transzformálása Euler-szögekkel](/3d/java/geometry/transform-3d-nodes-with-euler-angles/)
+- Mesh létrehozása Aspose Java – 3D csomópontok transzformálása Euler-szögekkel
 - [3D jelenet létrehozása Java-val az Aspose 3D Java segítségével](/3d/java/3d-scenes-and-models/)
 - [FBX textúra beágyazása Java-ban – Anyagok alkalmazása 3D objektumokra az Aspose.3D‑vel](/3d/java/geometry/apply-pbr-materials-to-objects/)

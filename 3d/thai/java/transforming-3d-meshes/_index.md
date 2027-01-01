@@ -135,6 +135,6 @@ A: เอกสารให้ตัวอย่างเฉพาะแพล�
 
 ## บทแนะนำที่เกี่ยวข้อง
 
-- [สร้าง Mesh Aspose Java – แปลงโหนด 3D ด้วยมุมออยเลอร์](/3d/java/geometry/transform-3d-nodes-with-euler-angles/)
+- สร้าง Mesh Aspose Java – แปลงโหนด 3D ด้วยมุมออยเลอร์
 - [บทแนะนำกราฟิก 3 มิติ Java – รวมเมทริกซ์ Aspose.3D](/3d/java/geometry/transform-3d-nodes-with-matrices/)
 - [วิธีสร้างโพลิกอนในเมช 3D – บทแนะนำ Java กับ Aspose.3D](/3d/java/transforming-3d-meshes/create-polygons-in-meshes/)

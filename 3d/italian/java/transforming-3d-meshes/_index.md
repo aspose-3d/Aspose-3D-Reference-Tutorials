@@ -135,6 +135,6 @@ Che tu sia uno sviluppatore esperto o alle prime armi, i nostri tutorial Aspose.
 
 ## Tutorial Correlati
 
-- [Crea Mesh Aspose Java – Trasforma Nodi 3D con Angoli di Eulero](/3d/java/geometry/transform-3d-nodes-with-euler-angles/)
+- Crea Mesh Aspose Java – Trasforma Nodi 3D con Angoli di Eulero
 - [tutorial di grafica 3d java – Concatenare Matrici Aspose.3D](/3d/java/geometry/transform-3d-nodes-with-matrices/)
 - [Come Creare Poligoni in Mesh 3D – Tutorial Java con Aspose.3D](/3d/java/transforming-3d-meshes/create-polygons-in-meshes/)

@@ -184,4 +184,4 @@ A: Ya. Buat objek `Animation`, tambahkan keyframe ke transformasi node, lalu sim
 
 - [Cara Mengekspor Scene ke FBX dan Mengambil Info Scene 3D di Java](/3d/java/3d-scenes-and-models/get-scene-information/)
 - [Konversi 3D ke FBX dan Optimalkan Penyimpanan di Java dengan Aspose.3D](/3d/java/load-and-save/optimize-3d-file-saving/)
-- [Buat Mesh Aspose Java – Transformasi Node 3D dengan Sudut Euler](/3d/java/geometry/transform-3d-nodes-with-euler-angles/)
+- Buat Mesh Aspose Java – Transformasi Node 3D dengan Sudut Euler

@@ -183,4 +183,4 @@ A: はい。`Animation` オブジェクトを作成し、ノードの変換に�
 
 - [JavaでシーンをFBXにエクスポートし、3Dシーン情報を取得する方法](/3d/java/3d-scenes-and-models/get-scene-information/)
 - [Aspose.3Dを使用してJavaで3DをFBXに変換し、保存を最適化する](/3d/java/load-and-save/optimize-3d-file-saving/)
-- [Aspose Javaでメッシュを作成 – オイラー角で3Dノードを変換](/3d/java/geometry/transform-3d-nodes-with-euler-angles/)
+- Aspose Javaでメッシュを作成 – オイラー角で3Dノードを変換

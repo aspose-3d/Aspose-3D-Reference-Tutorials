@@ -165,4 +165,4 @@ A: ใช่. สร้างอ็อบเจ็กต์ `Animation`, เพ�
 ## บทแนะนำที่เกี่ยวข้อง
 - [วิธีส่งออกฉากเป็น FBX และดึงข้อมูลฉาก 3D ใน Java](/3d/java/3d-scenes-and-models/get-scene-information/)
 - [แปลง 3D เป็น FBX และเพิ่มประสิทธิภาพการบันทึกใน Java ด้วย Aspose.3D](/3d/java/load-and-save/optimize-3d-file-saving/)
-- [สร้าง Mesh ด้วย Aspose Java – แปลงโหนด 3D ด้วยมุมออยเลอร์](/3d/java/geometry/transform-3d-nodes-with-euler-angles/)
+- สร้าง Mesh ด้วย Aspose Java – แปลงโหนด 3D ด้วยมุมออยเลอร์

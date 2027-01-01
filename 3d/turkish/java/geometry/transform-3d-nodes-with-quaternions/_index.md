@@ -184,4 +184,4 @@ C: Evet. Bir `Animation` nesnesi oluşturun, düğümün dönüşümüne anahtar
 
 - [Java'da Sahneyi FBX'e Dışa Aktarma ve 3D Sahne Bilgilerini Alma](/3d/java/3d-scenes-and-models/get-scene-information/)
 - [Aspose.3D ile Java'da 3D'yi FBX'e Dönüştürme ve Kaydetmeyi Optimize Etme](/3d/java/load-and-save/optimize-3d-file-saving/)
-- [Aspose Java ile Mesh Oluşturma – Euler Açılarla 3D Düğümleri Dönüştürme](/3d/java/geometry/transform-3d-nodes-with-euler-angles/)
+- Aspose Java ile Mesh Oluşturma – Euler Açılarla 3D Düğümleri Dönüştürme

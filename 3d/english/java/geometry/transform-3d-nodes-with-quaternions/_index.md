@@ -197,4 +197,4 @@ A: Yes. Create an `Animation` object, add keyframes to the node’s transform, a
 
 - [How to Export Scene to FBX and Retrieve 3D Scene Info in Java](/3d/java/3d-scenes-and-models/get-scene-information/)
 - [Convert 3D to FBX and Optimize Saving in Java with Aspose.3D](/3d/java/load-and-save/optimize-3d-file-saving/)
-- [Create Mesh Aspose Java – Transform 3D Nodes with Euler Angles](/3d/java/geometry/transform-3d-nodes-with-euler-angles/)
+- Create Mesh Aspose Java – Transform 3D Nodes with Euler Angles

@@ -184,4 +184,4 @@ A: Oui. Créez un objet `Animation`, ajoutez des images clés à la transformati
 
 - [Comment exporter une scène en FBX et récupérer les informations de scène 3D en Java](/3d/java/3d-scenes-and-models/get-scene-information/)
 - [Convertir 3D en FBX et optimiser l'enregistrement en Java avec Aspose.3D](/3d/java/load-and-save/optimize-3d-file-saving/)
-- [Créer un maillage Aspose Java – Transformer les nœuds 3D avec des angles d'Euler](/3d/java/geometry/transform-3d-nodes-with-euler-angles/)
+- Créer un maillage Aspose Java – Transformer les nœuds 3D avec des angles d'Euler

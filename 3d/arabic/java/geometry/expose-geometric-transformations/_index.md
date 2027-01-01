@@ -159,6 +159,6 @@ A: احصل على [temporary license](https://purchase.aspose.com/temporary-lic
 
 ## دروس ذات صلة
 
-- [إنشاء شبكة Aspose Java – تحويل عقد 3D بزاوية أويلر](/3d/java/geometry/transform-3d-nodes-with-euler-angles/)
+- إنشاء شبكة Aspose Java – تحويل عقد 3D بزاوية أويلر
 - [إنشاء مشهد 3D Java باستخدام Aspose 3D Java](/3d/java/3d-scenes-and-models/)
 - [دمج نسيج FBX في Java – تطبيق المواد على كائنات 3D باستخدام Aspose.3D](/3d/java/geometry/apply-pbr-materials-to-objects/)

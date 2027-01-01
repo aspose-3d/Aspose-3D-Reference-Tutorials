@@ -160,6 +160,6 @@ A: รับ [temporary license](https://purchase.aspose.com/temporary-license/)
 
 ## บทเรียนที่เกี่ยวข้อง
 
-- [สร้าง Mesh Aspose Java – แปลง Node 3D ด้วยมุมออยเลอร์](/3d/java/geometry/transform-3d-nodes-with-euler-angles/)
+- สร้าง Mesh Aspose Java – แปลง Node 3D ด้วยมุมออยเลอร์
 - [สร้างฉาก 3D Java ด้วย Aspose 3D Java](/3d/java/3d-scenes-and-models/)
 - [ฝัง Texture FBX ใน Java – ใช้วัสดุกับวัตถุ 3D ด้วย Aspose.3D](/3d/java/geometry/apply-pbr-materials-to-objects/)

@@ -184,4 +184,4 @@ A: Ja. Erstellen Sie ein `Animation`‑Objekt, fügen Sie Keyframes zur Transfor
 
 - [Wie man Szene nach FBX exportiert und 3D‑Szeneninformationen in Java abruft](/3d/java/3d-scenes-and-models/get-scene-information/)
 - [3D zu FBX konvertieren und Speichern in Java mit Aspose.3D optimieren](/3d/java/load-and-save/optimize-3d-file-saving/)
-- [Mesh mit Aspose Java erstellen – 3D‑Nodes mit Euler‑Winkeln transformieren](/3d/java/geometry/transform-3d-nodes-with-euler-angles/)
+- Mesh mit Aspose Java erstellen – 3D‑Nodes mit Euler‑Winkeln transformieren

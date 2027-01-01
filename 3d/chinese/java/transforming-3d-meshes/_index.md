@@ -131,6 +131,6 @@ Aspose.3D 支持 **30+** 输入和输出格式——包括 OBJ、STL、FBX、GLT
 
 ## 相关教程
 
-- [Create Mesh Aspose Java – Transform 3D Nodes with Euler Angles](/3d/java/geometry/transform-3d-nodes-with-euler-angles/)
+- Create Mesh Aspose Java – Transform 3D Nodes with Euler Angles
 - [java 3d graphics tutorial – Concatenate Matrices Aspose.3D](/3d/java/geometry/transform-3d-nodes-with-matrices/)
 - [How to Create Polygons in 3D Meshes – Java Tutorial with Aspose.3D](/3d/java/transforming-3d-meshes/create-polygons-in-meshes/)

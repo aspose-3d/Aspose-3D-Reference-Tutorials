@@ -161,6 +161,6 @@ A: Holen Sie sich eine [temporäre Lizenz](https://purchase.aspose.com/temporary
 
 ## Verwandte Tutorials
 
-- [Mesh mit Aspose Java erstellen – 3D‑Knoten mit Euler‑Winkeln transformieren](/3d/java/geometry/transform-3d-nodes-with-euler-angles/)
+- Mesh mit Aspose Java erstellen – 3D‑Knoten mit Euler‑Winkeln transformieren
 - [3D‑Szene in Java mit Aspose 3D Java erstellen](/3d/java/3d-scenes-and-models/)
 - [FBX-Textur in Java einbetten – Materialien auf 3D‑Objekte mit Aspose.3D anwenden](/3d/java/geometry/apply-pbr-materials-to-objects/)

@@ -139,6 +139,6 @@ A: ドキュメントには JavaFX、Swing、Android 向けのプラットフォ
 
 ## 関連チュートリアル
 
-- [Aspose Java でメッシュ作成 – Euler 角で 3D ノードを変換](/3d/java/geometry/transform-3d-nodes-with-euler-angles/)
+- Aspose Java でメッシュ作成 – Euler 角で 3D ノードを変換
 - [java 3d graphics tutorial – 行列の連結 Aspose.3D](/3d/java/geometry/transform-3d-nodes-with-matrices/)
 - [3D メッシュでポリゴンを作成する方法 – Aspose.3D を使用した Java チュートリアル](/3d/java/transforming-3d-meshes/create-polygons-in-meshes/)

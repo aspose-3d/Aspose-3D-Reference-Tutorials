@@ -165,5 +165,5 @@ By following this tutorial you have learned how to generate quaternions from bot
 ## Related Tutorials
 
 - [java 3d graphics tutorial – Concatenate Matrices Aspose.3D](/3d/java/geometry/transform-3d-nodes-with-matrices/)
-- [Create Mesh Aspose Java – Transform 3D Nodes with Euler Angles](/3d/java/geometry/transform-3d-nodes-with-euler-angles/)
+- Create Mesh Aspose Java – Transform 3D Nodes with Euler Angles
 - [Convert Model to FBX with Quaternions in Java using Aspose.3D](/3d/java/geometry/transform-3d-nodes-with-quaternions/)

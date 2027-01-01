@@ -133,6 +133,6 @@ A: 文件中提供針對 JavaFX、Swing 與 Android 的平台特定範例，示�
 
 ## 相關教學
 
-- [建立 Mesh Aspose Java – 使用歐拉角變換 3D 節點](/3d/java/geometry/transform-3d-nodes-with-euler-angles/)
+- 建立 Mesh Aspose Java – 使用歐拉角變換 3D 節點
 - [java 3d graphics tutorial – 連接矩陣 Aspose.3D](/3d/java/geometry/transform-3d-nodes-with-matrices/)
 - [如何在 3D 網格中建立多邊形 – Java 教學與 Aspose.3D](/3d/java/transforming-3d-meshes/create-polygons-in-meshes/)

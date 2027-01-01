@@ -1,4 +1,5 @@
 ---
+draft: true
 title: "Create Mesh Aspose Java – Transform 3D Nodes with Euler Angles"
 linktitle: "Create Mesh Aspose Java – Transform 3D Nodes with Euler Angles"
 second_title: "Aspose.3D Java API"

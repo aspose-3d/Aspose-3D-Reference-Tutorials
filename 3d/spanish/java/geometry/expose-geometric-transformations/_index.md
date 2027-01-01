@@ -160,6 +160,6 @@ A: Obtén una [licencia temporal](https://purchase.aspose.com/temporary-license/
 
 ## Tutoriales relacionados
 
-- [Crear malla Aspose Java – Transformar nodos 3D con ángulos de Euler](/3d/java/geometry/transform-3d-nodes-with-euler-angles/)
+- Crear malla Aspose Java – Transformar nodos 3D con ángulos de Euler
 - [Crear escena 3D Java con Aspose 3D Java](/3d/java/3d-scenes-and-models/)
 - [Incrustar textura FBX en Java – Aplicar materiales a objetos 3D con Aspose.3D](/3d/java/geometry/apply-pbr-materials-to-objects/)

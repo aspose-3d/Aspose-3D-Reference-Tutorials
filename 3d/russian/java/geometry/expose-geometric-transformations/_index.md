@@ -160,6 +160,6 @@ A: Получите [временную лицензию](https://purchase.aspos
 
 ## Связанные руководства
 
-- [Создать сетку Aspose Java – Преобразовать 3D‑узлы с углами Эйлера](/3d/java/geometry/transform-3d-nodes-with-euler-angles/)
+- Создать сетку Aspose Java – Преобразовать 3D‑узлы с углами Эйлера
 - [Создать 3D‑сцену Java с Aspose 3D Java](/3d/java/3d-scenes-and-models/)
 - [Встроить текстуру FBX в Java – Применить материалы к 3D‑объектам с Aspose.3D](/3d/java/geometry/apply-pbr-materials-to-objects/)

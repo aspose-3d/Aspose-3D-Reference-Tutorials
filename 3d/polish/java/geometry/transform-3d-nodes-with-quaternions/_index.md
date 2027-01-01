@@ -182,4 +182,4 @@ A: Tak. Utwórz obiekt `Animation`, dodaj klatki kluczowe do transformacji węz�
 
 - [Jak wyeksportować scenę do FBX i pobrać informacje o scenie 3D w Javie](/3d/java/3d-scenes-and-models/get-scene-information/)
 - [Konwertuj 3D do FBX i zoptymalizuj zapisywanie w Javie przy użyciu Aspose.3D](/3d/java/load-and-save/optimize-3d-file-saving/)
-- [Utwórz siatkę Aspose Java – Transformuj węzły 3D za pomocą kątów Eulera](/3d/java/geometry/transform-3d-nodes-with-euler-angles/)
+- Utwórz siatkę Aspose Java – Transformuj węzły 3D za pomocą kątów Eulera

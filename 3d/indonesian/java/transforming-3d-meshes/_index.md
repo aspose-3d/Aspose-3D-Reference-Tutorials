@@ -135,6 +135,6 @@ A: Dokumentasi menyediakan contoh khusus platform untuk JavaFX, Swing, dan Andro
 
 ## Tutorial Terkait
 
-- [Buat Mesh Aspose Java – Transformasi Node 3D dengan Sudut Euler](/3d/java/geometry/transform-3d-nodes-with-euler-angles/)
+- Buat Mesh Aspose Java – Transformasi Node 3D dengan Sudut Euler
 - [tutorial grafik 3d java – Menggabungkan Matriks Aspose.3D](/3d/java/geometry/transform-3d-nodes-with-matrices/)
 - [Cara Membuat Poligon dalam Mesh 3D – Tutorial Java dengan Aspose.3D](/3d/java/transforming-3d-meshes/create-polygons-in-meshes/)

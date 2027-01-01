@@ -135,6 +135,6 @@ A: 문서에는 JavaFX, Swing, Android용 플랫폼별 예제가 제공되어 �
 
 ## 관련 튜토리얼
 
-- [Aspose Java로 메쉬 생성 – Euler 각을 사용한 3D 노드 변환](/3d/java/geometry/transform-3d-nodes-with-euler-angles/)
+- Aspose Java로 메쉬 생성 – Euler 각을 사용한 3D 노드 변환
 - [java 3d graphics tutorial – Aspose.3D 매트릭스 연결](/3d/java/geometry/transform-3d-nodes-with-matrices/)
 - [3D 메쉬에서 폴리곤 만들기 – Aspose.3D와 Java 튜토리얼](/3d/java/transforming-3d-meshes/create-polygons-in-meshes/)

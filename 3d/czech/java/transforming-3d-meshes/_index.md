@@ -135,6 +135,6 @@ A: Dokumentace poskytuje platformově specifické příklady pro JavaFX, Swing a
 
 ## Související tutoriály
 
-- [Vytvořit síť Aspose Java – Transformace 3D uzlů pomocí Eulerových úhlů](/3d/java/geometry/transform-3d-nodes-with-euler-angles/)
+- Vytvořit síť Aspose Java – Transformace 3D uzlů pomocí Eulerových úhlů
 - [java 3d graphics tutorial – Spojování matic Aspose.3D](/3d/java/geometry/transform-3d-nodes-with-matrices/)
 - [Jak vytvořit polygony v 3D sítích – Java tutoriál s Aspose.3D](/3d/java/transforming-3d-meshes/create-polygons-in-meshes/)

@@ -182,4 +182,4 @@ A: 예. `Animation` 객체를 생성하고 노드의 변환에 키프레임을 �
 
 - [Java에서 씬을 FBX로 내보내고 3D 씬 정보를 가져오는 방법](/3d/java/3d-scenes-and-models/get-scene-information/)
 - [Aspose.3D를 사용해 Java에서 3D를 FBX로 변환하고 저장 최적화하기](/3d/java/load-and-save/optimize-3d-file-saving/)
-- [Aspose Java로 메쉬 생성 – 오일러 각도로 3D 노드 변환](/3d/java/geometry/transform-3d-nodes-with-euler-angles/)
+- Aspose Java로 메쉬 생성 – 오일러 각도로 3D 노드 변환

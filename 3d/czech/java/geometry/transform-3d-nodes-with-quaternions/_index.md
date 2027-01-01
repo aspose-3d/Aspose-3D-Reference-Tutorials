@@ -183,4 +183,4 @@ A: Ano. Vytvořte objekt `Animation`, přidejte klíčové snímky do transforma
 
 - [Jak exportovat scénu do FBX a získat informace o 3D scéně v Javě](/3d/java/3d-scenes-and-models/get-scene-information/)
 - [Převod 3D do FBX a optimalizace ukládání v Javě s Aspose.3D](/3d/java/load-and-save/optimize-3d-file-saving/)
-- [Vytvoření Mesh Aspose Java – Transformace 3D uzlů pomocí Eulerových úhlů](/3d/java/geometry/transform-3d-nodes-with-euler-angles/)
+- Vytvoření Mesh Aspose Java – Transformace 3D uzlů pomocí Eulerových úhlů

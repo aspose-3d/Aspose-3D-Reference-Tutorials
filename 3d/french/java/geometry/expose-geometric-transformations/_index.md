@@ -161,6 +161,6 @@ A : Obtenez une [temporary license](https://purchase.aspose.com/temporary-lice
 
 ## Tutoriels associés
 
-- [Créer un maillage Aspose Java – Transformer les nœuds 3D avec des angles d’Euler](/3d/java/geometry/transform-3d-nodes-with-euler-angles/)
+- Créer un maillage Aspose Java – Transformer les nœuds 3D avec des angles d’Euler
 - [Créer une scène 3D Java avec Aspose 3D Java](/3d/java/3d-scenes-and-models/)
 - [Intégrer une texture FBX en Java – Appliquer des matériaux aux objets 3D avec Aspose.3D](/3d/java/geometry/apply-pbr-materials-to-objects/)

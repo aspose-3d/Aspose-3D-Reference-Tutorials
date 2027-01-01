@@ -160,6 +160,6 @@ A: Skaffa en [tillfällig licens](https://purchase.aspose.com/temporary-license/
 
 ## Relaterade handledningar
 
-- [Skapa Mesh Aspose Java – Transformera 3D‑noder med Euler‑vinklar](/3d/java/geometry/transform-3d-nodes-with-euler-angles/)
+- Skapa Mesh Aspose Java – Transformera 3D‑noder med Euler‑vinklar
 - [Skapa 3D‑scen Java med Aspose 3D Java](/3d/java/3d-scenes-and-models/)
 - [Bädda in FBX‑textur i Java – Applicera material på 3D‑objekt med Aspose.3D](/3d/java/geometry/apply-pbr-materials-to-objects/)

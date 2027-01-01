@@ -160,6 +160,6 @@ A: Dapatkan [lisensi sementara](https://purchase.aspose.com/temporary-license/) 
 
 ## Tutorial Terkait
 
-- [Buat Mesh Aspose Java – Transformasi Node 3D dengan Sudut Euler](/3d/java/geometry/transform-3d-nodes-with-euler-angles/)
+- Buat Mesh Aspose Java – Transformasi Node 3D dengan Sudut Euler
 - [Buat Scene 3D Java dengan Aspose 3D Java](/3d/java/3d-scenes-and-models/)
 - [Sematkan Tekstur FBX di Java – Terapkan Material ke Objek 3D dengan Aspose.3D](/3d/java/geometry/apply-pbr-materials-to-objects/)

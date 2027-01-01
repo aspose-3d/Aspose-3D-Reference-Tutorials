@@ -158,6 +158,6 @@ A: 請取得[臨時授權](https://purchase.aspose.com/temporary-license/)以供
 
 ## 相關教學
 
-- [建立 Mesh Aspose Java – 使用歐拉角變換 3D 節點](/3d/java/geometry/transform-3d-nodes-with-euler-angles/)
+- 建立 Mesh Aspose Java – 使用歐拉角變換 3D 節點
 - [使用 Aspose 3D Java 建立 3D 場景](/3d/java/3d-scenes-and-models/)
 - [在 Java 中嵌入 FBX 紋理 – 使用 Aspose.3D 為 3D 物件套用材質](/3d/java/geometry/apply-pbr-materials-to-objects/)

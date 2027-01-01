@@ -136,6 +136,6 @@ A: A dokumentáció platform‑specifikus példákat tartalmaz a JavaFX, Swing �
 
 ## Kapcsolódó oktatóanyagok
 
-- [Mesh létrehozása Aspose Java – 3D csomópontok átalakítása Euler‑szögekkel](/3d/java/geometry/transform-3d-nodes-with-euler-angles/)
+- Mesh létrehozása Aspose Java – 3D csomópontok átalakítása Euler‑szögekkel
 - [java 3d grafikai útmutató – Mátrixok összefűzése Aspose.3D](/3d/java/geometry/transform-3d-nodes-with-matrices/)
 - [Poligonok létrehozása 3D hálókban – Java oktatóanyag az Aspose.3D‑vel](/3d/java/transforming-3d-meshes/create-polygons-in-meshes/)

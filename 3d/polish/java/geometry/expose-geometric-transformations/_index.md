@@ -160,6 +160,6 @@ O: Uzyskaj [tymczasową licencję](https://purchase.aspose.com/temporary-license
 
 ## Powiązane samouczki
 
-- [Utwórz siatkę Aspose Java – Transformuj węzły 3D za pomocą kątów Eulera](/3d/java/geometry/transform-3d-nodes-with-euler-angles/)
+- Utwórz siatkę Aspose Java – Transformuj węzły 3D za pomocą kątów Eulera
 - [Utwórz scenę 3D w Javie z Aspose 3D Java](/3d/java/3d-scenes-and-models/)
 - [Osadź teksturę FBX w Javie – Zastosuj materiały do obiektów 3D z Aspose.3D](/3d/java/geometry/apply-pbr-materials-to-objects/)

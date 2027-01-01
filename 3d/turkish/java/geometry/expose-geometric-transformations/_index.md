@@ -161,6 +161,6 @@ A: Test amaçları için bir [temporary license](https://purchase.aspose.com/tem
 
 ## İlgili Öğreticiler
 
-- [Mesh Oluşturma Aspose Java – Euler Açılarla 3D Düğümleri Dönüştür](/3d/java/geometry/transform-3d-nodes-with-euler-angles/)
+- Mesh Oluşturma Aspose Java – Euler Açılarla 3D Düğümleri Dönüştür
 - [Aspose 3D Java ile 3D Sahne Oluşturma Java](/3d/java/3d-scenes-and-models/)
 - [Java'da FBX Doku Gömme – Aspose.3D ile 3D Nesnelere Malzeme Uygulama](/3d/java/geometry/apply-pbr-materials-to-objects/)
